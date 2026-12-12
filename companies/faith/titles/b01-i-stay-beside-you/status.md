@@ -18,3 +18,9 @@
 
 ## Update 2026-12-12
 Mr P confirmed this title is live on KDP. It was published before Lantern existed, so it gets a catch-up review (G3/G5 safety, G6 metadata, AI disclosure). Fixes go out as a KDP update after Mr P approves.
+
+## Catch-up review 2026-12-12
+- Review: `companies/faith/reviews/2026-12-12-pilot-catch-up-review.md`.
+- Verdict: **stay live; fix in one bundled revision**. The Heart check passes: the promise is tied to a moment of upset, not absolute. The God line meets D-019 N2. (Open issue 3 is closed, pending the Heart agent's confirmation.)
+- Main fixes: confirm the KDP AI disclosure (Mr P); write `ai-log.md`; upscale the print art (about 144 ppi in the rebuild); change the dedication to "For every child, and for every grown-up who stays beside them."; fix the quote split across pages 17-18.
+- Waiting on Mr P: disclosure screenshots, an export of the live listing, and approval of the KDP update.

@@ -17,3 +17,9 @@
 
 ## Update 2026-12-12
 Mr P confirmed this title is live on KDP. It was published before Lantern existed, so it gets a catch-up review (G3/G5 safety, G6 metadata, AI disclosure). Fixes go out as a KDP update after Mr P approves.
+
+## Catch-up review 2026-12-12
+- Review: `companies/faith/reviews/2026-12-12-pilot-catch-up-review.md`.
+- Verdicts: Ages 2-3 and Ages 4-6 both **stay live; fix in one bundled revision**. Nothing found justifies pulling either edition.
+- Main fixes: confirm the KDP AI disclosure (Mr P); write `ai-log.md`; print art is about 144 ppi in the rebuild (check the live files, then upscale); re-check the S1-V02b crop (4-6); add a "closely paraphrased" line to the 2-3 copyright page and a note on the omitted verses.
+- Waiting on Mr P: disclosure screenshots, an export of the live listings, ISBN source, and approval of the KDP update.
