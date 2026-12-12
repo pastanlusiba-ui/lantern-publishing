@@ -1,0 +1,14 @@
+# Category profile for Lantern Little Ones.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Little Ones
+slug: little-ones
+category: baby and toddler books (board books, touch-and-feel, lift-the-flap, bath and cloth books, first words, concepts, lullabies)
+ages: 0-3
+formats: board book, touch-and-feel, lift-the-flap, bath and cloth books
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). The Very Hungry Caterpillar board book sold 565,688 US copies in 2025; "books for toddlers 1-3" and "board books for babies 0-12 months" are top Amazon searches.
+readers_like: sturdy formats; simple concepts; rhythm and repetition
+readers_want_improved: write for toddlers from the start, not shrunk picture books; large fonts; page-turns that work in board format
+comparable_titles: The Very Hungry Caterpillar (board book, Carle); Goodnight Moon (board book)
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)

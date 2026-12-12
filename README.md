@@ -35,4 +35,4 @@ Edit a role for every company by changing `roles/<role>.md` and re-running the s
 ## Pilot
 
 HQ plus Lantern Picture Books take one book from G0 (idea) to G6 (launch plan).
-Company list is a working list until Mr P confirms it.
+Nine launch companies are set up (see `companies/LIST.md`); the pilot runs first.

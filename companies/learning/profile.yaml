@@ -1,0 +1,14 @@
+# Category profile for Lantern Learning.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Learning
+slug: learning
+category: educational and learn-to-read books (phonics, levelled and decodable readers, first chapter books, curriculum-aligned readers, revision guides, local-language readers, school library sets)
+ages: 3-18
+formats: readers, workbooks, textbooks, school sets
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). Top searches include "books to help kids learn to read" and "early reader books kindergarten"; UNESCO calls educational publishing especially lucrative in Kenya, Nigeria, Ghana, Cameroon and South Africa.
+readers_like: clear levels; help for struggling readers
+readers_want_improved: dyslexia-friendly fonts and layouts; curriculum alignment per market
+comparable_titles: to be filled from review mining
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)

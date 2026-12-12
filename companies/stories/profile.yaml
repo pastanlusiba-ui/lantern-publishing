@@ -1,0 +1,14 @@
+# Category profile for Lantern Stories.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Stories
+slug: stories
+category: middle grade fiction (humour and diary-style, fantasy and adventure series, animal fantasy, mystery, school and friendship, historical, sports, horror-lite)
+ages: 7-12
+formats: middle grade novel (hardback, paperback, ebook, audio)
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). US children's fiction +1.6% in 2025; Diary of a Wimpy Kid #20 sold 838,492 US hardcovers; middle grade is the top category by sales.
+readers_like: humour; series; brave characters who overcome challenges
+readers_want_improved: fresh worlds, not copycats; UK prose fiction fell 4% in 2025, so formats and hooks matter
+comparable_titles: Diary of a Wimpy Kid (Kinney); Wings of Fire; Warriors; Lottie Brooks
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)

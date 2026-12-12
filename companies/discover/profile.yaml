@@ -1,0 +1,14 @@
+# Category profile for Lantern Discover.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Discover
+slug: discover
+category: children's non-fiction and STEM (science, nature, animals, space, human body, history, biography, geography, maths, coding, facts books)
+ages: 4-14
+formats: illustrated non-fiction (hardback, paperback, ebook)
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). US juvenile non-fiction +2.7% (Jan-Oct 2025); science and nature is 28.68% of China's children's market; UK non-fiction growing fastest.
+readers_like: popular topics: dinosaurs, ocean animals, planets, robots, human body
+readers_want_improved: accuracy; no factual errors; clear age bands
+comparable_titles: to be filled from review mining
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)

@@ -1,0 +1,14 @@
+# Category profile for Lantern Faith.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Faith
+slug: faith
+category: faith and values books (Bible storybooks, children's Bibles, prayers, devotionals, faith picture books, Christmas and Easter, Islamic children's books)
+ages: 0-14
+formats: picture book, illustrated Bible, comic-style Bible, devotional
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). The Action Bible was the #1 juvenile non-fiction title of 2025 (470,000+ US units); US holidays/festivals/religion +7.3%.
+readers_like: faithful retellings; strong art; comic formats
+readers_want_improved: respect each tradition; demand data for Islamic titles still [TO VERIFY]
+comparable_titles: The Action Bible
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)

@@ -1,0 +1,14 @@
+# Category profile for Lantern Play.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Play
+slug: play
+category: activity, colouring and interactive books (colouring, sticker books, puzzles, mazes, workbooks, craft, journals, search-and-find)
+ages: 2-12
+formats: activity book, colouring book, sticker book, workbook
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). Coco Wyo colouring books were #2 and #3 in the UK children's chart 2025; Circana says growth is fuelled by activity-based books.
+readers_like: calm, cozy, simple designs; screen-free fun
+readers_want_improved: original art (readers suspect AI and copycat books); good paper and value
+comparable_titles: Coco Wyo colouring books
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)

@@ -1,0 +1,14 @@
+# Category profile for Lantern Comics.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Comics
+slug: comics
+category: kids' comics and graphic novels (humour comics, adaptations, manga for kids, non-fiction comics, comic-style faith stories)
+ages: 6-14
+formats: graphic novel (paperback, hardback), digital comic
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). UK comic strip fiction +27.8% in 2025; Dog Man #14 sold 793,474 US copies.
+readers_like: humour; strong art; series worlds; hooks reluctant readers
+readers_want_improved: graphic novels with visible learning value that parents also approve of
+comparable_titles: Dog Man (Pilkey); Warriors and Wings of Fire graphic novels; The Baby-sitters Club graphic novels
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)

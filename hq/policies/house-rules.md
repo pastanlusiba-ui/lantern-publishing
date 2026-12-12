@@ -9,7 +9,9 @@
 7. **AI use is disclosed and rights are protected.** See `ai-and-rights.md`.
 8. **Keep learning.** Log lessons after every task; turn repeated lessons into skills.
 9. **Grow the company list.** The list of companies keeps improving. Any agent can propose a new, split, merged, paused or closed company with the `lantern-company-proposal` skill. Mr P decides.
-10. **Be honest in reports.** Say what failed, what was skipped, and what is a guess.
+10. **Global market.** Lantern publishes for readers worldwide. Choose topics, settings and characters that travel across markets.
+11. **Some African-centred books, not all.** Each company includes some African-centred and diverse titles in its list, alongside books for the wider global market. The Group Chief Subject Expert keeps the mix balanced across the portfolio.
+12. **Be honest in reports.** Say what failed, what was skipped, and what is a guess.
 
 ## Reporting lines
 - Company agents: day to day to the company Head of Operations; quality and approval to the matching HQ chief.

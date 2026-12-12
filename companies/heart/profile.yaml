@@ -1,0 +1,14 @@
+# Category profile for Lantern Heart.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Heart
+slug: heart
+category: social-emotional and life-skills books (emotions, anxiety, grief, divorce, new sibling, starting school, kindness, gratitude, neurodiversity, disability, body safety)
+ages: 2-10
+formats: picture book, illustrated early chapter book
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). 8 of the top 10 Google suggestions for "children's books about..." are feelings, values or life events.
+readers_like: characters who face a challenge and overcome it; practical help for parents
+readers_want_improved: story first, never preachy; accurate, sensitive handling of hard topics
+comparable_titles: to be filled from review mining
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+status: launch company (confirmed by Mr P 2026-12-12)
