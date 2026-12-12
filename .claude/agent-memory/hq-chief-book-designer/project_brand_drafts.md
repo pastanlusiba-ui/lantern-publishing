@@ -1,11 +1,11 @@
 ---
 name: project-brand-drafts
-description: Status of company marks and visual brand guide (drafted 2026-12-12, awaiting Mr P) and the known lockup spacing question
+description: Visual brand guide and company marks approved by Mr P 2026-12-12; the lockup spacing question is still open
 metadata:
   type: project
 ---
-Company marks for the 9 launch companies and the "Visual brand guide" section in hq/policies/brand.md were drafted on 2026-12-12 (commit 54d7e13) and await Mr P's approval.
+Mr P approved the visual brand guide in hq/policies/brand.md and the company marks in hq/brand/companies/ on 2026-12-12. They are in force.
 
 **Why:** Mr P assigned visual brand ownership to the Group Chief Book Designer; brand changes need his approval.
 
-**How to apply:** Do not treat the guide or the marks as in force until Mr P approves them. Open question raised with him: the lantern viewBox (0-100) leaves empty space below the drawing (~78), so stacked lockups have a wide gap and the horizontal lantern sits slightly high. This matches the approved group files, so change it only with his say-so. Other agents may commit in the same tree at the same time, so commit with explicit pathspecs.
+**How to apply:** Treat the guide as binding in skills and reviews. Still open: the lantern viewBox (0-100) leaves empty space below the drawing (~78), so stacked lockups have a wide gap. Change only with Mr P's say-so. Other agents commit in the same tree, so commit with explicit pathspecs.

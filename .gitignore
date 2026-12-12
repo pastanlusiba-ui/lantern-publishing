@@ -1,3 +1,16 @@
 .env
 *.key
 .claude/settings.local.json
+
+# Large creative files live in Drive, not git (Chief IT Officer, 2026-12-12)
+work/
+*.psd
+*.psb
+*.tif
+*.tiff
+*.wav
+*.aif
+*.aiff
+*.mov
+*.mp4
+*.dmg
