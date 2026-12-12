@@ -75,3 +75,12 @@ Mr P's past approvals count as his decisions. No Lantern gate review has been do
 6. Do you agree there will be no e-book company, and digital becomes a group capability run by existing roles?
 7. Which series or titles go to G0 first (old plan: C01, A02, B02)?
 8. What HQ spending limit do you set, and does the $0 production policy (D-016) continue?
+
+## 5. Mr P's answers (2026-12-12, project thread)
+
+1. **Pilots live on KDP: yes.** A00 (both editions) and B01 were published outside the Lantern gates. Faith's Head of Operations runs a catch-up review (G3/G5 safety, G6 metadata, AI disclosure) and fixes anything found by a KDP update.
+2. **A06 before Christmas 2026: yes.** E-book-only path. Mr P OKs the two age texts by 15 Dec; then the schedule in Faith's review applies, with its stop rule (any slip moves A06 to Advent 2027).
+3. **Acacia Lantern Books stays as an imprint inside Lantern Faith: yes.** Faith owns all six series; Heart, Picture Books, Discover and Little Ones give specialist reviews.
+4. Location of the final files on Mr P's Mac: still open.
+
+Mr P also asked to rename the group "Acacia Lantern" and keep the Acacia Lantern logo and name font. That is handled in the org-design work, not in this intake.

@@ -29,3 +29,6 @@ Still to pass: G2, G3, G4, G5, G6 and G7.
 5. There is no `ai-log.md` yet. Mr P must decide which parts a person must finish.
 6. G2: $0 policy (D-016). It goes to Mr P, because no spending limit is set.
 7. KDP account and imprint name: Mr P to confirm.
+
+## Update 2026-12-12
+Mr P confirmed the before-Christmas 2026 target, e-book only. Next step: Mr P OKs the ages 2-3 and 4-6 texts by 15 Dec (Lantern copies: https://docs.google.com/document/d/1H8_A9sFO9ttZAcV5TMwQ8SQZj_WPrsHtX4lKHcrY52Y/edit and https://docs.google.com/document/d/1tC37uRX2a8yc_ezafxND6-CWHlwTSGnZvh834IO2NtI/edit). Stop rule: any slip moves A06 to Advent 2027.

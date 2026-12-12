@@ -15,3 +15,6 @@
 4. The final files are not in Drive. They are on Mr P's Mac.
 5. There is no `ai-log.md` yet. All text and art is AI-generated.
 6. There is no demand case or G2 record in Lantern. File them late.
+
+## Update 2026-12-12
+Mr P confirmed this title is live on KDP. It was published before Lantern existed, so it gets a catch-up review (G3/G5 safety, G6 metadata, AI disclosure). Fixes go out as a KDP update after Mr P approves.
