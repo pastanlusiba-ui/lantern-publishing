@@ -1,0 +1,1 @@
+- [First book](project_first_book.md) — Rooftop Detectives (Nairobi mystery) chosen 2026-12-13; G0 status and open issues to chase

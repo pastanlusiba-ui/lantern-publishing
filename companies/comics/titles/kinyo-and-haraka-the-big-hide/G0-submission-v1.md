@@ -1,0 +1,25 @@
+gate: G0 Idea and demand case
+title: Kinyo and Haraka: The Big Hide (working title; series "Kinyo and Haraka")
+company: Acacia Lantern Comics
+submitted by: lantern-comics-subject-expert + lantern-comics-market-researcher
+date: 2026-12-13
+what is submitted:
+- Concept: companies/comics/titles/kinyo-and-haraka-the-big-hide/concept.md
+- Demand case (candidate 2, "Kobe and Chama", renamed and developed): companies/comics/research/2026-12-13-first-book-demand.md
+- AI log (started): companies/comics/titles/kinyo-and-haraka-the-big-hide/ai-log.md
+checked against: lantern-house-rules (house-rules.md rules 1-3, 8, 11-13), gates.md G0 row, child-safety.md, ai-and-rights.md, brand.md, companies/comics/profile.yaml
+open issues:
+1. Chose the researcher's #2, not #1. Savanna Squad (non-fiction) overlaps Discover's ground and the group's several African-animal picks. A story-led humour comic broadens the portfolio. The researcher scored demand 4/5 for both. Discoverability is the weakest point of #2 (crowded, brand-led shelf).
+2. Renamed the leads from "Kobe and Chama". In Swahili *kobe* means tortoise, but the researcher had given that name to the chameleon. "Kobe" also points US searches to Kobe Bryant, and *chama* also means a political party or savings group. The new names Kinyo (from *kinyonga*, chameleon) and Haraka (*hurry*), plus the proverb, need a Swahili speaker's check [TO VERIFY]. Title and character name clash search not run [TO VERIFY].
+3. All search-volume claims are [TO VERIFY]: Google and Amazon autocomplete were blocked tonight, and no Amazon review mining was done.
+4. KDP trim (7 x 10 in), premium colour print cost and list price not checked. Finance Expert to confirm at G2 [TO VERIFY]. The paperback list price may need to be US$9.99 or more.
+5. AI and rights: every agent is an AI, so script and art count as AI-generated under KDP and must be disclosed. Copyright in the characters may be weak. **Needs Mr P:** which parts a person must create (script approval, model sheets, cover). A human artist would be a cost request.
+6. About 6 science facts (chameleon colour change, species ranges) need sourcing at G1 by a Researcher.
+7. Cultural sensitivity: some East and Southern African traditions treat chameleons as a bad omen [TO VERIFY]. Handle this at G3 with a cultural reader if possible.
+8. Mix: this is a fourth East African, animal-led book in the group, set in a city garden rather than the savanna. The Chief Subject Expert may still want a non-African setting. A backyard-only setting is possible without rewriting the story.
+9. The profile lists Wings of Fire and Baby-sitters Club as comparables, but they are for ages 8-12. For ages 6-8 we used Narwhal and Jelly, Cat Kid Comic Club, InvestiGators and Dog Man.
+
+reviewer: lantern-comics-subject-expert
+verdict: APPROVED
+changes required: none at G0. Carry open issues 2, 4, 5 and 6 into G1, G2 and the plan as named tasks.
+reason: The demand case is real (Dog Man and Narwhal and Jelly sales; parents' wish for comics without potty humour), and it suits ages 6-8. The book can be made at $0 in 48 pages with a two-character cast, and child-safety risk is low. A story-led comic does not compete with Discover, and a true fact drives the plot, which gives parents the visible learning value the profile asks for. Note: I co-produced this submission, so the Head of Operations' review is the first independent company check.

@@ -1,0 +1,1 @@
+- [First book: Worry Came Too](project_first_book.md) — Heart title 1 chosen 2026-12-13, why, and what to keep or avoid

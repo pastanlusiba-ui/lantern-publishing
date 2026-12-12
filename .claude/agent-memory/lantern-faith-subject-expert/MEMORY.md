@@ -1,0 +1,1 @@
+- [A06 texts on Drive only](project_a06_texts_on_drive.md) — get repo copies + filed WEB text before G3; no from-memory scripture quotes

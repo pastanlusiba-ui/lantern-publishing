@@ -45,3 +45,8 @@ This brief was set up by Claude (the orchestrator that starts each agent). The w
 4. Company Heads of Operations: plan, responsibilities, final company review (`APPROVED FOR HQ` or RETURNED).
 5. HQ chiefs: G0 reviews; each chief finalises its own responsibilities and its discipline's role template.
 6. Group Head of Operations: provisional greenlights (delegated), decisions log, morning briefing.
+
+## Update 13 Dec, 01:00 EAT
+- Research v2 is ready (Google Doc): https://docs.google.com/document/d/1qZVg0aw3NjSpTSs7fWDuwE_ogEhZQC3fvYgoQWqvDkY/edit. Headline: Play and Faith show the strongest demand; Stories needs care (middle-grade sales dipped, hits depend on series); there is no reliable global market total.
+- ChatGPT is not reachable tonight (Mr P's Mac is closed), so no ChatGPT cross-check was possible.
+- First books chosen at step 2 (title folders): little-ones/big-love-little-one, picture-books/hippo-goes-to-bed-at-breakfast, heart/worry-came-too, comics/kinyo-and-haraka-the-big-hide, play/big-lantern-activity-book, discover/our-solar-system-planet-by-planet, faith/a06-the-birth-of-jesus, learning/tam-and-the-big-red-bus, stories/rooftop-detectives-mango-cake.

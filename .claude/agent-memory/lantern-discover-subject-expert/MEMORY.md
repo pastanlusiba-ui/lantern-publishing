@@ -1,0 +1,1 @@
+- [First book choice](project_first_book.md) — solar system chosen over African animals (2026-12-13); Africa's Wild Places owed as title 2

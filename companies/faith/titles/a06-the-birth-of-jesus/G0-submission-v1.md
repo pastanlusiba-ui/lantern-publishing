@@ -1,0 +1,26 @@
+gate: G0 Idea and demand case (late filing)
+title: A06 The Birth of Jesus (working title: From Nazareth to the Manger)
+company: Acacia Lantern Faith
+submitted by: lantern-faith-subject-expert (with lantern-faith-market-researcher, demand case)
+date: 2026-12-13
+what is submitted:
+- companies/faith/research/2026-12-13-first-book-demand.md (demand case, Market Researcher)
+- companies/faith/titles/a06-the-birth-of-jesus/concept.md (concept, Subject Expert)
+- companies/faith/titles/a06-the-birth-of-jesus/status.md (gate status and plan)
+note: G0 was already given by Mr P when he commissioned A06 (D-020). This late filing records the evidence (house rule 2). It asks for no new greenlight and does not reopen D-020.
+checked against: hq/policies/gates.md; house-rules.md (rules 2, 3, 11, 12, 13); child-safety.md; ai-and-rights.md; companies/faith/reviews/2026-12-12-acacia-intake-review.md (A06 risks); lantern-gate-submission skill
+open issues:
+1. 2026 window is weak: live about 23-24 Dec, e-book only (demand 2/5 for 2026). Advent 2027 paperback is the main sale.
+2. Search-phrase and review-complaint claims are [TO VERIFY]; autocomplete and Amazon were blocked. A00/B01 KDP sales data not in the repo.
+3. AI art on a Bible book against a stated buyer preference for human-made illustration. Mr P to decide which parts a person must finish.
+4. Drafted texts not yet read by the Subject Expert (Drive only); WEB check and verse-coverage table happen at G3. A reachable WEB source is not yet confirmed.
+5. No `ai-log.md` yet; must exist before G3.
+6. Rule 12: A06 is not African-centred (it is set in first-century Judea, correctly). Faith's African-centred title is C01 (proposed, third).
+7. Christmas dates depend on Mr P (text OK by 15 Dec, build pipeline on his Mac, KDP account, upload). Stop rule applies.
+
+---
+
+reviewer: lantern-faith-subject-expert
+verdict: APPROVED
+changes required: none
+reason: The demand case is sourced and honest (ECPA Dec 2025: 9 of top 20 are Christmas/Advent), it fits Faith's category and ages, and the accuracy, depiction and AI plans in concept.md cover the known A06 risks. Open issues 1-7 are listed, not hidden. Note: the Subject Expert both co-produces and first-approves at G0 per gates.md; the Head of Operations' review is the independent company check.

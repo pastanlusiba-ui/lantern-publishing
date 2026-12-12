@@ -1,0 +1,26 @@
+gate: G0 Idea and demand case
+title: Hippo Goes to Bed at Breakfast (working title; adjusted from Candidate A, Hippo Can't Sleep)
+company: Acacia Lantern Picture Books
+submitted by: lantern-picture-books-subject-expert (concept) with lantern-picture-books-market-researcher (demand case)
+date: 2026-12-13
+what is submitted:
+- companies/picture-books/research/2026-12-13-first-book-demand.md (demand case, 3 candidates, Market Researcher; this title is Candidate A, ranked 1, demand score 4/5)
+- companies/picture-books/titles/hippo-goes-to-bed-at-breakfast/concept.md (concept, Subject Expert)
+checked against: hq/policies/gates.md; hq/policies/house-rules.md (rules 1, 2, 3, 8, 11, 12, 13); hq/policies/child-safety.md; hq/policies/ai-and-rights.md; hq/policies/voice-and-messaging.md (naming places, AI honesty); companies/picture-books/profile.yaml (readers like / want improved); companies/picture-books/reviews/2026-12-12-acacia-specialist-review.md (pilot commitments 1-7); hq/plans/2026-12-13-first-book-sprint/BRIEF.md and step1-recommendations.md; lantern-gate-submission skill
+open issues:
+1. Evidence gaps: no fresh autocomplete or Amazon review mining (hosts blocked). Search terms come from Research v1 (12 Dec); "funny bedtime books for kids" and several comparable-title complaints are [TO VERIFY].
+2. Wildlife facts are not yet sourced: hippo night grazing and day resting, breathing while asleep (about every 3-5 minutes), walking on the riverbed, hadada ibis dawn call, and which species share the Mara River. All [TO VERIFY] in the G1 research brief before the manuscript is written.
+3. Portfolio mix: this is the fourth African-animal first pick in the group (with Little Ones, Comics and Discover) and the six-of-nine African-set mix is flagged in step 1. Mitigation: global bedtime theme, animal-only cast, different age band and genre from Little Ones' *I Love You, Little Cub*. Little Ones is asked to avoid a hippo lead. The Chief Subject Expert may still rebalance; if so, our fallback is to delay this title and lead with a non-African-set idea, which would need a new demand case (Candidate C scored 3/5 and is not recommended as is).
+4. Format: profile lists hardback, but a 32-page KDP hardback is likely impossible (minimum about 75 pages [TO VERIFY]). Plan is paperback 8.5 x 8.5 in plus fixed-layout ebook. Hardback via another printer needs money: request for Mr P. The 8.5 x 8.5 in trim and premium colour on KDP are [TO VERIFY] by the Book Designer.
+5. AI and ownership: the house Writer and Illustrator are AI agents, so text and art will be AI-generated and need KDP disclosure. Mr P has not decided which parts a person must create or finish. `ai-log.md` must exist before any text or image is made.
+6. Title clash and series-name checks not done [TO VERIFY at G6].
+7. Optional costs for Mr P (none needed for $0 path): a read-aloud test with real families; hardback printing; access to autocomplete hosts for research.
+8. Image tool not yet chosen or vetted by the Chief Security Officer.
+9. This is a planning-stage G0. Under the overnight delegation, any greenlight is provisional ("delegated, pending Mr P"); Mr P gives the real greenlight.
+
+---
+
+reviewer: lantern-picture-books-subject-expert
+verdict: APPROVED
+changes required: none
+reason: The demand case is honest and fits our category: bedtime, animals and humour are proven, and humour is the top want for kids (46%) and parents (45%) (Scholastic Canada, via Research v1). The concept fixes the one factual flaw in Candidate A by making the hippo's daytime sleep the joke, so the hook is both funny and true. It stays in our 3-7 band, avoids Little Ones (0-3), Heart (feelings lessons) and Faith, and is achievable at $0 as a KDP paperback plus ebook. Child-safety and cultural risks are low and have mitigations (no human cultures shown, specific named habitat, no predators, low fear level, a real-world safety line, live text for noises). The AI plan follows `ai-and-rights.md` and our pilot commitments. Approval depends on the G1 brief sourcing every wildlife fact in open issue 2 before the manuscript starts. Note: the Subject Expert both co-produces and first-approves at G0 under gates.md, so the Head of Operations' review is the independent company check; the portfolio-mix question (open issue 3) is for the Chief Subject Expert to settle.
