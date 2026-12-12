@@ -1,1 +1,2 @@
-- [Brand drafts status](project_brand_drafts.md) — company marks + visual guide drafted 2026-12-12, awaiting Mr P; lockup gap question
+- [Brand guide status](project_brand_drafts.md) — guide + company marks approved by Mr P 2026-12-12; lockup gap question open
+- [ArtCraft design skill](project_artcraft_skill.md) — trial v0.1; reconcile with CSO conditions file when it lands
