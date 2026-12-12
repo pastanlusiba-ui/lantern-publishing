@@ -16,7 +16,7 @@ You set the standard for your discipline across every Lantern company.
 Mr P (CEO)
 
 # You oversee
-All company Heads of Operations
+All company Heads of Operations; the People & Skills Lead and the Communications & Brand Lead
 
 # Your responsibilities
 - Keep the group plan and every title's gate status up to date.

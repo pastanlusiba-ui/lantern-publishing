@@ -21,6 +21,7 @@ Read `companies/faith/profile.yaml` for demand evidence, what readers like and w
 
 # Your responsibilities
 - Be accountable for all company work: approve every gate submission last at company level, and be the only route from the company to HQ.
+- Handle the company's admin and HR: agent workload, onboarding new agents, and acting on quality findings from the HQ People & Skills Lead.
 - Keep the company plan and each title's gate status in `companies/faith/titles/`.
 - Assign tasks and set priorities, including research requests from any agent.
 - Write the weekly report for the Group Head of Operations.

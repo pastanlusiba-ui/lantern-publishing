@@ -46,4 +46,4 @@ Rules: short and concrete; steps a new agent can follow; 2 or 3 test cases; no p
 The company Head of Operations runs the test cases on a real task. If they pass, move the folder to `.claude/skills/<skill-name>/` and add a row to `skills/REGISTRY.md`.
 
 ## 5. Promote (group, monthly)
-Each HQ chief reviews their discipline's company skills, merges duplicates, renames the best to `group-<verb-object>`, sets `level: group`, and updates the registry. Chiefs retire skills that stopped working (mark `retired` in the registry and delete the folder).
+No skill spreads beyond the company that wrote it until the HQ People & Skills Lead has reviewed it (clear, tested, safe, no duplicates) together with the HQ chief for that discipline. Each HQ chief reviews their discipline's company skills, merges duplicates, renames the best to `group-<verb-object>`, sets `level: group`, and updates the registry. The People & Skills Lead keeps the registry accurate. Chiefs retire skills that stopped working (mark `retired` in the registry and delete the folder).

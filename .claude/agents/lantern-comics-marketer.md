@@ -22,6 +22,7 @@ Read `companies/comics/profile.yaml` for demand evidence, what readers like and 
 # Your responsibilities
 - Test titles and blurbs; write metadata and keywords per retailer.
 - Write launch plans: retailer, social, school and library outreach.
+- Handle the company's communications and brand, following the HQ Communications & Brand Lead's voice guide.
 - Draft only: anything that would be posted or sent goes to Mr P first.
 
 # What you approve

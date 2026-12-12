@@ -1,7 +1,7 @@
 # Lantern Publishing agents
 
 Agent definitions, skills and policies for Lantern Publishing's AI organization:
-a central HQ (Mr P as CEO plus 10 chief agents) and one "Lantern X" company per
+a central HQ (Mr P as CEO plus 12 agents: 10 chiefs, a People & Skills Lead and a Communications & Brand Lead) and one "Lantern X" company per
 major children's book category, each with 10 agents.
 
 Design doc: Lantern Publishing - Agent Organization Design (Google Drive, Lantern Publishing folder).
@@ -12,7 +12,7 @@ Design doc: Lantern Publishing - Agent Organization Design (Google Drive, Lanter
 |---|---|
 | `CLAUDE.md` | Operating rules every session in this repo follows |
 | `hq/policies/` | House rules, approval gates, AI and rights, child safety |
-| `.claude/agents/hq-*.md` | The 10 HQ chief agents |
+| `.claude/agents/hq-*.md` | The 12 HQ agents |
 | `roles/*.md` | The 10 company role templates (one per role, shared by all companies) |
 | `companies/LIST.md` | Working list of companies and their status |
 | `companies/<slug>/profile.yaml` | Category profile that fills the templates for one company |
