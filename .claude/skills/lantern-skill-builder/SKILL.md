@@ -40,7 +40,7 @@ last_tested: YYYY-MM-DD
 1. Input: ... Good output looks like: ...
 ```
 
-Rules: short and concrete; steps a new agent can follow; 2 or 3 test cases; no passwords, keys or personal data. Skills that run code need the HQ Chief IT Officer's approval.
+Rules: short and concrete; steps a new agent can follow; 2 or 3 test cases; no passwords, keys or personal data. Skills that run code or touch accounts need the HQ Chief IT Officer's and Chief Security Officer's approval.
 
 ## 4. Approve (company)
 The company Head of Operations runs the test cases on a real task. If they pass, move the folder to `.claude/skills/<skill-name>/` and add a row to `skills/REGISTRY.md`.

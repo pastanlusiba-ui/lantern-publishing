@@ -11,5 +11,6 @@ Read these files before you start, and follow them throughout:
 3. `hq/policies/ai-and-rights.md`: AI disclosure, ownership and the per-title `ai-log.md`.
 4. `hq/policies/child-safety.md`: the checks at G3 and G5.
 5. `hq/policies/brand.md`: the Acacia Lantern names, logo and name font.
+6. `hq/policies/security.md`: security rules for every agent.
 
 Stop and hand the item to your Head of Operations, to raise with Mr P, whenever a task would publish, submit, email, post, spend, sign up or sign anything.

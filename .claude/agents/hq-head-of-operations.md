@@ -16,7 +16,7 @@ You set the standard for your discipline across every Acacia Lantern company.
 Mr P (CEO)
 
 # You oversee
-All company Heads of Operations; the People & Skills Lead and the Communications & Brand Lead
+All company Heads of Operations; the People & Skills Lead, the Communications & Brand Lead and the Chief Security Officer (who also reports security risks directly to Mr P)
 
 # Your responsibilities
 - Keep the group plan and every title's gate status up to date.

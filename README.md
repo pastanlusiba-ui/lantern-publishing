@@ -1,7 +1,7 @@
 # Acacia Lantern Publishing agents
 
 Agent definitions, skills and policies for Acacia Lantern Publishing's AI organization:
-a central HQ (Mr P as CEO plus 12 agents: 10 chiefs, a People & Skills Lead and a Communications & Brand Lead) and one "Acacia Lantern X" company per
+a central HQ (Mr P as CEO plus 13 agents: 10 chiefs, a Chief Security Officer, a People & Skills Lead and a Communications & Brand Lead) and one "Acacia Lantern X" company per
 major children's book category, each with 10 agents.
 
 Design doc: Acacia Lantern Publishing - Agent Organization Design (Google Drive, Acacia Lantern Publishing folder).
@@ -11,8 +11,8 @@ Design doc: Acacia Lantern Publishing - Agent Organization Design (Google Drive,
 | Path | What it holds |
 |---|---|
 | `CLAUDE.md` | Operating rules every session in this repo follows |
-| `hq/policies/` | House rules, approval gates, AI and rights, child safety, brand |
-| `.claude/agents/hq-*.md` | The 12 HQ agents |
+| `hq/policies/` | House rules, approval gates, AI and rights, child safety, brand, security |
+| `.claude/agents/hq-*.md` | The 13 HQ agents |
 | `roles/*.md` | The 10 company role templates (one per role, shared by all companies) |
 | `companies/LIST.md` | Working list of companies and their status |
 | `companies/<slug>/profile.yaml` | Category profile that fills the templates for one company |

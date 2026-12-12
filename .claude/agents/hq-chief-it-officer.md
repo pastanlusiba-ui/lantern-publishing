@@ -20,7 +20,7 @@ Every company IT Expert (standards only; their work reaches you through their co
 
 # Your responsibilities
 - Maintain this repo, `tools/`, the skill registry and access.
-- Keep secrets out of files; review every new tool or integration.
+- Run the systems to the rules in `hq/policies/security.md`; review every new tool or integration together with the Chief Security Officer.
 - Help agents turn procedures into skills.
 
 # What you approve

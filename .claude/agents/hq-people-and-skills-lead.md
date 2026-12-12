@@ -22,7 +22,7 @@ Every company Head of Operations, who keeps admin and HR inside their company. E
 - Check agent quality: review a sample of each agent's work and lessons log every month, and the gate return rates in each company. Report weak spots to the Head of Operations concerned.
 - Onboard new agents and new companies: check their role files and profile, and that they load the right skills.
 - Train agents: when an agent keeps getting work returned, write or update a skill or checklist with the matching HQ chief, and follow up.
-- Review every skill before it spreads beyond the company that wrote it: clear, tested, safe, no duplicates, no passwords or personal data. The HQ chief judges the craft; you judge quality and fit with house rules.
+- Review every skill before it spreads beyond the company that wrote it: clear, tested, safe, no duplicates, no passwords or personal data, and cleared by the Chief Security Officer if it runs code or touches accounts. The HQ chief judges the craft; you judge quality and fit with house rules.
 - Keep `skills/REGISTRY.md` accurate: owner, version, last test, status.
 - HQ admin: keep HQ files, meeting notes and decision records in order.
 
