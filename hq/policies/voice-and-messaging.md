@@ -1,19 +1,19 @@
 # Voice and messaging
 
-**DRAFT – awaiting Mr P.** Prepared by the Communications & Brand Lead, 2026-12-12. Not in force until Mr P approves it in writing.
+**APPROVED by Mr P, 2026-12-12.** Prepared by the Communications & Brand Lead. Ages set to 0 to 14 until YA launches; AI line approved.
 Owner: Communications & Brand Lead. Visual brand (logo, fonts, colours, lockups) is in `brand.md`, owned by the Group Chief Book Designer.
 
 ## Who we are
 **One sentence:** Acacia Lantern Publishing makes safe, joyful children's books for readers around the world.
 
 **About Acacia Lantern Publishing (boilerplate, 51 words):**
-> Acacia Lantern Publishing is a global children's publisher for readers aged 0 to 18. Across picture books, comics, non-fiction, faith, learning and fiction, our companies publish stories that travel across markets, with African-centred titles alongside books for every reader. Every book is checked for safety and respect for the cultures it shows.
+> Acacia Lantern Publishing is a global children's publisher for readers aged 0 to 14. Across picture books, comics, non-fiction, faith, learning and fiction, our companies publish stories that travel across markets, with African-centred titles alongside books for every reader. Every book is checked for safety and respect for the cultures it shows.
 
 ## Tone of voice
 Always: warm, clear, honest, never preachy. Plain words, short sentences, no hype we cannot prove.
 - **Children (in the books):** playful, kind and concrete. Speak to the child, not down to them. Words fit the age band set by the company and the Chief Writer. No fear, shame or adult sarcasm. Cultures shown with respect and accuracy (see `child-safety.md`).
 - **Parents, teachers and buyers (blurbs, posts, website):** friendly and useful. Say what the book is, who it is for (age), and what a child gets from it. Facts over superlatives: no "best", "first" or "award-winning" unless sourced. Never pressure or target children directly in marketing.
-- **Partners and press:** professional, brief, specific. Lead with the fact, give numbers only if checked, offer the boilerplate and a contact route through Mr P. No promises on dates, prices or terms that Mr P has not approved.
+- **Partners and press:** professional, brief, specific. Lead with the fact, give numbers only if checked, offer the boilerplate and the press contact [TO DECIDE: Mr P to choose the contact address]. No promises on dates, prices or terms that Mr P has not approved.
 
 ## Naming rules
 - Group: **Acacia Lantern Publishing** (first mention), then "Acacia Lantern" or "we".
@@ -52,6 +52,6 @@ Nothing leaves the group without Mr P's written yes in the session. This covers 
    <the exact text to send>
    ```
 3. The Communications & Brand Lead tells the Group Head of Operations, who raises it with Mr P.
-4. Only after Mr P's written yes, record `status: APPROVED by Mr P, <date>`. Mr P (or an agent he names in writing) sends it. Agents never send, post or submit on their own.
+4. Only after Mr P's written yes, record `status: APPROVED by Mr P, <date>`. The Communications & Brand Lead then sends exactly the approved text, to the approved recipient, on the approved channel (Mr P, 2026-12-12), and records `status: SENT <date>`. Nothing is sent without that written yes, and any change after approval goes back to Mr P. Sending needs an account Mr P has set up for the group; agents never create accounts.
 5. If Mr P asks for changes, edit the same file, keep `status: DRAFT – awaiting Mr P`, and raise it again.
 6. Reputation questions (complaints, press enquiries, criticism online): draft a response in the outbox for Mr P. Never reply directly.

@@ -24,8 +24,8 @@ Decided by Mr P, 12 Dec 2026.
 - **Communications & Brand Lead:** the brand voice and messaging, and the last check on anything going outside the group.
 - Changing the brand needs Mr P's approval.
 
-## Visual brand guide (DRAFT – awaiting Mr P)
-Drafted by the Group Chief Book Designer, 12 Dec 2026. Not in force until Mr P approves it.
+## Visual brand guide (APPROVED by Mr P, 12 Dec 2026)
+Drafted by the Group Chief Book Designer. Company marks in `hq/brand/companies/` approved with it.
 
 **Colours** (from the mark and the book pages; use these exact values)
 - Lantern strokes #5B4636 · glass #F6E9CC · flame #E2A13A · flame core #F8D27A
