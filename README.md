@@ -1,17 +1,17 @@
-# Lantern Publishing agents
+# Acacia Lantern Publishing agents
 
-Agent definitions, skills and policies for Lantern Publishing's AI organization:
-a central HQ (Mr P as CEO plus 12 agents: 10 chiefs, a People & Skills Lead and a Communications & Brand Lead) and one "Lantern X" company per
+Agent definitions, skills and policies for Acacia Lantern Publishing's AI organization:
+a central HQ (Mr P as CEO plus 12 agents: 10 chiefs, a People & Skills Lead and a Communications & Brand Lead) and one "Acacia Lantern X" company per
 major children's book category, each with 10 agents.
 
-Design doc: Lantern Publishing - Agent Organization Design (Google Drive, Lantern Publishing folder).
+Design doc: Acacia Lantern Publishing - Agent Organization Design (Google Drive, Acacia Lantern Publishing folder).
 
 ## Layout
 
 | Path | What it holds |
 |---|---|
 | `CLAUDE.md` | Operating rules every session in this repo follows |
-| `hq/policies/` | House rules, approval gates, AI and rights, child safety |
+| `hq/policies/` | House rules, approval gates, AI and rights, child safety, brand |
 | `.claude/agents/hq-*.md` | The 12 HQ agents |
 | `roles/*.md` | The 10 company role templates (one per role, shared by all companies) |
 | `companies/LIST.md` | Working list of companies and their status |
@@ -34,5 +34,5 @@ Edit a role for every company by changing `roles/<role>.md` and re-running the s
 
 ## Pilot
 
-HQ plus Lantern Picture Books take one book from G0 (idea) to G6 (launch plan).
+HQ plus Acacia Lantern Picture Books take one book from G0 (idea) to G6 (launch plan).
 Nine launch companies are set up (see `companies/LIST.md`); the pilot runs first.

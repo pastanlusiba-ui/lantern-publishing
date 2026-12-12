@@ -16,7 +16,7 @@ The company list is never final. Every agent in every company helps grow it.
 
 ```
 proposal: NEW | SPLIT | MERGE | PAUSE | CLOSE
-company: Lantern <X> (slug: <slug>)
+company: Acacia Lantern <X> (slug: <slug>)
 proposed by: <agent name>
 the reader need: <who, what age, what problem>
 evidence: <searches, sales, reviews, with sources>

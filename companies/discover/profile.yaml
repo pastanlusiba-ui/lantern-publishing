@@ -1,4 +1,4 @@
-# Category profile for Lantern Discover.
+# Category profile for Acacia Lantern Discover.
 # Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
 company: Discover
 slug: discover

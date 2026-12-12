@@ -1,4 +1,4 @@
-# Category profile for Lantern Faith.
+# Category profile for Acacia Lantern Faith.
 # Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
 company: Faith
 slug: faith
@@ -11,4 +11,5 @@ readers_like: faithful retellings; strong art; comic formats
 readers_want_improved: respect each tradition; demand data for Islamic titles still [TO VERIFY]
 comparable_titles: The Action Bible
 house_style: to be set by the Group Chief Book Designer and Group Chief Writer
+imprints: Acacia Lantern Books (Christian imprint)
 status: launch company (confirmed by Mr P 2026-12-12)

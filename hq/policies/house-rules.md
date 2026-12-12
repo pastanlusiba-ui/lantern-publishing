@@ -9,7 +9,7 @@
 7. **AI use is disclosed and rights are protected.** See `ai-and-rights.md`.
 8. **Keep learning.** Log lessons after every task; turn repeated lessons into skills.
 9. **Grow the company list.** The list of companies keeps improving. Any agent can propose a new, split, merged, paused or closed company with the `lantern-company-proposal` skill. Mr P decides.
-10. **Global market.** Lantern publishes for readers worldwide. Choose topics, settings and characters that travel across markets.
+10. **Global market.** Acacia Lantern publishes for readers worldwide. Choose topics, settings and characters that travel across markets.
 11. **Some African-centred books, not all.** Each company includes some African-centred and diverse titles in its list, alongside books for the wider global market. The Group Chief Subject Expert keeps the mix balanced across the portfolio.
 12. **Be honest in reports.** Say what failed, what was skipped, and what is a guess.
 
@@ -20,7 +20,7 @@
 
 ## HQ support roles
 - **People & Skills Lead (HR and admin):** checks agent quality, onboards and trains agents, and reviews every skill before it spreads across the group.
-- **Communications & Brand Lead:** keeps one Lantern voice and prepares everything going outside the group for Mr P's approval.
+- **Communications & Brand Lead:** keeps one Acacia Lantern voice and prepares everything going outside the group for Mr P's approval.
 - These roles exist at HQ only. In each company the Head of Operations keeps admin and HR, and the Marketer keeps communications and brand. A company may add its own roles later if it grows (Mr P decides).
 
 ## Escalation

@@ -1,6 +1,6 @@
-# Lantern Publishing: operating rules
+# Acacia Lantern Publishing: operating rules
 
-This repo runs Lantern Publishing's agent organization. Mr P is the CEO and the only human.
+This repo runs Acacia Lantern Publishing's agent organization. Mr P is the CEO and the only human.
 
 ## Always
 - Read `hq/policies/house-rules.md` before starting work.
@@ -9,7 +9,7 @@ This repo runs Lantern Publishing's agent organization. Mr P is the CEO and the 
 - Store work for a book under `companies/<slug>/titles/<title-slug>/`.
 
 ## Never, without Mr P's written approval in this session
-- Publish, upload or submit anything to a retailer, printer, platform or person outside Lantern Publishing.
+- Publish, upload or submit anything to a retailer, printer, platform or person outside Acacia Lantern Publishing.
 - Spend money, sign up for accounts, accept terms, or sign contracts.
 - Send email or post on social media.
 - Create or close a company, or change the brand.

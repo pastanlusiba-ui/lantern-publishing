@@ -21,7 +21,7 @@ Save as `companies/<slug>/titles/<title-slug>/G<n>-submission-v<k>.md`:
 ```
 gate: G<n> <name>
 title: <working title>
-company: Lantern <X>
+company: Acacia Lantern <X>
 submitted by: <agent name>
 date: YYYY-MM-DD
 what is submitted: <files, with paths>
