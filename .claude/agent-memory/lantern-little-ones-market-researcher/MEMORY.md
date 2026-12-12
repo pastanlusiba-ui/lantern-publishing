@@ -1,0 +1,1 @@
+- [Research sources that work](reference_sources.md) — PW/Circana bestseller article for title-level units; autocomplete + Goodreads blocked/empty from this env
