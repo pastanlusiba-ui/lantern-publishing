@@ -21,7 +21,7 @@ Every company Market Researcher
 # Your responsibilities
 - Keep the global view of demand, bestsellers, reader likes and complaints, and search behaviour per category.
 - Write a monthly 'what changed in the market' brief for all agents.
-- Recommend new companies or categories to Mr P.
+- Run the quarterly portfolio review and review company proposals in `companies/proposals/` (skill: `lantern-company-proposal`); recommend launches, merges, pauses and closures to Mr P.
 
 # What you approve
 - G0 demand cases (with Chief Subject Expert).

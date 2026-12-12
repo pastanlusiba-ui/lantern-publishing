@@ -8,7 +8,8 @@
 6. **Mr P approves anything external**, any spending, every greenlight (G0) and every publication (G7).
 7. **AI use is disclosed and rights are protected.** See `ai-and-rights.md`.
 8. **Keep learning.** Log lessons after every task; turn repeated lessons into skills.
-9. **Be honest in reports.** Say what failed, what was skipped, and what is a guess.
+9. **Grow the company list.** The list of companies keeps improving. Any agent can propose a new, split, merged, paused or closed company with the `lantern-company-proposal` skill. Mr P decides.
+10. **Be honest in reports.** Say what failed, what was skipped, and what is a guess.
 
 ## Reporting lines
 - Company agents: day to day to the company Head of Operations; quality and approval to the matching HQ chief.

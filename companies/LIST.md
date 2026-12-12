@@ -1,5 +1,7 @@
 # Lantern companies (working list, 12 Dec 2026)
 
+This list keeps improving as agents across all companies spot new reader needs. Proposals go in `companies/proposals/` (skill: `lantern-company-proposal`), HQ reviews them, and Mr P decides. The Group Chief Market Researcher runs a portfolio review every quarter.
+
 From Research v1 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). Not confirmed by Mr P yet. The research thread recommends launching 8 (marked "launch"), holding 2 for later, merging First Readers into Learning, and making Heritage a group-wide rule (every company publishes African-centred books) instead of a company.
 
 | Company | Slug | Ages | Recommended |
