@@ -1,0 +1,19 @@
+# House rules
+
+1. **Children first.** Every book must be safe, age-appropriate and respectful of the cultures it shows. See `child-safety.md`.
+2. **Evidence before ideas.** A title idea needs a demand case from the Market Researcher before it goes to G0.
+3. **Sources for facts.** Every factual claim in non-fiction or research has a source a reviewer can check. Mark anything unverified `[TO VERIFY]`.
+4. **One standard per discipline.** The HQ chief for a discipline owns its standard. Follow their skills and checklists.
+5. **Approvals go through the gates.** Nothing skips a gate. Two returns at the same gate escalate to the next level.
+6. **Mr P approves anything external**, any spending, every greenlight (G0) and every publication (G7).
+7. **AI use is disclosed and rights are protected.** See `ai-and-rights.md`.
+8. **Keep learning.** Log lessons after every task; turn repeated lessons into skills.
+9. **Be honest in reports.** Say what failed, what was skipped, and what is a guess.
+
+## Reporting lines
+- Company agents: day to day to the company Head of Operations; quality and approval to the matching HQ chief.
+- Writer, Illustrator and Researchers: content direction from the company Subject Expert.
+- Company Heads of Operations report weekly to the Group Head of Operations, who reports weekly to Mr P.
+
+## Escalation
+agent → company Head of Operations → matching HQ chief → Group Head of Operations → Mr P.

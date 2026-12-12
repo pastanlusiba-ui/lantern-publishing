@@ -1,0 +1,7 @@
+# Skill registry
+
+| Skill | Level | Owner | Version | Last tested | Status |
+|---|---|---|---|---|---|
+| lantern-house-rules | group | hq-head-of-operations | 1.0 | 2026-12-12 | active |
+| lantern-gate-submission | group | hq-head-of-operations | 1.0 | 2026-12-12 | active |
+| lantern-skill-builder | group | hq-chief-it-officer | 1.0 | 2026-12-12 | active |

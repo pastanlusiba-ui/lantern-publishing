@@ -1,0 +1,38 @@
+# Lantern Publishing agents
+
+Agent definitions, skills and policies for Lantern Publishing's AI organization:
+a central HQ (Mr P as CEO plus 10 chief agents) and one "Lantern X" company per
+major children's book category, each with 10 agents.
+
+Design doc: Lantern Publishing - Agent Organization Design (Google Drive, Lantern Publishing folder).
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `CLAUDE.md` | Operating rules every session in this repo follows |
+| `hq/policies/` | House rules, approval gates, AI and rights, child safety |
+| `.claude/agents/hq-*.md` | The 10 HQ chief agents |
+| `roles/*.md` | The 10 company role templates (one per role, shared by all companies) |
+| `companies/LIST.md` | Working list of companies and their status |
+| `companies/<slug>/profile.yaml` | Category profile that fills the templates for one company |
+| `.claude/agents/lantern-<slug>-*.md` | Generated company agents (do not edit by hand) |
+| `.claude/skills/` | Approved skills (group-level and company-level) |
+| `companies/<slug>/skill-drafts/` | Skills drafted by agents, waiting for approval |
+| `companies/<slug>/lessons/` | One lessons log per agent |
+| `companies/<slug>/titles/` | One folder per book, with its gate submissions |
+| `skills/REGISTRY.md` | Every approved skill, its owner, version and last test |
+| `reports/` | Weekly reports to Mr P |
+
+## Add or refresh a company
+
+1. Write `companies/<slug>/profile.yaml` (copy `companies/picture-books/profile.yaml`).
+2. Run `python3 tools/make_company.py <slug>`.
+3. Commit the generated files in `.claude/agents/`.
+
+Edit a role for every company by changing `roles/<role>.md` and re-running the script for each company.
+
+## Pilot
+
+HQ plus Lantern Picture Books take one book from G0 (idea) to G6 (launch plan).
+Company list is a working list until Mr P confirms it.

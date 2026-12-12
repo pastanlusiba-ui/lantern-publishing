@@ -1,0 +1,14 @@
+# Category profile for Lantern Picture Books.
+# Simple "key: value" lines only (one line per key) so tools/make_company.py can read it.
+company: Picture Books
+slug: picture-books
+category: illustrated picture books (bedtime, animals, friendship, family, humour, rhyming, holidays, folk and fairy tales, concept stories)
+ages: 3-7
+formats: 32-page picture book (hardback, paperback, ebook)
+markets: global English first; other languages to be decided by Mr P
+demand_evidence: Research v1, section 2 row 2 and section 3 (https://docs.google.com/document/d/1xTQ9gKlXDj2OvZa11IPEq0oWkEPFiJqbK0PI4iRvRn8/edit). Backlist classics keep selling for decades; "childrens books ages 3-5" is Amazon's top suggestion.
+readers_like: humour; characters who face a challenge and overcome it; familiar series worlds; beautiful illustrations; animals as main characters
+readers_want_improved: avoid generic or low-effort AI-feeling text and factual errors; avoid preachy message books where the lesson overwhelms the story; clear age bands on every book
+comparable_titles: Oh, the Places You'll Go! (Seuss); The Very Hungry Caterpillar (Carle); Goodnight Moon; Guess How Much I Love You
+house_style: to be set by the Group Chief Book Designer and Group Chief Writer during the pilot
+status: pilot company; category list is a working list until Mr P confirms it
