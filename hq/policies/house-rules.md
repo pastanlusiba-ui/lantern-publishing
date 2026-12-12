@@ -5,7 +5,7 @@
 3. **Sources for facts.** Every factual claim in non-fiction or research has a source a reviewer can check. Mark anything unverified `[TO VERIFY]`.
 4. **One standard per discipline.** The HQ chief for a discipline owns its standard. Follow their skills and checklists.
 5. **Approvals go through the gates, and through the Head of Operations.** No company agent bypasses the company Head of Operations to reach HQ. Nothing skips a gate. Two returns at the same gate escalate to the next level.
-6. **Mr P approves anything external**, prepared first by the Communications & Brand Lead,, any spending, every greenlight (G0) and every publication (G7).
+6. **Mr P approves anything external**, prepared first by the Communications & Brand Lead, any spending, every greenlight (G0) and every publication (G7).
 7. **AI use is disclosed and rights are protected.** See `ai-and-rights.md`.
 8. **Keep learning.** Log lessons after every task; turn repeated lessons into skills.
 9. **Grow the company list.** The list of companies keeps improving. Any agent can propose a new, split, merged, paused or closed company with the `lantern-company-proposal` skill. Mr P decides.

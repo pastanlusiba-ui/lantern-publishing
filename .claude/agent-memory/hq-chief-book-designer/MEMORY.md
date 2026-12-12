@@ -1,0 +1,1 @@
+- [Brand drafts status](project_brand_drafts.md) — company marks + visual guide drafted 2026-12-12, awaiting Mr P; lockup gap question
