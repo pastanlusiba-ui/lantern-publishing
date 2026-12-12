@@ -23,3 +23,37 @@ Decided by Mr P, 12 Dec 2026.
 - **Group Chief Book Designer:** the visual brand (logo use, name font, colours, lockups, covers, series looks).
 - **Communications & Brand Lead:** the brand voice and messaging, and the last check on anything going outside the group.
 - Changing the brand needs Mr P's approval.
+
+## Visual brand guide (DRAFT – awaiting Mr P)
+Drafted by the Group Chief Book Designer, 12 Dec 2026. Not in force until Mr P approves it.
+
+**Colours** (from the mark and the book pages; use these exact values)
+- Lantern strokes #5B4636 · glass #F6E9CC · flame #E2A13A · flame core #F8D27A
+- Paper #FBF6EC (page background) · Ink #2F2A25 (text and the name in lockups)
+
+**Type**
+- Alegreya: body text in books and documents.
+- Alegreya SC, weight 500, letter-spacing 0.08em, Ink: company and imprint names, series names, labels.
+- Both SIL Open Font License. Lockup files have the text as outlines, so no font install is needed.
+
+**Company marks** (`hq/brand/companies/<slug>/`): the mark plus "Acacia Lantern <Company>", horizontal (covers, spines where wide enough, web headers) and stacked (title pages, about pages). Regenerate with `tools/make_logo.py <font> <dir> --label "Acacia Lantern <Company>" --slug <slug>`.
+
+**Clear space:** keep free space on every side at least the height of the capital A in the name. For the mark alone, half the lantern's width.
+
+**Minimum size**
+- Mark alone: 8 mm tall in print, 32 px on screen.
+- Horizontal lockup: 35 mm wide in print, 200 px on screen.
+- Stacked lockup: 25 mm wide in print, 140 px on screen.
+- Below these, use the mark alone.
+
+**Do**
+- Use the supplied SVG or PNG files, scaled in proportion.
+- Place the mark on Paper, white or a light, calm area of an illustration.
+- Use the company lockup on that company's books; the group lockup on group material.
+
+**Don't**
+- Redraw, recolour, outline, add shadows to or rotate the lantern.
+- Stretch, squash or re-space the name, or set it in another font.
+- Put the mark on busy art or dark colour without a Paper panel behind it.
+- Rearrange the lantern and name into a new layout, or invent new company names.
+- Use `logo.svg` (Mr P Workspace "P") or `SPOT-LANTERN.png` as the brand mark.
