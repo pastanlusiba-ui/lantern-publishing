@@ -1,0 +1,4 @@
+## 2026-12-12 Acacia Lantern Books specialist review (series B, D, E)
+- Worked: reviewed from intake, titles.csv and HQ triage only, and said so up front; risks framed as checks for G3/G5 rather than findings; tied Heart's sign-off to G0/G3/G5 as a condition of Faith ownership.
+- Returned / went wrong: no drafts available (Drive off-limits), so per-title risks rest on titles alone; B04 and D01 scope unclear from titles. No demand data exists, so "strongest demand" is a labelled guess. Subject Expert and Market Researcher views taken by role, not run as separate reviews.
+- Next time: ask HQ to copy the series plans or age drafts into the repo before a specialist review; keep a standing list of Heart's cross-title safety checks (unconditional-promise risk, forced apology/affection, safe-sleep art, body consent, faith line not implying worry = weak faith) — candidate for a heart- skill if it repeats.
