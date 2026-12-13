@@ -23,3 +23,13 @@ reviewer: lantern-comics-subject-expert
 verdict: APPROVED
 changes required: none at G0. Carry open issues 2, 4, 5 and 6 into G1, G2 and the plan as named tasks.
 reason: The demand case is real (Dog Man and Narwhal and Jelly sales; parents' wish for comics without potty humour), and it suits ages 6-8. The book can be made at $0 in 48 pages with a two-character cast, and child-safety risk is low. A story-led comic does not compete with Discover, and a true fact drives the plot, which gives parents the visible learning value the profile asks for. Note: I co-produced this submission, so the Head of Operations' review is the first independent company check.
+
+reviewer: lantern-comics-head-of-operations
+date: 2026-12-13
+verdict: APPROVED FOR HQ
+changes required: none at G0. Conditions carried into `plan.md` as named tasks with owners and dates:
+1. Swahili names, proverb and translation checked by a Swahili speaker before G3 (Researcher at G1; cultural reader is a cost request to Mr P).
+2. Title and character name clash search and search volumes (Market Researcher, by 16 Dec 2026).
+3. KDP 7 x 10 in premium-colour trim, print cost and list price (Finance Expert, G2 by 16 Dec 2026).
+4. Mr P decides which parts a person must create and who approves the script, before G4.
+reason: Independent check done. The only company approver in the G0 row (Subject Expert) has approved; I read the concept, demand case and AI log. Category demand is sourced (Research v1); the choice of the researcher's #2 is argued honestly (Discover overlap, portfolio mix) and both scored 4/5. The concept fits ages 6-8, is achievable at $0 on KDP, carries low child-safety risk and has a true fact driving the plot. Open issues are listed honestly; the weak points (all search data [TO VERIFY], discoverability, AI copyright, fourth East African animal book for the Chief Subject Expert's mix call) are for HQ to weigh, not reasons to return. Sent to the Chief Subject Expert and Chief Market Researcher; Mr P greenlights.

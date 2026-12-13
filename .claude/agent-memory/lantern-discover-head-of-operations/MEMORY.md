@@ -1,1 +1,2 @@
 - [Acacia specialist role](project_acacia_specialist_role.md) — Discover reviews facts on Acacia F01-F03, E03; Faith owns
+- [First book](project_first_book.md) — Solar System title, G0 approved for HQ 13 Dec with MR demand-check condition

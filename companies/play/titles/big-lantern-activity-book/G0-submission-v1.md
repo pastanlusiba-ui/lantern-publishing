@@ -23,3 +23,18 @@ reviewer: lantern-play-subject-expert
 verdict: APPROVED
 changes required: none
 reason: Strong, category-level demand. Achievable at $0 with puzzles we can prove correct. A global setting that balances an African-heavy slate of #1 picks, with Big Safari planned as Play's African-centred follow-on. Fits ages 4-8 (levels on every page, low fear, no cut-outs or small parts). The AI plan is honest about disclosure. Approved for the Head of Operations, provided open issues 1-4 are closed or accepted by Mr P before the G0 greenlight is made final. Note for reviewers: I co-produced this submission (see open issue 8).
+
+---
+
+reviewer: lantern-play-head-of-operations
+verdict: APPROVED FOR HQ
+changes required: none (conditions below are tracked in plan.md, not blockers for G0)
+reason: Independent check passed. Every company approver in the G0 row has approved (Subject Expert, 13 Dec). Page plan adds up (4 + 100 + 16 = 120; activity counts total 100), the $0 route is real, the AI plan matches ai-and-rights.md, child-safety points are covered, and the open issues are listed honestly. The Subject Expert's self-approval is disclosed and is what the gate table requires.
+conditions for HQ and Mr P (tracked in plan.md):
+1. Before Mr P makes the greenlight final, the Market Researcher re-runs autocomplete and comparable reviews (open issue 1) and the Researcher checks "Glim" for clashes (issue 6).
+2. Art-ownership policy (issue 2), child test (issue 4) and the proof-copy cost are decisions for Mr P; listed in plan.md.
+3. No puzzle is generated for the book until the Chief IT Officer and Chief Security Officer approve the scripts (issue 3); IT Expert submits by Fri 18 Dec.
+4. Marketing must not reuse the demand file's "every line drawn or redrawn by a person" claim unless Mr P's art decision makes it true.
+5. Book Designer to fix the flatplan at G4 so the 4 one-sided colouring pages (blank backs) keep the book at 120 pp or the count is updated.
+date: 2026-12-13
+sent to: Chief Subject Expert + Chief Market Researcher (HQ), copy Group Head of Operations

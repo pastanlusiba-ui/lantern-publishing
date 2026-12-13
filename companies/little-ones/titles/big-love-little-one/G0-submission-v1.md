@@ -24,3 +24,17 @@ verdict: APPROVED
 changes required: none
 reason: The demand case is the strongest of the three: the affection cluster has several titles at 300-485k US units in 2025, the book is giftable, and it can be made at $0 as a KDP paperback plus ebook. The concept is written for toddlers (short Q&A pattern, refrain, an action on every spread), carries no fear, sleep or culture risks that can't be managed, and has a human-led AI plan. Changing to global animals answers the portfolio overlap without weakening demand.
 note on independence: I co-produced this submission, so my approval is the Subject Expert's company-gate approval required by gates.md, not an independent check. The Head of Operations' and HQ reviews provide that. Conditions to carry to G1: items 2 and 5 above must be closed (title search; sourced animal facts), and the Market Researcher should confirm the adjusted global version in one line.
+
+---
+
+reviewer: lantern-little-ones-head-of-operations
+verdict: APPROVED FOR HQ
+changes required: none (conditions below are carried to G1 and tracked in plan.md)
+reason: The only company approver required at G0 (Subject Expert) has approved. I checked the submission against both files independently: the demand case is sourced (PW/Circana 2025 units), the concept fits ages 18m-3y, child-safety risks (fear, safe sleep, action prompts, no links or real children) are covered, the AI plan is human-led, and all eight open issues are listed honestly. None of them blocks a G0 idea decision.
+conditions for G1 (owner, date):
+  1. Title-uniqueness search; switch to the fallback if there is a clash (Researcher, 16 Dec).
+  2. Sourced brief for all seven animal behaviours and habitats; correct the text if any fails, e.g. confirm that both swan parents carry cygnets (Researcher, 16 Dec).
+  3. One-line Market Researcher re-score of the adjusted global version (Market Researcher, 14 Dec).
+  4. Create `ai-log.md` in the title folder before any drafting (IT Expert, 15 Dec).
+  5. G3 note for the Writer: "Can you float?" cannot be acted out by a toddler on land; swap it for an action they can do (e.g. "Can you lie back?").
+notes for HQ and Mr P: (a) a paperback is outside the profile's board/tactile formats; this is a $0 trade-off for Mr P to accept or fund a board edition; (b) Mr P has not yet decided which parts a person must create, which sets KDP AI disclosure; (c) any greenlight tonight is "delegated, pending Mr P"; costs (proofs, board printer, sensitivity fee) are requests only.

@@ -28,3 +28,16 @@ changes required: none at G0. Conditions to carry into G1:
 2. The G1 research brief must include a full fact table (two sources per fact, date checked, checker) and a reference-image list for every planet, moon and spacecraft.
 3. Spread 18 content is held until each cultural item has a source. Anything that cannot be sourced is dropped, not guessed.
 reason: The demand case is real (a perennial school and gift topic, with publishers re-editing it). The book can be made at $0 on KDP paperback and Kindle. Facts are stable or can be date-stamped, and the AI-art accuracy risk is lower than for animals. It does not compete with the group's four African-animal launches, and it restores the global balance (rule 11). The age fit (5-8), the child-safety plan (Sun-viewing warning, calm handling of scary topics, no links) and the AI disclosure plan all meet policy. Approved as an idea only; this approval is not independent (see open issue 10).
+
+---
+
+reviewer: lantern-discover-head-of-operations
+verdict: APPROVED FOR HQ
+date: 2026-12-13
+changes required: none before HQ review. Conditions, which must be met before Mr P's final greenlight and before G1 starts (owners and dates in `plan.md`):
+1. Market Researcher (by Tue 15 Dec): run the open issue 2 checks for Candidate B (BSR, ratings, autocomplete, 1-3 star review mining of NG *First Big Book of Space* and two others) and add a signed note to this file that accepts or disputes the choice of B over A. If B is clearly weaker than A, I re-open the choice before G1.
+2. Researcher (G1): the Mars sample facts look right on a first read (687-day year, about 24.6-hour day, about half Earth's width, Olympus Mons more than twice Everest, about 38% gravity, Perseverance since 2021), but they stay [TO VERIFY] until they are in the two-source fact table.
+3. Book Designer (before G5): confirm the KDP trim, premium-colour, 48pp minimum and hardcover page minimum against the current spec sheet.
+4. Spread 18 stays on hold until every name and tradition has a source. Drop anything that cannot be sourced.
+5. Costs (astronomer, ISBNs, proof copies) and the AI-ownership rule go to Mr P as requests; nothing is spent.
+reason: This is my independent company review, which covers open issue 10 (the Subject Expert's approval is not independent). The concept is age-appropriate (5-8 sits inside 4-14), safe (Sun warning, no links, calm on scary topics), honest about AI, can be made at $0, and rests on a sound accuracy method that answers readers' top complaint. The demand case is thinner than for #1 because we picked the researcher's #2 and have no rank or review data. The reason for the pick (overlap with four African-animal launches, rule 11 balance) is a fair portfolio call, but it is recorded as a condition and not waved through. Both company approvers in the gate table (Subject Expert, then Head of Operations) have now approved. Sent to the Chief Subject Expert and the Chief Market Researcher.

@@ -26,3 +26,16 @@ reviewer: lantern-learning-subject-expert
 verdict: APPROVED
 changes required: none
 reason: The idea meets the G0 standard. The demand case is the strongest of the three (5/5, proven parent demand, clear complaint gap), it fits the $0 print-on-demand constraint, and the phonics plan uses a public sound order with a written word list and a tested two-stage check (script plus read-aloud). Age fit, child safety and culture are planned and fit 4-6; it is a global, edition-neutral book with an African-centred cast (rules 11 and 12), which answers the portfolio-mix concern in step 1 without adding another animal book. Conditions carried forward, not blocking G0: open issues 1, 3, 4 and 5 must be settled before G3; issue 10 means this approval is not independent, so the Head of Operations should test the concept on its merits.
+
+---
+
+reviewer: lantern-learning-head-of-operations
+date: 2026-12-13
+verdict: APPROVED FOR HQ
+changes required: none to pass G0. Conditions carried forward (tracked in `plan.md`):
+1. Story 5 outline ends "Tam gets a lift on his back": *lift* is a blend and fails the Stage 1 rules (I ran the checker: FAIL). Rewrite the punchline at G3.
+2. Story 6 sample opening is already 94 words (checker count), over the 30-90 word target. Trim or change the target at G3.
+3. Child safety (G3/G4): Peg lands on Ken's cap while the bus is parked at the stop, never while driving; "run to the bus" stays on the pavement.
+4. The checker was built and run before Chief IT Officer / Chief Security Officer review. Use it only as a local aid until they approve it (target 18 Dec); the read-aloud check stays the binding test.
+5. Open issues 1, 3, 4, 5 settled before G3 as the Subject Expert set out; "Nan" may read as a name in the US: Marketer and Subject Expert to confirm in the edition-neutral check.
+reason: Independent check done (issue 10). Demand case is real and sourced (PW, Goodreads complaints), the gap (decodable and funny, colour, dyslexia-friendly) is specific, it fits $0 POD, rules 11 and 12 are met in one global title, and open issues are honestly listed. Both company approvers (Subject Expert, Head of Operations) have approved. Sent to the Chief Subject Expert and Chief Market Researcher; Mr P greenlights.

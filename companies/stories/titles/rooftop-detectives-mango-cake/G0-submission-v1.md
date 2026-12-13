@@ -27,3 +27,10 @@ reviewer: lantern-stories-subject-expert
 verdict: APPROVED
 changes required: none
 reason: Clear reader need (funny, solvable, murder-free mystery for 8-12) backed by the Market Researcher's #1 ranked case. The book is achievable at $0 on KDP. Child-safety, cultural and AI risks are named with owners, and the setting widens the group's African-centred mix instead of adding a fifth animal book. Approval is conditional on open issues 2, 3 and 4 being resolved before G3, and it is a co-producer approval as the G0 table requires, so the Head of Operations should review independently.
+
+---
+
+reviewer: lantern-stories-head-of-operations
+verdict: APPROVED FOR HQ
+changes required: none. Conditions carried into `plan.md`: (1) Research v2 says Stories "needs care" and is not cited in the submission, so HQ should read this G0 with that caution; plan.md adds a go/no-go review after G3. (2) Title collision check and keyword test by the Marketer before G6. (3) Kenyan cultural reader, AI-authorship split and spelling are queued for Mr P; G3 cannot pass without the cultural check or the setting fallback. (4) Sykes' monkeys, Kilimani details and KDP specs verified at G1.
+reason: Independent check against gates.md, house rules 1-3, 8, 11-13 and child-safety.md. The demand case exists and is ranked #1, with gaps honestly marked [TO VERIFY]. The $0 KDP route is realistic. The concept is age-safe (no murder, roof only with an adult, the askari is never the culprit) and series-ready, which answers v2's "hits depend on series". The only company approver (Subject Expert) has approved. Send to Chief Subject Expert + Chief Market Researcher; the greenlight stays Mr P's (delegated provisional only).

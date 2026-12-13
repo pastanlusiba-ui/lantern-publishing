@@ -7,3 +7,8 @@
 - Worked: mapped expert practice (spec first, parent pages, baseline grid, styles, Knuth-Plass, gutter and safe zone, CMYK soft proof, logo placed never redrawn) onto each app, and wrote down the gaps instead of hiding them: no PDF/X, no IDML, no documented ebook export, VectorCraft silent on CMYK. Preflight with read-only established tools (pdfinfo, pdffonts, pdfimages, Ghostscript inkcov) closes the PDF/X gap.
 - Returned / went wrong: the CSO's conditions file (`hq/security/reviews/2026-12-12-artcraft-apps.md`) did not exist yet when I wrote the skill, so the skill points to it and defers to it; it must be re-read against the skill once published. Poppler and Ghostscript are not in `hq/security/tool-reviews.md` yet either.
 - Next time: when the CSO file lands, reconcile the skill with it (version 0.2). Run the 3 test cases on a real title before moving status from trial. Platform numbers (safe zone, spine-text page threshold, bleed sizes) change: always take them from the live platform pages at spec time.
+
+## 2026-12-13 Finalise responsibilities (first-book sprint)
+- Worked: read all 9 concept.md files first and grouped them into 4 format specs, so responsibilities name real trims, not generic duties. Checked tool-reviews: Poppler and Ghostscript are now cleared and all four apps are pinned, so preflight can be required.
+- Returned / went wrong: no tool for fixed-layout ebooks is vetted, and 7 of 9 titles plus A06's Christmas e-book depend on one. This should have been raised when the design skill was written on 12 Dec.
+- Next time: when a skill says "route not yet decided", open a CSO review request right away. Treat font exceptions (Andika) as brand changes: recommend, scope them narrowly, and queue them for Mr P.

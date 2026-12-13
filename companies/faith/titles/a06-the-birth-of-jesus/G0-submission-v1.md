@@ -24,3 +24,14 @@ reviewer: lantern-faith-subject-expert
 verdict: APPROVED
 changes required: none
 reason: The demand case is sourced and honest (ECPA Dec 2025: 9 of top 20 are Christmas/Advent), it fits Faith's category and ages, and the accuracy, depiction and AI plans in concept.md cover the known A06 risks. Open issues 1-7 are listed, not hidden. Note: the Subject Expert both co-produces and first-approves at G0 per gates.md; the Head of Operations' review is the independent company check.
+
+---
+
+reviewer: lantern-faith-head-of-operations
+verdict: APPROVED FOR HQ
+changes required: none
+reason: Independent check done. The Subject Expert has approved, the only company approver before me. Demand evidence is sourced (ECPA Dec 2025, 9 of top 20 Christmas/Advent; KDP 72-hour note) and unchecked claims are marked [TO VERIFY]. Child-safety (Herod left out), depiction, scripture-vs-tradition and AI plans cover the A06 risks from the intake review. Open issues 1-7 are honest and are carried into `plan.md` with owners and dates. G0 stands on Mr P's D-020; this filing asks HQ to record the evidence only, not to re-greenlight.
+notes for HQ (not conditions on G0):
+1. concept.md says the two-edition format is one "no rival offers"; the evidence supports only "no rival found". Use the narrower wording in all marketing.
+2. Before G3: `ai-log.md` opened and a WEB source copy filed in this folder (owners in `plan.md`).
+3. `status.md` plan section is superseded by `plan.md` (2026-12-13).

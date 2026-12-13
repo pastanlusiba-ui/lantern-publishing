@@ -23,3 +23,12 @@ reviewer: lantern-heart-subject-expert
 verdict: APPROVED
 changes required: none (open issues 1-7 carry forward as conditions: 1-2 before G6, 3 and 5 at G1/G2, 4 before G3, 6 at G3)
 reason: There is strong, year-round, search-led demand for a story about worry (the research ranks it #1, 5/5). The concept is story-first, accurate (the worry is coped with, not magicked away), safe for ages 4-7 (non-frightening creature, no promises, no links), achievable at $0, and clearly different from *Ruby Finds a Worry* and other comps. Note on independence: I co-produced this submission, so this approval is the Subject Expert's G0 check required by the gate table, not an independent review. The Head of Operations and HQ chiefs give the independent reviews.
+
+---
+reviewer: lantern-heart-head-of-operations
+verdict: APPROVED FOR HQ
+changes required: none. Conditions set by Head of Operations (schedule and priority, in `plan.md`):
+1. Move the demand checks (autocomplete and Amazon in US/UK/Nigeria/Kenya, 1-3 star review mining of comps A1, A2, A4, A5) and the Amazon title and series-name clearance from "before G6" to G1 (Thu 17 Dec 2026). Market Researcher and Marketer. A weak result or a title clash stops work before the manuscript is written.
+2. At G3, change "doctor or health visitor" in the back matter to wording that works in every market (for example "doctor, nurse or school counsellor"), because "health visitor" is a UK-only term.
+3. Open issues 3-5 (expert reader cost, which parts a person must create, KDP format facts) go to Mr P and the Finance Expert as listed in `plan.md`. G3 does not start until Mr P has decided which parts a person must create.
+reason: Every company approver in the gate table has approved (Subject Expert, 2026-12-13), and I checked the submission independently. The demand case is honest and directional, and the concept is accurate (the worry is coped with, not removed), safe for ages 4-7, distinct from the comps, and achievable at $0. The page plan adds up to 32 pp. The only weakness is that the demand evidence is still [TO VERIFY]; condition 1 deals with it early. Any greenlight given tonight is delegated and pending Mr P.
