@@ -52,3 +52,11 @@ My recommendations: 2 (cheap, and catches colour and skin-tone print errors) and
 4. **Price pressure from comps.** Below about $9.99 the royalty drops under $2.30.
 5. EU, AU, CA prices not set yet (G2).
 6. **No spend limit set.** Every cost waits for Mr P, which may delay G3 and G7.
+
+
+## CFO check 13 Dec
+HQ Chief Finance Officer, against official KDP Help rates read 13 Dec (`hq/reviews/2026-12-13-verification-pass.md` section 1; full table in `hq/reviews/2026-12-13-budget-check.md`). Draft text above is left as written; these numbers replace it. Not a G2 review; nothing approved.
+- Format: 32 pp premium colour, 8.5x8.5 (large). Verified print cost: **$4.20 / £3.24**. Draft print cost wrong: Yes: draft $3.65 / £2.90.
+- At $10.99 / £8.99: rate 60% / 60% (50% only below $9.99 / £7.99); corrected royalty **$2.39 / £2.15** a copy.
+- Recommended list price: Keep.
+- eBook: 70% band is now $2.99-$12.99; delivery cost per MB still [TO VERIFY]. Redo break-even tables with the corrected royalty at G2.

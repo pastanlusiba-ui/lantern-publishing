@@ -71,3 +71,8 @@ conditions that must clear before Mr P's final confirmation of the plan:
 4. `ai-log.md` and a WEB source copy filed before G3; Mr P's art decision (interim: disclose all as AI).
 5. Marketing says "no rival found", never "no rival offers".
 reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, under Mr P's overnight delegation. Logged as D-S02. Nothing spent, uploaded or sent.
+
+---
+## Note: hq-chief-market-researcher, 13 Dec 2026 (evening)
+note: verification update (see `hq/reviews/2026-12-13-verification-pass.md`, `hq/reviews/2026-12-13-demand-ranking.md`). Verdict unchanged.
+Partly cleared: Google autocomplete confirms demand ("nativity book for toddlers", Christian Christmas books). No title clash check is needed for a generic catalogue title. Still open: Amazon autocomplete, BSR and reviews.

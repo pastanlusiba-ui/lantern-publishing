@@ -45,3 +45,11 @@ Break-even uses $1.15 per paperback copy.
 2. Thin margin: $1.15 per copy means every paid cost needs hundreds of sales.
 3. Kindle delivery fees on large image files can wipe out the 70% royalty.
 4. Currency and VAT: the UK and EU prices include VAT; royalty is worked on the price before VAT [TO VERIFY].
+
+
+## CFO check 13 Dec
+HQ Chief Finance Officer, against official KDP Help rates read 13 Dec (`hq/reviews/2026-12-13-verification-pass.md` section 1; full table in `hq/reviews/2026-12-13-budget-check.md`). Draft text above is left as written; these numbers replace it. Not a G2 review; nothing approved.
+- Format: 48 pp premium colour, 8.5x8.5 (large). Verified print cost: **$4.84 / £3.72**. Draft print cost wrong: UK only: draft £3.00-3.50 (US worst case $4.84 was right).
+- At $9.99 / £7.99: rate 60% / 60% (50% only below $9.99 / £7.99); corrected royalty **$1.15 / £1.07** a copy.
+- Recommended list price: Raise to **$11.99 / £9.99** (royalty $2.35 / £2.27).
+- eBook: 70% band is now $2.99-$12.99; delivery cost per MB still [TO VERIFY]. Redo break-even tables with the corrected royalty at G2.

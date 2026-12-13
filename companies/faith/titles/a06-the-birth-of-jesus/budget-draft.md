@@ -42,3 +42,11 @@ Recommendation: stay at $0 for 2026; decide art finishing and ads before the Adv
 
 ## Next
 Verify the starred figures on KDP Help, then `G2-submission-v1.md` to Head of Operations by 14 Dec 18:00 EAT; G2 goes to the Chief Finance Officer and Mr P.
+
+
+## CFO check 13 Dec
+HQ Chief Finance Officer, against official KDP Help rates read 13 Dec (`hq/reviews/2026-12-13-verification-pass.md` section 1; full table in `hq/reviews/2026-12-13-budget-check.md`). Draft text above is left as written; these numbers replace it. Not a G2 review; nothing approved.
+- Format: 32 pp premium colour, 8.5x8.5 (large). Verified print cost: **$4.20 / £3.24**. Draft print cost wrong: Yes: draft $3.60 / £2.95.
+- At $12.99 / £9.99: rate 60% / 60% (50% only below $9.99 / £7.99); corrected royalty **$3.59 / £2.75** a copy.
+- Recommended list price: Keep.
+- eBook: 70% band is now $2.99-$12.99; delivery cost per MB still [TO VERIFY]. Redo break-even tables with the corrected royalty at G2.

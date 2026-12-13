@@ -38,3 +38,11 @@ Break-even uses $2.34 per paperback.
 2. **Unverified rates:** a higher print cost or threshold change cuts the royalty one for one. Check the calculator before G2.
 3. **Ebook file size:** delivery fees can wipe out the 70% advantage.
 4. **No proofs on the $0 route:** colour or trim faults would reach the first buyers.
+
+
+## CFO check 13 Dec
+HQ Chief Finance Officer, against official KDP Help rates read 13 Dec (`hq/reviews/2026-12-13-verification-pass.md` section 1; full table in `hq/reviews/2026-12-13-budget-check.md`). Draft text above is left as written; these numbers replace it. Not a G2 review; nothing approved.
+- Format: 24 pp premium colour, 8.5x8.5 (large). Verified print cost: **$4.20 / £3.24**. Draft print cost wrong: Yes: draft $3.65 / £2.95 (regular-trim rate).
+- At $9.99 / £8.99: rate 60% / 60% (50% only below $9.99 / £7.99); corrected royalty **$1.79 / £2.15** a copy.
+- Recommended list price: Raise US to **$10.99** (royalty $2.39); keep £8.99.
+- eBook: 70% band is now $2.99-$12.99; delivery cost per MB still [TO VERIFY]. Redo break-even tables with the corrected royalty at G2.

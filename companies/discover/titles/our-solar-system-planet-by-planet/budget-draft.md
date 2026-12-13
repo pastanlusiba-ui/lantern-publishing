@@ -41,3 +41,11 @@ Order: proofs, then astronomer (accuracy is our edge), then ISBNs.
 4. **No proofs** at $0: premium-colour output may differ from screen.
 5. **Currency and tax**: royalties in USD/GBP, withholding depends on Mr P's tax interview; not modelled.
 6. **Demand unknown**: no sales forecast until the Market Researcher's BSR check (15 Dec).
+
+
+## CFO check 13 Dec
+HQ Chief Finance Officer, against official KDP Help rates read 13 Dec (`hq/reviews/2026-12-13-verification-pass.md` section 1; full table in `hq/reviews/2026-12-13-budget-check.md`). Draft text above is left as written; these numbers replace it. Not a G2 review; nothing approved.
+- Format: 48 pp premium colour, 8.5x8.5 (large). Verified print cost: **$4.84 / £3.72**. Draft print cost wrong: UK only: draft £4.00 (US $4.85 close).
+- At $11.99 / £9.99: rate 60% / 60% (50% only below $9.99 / £7.99); corrected royalty **$2.35 / £2.27** a copy.
+- Recommended list price: Keep.
+- eBook: 70% band is now $2.99-$12.99; delivery cost per MB still [TO VERIFY]. Redo break-even tables with the corrected royalty at G2.

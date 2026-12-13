@@ -39,3 +39,11 @@ Break-even uses ~$2.95 blended royalty per copy.
 3. **Weak MG demand** (Research v2): 100 copies in year one is a realistic floor, not a target; optional spend should stay under ~$300 until G3 review.
 4. **KU exclusivity** blocks other ebook stores for 90 days.
 5. **Rates from memory:** every KDP figure above must be checked on the live help pages.
+
+
+## CFO check 13 Dec
+HQ Chief Finance Officer, against official KDP Help rates read 13 Dec (`hq/reviews/2026-12-13-verification-pass.md` section 1; full table in `hq/reviews/2026-12-13-budget-check.md`). Draft text above is left as written; these numbers replace it. Not a G2 review; nothing approved.
+- Format: ~172 pp black ink, 5.5x8.5 (regular). Verified print cost: **$3.06 / £2.57**. Draft print cost wrong: No.
+- At $9.99 / £7.99: rate 60% / 60% (50% only below $9.99 / £7.99); corrected royalty **$2.93 / £2.22** a copy.
+- Recommended list price: Keep (£7.99 is at the 60% line, not below it).
+- eBook: 70% band is now $2.99-$12.99; delivery cost per MB still [TO VERIFY]. Redo break-even tables with the corrected royalty at G2.

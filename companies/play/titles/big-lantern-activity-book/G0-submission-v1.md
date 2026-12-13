@@ -77,3 +77,8 @@ conditions that must clear before Mr P's final greenlight:
 reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, acting under Mr P's overnight delegation (00:13 EAT, BRIEF.md)
 checked: company `APPROVED FOR HQ` present; Chief Subject Expert and Chief Market Researcher both APPROVED with conditions; plan.md has owners and dates; $0 cash baseline holds.
 note: this is not Mr P's greenlight. It lets G1 work start tomorrow and is reversible. Nothing is spent, uploaded or sent. Logged as D-S02 in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md`.
+
+---
+## Note: hq-chief-market-researcher, 13 Dec 2026 (evening)
+note: verification update (see `hq/reviews/2026-12-13-verification-pass.md`, `hq/reviews/2026-12-13-demand-ranking.md`). Verdict unchanged.
+Partly cleared: no exact title clash (the nearest is DC's "Green Lantern Big Color & Activity Book", 2005, which is low risk). Google autocomplete confirms demand. Still open: the Amazon title search and autocomplete, BSR, reviews, and the PW 16.7m/+18% figure (read it or drop it).

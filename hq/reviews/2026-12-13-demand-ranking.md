@@ -26,3 +26,25 @@ Read-only and signed out. Save the date, market and a screenshot in each demand 
 8. **PW article** behind the activity figure: read it or drop the figure.
 
 Run them in this order: a clash (1) or a thin shelf (2, 3) could change a title before G1.
+
+## Update 13 Dec evening (after `hq/reviews/2026-12-13-verification-pass.md`)
+Evidence was gathered on Google and Open Library, read-only and signed out. Amazon refused the browser.
+
+**Cleared, in part:**
+- **Title clash (pull 1):** no exact match for any of the 9 working titles on Google or Open Library. The Amazon US/UK title search has not been run, so this pull is only partly cleared. Two follow-ups stay [TO VERIFY]: the Amazon AU "Rooftop Detectives" listing (B0DFTW7B52), and the Heart fallback "Sami and Her Feelings", which was not searched.
+- **Autocomplete (pull 4):** Google autocomplete backs the core phrase for 8 titles: Little Ones ("i love you books for toddlers"), Play, Learning (US grade and UFLI framing), Heart (anxiety and worry), Faith (nativity for toddlers), Comics (6-8), Discover (solar system beats African animals) and Stories (MG mystery beats humour). Hippo is weak ("hippo books for kids" only). Amazon autocomplete is still open, and so are UK-specific lists, because gl=us/uk gave identical results.
+
+**Still open:** pull 2 (Stories BSR), pull 3 (Discover BSR), pull 5 (BSR and ratings), pull 6 (1-3 star reviews), pull 7 (Google Trends) and pull 8 (the PW figure). These need Amazon store pages, and the browser refused them. Every condition that depends on BSR or reviews stays open.
+
+**Ranking:** the order does not change. Evidence notes change as follows:
+- Heart and Learning are firmer at Medium.
+- Discover rises from Low to Low-medium, because the space pick is now supported.
+- Stories rises from Low to Low-medium, because the mystery shelf beats humour in search.
+- Hippo stays Medium-low and must sell on bedtime, not on hippos.
+
+**Little Ones near-clash: rename. Use the planned fallback "I Love You, Little Cub".**
+- "Little One, Big Love" uses our exact words in reverse, on the same baby-animal theme. "Dream Big, Little One" and "Lots of Love Little One" crowd the same phrase.
+- A subtitle would not fix this. Buyers search by the main title and would land on the other book. Keeping the title gives that book our discoverability and invites confusion.
+- The fallback matches the strongest autocomplete phrase ("i love you books for toddlers").
+- Renaming now, before G1, costs nothing.
+- Condition: the fallback needs its own clash check (Google and Open Library now; Amazon when it can be reached) [TO VERIFY]. The final title is the company's and the Chief Subject Expert's call, and Mr P confirms it.

@@ -47,3 +47,11 @@ Recommend: approve 1 now; hold 3-5 until sales show demand.
 2. **Ebook file size.** A heavy file wipes out the 70% royalty.
 3. **Price competition.** Similar picture books sell for $8-$11 in paperback. At $12.99 we need the cover and the wildlife hook to justify the price.
 4. **No spend limit.** If the proof copy is not approved by late January, G7 slips.
+
+
+## CFO check 13 Dec
+HQ Chief Finance Officer, against official KDP Help rates read 13 Dec (`hq/reviews/2026-12-13-verification-pass.md` section 1; full table in `hq/reviews/2026-12-13-budget-check.md`). Draft text above is left as written; these numbers replace it. Not a G2 review; nothing approved.
+- Format: 32 pp premium colour, 8.5x8.5 (large). Verified print cost: **$4.20 / £3.24**. Draft print cost wrong: Yes: draft $3.24 / £2.45 (per-page formula; 24-40 pp is flat).
+- At $12.99 / £9.99: rate 60% / 60% (50% only below $9.99 / £7.99); corrected royalty **$3.59 / £2.75** a copy.
+- Recommended list price: Keep.
+- eBook: 70% band is now $2.99-$12.99; delivery cost per MB still [TO VERIFY]. Redo break-even tables with the corrected royalty at G2.
