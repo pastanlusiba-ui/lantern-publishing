@@ -1,0 +1,1 @@
+- [First-book portfolio](project_first-book-portfolio.md) — 9 first books approved 2026-12-13, mix 5 global/4 African, G0 self-approval proposal

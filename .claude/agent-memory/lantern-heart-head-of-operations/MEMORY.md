@@ -1,0 +1,1 @@
+- [Worry Came Too status](project_worry_came_too.md) — first book; G0 approved for HQ 13 Dec 2026 with conditions; plan.md dates

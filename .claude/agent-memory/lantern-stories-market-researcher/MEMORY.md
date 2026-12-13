@@ -1,0 +1,1 @@
+- [First-book sprint](project_first_book_sprint.md) — Dec 2026 Stories demand ranking; autocomplete blocked

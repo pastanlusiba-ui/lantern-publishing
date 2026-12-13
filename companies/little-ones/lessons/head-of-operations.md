@@ -1,0 +1,4 @@
+## 2026-12-13 Big Love, Little One: first-book plan, responsibilities, G0 final company review (overnight sprint)
+- Worked: read gates.md, every role file, the demand file and the concept before writing, so the plan table used the exact gate approvers and the review checked each open issue. Approved for HQ with numbered G1 conditions (owner and date) rather than returning a sound G0 for items that only G1 can close.
+- Returned / went wrong: step 3 (Finance budget draft, Marketer outline) did not run, so the plan has no real cost or price numbers yet; dates are targets set before the greenlight. No ai-log.md existed in the title folder.
+- Next time: create the title's ai-log.md at G0; check that each sample action prompt can be acted out by a toddler; put conditions in the review and in plan.md together so they are tracked in one place.

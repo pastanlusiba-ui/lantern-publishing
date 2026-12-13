@@ -1,0 +1,4 @@
+## 2026-12-13 Big Love, Little One (first-book concept + G0, overnight sprint)
+- Worked: read step1-recommendations.md before choosing. Kept the top-demand cluster (affection) but changed the setting (savanna to 7 global habitats, 1 African animal, Black family at close) to answer the portfolio overlap without losing demand. Locked the KDP format (24pp 8.5x8.5 paperback, no board book) before outlining, so the page plan fits. Wrote a safe-sleep note for the bedtime spread.
+- Returned / went wrong: first concept draft ran about 1,300 words against a ~1,200 target; trimmed. The first sample rhyme was weak (warm/be); rewrote it. Title uniqueness could not be checked (network blocked). The co-produced G0 means my approval is not independent; flagged it in the review.
+- Next time: check title uniqueness and the word count before saving; ask the Market Researcher to re-score any candidate I adjust; read every sample couplet aloud for rhyme and stress before submitting.

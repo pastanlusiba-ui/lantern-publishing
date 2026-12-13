@@ -1,0 +1,6 @@
+# Lessons: Lantern Picture Books Subject Expert
+
+## 2026-12-13 First book choice and G0 (Hippo Goes to Bed at Breakfast, overnight sprint)
+- Worked: picked the researcher's top candidate but adjusted it so the researcher's fact note (hippos rest by day, graze by night) became the joke itself, turning an accuracy risk into the hook. Read the step-1 portfolio table first and named the overlap with Little Ones (and the African-set mix) as an open issue with a mitigation and a fallback, instead of hiding it. Kept the cast animal-only and the habitat specific (Mara River species) to avoid the "generic Africa" critique. Chose prose with a refrain over rhyme to avoid the AI forced-rhyme weakness. Concept came in at about 1,160 words, under the limit.
+- Returned / went wrong: no reviewer changes yet. Wildlife facts are still [TO VERIFY] because I did not search tonight; they are pushed to the G1 brief. Profile still says hardback, which KDP likely cannot do at 32 pages; the profile should be updated by the Head of Operations.
+- Next time: check animal facts (behaviour, which species share a habitat) before writing the outline, not after; read sibling companies' demand files for the same species before choosing a lead animal; budget words for the outline (it takes about a third of a 1,200-word concept).
