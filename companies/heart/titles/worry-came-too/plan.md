@@ -51,3 +51,6 @@ Holiday weeks (24 Dec-1 Jan) carry no gate dates. Two RETURNs at one gate escala
 6. **Schedule slip over the holidays or from HQ review queues.** Mitigation: no gate dates in holiday week; Head of Ops reports slips weekly.
 
 Second title (African-centred): *Amara's First Day*. G0 to be filed in January 2027, aiming for the September 2027 school start.
+
+## Gate status, 13 Dec 2026 (evening)
+- G3 v2 and G4 v2 (plan in words) are APPROVED FOR HQ (DRAFT) by Heart and sent to HQ for an early read. **Neither gate is passed.** G3 waits on G1, a human read-aloud and Mr P's human-parts decision. G4 waits on Mr P's art decision and on images. See the final reviews in each submission file and `companies/heart/reports/2026-12-13-first-book-status.md`.

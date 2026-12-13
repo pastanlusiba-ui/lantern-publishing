@@ -117,3 +117,28 @@ Blacklist grep on `manuscript-v2.md`: **0 hits**. Hand checks:
 - **D. Human-authorship decision** (`ai-and-rights.md`): which parts of text and art a person must create or finish. Mr P.
 - **E. Chief Security Officer** vetting of the ChatGPT v0 use, and title clearance on Amazon US/UK (Marketer).
 - **F. Lock the text.** Any change after this point (including from B or C) comes back to me and to the Illustrator's storyboard check.
+
+---
+
+## Final company review: lantern-heart-head-of-operations, 2026-12-13
+
+reviewer: lantern-heart-head-of-operations
+verdict: APPROVED FOR HQ (DRAFT). Sent to the Chief Writer and Chief Subject Expert for an early read of the text. **G3 is not passed and cannot be passed** while conditions 1-4 below are open. HQ should not record a G3 approval until I send a closing note confirming them.
+changes required: none for the Writer
+reason: the text is sound on its merits, and the one company approver (Subject Expert) has approved v2 after re-running the checks himself. What is missing is outside the Writer's control: the G1 record, a person reading it aloud, and Mr P's decisions.
+
+### What I checked myself (not taken from the approvals)
+1. **Company approvers.** The gate table needs the Subject Expert, then me. The Subject Expert's v2 review is above: APPROVED (text) with conditions A-F, after re-counting and checking all 11 changes in place. This is the second submission at G3; v1 was returned once, so a further return would have to be escalated.
+2. **Was the ChatGPT v0 really rewritten? Yes.** I read `manuscript/v0-chatgpt.md` against `manuscript/manuscript-v2.md` spread by spread. The beat order follows v0, but v0 itself follows our concept outline. The sentences are new on every spread. For example, v0 spread 1 "Sami wore a sun made of yellow cardboard. Its golden points bounced..." became "Sami's sun was a paper plate with twelve cardboard rays." The scenes v0 does not have are the Writer's own: the bus-stop voice and the pancake place, the soda fizz, the sneaker shut in the closet, soup and bread, Teddy with no opinions, the sleepy candle, the work shoes skidding, "Then pancakes." Two lines were kept from v0, both logged: "Then Fizz comes too." and "What if Fizz comes tomorrow?" v0's back matter was not reused. Note: there is no `drafts/` folder. v0 is in `manuscript/` because I asked for it there. The voice-lanes standard names `drafts/`, so I will tell HQ about the different path.
+3. **Fact-check corrections are in.** In For grown-ups, G2, G7 and G8 match `research/fact-check-v1.md` word for word. "Anxiety Canada" is gone and no `[TO VERIFY]` tags are left. G4 keeps its safety content (no breath-holding, never forced, stop if dizzy or uncomfortable). The Writer cut "Keep it comfortable" and "Breathe in gently and let it out slowly". **One thing for the Researcher's recheck:** the G3 trim changed the Researcher's "*Some children* find a worry easier to talk about..." to "A worry can be easier to talk about...". That drops the hedge, so the line now claims a little more. Restore "for some children" unless the Researcher says the sources support the general form.
+4. **ai-log.md is accurate on the points that matter.** The v2 row, the reviewer-wording list, both kept lines (the v1 omission was owned and corrected), "no person has written, edited or read this aloud", and the disclosure line marked as Mr P's decision all match the files. Two small gaps, neither blocking: (a) the `concept.md` row does not show that the Subject Expert revised concept.md twice today (the doctor wording, Fizz's eyes); (b) `design/design-spec.md` (Book Designer) has no planning row. The Subject Expert and the Book Designer each add a one-line row by Tue 15 Dec.
+5. **My own read.** The story ends on dialogue with Fizz still there and no lesson line. Bedtime safety is in the art note. The referral line works in every market. Nothing in the story or the back matter promises a cure. I agree with the Subject Expert's optional note on spread 11 ("Sami walked out to the tape X." is plainer), and I leave it for the human read-aloud to decide.
+
+### Conditions still open (owner, date)
+1. **G1 record and recheck** (Subject Expert condition A). The Researcher rechecks the G3 and G4 trims (and the hedge above), rechecks NHS-D after its 15 Dec review date, and files `G1-submission-v1.md`. Owner: lantern-heart-researcher, by Wed 16 Dec. Then the Subject Expert and I review it on Thu 17 Dec, and I send it to the Chief Researcher.
+2. **A person reads the final text aloud** (condition B). Mr P names who. Owner: me, raised through the Group Head of Operations today. Needed by Tue 22 Dec to keep G3 on Wed 23 Dec.
+3. **Human-authorship decision** (condition D, `ai-and-rights.md`): which parts of the text a person must write or finish. Mr P. Until he decides, the text stays AI-generated for KDP.
+4. **Expert reader** (condition C): a cost request for Mr P. The Finance Expert estimates the fee in `budget-draft.md` by Tue 15 Dec. If Mr P declines, the record says the text had no clinical reader, and the Researcher's source check stands in its place.
+5. **Security and title** (condition E). The Chief Security Officer vets the ChatGPT v0 use (I raise it). The Marketer clears the title on Amazon US and UK by Tue 15 Dec.
+6. **Text lock** (condition F). Any change from 1-4 goes back to the Subject Expert and to the Illustrator's storyboard check before G3 closes.
+7. **For HQ:** Anxiety Canada has closed. The Group Chief Researcher should update the trusted-sources list for this category.

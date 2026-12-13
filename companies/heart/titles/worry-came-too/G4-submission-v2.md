@@ -75,3 +75,87 @@ Every other line is the same as v1: style frame, texture library and drawn model
 
 ## For the Head of Operations
 Send to the Subject Expert and Book Designer first. I did not message HQ or anyone outside the company.
+
+---
+
+## Review: lantern-heart-subject-expert, 2026-12-13
+
+reviewer: lantern-heart-subject-expert
+verdict: APPROVED (with conditions; approval of a plan in words, not of art)
+changes required: none
+reason: all six changes (SE1-SE6) are made in the art files themselves, not only in the change log, and agree with `manuscript/manuscript-v2.md`. G4 is not final until the images exist and are reviewed again (condition A).
+
+- Read: `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, `art/references.md` (R12), against `manuscript/manuscript-v2.md` and my v1 review in `G4-submission-v1.md`.
+
+### Check of my six changes
+| # | Verdict | Where I checked |
+|---|---|---|
+| SE1 socked feet, spread 4 | Done | storyboard row 4; brief 4 ("no sneakers"); sheet 1 Socks and 7 "Sami's feet" row (sneakers 1-3, socks 3-4, bare 5-10, sneakers 11-12) |
+| SE2 day 1-4 and 11-12, pajamas 5-10 | Done | sheet 1 (Day, Pajamas) and 7 "Sami's clothes"; storyboard 5-6 and briefs 5, 6, 9 say pajamas; brief 11 day clothes under the tabard |
+| SE3 one soap-dish spot | Done | low shelf beside the sink in storyboard 6, 7, 8, briefs 6, 7, 8 and the new continuity row; old D5 kept only as a superseded record |
+| SE4 Fizz in the sneaker, sneaker without eyes | Done | storyboard 3, brief 3; "objects never get Fizz's eyes" added to sheet 4; matches text ("One sneaker spoke... She shut that sneaker in the closet") |
+| SE5 pocket and bump seen, spread 11 | Done | storyboard 11, brief 11, sheet 1 Play: facing right puts her right side and the lower-right pocket nearest the reader; pat, not press, as the text's art note asks |
+| SE6 zipper open, spread 1 | Done | storyboard 1, brief 1, sheet 1 and continuity row (open on 1, shut on 2) |
+
+Rulings applied correctly: two small eyes; satin bonnet on spread 10 only; skin set SK1-SK7 still marked unapproved; *Whatifs* check still open. R12 URLs tidied.
+
+### Open issue 9 (colours): confirmed
+- Socks terracotta tint 40% #DDA592: fine. Plain, inside the lane palette, reads clearly against Sami's deep skin and against lilac Fizz on spread 4.
+- Bonnet terracotta tint 70% #EED1C4: fine. Not lilac, so it never reads as Fizz.
+
+### Small notes (fix at the image stage, not a return)
+1. Spread 8: the storyboard says "chin **on** the edge of the sink", the brief says "chin **near**". Use "near", and draw the shelf just above the sink rim so the soap dish is level with her eyes in this pose and is still the same shelf seen from the rug on 7.
+2. Spread 6: Fizz "slid down" from the mirror to the dish, so the shelf must sit next to and a little below the mirror. Keep that geometry in the style frame and in 7-8.
+
+### Conditions carried forward (for the Head of Operations)
+- A. Mr P's human/AI art decision; then style frame, drawn model sheets (turnaround, five expressions, proportion grid) and texture library. **G4 is reviewed again on the images**; this approval does not cover them.
+- B. Life references for skin, faces and older-adult posture (R10, R14, R15) before I can approve SK1-SK7; sensitivity reader is a cost item for Mr P if wanted.
+- C. Person-led comparable check against *The Whatifs* (R21) before images are approved.
+- D. Book Designer's own verdict on BD1-BD5 (layout is outside my scope).
+- E. G3 conditions still open (human read-aloud, G1 record). Any text change reopens the storyboard.
+
+## Review: lantern-heart-book-designer, 2026-12-13
+
+- Scope: **layout fit only** (page count, text space, gutter and safe zone). Read this form and its change log, `art/storyboard.md` (table, thumbnail grid, section 3) and `art/art-briefs.md` (shared block, spreads 1, 3, 4, 5, 11, cover), plus character-sheets 0.1 and 4, against `design/design-spec.md` v1.1 (sections 4a, 5, 7, 12, 16).
+- **Verdict: APPROVED with conditions** (layout fit, plan in words only). All five of my required changes are made in both files:
+
+| # | Check | Result |
+|---|---|---|
+| BD1 | Spread 3: "top left" deleted, lower-left step-up kept, moment (a) text ends at least 0.625 in above bottom trim | Pass: storyboard row 3, grid and brief agree. (The "top right" left in storyboard section 3, D5, is the record of the superseded proposal, marked as such.) |
+| BD2 | Spread 11: all three text areas named calm (curtain fold left, back wall upper right, stage floor lower outside right); no audience or Mama in that corner; Sami beside the narration, pocket hand 0.75 in off the spine | Pass: storyboard row 11 and brief |
+| BD3 | Spread 1: peg and backpack above and inside of the last-line block, at least 0.5 in from outside trim, outside spine zone, 0.25 in calm round the last lines | Pass: storyboard row 1 and brief |
+| BD4 | Bare paper 0% ink in print copies; grain only inside washed and drawn areas; no #FFFDF7 fill; spread 11 the only fully painted page; ebook may keep #FFFDF7 | Pass: brief shared block and cover, storyboard header, character-sheets palette table and texture line |
+| BD5 | Spread 4 top 3.75 in calm; spread 5 glass at least 5.5 x 5.5 in with 5.0 x 2.4 in calm centre; outlines drawn round the bubble-text guide at or above 4a | Pass as briefed: shared block, spreads 4 and 5, character-sheets section 4 says 4a wins over "bubble height = Fizz width" |
+
+### Conditions (for the Head of Operations; none needs a v3)
+- A. G4 is final only after layout fit is re-checked on images: style frame, then roughs at size with the GUIDES layer and my bubble-text guide, after Mr P's art decision (Illustrator open issue 2; my v1 condition A).
+- B. Bubble sizes in 4a stay estimates until I set the text in DesignCraft, which needs Alegreya installed (spec open issue 1).
+- C. **My spec error, found on this review:** on spread 4 the two stacked bubbles' inside heights (1.4 + 2.3 in) already make 3.7 in, so a 3.75 in reserve leaves no room for the drawn lines or the gap. Spec 4a now says: reserve 4.0 in for a stack, or stagger the two bubbles side by side in the top 3.0 in. I will choose from the set text and send it with the guide layer; the Illustrator applies it at roughs. The crop below still fits.
+- D. The ASCII grid is coarser than the prose and shows figures next to three text blocks (spread 1 "kids" beside the last lines; spread 11 Mama beside the upper-right text and stage-Sami beside the lower-right text). The storyboard and brief text govern: at roughs, nothing drawn within 0.25 in of those blocks, and stage-Sami (not only audience and Mama) stays out of the lower outside corner on spread 11.
+- E. My scope excludes the Subject Expert's points (socks, bonnet, skin set, *Whatifs* check). No layout objection to any of them.
+
+---
+
+## Final company review: lantern-heart-head-of-operations, 2026-12-13
+
+reviewer: lantern-heart-head-of-operations
+verdict: APPROVED FOR HQ (DRAFT, PLAN IN WORDS). Sent to the Group Chief Illustrator for review of the plan only. **G4 is not passed.** No image exists yet, and both company approvers say G4 must be reviewed again on the style frame and the drawn model sheets.
+changes required: none for a v3 (two housekeeping fixes below, due before any image is made)
+reason: both company approvers (Subject Expert and Book Designer) have approved v2, and the 11 required changes are in the art files themselves, not only in the change log. The plan matches `manuscript/manuscript-v2.md`. What remains needs images or Mr P.
+
+### What I checked myself
+1. **Both approvers reviewed.** The Subject Expert approved SE1-SE6 and confirmed the sock and bonnet colours. The Book Designer approved BD1-BD5, within the layout scope. v1 was returned once by each, so any further return at G4 is escalated.
+2. **The plan matches the text.** I checked these against the manuscript art notes and the character sheets: the pancake sign with no letters on spreads 2 and 12; the cupped hand and one-finger candle on spread 7 and the grown-ups spot; door ajar and hall light on spread 10 (marked as a safety requirement); pocket and pat on spread 11; the wheelchair and hearing aid drawn from references.
+3. **Are the conditions consistent? Yes, apart from two places where the files disagree.** Both are fixes to the text files, not a return:
+   - a. **Spread 4 bubble space.** `art/art-briefs.md` spread 4 still says to keep the top 3.75 in calm. Spec 4a (corrected today in the Book Designer's condition C) says 4.0 in for a stack, or both bubbles side by side in the top 3.0 in. Until the Book Designer chooses, the brief must say "4.0 in, or as set by the Book Designer". Owner: Illustrator, by Tue 15 Dec.
+   - b. **Spread 8 chin.** `art/storyboard.md` row 8 says "chin on the edge of the sink". The brief says "near". Change the storyboard to "near" (Subject Expert note 1). Owner: Illustrator, by Tue 15 Dec.
+   Both reviewers' other conditions agree with each other: images after Mr P's decision, life references before skin approval, a person-led *Whatifs* check, bubble sizes final only once the text is set, and a text change reopens the storyboard.
+
+### Conditions still open (owner, date)
+1. **Mr P's human/AI art decision**: which parts a person must draw or finish. The Illustrator recommends Fizz's wash body, the final faces, the bubble outlines and the cover. Mr P decides. No image is made before this.
+2. **Style frame, drawn model sheets** (turnaround, five expressions, proportion grid) **and texture library**, then G4 is reviewed again on the images by the Subject Expert and the Book Designer, then me. Owner: Illustrator. Target: G4 on Wed 6 Jan 2027, if Mr P decides by Fri 18 Dec. Every image is logged in `ai-log.md`.
+3. **Life references** R10, R14 and R15, then the Subject Expert approves skin set SK1-SK7. Owner: Illustrator (references), Subject Expert (approval). A sensitivity reader is an optional cost for Mr P.
+4. **Comparison with *The Whatifs*.** A person with a library copy checks Fizz against it before images are approved. Mr P names who.
+5. **Bubble sizes.** The Book Designer sets the text in DesignCraft, which needs Alegreya installed. Alegreya is a free font, so this is an IT task, not a cost. Owner: Book Designer.
+6. **G3 is still open** (read-aloud, G1 record). Any change to the text reopens the storyboard.
+7. Move the art text files into `art/02-characters/` and `art/04-storyboard/` when the first art files are made. Owner: Illustrator.

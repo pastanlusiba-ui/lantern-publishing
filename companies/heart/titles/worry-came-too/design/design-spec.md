@@ -102,7 +102,7 @@ Dyslexia-friendly defaults: left aligned, no underlines, no running all-caps (on
 | 11 | "What if you forget?" 17 pt | What if / you forget? | 1.5 x 0.85 in |
 | 12 | "What if... pancakes?" 14 pt | What if... / pancakes? | 1.25 x 0.7 in |
 
-- **Space this reserves:** spread 4 right page keeps its top 3.75 in (inside the safe zones) calm for the two stacked bubbles, with the under-table crop below. Spread 5's mirror glass is at least 5.5 x 5.5 in, inside the key-art zone, with a calm centre of at least 5.0 x 2.4 in for the 44 pt bubble.
+- **Space this reserves:** spread 4 right page keeps its top 3.75 in (inside the safe zones) calm for the two stacked bubbles, with the under-table crop below. **Correction (G4 v2 review, 2026-12-13):** the two inside heights (1.4 + 2.3 in) already total 3.7 in before the drawn lines and the gap between bubbles, so 3.75 in is too tight. Either reserve **4.0 in** for a stack, or stagger the two bubbles side by side (3.4 + 3.1 in wide fits the 7.25 in live width) in the top 3.0 in. I choose from the set text in DesignCraft and send it with the bubble-text guide. Spread 5's mirror glass is at least 5.5 x 5.5 in, inside the key-art zone, with a calm centre of at least 5.0 x 2.4 in for the 44 pt bubble.
 
 ## 5. Text placement rules by page type
 
