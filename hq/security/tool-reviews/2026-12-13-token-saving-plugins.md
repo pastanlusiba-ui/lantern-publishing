@@ -33,3 +33,9 @@ Tests applied: Mr P's rule (official or reputable source only); does it send pro
 
 ## Not covered
 No plugin here was installed or run during this review. Cost terms of the Iterate.ai service were not checked because the tool is rejected on data grounds.
+
+## Install record (2026-12-13, Mr P approved in writing)
+- claude CLI 2.1.346 (Anthropic installer, ~/.local/bin on PATH via ~/.zshrc); Python 3.12.10 (python.org, PSF-signed, notarized).
+- TokenEconomizer v0.1.0, commit ec8ff5ec7ed5924520ee71b705a920ee64fe2918, MIT licence. Hooks (SessionStart, UserPromptSubmit, PostToolUse, Stop) run one local Python script; no HTTP, socket, URL or subprocess code found in the hook library. Paid LLM helpers left off. TE_PYTHON=/usr/local/bin/python3.12 set in ~/.claude/settings.json.
+- receipts c976f697a0dd-246fe3f4 from the Anthropic plugin directory.
+- Open: the Chief IT Officer still needs to co-sign, and the 2-week pilot needs measuring with receipts.
