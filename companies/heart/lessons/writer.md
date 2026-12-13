@@ -1,0 +1,6 @@
+# Lessons: lantern-heart-writer
+
+## 2026-12-13 Worry Came Too, manuscript v1 (G3 submission v1)
+- Worked: reading v0 once, writing a beat sheet, then writing v1 from the beat sheet and not from v0. The kept-lines script (v1 sentences matched against v0) caught 7 v0 sentences, 3 of them on one spread. I rewrote them until 1 was left. Tying each Fizz "what if" to where Fizz hides (shoe flies off, voice switches off) made the running gag do two jobs. Ending on a callback in dialogue ("Then pancakes") instead of an image of the worry asleep avoided both the lesson line and the obvious ending.
+- Returned / went wrong: not yet reviewed. Self-found: the first full v1 was 800 words, so I cut 57+ in one pass; next time draft to about 700. A UK word ("landing") and a UK term ("health visitor") came from v0 and the concept into a US edition; the spelling grep caught them. Sentence-length mean came out 5.3: the 2.6 counter splits dialogue and refrains into short sentences, so close-third picture books with lots of dialogue read low.
+- Next time: run the kept-lines check and a UK/US word grep before the blacklist grep; budget words per spread before drafting (about 60 average, one spread at 20 or fewer); separate "lines from our prompt or concept" from "lines from v0" in the ai-log, because the matcher flags both.

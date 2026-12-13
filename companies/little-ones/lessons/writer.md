@@ -1,0 +1,6 @@
+# Lessons: lantern-little-ones-writer
+
+## 2026-12-13 Big Love, Little One, manuscript v1 (G3) from a ChatGPT v0
+- Worked: writing a beat sheet from v0, then closing it and drafting from the beats. Only 4 v0 lines survived word for word. Calling to the baby animal ("Little joey, little joey, where do you ride?") gave the lane's call-and-response that v0's third-person questions lacked. Giving each spread one fresh, true, book-only detail (Auntie and Grandma elephants, the parent who waddles too) passed the swap test where v0's "splish, splash" did not. Running the 2.6 grep on the story lines only (lines starting `>`) keeps art notes out of the count.
+- Returned / went wrong: no reviewer changes yet. My first word count (231) was a hand estimate and wrong; `wc -w` gave 252. v0 kept "Can you float?" although the Head of Ops' G0 note had already ruled it out: ChatGPT only knows what the prompt gives it. I cannot do the human read-aloud the lane asks for.
+- Next time: count words with a tool, never by hand. Check every G0/G1 condition against v0 before mining it. Add any new fact v1 brings in (here: elephant aunts, rumbles, male swan) to the G1 Researcher's list straight away. Put "a person reads it aloud" in open issues from the start, and ask the Head of Ops who will do it.
