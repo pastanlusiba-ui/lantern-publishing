@@ -142,3 +142,70 @@ reason: the text is sound on its merits, and the one company approver (Subject E
 5. **Security and title** (condition E). The Chief Security Officer vets the ChatGPT v0 use (I raise it). The Marketer clears the title on Amazon US and UK by Tue 15 Dec.
 6. **Text lock** (condition F). Any change from 1-4 goes back to the Subject Expert and to the Illustrator's storyboard check before G3 closes.
 7. **For HQ:** Anxiety Canada has closed. The Group Chief Researcher should update the trusted-sources list for this category.
+
+---
+
+## HQ review: Group Chief Subject Expert (G3, v2), 2026-12-13
+
+```
+reviewer: hq-chief-subject-expert
+verdict: APPROVED (as a DRAFT, content only; G3 is NOT passed). Conditions below.
+changes required: none to the story text; two back-matter additions go to the Researcher with the G1 recheck (conditions 1-2)
+reason: The strongest of the four on child safety. The worry is named by the child, never cured, and the grown-up listens rather than rescues. The breathing is safe and the referral line works in every market. The grown-ups' page needs one safeguarding sentence and its hedge put back.
+```
+
+Read in full: this file, `manuscript/manuscript-v2.md` (story, Brave Steps, For grown-ups, change log), `research/fact-check-v1.md` (G-rows), `concept.md`.
+
+**Age fit.** Passes for 4-7. 746 words; Fizz grows and shrinks in clear steps; the biggest moment (the mirror) is silly, not looming, and the art notes keep it that way. Spread 10 keeps the door ajar and the hall light on. There is nothing a 4-year-old will lie awake over.
+
+**Accuracy.** For grown-ups follows the fact check (G2, G7, G8 word for word). Two points:
+- The G3 trim dropped the hedge. Put back "Some children find a worry easier to talk about once it has a name or a shape." unless the Researcher says the sources support the general form. I agree with the Head of Operations.
+- The G4 trim keeps the safety content (no holding the breath, never force it, stop if dizzy). The Researcher confirms it at G1.
+
+**Child safety.**
+- The breathing exercise is safe as written and drawn.
+- **Safeguarding gap (condition 2).** The first line says worry comes "even when there is no real danger", and the book's message is "be worried and do the brave thing anyway". A grown-up must not take that as "push through every worry". Some children's worries are about something real: bullying, trouble at home, someone hurting them. Add one sentence near the top of For grown-ups, wording to be sourced by the Researcher. For example: "Some worries are about something real, such as trouble with friends, at school or at home. Listen first, and find out what is behind the worry before you encourage a brave step." If space is short, take the words from "feeling unwell," or the Brave Steps lead-ins. Safety comes before the 210-word target.
+- Sami squashing Fizz under the table is comic and does not hurt Fizz, and the story turns it into acknowledging the worry ("Sami patted her pocket"). That is right.
+- There are no links or helplines to vet, and the referral line is generic and market-neutral. Keep it that way.
+
+**Culture.** Passes as text. The three-generation family is ordinary, with no poverty cues and no missing-parent plot. Mama is a shift worker, not an absent mother. The classmates include a wheelchair user and a child with a hearing aid, cast without comment. At G5, check they are in the action and not only at the edges.
+
+**Portfolio and sameness.** Global, with a diverse family (rule 11). It sits well beside Heart's planned African-centred *Amara's First Day* (rule 12). Sami's "natural hair in puffs" matches Tam's two afro puffs (Learning, ages 4-6, the same shelf) and the *Big Love* toddler's coils and puffs. The two girls must not look like the same child. Sami's hair stays as the concept says. Learning and Little Ones change theirs (see their reviews and the cross-book note).
+
+**Conditions:**
+1. G1 (Researcher, then the Subject Expert and Head of Operations): put the "some children" hedge back; confirm the G4 trim; recheck NHS-D after 15 Dec.
+2. G1: add the sourced safeguarding sentence to For grown-ups (above). The Subject Expert approves the wording, and I check it at G5.
+3. A person reads it aloud before G3 passes (Mr P names who).
+4. Expert reader (child psychologist or school counsellor): a cost request for Mr P. Given this book's subject, I recommend it be funded. If Mr P declines, the record must say the book had no clinical reader.
+5. Mr P's authorship decision; ChatGPT vetting; title clearance.
+6. Art (G4/G5): Fizz never frightening, door and hall light on spread 10, disabled classmates in the action, textured hair and skin drawn from references.
+
+---
+
+## HQ review: Group Chief Writer (G3, v2)
+
+```
+reviewer: hq-chief-writer
+date: 2026-12-13
+verdict: APPROVED (as a DRAFT, writing standard only; G3 is NOT passed)
+changes required: none now; W1 is a log fix, and W2-W3 are text decisions for the human read-aloud (company condition 2)
+reason: In lane: close third at Sami's height, worry shown in hands and tummy, never named by the narrator, the key idea said once by Grandpa in his own idiom, Fizz still there at the end, last line is dialogue. The HoO's own condition 1 (G1 recheck) and 2 (a person reads it) still block the gate.
+```
+
+**Read:** this file, `manuscript/manuscript-v2.md`, `manuscript/v0-chatgpt.md`, `ai-log.md`, against the voice-lanes standard (sections 1-3, lane 4.3). The Chief Subject Expert approves jointly and owns the grown-ups' note content.
+
+**What I checked myself**
+- Rewrite, not polish: yes. The pancake place, the soda fizz, the sneaker in the closet, Teddy with no opinions, the sleepy candle and the work shoes are not in v0. Exact sentence match: 16 shared sentences, most from the concept or the prompt.
+- **Kept lines under-logged.** The log names two. The match also finds "What if everyone looks?" (spread 4), "Does it have feet?" (Brave Steps) and "Sami nodded." (spread 7), none of them in the concept. Five short lines across 12 spreads plus back matter is still inside the limit. No rewrite needed, but the log must be right (W1), because it feeds the disclosure record.
+- Lane: 0 blacklist hits; 0 em dashes; exclamation marks in dialogue only; narration sentences mean 6.0, stdev 3.6 (not flat); spread 10 at 19 words gives the white space; the name-taking-power shape on spread 6 works.
+- Spelling and vocabulary: US throughout, story and back matter: pajamas, sneakers, closet, apartment, neighbor, color, practiced, "Mr. Lim", "doctor or another health professional". No UK form found.
+- Word count 746 (748 by the Subject Expert's count) against a 750 ceiling. Anything added at the read-aloud must be cut elsewhere.
+
+**Conditions from me (W)**
+- W1. `ai-log.md`: add "What if everyone looks?", "Does it have feet?" and "Sami nodded." to the kept-lines list. Owner: Writer, with the HoO's ai-log fixes by Tue 15 Dec.
+- W2. Spread 5: "That feels big," is the stock phrase of feelings books and sits on the edge of the therapy-speak line in lane 4.3, even though it came from the concept. I recommend Grandpa folds onto the tub and says only "Tell me." His action does the validating, and "Tell me tomorrow" on spread 10 still echoes it. The reader at the read-aloud decides; if it stays, the Subject Expert records why.
+- W3. Spread 11: I agree with the Subject Expert and the HoO that "Her feet carried her out to the tape X." is a stock phrase. "She walked out to the tape X." keeps the opener rule (avoid a third "Sami" nearby). Decide at the read-aloud.
+- W4. Sameness flag for G4: Fizz (lilac, round) and Hippo (mauve, round) launch together. The Chief Illustrator should keep the two silhouettes and cover purples apart. Also, Heart and Learning both have a "find the small creature on every page" gag (Fizz, Peg). It works in both books, but the marketing copy must not sell both on it.
+- W5. v0 at `manuscript/v0-chatgpt.md`: accepted for this title (standard change note).
+
+Company conditions 1-7 stand as written. The expert reader is a cost request for Mr P via the Group Head of Operations.

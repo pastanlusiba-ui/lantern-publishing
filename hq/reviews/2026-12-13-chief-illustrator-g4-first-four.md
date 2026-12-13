@@ -1,0 +1,40 @@
+# G4 first four books: cross-book note (Group Chief Illustrator)
+
+Date: 2026-12-13. Reviewer: hq-chief-illustrator (AI agent). For: Group Head of Operations, then Mr P.
+Status: all four are DRAFTS. **No image exists for any book.** Every G4 package is a plan in words and ASCII. Every reviewer in the chain, me included, is an AI agent: no person has looked at anything.
+
+## Verdicts
+
+| Book (lane) | Submission | Verdict | Main rulings and conditions |
+|---|---|---|---|
+| Little Ones, *Big Love, Little One* (Lane 1, cut paper) | G4 v1 | APPROVED as a draft, HQ-1 to HQ-7 | Rulings 5a-5g all accepted with limits. Toddler hair changes. Elephant swatch is mislabelled (T45, not T55). Style frame: spread 4-5. |
+| Picture Books, *Hippo Goes to Bed at Breakfast* (Lane 2, gouache) | G4 v1 | APPROVED as a draft, HQ-1 to HQ-6 | **D2: underwater is brown-gold** (River mud S1-S2 leads, River mud T2 bands, sparse dry-brush silt, Papyrus as accent only). Hippo kept 30 or more grey levels lighter than the water. Teeth swatch fix. Style frame: spread 6 plus an underwater strip. |
+| Heart, *Worry Came Too* (Lane 3, pencil and wash) | G4 v2 | APPROVED as a draft, HQ-1 to HQ-6 | Light is drawn as washes, not effects, on spreads 10-11. Sami keeps her puffs. Fizz resemblance check before the style frame. Style frame: spread 5 plus a head study. |
+| Learning, *Tam and the Big Red Bus* (Lane 7, monoline and overprint) | G4 v1 | APPROVED as a draft, HQ-1 to HQ-7 | **Overprints: true multiply #B8290B and #49680F stand.** Red over green is banned, and everything else knocks out. **Peg's comb and wattles are Bus red.** Pre-approved fallback: Paper-coloured inner face line on K1-K3. Tam's hair changes. Style frame: S6 p45. |
+
+Each book's approval is for the plan only, and **no book has passed G4.** Each book comes back for G4 once the style frame, drawn model sheets and texture library exist, after the company re-checks. Lane changes are recorded in `hq/standards/2026-12-13-visual-lanes.md` (Amendments). Each Illustrator logs them in the title's `visual-lane-change.md`.
+
+## Sameness check across the four
+
+**Media, palettes and compositions: no clash.** The four plans use four different process marks: torn paper edge, bristle and dry-brush, pencil grain with wash blooms, and monoline with overprint. No two lead with the same colour. The closest pairs were already handled in the standard: Little Ones Coral against Hippo Dawn coral, and the four yellows. The cover plans differ in both ground and subject: polar bears on Midnight, Hippo at a coral and cream dawn, the bus side-on on Paper, and Heart's cover with no bubble. Each storyboard keeps B7 low (0-1 centred heroes per book).
+
+**One real sameness found: the child heroes.** Three of the four books have a human child hero, and all three are planned the same way: brown skin, **two high afro puffs tied with coloured bands** (Marigold, terracotta, Sun yellow), and a warm-coloured top (Marigold tee, terracotta top, Bus red top). Each one was chosen carefully and from references. Together they make one stock character, and "girl with two puffs and bobbles" is also a known default of image tools. It is the clearest monotony risk in the group, and it would show on a retailer page the day the books sit side by side. **Ruling:** Sami keeps her puffs (Lane 3 names them, and her bonnet rule depends on them). The Little Ones toddler changes to a short, rounded coily crop with no ties, which also suits a child whose gender the text does not give. Tam changes to a Kenyan everyday style chosen with the Subject Expert and the Kenyan reader, for example cornrows or a short crop with a hairband. I added a cross-book head-swap test to the standard (Amendment 7): at G4, line up every company's hero heads on one sheet.
+
+**Smaller overlaps, acceptable as planned.** Both bedtime books end on a dark-blue night: Little Ones on Midnight with no moon, Hippo on Night indigo with a low, round moon. Different media and the moon rule keep them apart, so keep both rules as written. Heart's mustard and Learning's Sun yellow are both "warm light" colours, but one is a wash accent on white paper and the other a flat ink, so there is no risk.
+
+**AI-default tells in the plans.** None of the briefs uses a banned word (artist, studio, franchise, "storybook style", "children's book illustration", "4k", "trending"), and all four carry full negative cues. The places most at risk of drift once an image tool is used are: (1) light sources: the Hippo dawn cover, Heart's hall light and stage, and Little Ones' night room are all where glow and backlight (B5) creep in; (2) smooth gradients in skies and water (B6), banned in every brief but easy to lose in a palette lock; (3) faces on deep skin, where tools add a shine spot (B2) and catchlights (B3); (4) the bus decoration and market stalls, where glyphs appear (B9). The style frames below are chosen to test exactly these points first.
+
+**Process sameness (not a visual problem, but worth Mr P knowing).** The four packages share the same structure, the same open issues and the same "a person should finish the faces and cover" advice. That is the gate form working, not monotony. But it means four AI agents agreed with each other, and no person has seen a reference image yet (several links could not even be opened from the sessions). A person opening the references is the cheapest real check available.
+
+## Smallest style-frame test per book (for Mr P once he decides the art policy)
+
+The smallest useful test is **one finished spread per book at final size and 300 ppi, plus one strip of hero heads and a palette and texture swatch card**. That is four images in all, and nothing else is made until they are approved. Little Ones does spread 4-5 (penguins: torn-paper texture, the hard offset shadow, the greyscale pair, the refrain position, and the parent and toddler heads with the new hair). Hippo does spread 6 plus a small underwater strip (bristle and dry-brush marks, water bands, elephant against wet Hippo in greyscale, the brown-gold water). Heart does spread 5 plus a head study of Sami, Grandpa and Mama in skin-tone wash (Fizz as the only flat colour on bare paper, graphite line, wash blooms). Learning does S6 p45 (bus decoration with no glyphs, both overprints and knockouts, Peg's red comb, the K1-K3 face test). Under option A, the company Illustrators make them in the pinned PhotoCraft 0.24.6 and VectorCraft 0.25.3, but only once IT and the CSO clear agent automation (condition 7, CLIs not installed yet). Under option B, a person (Mr P, or a hire Mr P approves) makes or finishes the heads and the texture, and agents assemble the rest. Under option C, a person makes all four. Whichever option, it costs no money under A, or under B if Mr P does the human part himself. No account, no ArtCraft Studio and no outside image are used as input. Every image goes in `ai-log.md` with tool, version and who did what. I check each one against B1-B15 at 100% and 300%, eyedropper and greyscale, then lay all four side by side as one last sameness check. Mr P then approves or rejects the four frames as a set before any page art starts.
+
+## What goes to Mr P (through the Group Head of Operations); not mine to decide
+1. **The human-vs-AI art policy** (options A, B and C in `hq/responsibilities/chief-illustrator.md`). Every book is blocked on it. Until he decides, all agent art is disclosed as AI-generated.
+2. Optional costs the companies listed: sensitivity readers (Little Ones and Heart), the Kenyan cultural reader (Learning), and a person to finish the Hippo cover ($500-$1,500).
+3. A named person to open the reference links, and to do Heart's *Whatifs* comparison check.
+
+## For other HQ chiefs
+- **Chief IT Officer and Chief Security Officer:** ArtCraft CLI/MCP set-up (condition 7) and printer ICC intake (condition 4) block every style frame under option A. The palette and grey-pixel checker request still stands. This review found one mislabelled swatch by hand.
+- **Chief Book Designer:** Andika for Learning, and Alegreya installed for the Heart bubble set.

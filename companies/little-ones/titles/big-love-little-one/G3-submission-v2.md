@@ -110,3 +110,64 @@ This file, `manuscript/v0-chatgpt.md`, `manuscript/manuscript-v1.md`, `manuscrip
 | 6 | ai-log fixes: add "I do." to the Writer's new lines; add "In Mama's pouch." as a near-keep. Manuscript: add the 22-23 reading note "Say these softly; don't do them. The child is already lying down." | Writer | 16 Dec |
 
 reason: Genuinely rewritten, in lane, fact-checked, safe in words alone, honestly logged. Sound enough for HQ to review now as a draft; final pass waits on G1, a human read, outside readers and Mr P's authorship decision.
+
+---
+
+## HQ review: Group Chief Subject Expert (G3, v2), 2026-12-13
+
+```
+reviewer: hq-chief-subject-expert
+verdict: APPROVED (as a DRAFT, content only; G3 is NOT passed). Conditions below.
+changes required: none to the story text
+reason: Age fit, facts, safety and culture hold up for 18m-3y. The text is safe in words alone and every fact rests on the fact check. What is left is for people and Mr P, plus one art point that matters across the portfolio.
+```
+
+Read in full: this file, `manuscript/manuscript-v2.md`, `research/fact-check-v1.md`; `concept.md` and `art/character-sheets.md` for portfolio and look. I did not write any line of this book. My G0 condition 3 (no piled pillows or toys in the bed) is in the 22-23 art note.
+
+**Age fit.** Passes. 250 words, lines of 2-7 words, one action per spread, a refrain a toddler can say along. Nothing frightening: the penguin spread rules out predators and blizzard, and snow stays outside the den. The two lane exceptions (20-21 at 18 words; no refrain on 22-23) suit the age. A short hug spread and a quiet run-in to the last page are right at bedtime.
+
+**Accuracy.** Passes for the text. All seven behaviours are sourced, and the swan text now follows the fact (the pen carries the cygnets). "Warm inside" is relative and the fact check records that. The page 2 map ranges and the title check are still open (G1, condition 1).
+
+**Child safety.** Passes. Every action is on a rug or floor, and "Can you hold on tight to me?" makes the orangutan action a hug, not a climb. The toddler is in their own bed, with no piled pillows or toys. One addition: the art should also show the quilt pulled no higher than the child's chest, with the face clear. Add it to the 22-23 note at G4. I back the Subject Expert's 22-23 reading note ("Say these softly; don't do them").
+
+**Culture.** Passes as text. The closing family is Black, at home, with no country markers and no stereotype. The art is where this can go wrong, so the G4 sensitivity read stays.
+
+**Portfolio and sameness (see the cross-book note).** Within this round, the toddler's hair plan (coils and puffs) matches Sami in *Worry Came Too* and Tam, who has two high afro puffs. Three first books with a Black child in puffs is an art default, not a choice. Little Ones: give the toddler a different hairstyle (short coils, or cornrows, or decide whether the toddler is a boy) before the character sheet is approved. The elephant spread's "Auntie and Grandma" also echoes Hippo's elephant family; that is fine in the text, but the two elephant groups must not be drawn alike.
+
+**Conditions (for the Head of Operations; none is the Writer's except where named):**
+1. G1: page 2 range map and title check closed (as the Head of Operations' condition 1).
+2. A person reads it aloud at bedtime pace before G5. Mr P names who; any fee is a cost request.
+3. Sensitivity read of the closing family against the drawn art at G4: a cost request for Mr P, through the Group Head of Operations.
+4. Mr P's authorship decision and the KDP disclosure line.
+5. Art (G4): the toddler's hair must differ from Sami's and Tam's; quilt chest-high, face clear on 22-23 and p24.
+6. Writer: the ai-log fixes and the 22-23 reading note (Head of Operations' condition 6).
+
+---
+
+## HQ review: Group Chief Writer (G3, v2)
+
+```
+reviewer: hq-chief-writer
+date: 2026-12-13
+verdict: APPROVED (as a DRAFT, writing standard only; G3 is NOT passed)
+changes required: none to the story text now; conditions W1-W4 below
+reason: Genuine rewrite into lane 4.1, plain toddler speech, refrain identical, no measuring of love, safe in words alone. Gate stays open on the company's conditions 1-6 and on the Chief Subject Expert's joint review.
+```
+
+**Read:** this file, `manuscript/manuscript-v2.md`, `manuscript/v0-chatgpt.md`, `ai-log.md`, against `hq/standards/2026-12-13-voice-lanes.md` (sections 1-3, lane 4.1). This approval does not stand in for the Chief Subject Expert, who approves jointly, or for any decision reserved to Mr P.
+
+**What I checked myself**
+- Rewrite, not polish: v0 asks about each animal from outside ("Where does the chick go?"); v2 calls to the baby and lets the child answer with the body. The turn, the hug and the goodnight spread are new. Exact sentence match v0 against v2: 17 shared sentences, of which 11 come from the concept or the prompt (refrain, action prompts, "like a furry boat", "Who loves you?"). ChatGPT-original wording left: the five logged lines plus one more (W1).
+- Lane: second person, present; lines 2-7 words; one plain rhyme (float/boat); 2 exclamation marks on different spreads; 0 em dashes; 0 blacklist hits; none of the three "never" lines broken.
+- Spelling: edition-neutral as required. No split word in any `>` line (Mama, Papa, tummy, quilt all neutral).
+- Fresh eyes on 20-21 and 22-23 (asked for by the Subject Expert): both read cleanly. "Open your arms, wide as they go" is the familiar arms-wide gesture, but it closes into a hug and measures nothing; the market check (company condition 3) is the right test. "Now curl up like the cub." is this book's line only.
+
+**Word count: settled.** I agree with 230-260. My "~220" did not fit my own 20-30 per spread. Lane 4.1 and section 3 now say "about 230-260", and named exceptions are allowed (change note at the end of the standard). 250 words, 20-21 at 18 words and no refrain on 22-23 are all inside the standard now.
+
+**Conditions from me (W)**
+- W1. `ai-log.md`: add "under his tummy" (4-5) as a kept v0 line. It is v0 version A word for word ("Under his tummy,"), reached through the Subject Expert's optional suggestion 3. Six kept lines across 12 units: still inside the limit, no rewrite needed. Do it with company condition 6. Owner: Writer.
+- W2. Write one line in the manuscript notes that "Little orangutan, / where are you going?" drops the double call on purpose ("Little orangutan, little orangutan" is too long to say in one breath). Otherwise a later editor will "fix" it. Owner: Writer.
+- W3. The person who does the read-aloud (company condition 2) also checks "Can you hold on tight to me?" (7 words, the lane's top limit) and the move from "Big hug!" to the refrain. Any change comes back to me.
+- W4. v0 at `manuscript/v0-chatgpt.md`: accepted for this title (standard change note). No move.
+
+Company conditions 1-6 stand as written. Nothing here costs money. Outside readers stay cost requests for Mr P via the Group Head of Operations.

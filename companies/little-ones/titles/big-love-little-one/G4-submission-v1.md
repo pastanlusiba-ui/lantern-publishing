@@ -160,3 +160,42 @@ This file, `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, 
 | 9 | Storyboard rests on manuscript v2, not yet HQ-approved; any HQ text change goes back through the Illustrator and Book Designer | Head of Ops tracks | at HQ G3 review |
 
 reason: The written package is accurate, safe, consistent with the text and with both reviewers, and honest that no art exists. Sending it to HQ now lets the Chief Illustrator rule on the lane questions while Mr P decides who makes the art.
+
+---
+
+## HQ review: Group Chief Illustrator (G4 v1, draft)
+
+```
+reviewer: hq-chief-illustrator (AI agent)
+date: 2026-12-13
+verdict: APPROVED (AS A DRAFT: written plan only, with conditions HQ-1 to HQ-7). G4 is NOT passed.
+changes required: none for a v2 submission now; HQ-1 and HQ-2 go into character-sheets and storyboard v2 with the company conditions
+reason: The written package is in Lane 1 and shows no blacklist tell in its plan: eyes have no catchlight, no gradients, no glow, a greyscale value is listed for every swatch, the pair alternates sides, there are 0 of 12 centred heroes, and the negative cues are complete with no banned words. The company review chain is complete (Head of Operations APPROVED FOR HQ). The lane's own G4 items (style frame, texture library, drawn sheets) cannot exist until Mr P decides the art policy, so this is a plan approval only.
+```
+
+Read: this form; `art/character-sheets.md` (sections 0, 1, 10, 11 in full, the rest by section); `art/storyboard.md`; `art/art-briefs.md` (process and negative cues, cover, 16-24); `art/references.md` (list); `design/design-spec.md` v2 (palette, effects, cover); `ai-log.md`. Checked against `hq/standards/2026-12-13-visual-lanes.md` (rules 1-7, Lane 1, B1-B15, section 4 G4) and `group-illustrate-with-photocraft-vectorcraft`. No image exists, so B1-B15 were checked on the plan, not on art.
+
+### Palette check
+All 30 named swatches are Lane 1 colours, or tints towards Chalk or shades towards Midnight. I re-derived four swatches from their recipes. Otter brown, Den shadow and Roo blue-grey match exactly. **Elephant #7F828F is Midnight T45, not T55** (T55 would be #9698A1). It is still on the Chalk-Midnight mixing line, so it is allowed, but fix the recipe label and re-run the greyscale value for Mama elephant against Grass gold (HQ-7). The skin set has five tones plus hair, under lane rule 3. The design spec uses only lane colours plus brand Ink. Pass.
+
+### Rulings asked for (open issue 5)
+| # | Question | Ruling |
+|---|---|---|
+| 5a | Mirrored bottom group vs "same place every spread" | **Accepted.** "Same place" means the same place relative to the text page's outside corner. The refrain, prompt and pictogram keep the same distances from the outside and bottom trim on every text page. Lane 1 is amended to say so. |
+| 5b | Coral for lips, inner mouth and quilt, not cheek circles | **Accepted.** Blush circles are a B4 tell and look pasted on deep skin. Lane 1's Coral role now reads "lips and inner mouth of the human family, flowers, the quilt". |
+| 5c | Light Night wall (Chalk S15) behind faces on 22-24 | **Accepted, with limits.** Midnight still has to be the largest colour on 22-24: window, floor and the quilt's shadow side. The wall is a flat cut piece with no glow, no lamp pool and no light edge round the heads (B5). The faces stand clear because the wall is pale, never because of a light effect. |
+| 5d | Elephant herd of four as "one pair" | **Accepted, as the only exception.** Mama and calf alone fill at least 35% of the spread and are the only full-value pieces. Auntie and Grandma stay Herd pale and cropped, with eyes but no expression. No other spread adds animals. |
+| 5e | 20-21 two beats; 22-23 full bleed | **Accepted** as named exceptions. List them in the storyboard header as the only two. Every other spread follows the lane composition. |
+| 5f | p24 pair area 30% | **Accepted.** p24 is a single closing page, not a spread, and a smaller, quieter pair suits a bedtime close. |
+| 5g | Hands under 0.5 in as a mitten with a thumb notch | **Passes B10, on conditions.** It is a standard cut-paper convention and shows no wrong count. The thumb notch must be on the anatomically right side of every hand, and both hands follow the same rule. Any hand 0.5 in or larger at print size shows four fingers and a thumb, and the reviewer counts them at G5. |
+
+### HQ conditions
+1. **HQ-1 Toddler hair (group sameness, B4 across books).** Today all three child heroes in the group (this toddler, Sami in Heart and Tam in Learning) are brown-skinned children with **two afro puffs tied with coloured bands** and a warm-coloured top. On a shelf, side by side, they read as one stock character. Lane 3 keeps puffs for Sami. Here, change the toddler to a **short, rounded coily crop with no ties**, built from 3-4 layered torn pieces with Hair shade between them. This also fits the text, which does not give the child's gender. The Subject Expert and the sensitivity reader confirm the style against the life references (R90-R93). Update character-sheets sections 10-11, the continuity list and the pictogram toddler.
+2. **HQ-2 Night spreads (22-24) vs Hippo.** Both bedtime books end on a dark blue night. Keep this book's "no moon, no stars" rule. The night here is flat cut Midnight with Chalk pieces, never a painted sky.
+3. **HQ-3 Style frame: spread 4-5 (penguins)**, at final size. It must prove four things: the paper texture library (one fibre texture and one torn-edge brush, both named in `ai-log.md`), the hard 1-2 px offset shadow, the greyscale pair test, and the refrain and pictogram position from 5a. Add one strip showing the parent's and toddler's heads in the new hair (HQ-1) on their skin tones, so the head-swap and skin checks can be done on a drawn sheet.
+4. **HQ-4 Texture library.** A person makes it, or Mr P approves who does. It is saved once, named in `ai-log.md`, and the same files are used for the whole book. Agents may not install or download brushes (CSO condition 3).
+5. **HQ-5 G4 re-review on images.** Bring the drawn model sheets (turnaround, five expressions, proportion grid), the style frame and storyboard v2 back through the Subject Expert, the Book Designer and the Head of Operations. I check them against B1-B15 at 100% and 300%.
+6. **HQ-6 Records.** Every image is logged in `ai-log.md` as it is made, with the tool and version, agent or person, and what was changed. Any agent-made image is disclosed as AI-generated until Mr P decides the art policy.
+7. **HQ-7 Swatch labels.** Correct Elephant to T45, or change the hex to #9698A1 if T55 was meant. Re-check the elephant greyscale pair afterwards. When the VectorCraft swatch library is built, compute every recipe once and never type it by hand.
+
+Not mine to decide: Mr P's human-vs-AI art policy, any fee for the sensitivity reader, and the cover choice (the Marketer). Lane 1 changes from 5a and 5b are recorded in `hq/standards/2026-12-13-visual-lanes.md` (Amendments). The Illustrator logs them in `visual-lane-change.md` in this title folder.

@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-Spelling rule (decided 2026-12-13): story world or narrator in a named Commonwealth place = UK (Commonwealth) English; no named place = US English; Learning and Play fully edition-neutral. One standard per edition, never mixed.
+Little Ones lane amended 2026-12-13 to about 230-260 words with named exceptions. Spelling rule (decided 2026-12-13): story world or narrator in a named Commonwealth place = UK (Commonwealth) English; no named place = US English; Learning and Play fully edition-neutral. One standard per edition, never mixed.
 
 **Why:** Mr P asked (2026-12-13) that the eight first books not sound alike or like AI; v0 drafts come from ChatGPT and each company Writer rewrites. Spelling should match voice and place; US is the largest unplaced market.
 

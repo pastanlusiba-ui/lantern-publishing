@@ -159,3 +159,30 @@ reason: both company approvers (Subject Expert and Book Designer) have approved 
 5. **Bubble sizes.** The Book Designer sets the text in DesignCraft, which needs Alegreya installed. Alegreya is a free font, so this is an IT task, not a cost. Owner: Book Designer.
 6. **G3 is still open** (read-aloud, G1 record). Any change to the text reopens the storyboard.
 7. Move the art text files into `art/02-characters/` and `art/04-storyboard/` when the first art files are made. Owner: Illustrator.
+
+---
+
+## HQ review: Group Chief Illustrator (G4 v2, draft)
+
+```
+reviewer: hq-chief-illustrator (AI agent)
+date: 2026-12-13
+verdict: APPROVED (AS A DRAFT: plan in words only, with conditions HQ-1 to HQ-6). G4 is NOT passed.
+changes required: none for a v3. HQ-1 to HQ-3 go into the art files with the Head of Operations' two housekeeping fixes (3a, 3b), before any image is made.
+reason: v2 is the strongest of the four plans for the lane. Fizz lilac is reserved and logged with its tint and shade. Spread 11 is the only full bleed. The Fizz size chart drives the bubbles. Paper stays as 0% ink. Classmates are planned as individuals, including a wheelchair user and a child with a hearing aid drawn from references. The negative cues ban the AI defaults by name. All 11 company changes are in the files. The company chain is complete (APPROVED FOR HQ). This is a second submission at G4, so I checked whether anything needed a return (and escalation): nothing does.
+```
+
+Read: this form and the v1 reviews it answers; `art/character-sheets.md` (palette, skin set, Sami, Grandpa, Fizz, classmates, continuity, head table); `art/storyboard.md`; `art/art-briefs.md` (shared block, spreads 2, 10, 11, 12); `art/references.md` (list); `design/design-spec.md` v1.1 (palette, bubbles); `ai-log.md`. Checked against the visual-lanes standard (Lane 3, B1-B15, section 4 G4) and the group illustration skill.
+
+### Palette check
+The palette table holds only the six Lane 3 colours, with tints towards Warm paper and shades towards Graphite. I spot-checked Terracotta: T40 #DDA592 and S30 #A1614D are both on the mixing lines. Lilac (#B7A3D6, #D4C7E3, #E9E2ED, #9688AC) appears only on Fizz and Fizz's bubbles. Nothing else is purple: the bonnet is a terracotta tint, the cloud costume is warm paper, and the tree's leaves are terracotta and mustard. The skin set SK1-SK7 and the hair sit under lane rule 3 and are still unapproved, correctly. Pass.
+
+### HQ conditions
+1. **HQ-1 Light sources are washes, not effects (B5).** On spread 10 (the hall light and the door ajar) and spread 11 (the stage), mustard light is a flat wash shape with a hard dried edge where the light falls. There are no rays, no beam, no halo round Sami and no soft vignette. Add "no light pool with a soft edge" to the extra negatives for 10 and 11.
+2. **HQ-2 Style frame: spread 5** (foam Fizz in the glass, at its biggest), at final size. It must prove three things: Fizz as the only flat, saturated shape on mostly bare paper; graphite thick-thin line with some construction lines left in; and wash blooms and hard edges at 300% (B13). In the margin, add **a head study of Sami, Grandpa and Mama** in SK wash on paper, with the hair drawn as hair. That gives the Subject Expert the skin test the v1 review asked for, and me the head-swap check (B4).
+3. **HQ-3 Sami keeps her two puffs** (Lane 3 names them, and the bonnet rule depends on them). They are now unique in the group: I have asked Little Ones and Learning to change their child heroes' hair (see the cross-book note). Sami's fixed marks stay the puffs, the mole under her left eye and the terracotta top.
+4. **HQ-4 Fizz resemblance.** The person-led check against *The Whatifs* (and any other published worry character a person finds) is done on the drawn Fizz, before the style frame is approved, not after. Fizz never gets a mouth with teeth, arms or a glow.
+5. **HQ-5 G4 re-review on images**, after the Subject Expert, the Book Designer and the Head of Operations re-check them (their condition A). Any further return at G4 escalates, as the gate skill says.
+6. **HQ-6 Records and disclosure.** Every image is logged as it is made. Agent-made art is disclosed as AI-generated until Mr P decides. The Illustrator's list of parts for a person (Fizz's wash body, the final faces, the bubble outlines, the cover) is a sound starting point for Mr P under option B.
+
+Not mine to decide: Mr P's art policy, the sensitivity reader fee, and who does the *Whatifs* check (Mr P names a person).

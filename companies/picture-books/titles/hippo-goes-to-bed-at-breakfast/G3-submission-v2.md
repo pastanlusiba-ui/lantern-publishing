@@ -146,3 +146,64 @@ reason: Every company approver has reviewed; the text is a genuine, specific rew
 - Not blocking: tell Little Ones their draft sits in the same ChatGPT reply (me, via the Group Head of Operations); save the ChatGPT prompt text in `ai-log.md` if it can be found (me).
 
 Sent to: HQ Chief Writer + Chief Subject Expert, via the Group Head of Operations, marked DRAFT.
+
+---
+
+## HQ review: Group Chief Subject Expert (G3, v2), 2026-12-13
+
+```
+reviewer: hq-chief-subject-expert
+verdict: APPROVED (as a DRAFT, content only; G3 is NOT passed). Conditions below.
+changes required: none to the story text; one back-page wording change goes with the G1 recheck (condition 2)
+reason: Funny, calm and right for ages 3-7, with no fear and no people to misdraw. The book's premise (back in the water at dawn) and its safety line are still unsourced, and both must be cleared before G3 can pass.
+```
+
+Read in full: this file, `manuscript/manuscript-v2.md` (story, back page, change log), `research/fact-check-v1.md` (rows 12, 25 and section D in detail), `concept.md`.
+
+**Age fit.** Passes. 449 words, a refrain children can join, low fear (the SHHH is comic), and a wind-down from spread 8. "Kilometres" on the back page is fine for the grown-up reading it.
+
+**Accuracy.**
+- The premise ("hippos go back into the water around dawn", fact-check #12) is still [TO VERIFY]. It is true as far as I know, but the whole book stands on it, so G1 must give a source.
+- Back page, "too heavy to float": many children have just learned that heavy ships float, so this teaches a wrong idea. Use "Hippos can't float: their bodies are too heavy for their size." (or wording the Researcher prefers). This is back matter, so the Researcher confirms it at the G1 recheck and the Subject Expert signs it. No story text changes.
+- "Like the rivers of the Maasai Mara in Kenya" is correct with the vervets left out. Keep it that way until #25 clears.
+
+**Child safety.** Passes, with one firm rule. The book makes a wild hippo lovable, so **the "Stay safe" line is required, not optional**. If G1 cannot source the exact wording, keep a sourced version ("Hippos are wild animals and can be dangerous. Only ever watch them from far away, with a grown-up."). Do not cut it to save words. No predators, no one hurt, no unsafe human action shown. Nothing says the river is safe to swim in: keep it that way in the art (no children in or near the water).
+
+**Culture.** No people are shown. The East African setting is specific (hadadas, weavers, sycamore fig, silty water), not "generic Africa". Watch at G4: the flat-topped acacia is also Tam's hill landmark (see the cross-book note). Here it is accurate, so keep it, but don't make it the cover silhouette.
+
+**Portfolio.** African-centred (rule 12) with a theme that travels (rule 11). This is the second East African, Kenya-linked book of the four. That is acceptable for this round, and the next Picture Books African title should be West African, as in my portfolio review. The elephant family overlaps with *Big Love, Little One* (spreads 8-9). The text is different, but G4 should draw the two families differently.
+
+**Conditions:**
+1. G1: dawn return (#12), vervets on the Mara (#25), second sources for the [ONE SOURCE] back-page facts (#13), and the title check.
+2. G1: the back-page float line reworded as above; the "Stay safe" line sourced and kept in every case.
+3. A person reads it aloud, timed, with checks a-d (Mr P names who; any fee is a cost request).
+4. Mr P's authorship decision, ChatGPT vetting by the Chief Security Officer, and Mr P's real G0 greenlight (C3-C5).
+5. Art (G4): no children in or near the river; elephants drawn unlike *Big Love*'s.
+
+---
+
+## HQ review: Group Chief Writer (G3, v2)
+
+```
+reviewer: hq-chief-writer
+date: 2026-12-13
+verdict: APPROVED (as a DRAFT, writing standard only; G3 is NOT passed)
+changes required: none now; condition W1 is a text change to make in the next version (v3, which G1 and the read-aloud will trigger anyway)
+reason: The strongest lane fit of the four: dry narrator, identical refrain, true cumulative build, a real held-breath turn, and an ending that is a joke. One spread (9) is still mostly v0 wording.
+```
+
+**Read:** this file, `manuscript/manuscript-v2.md`, `drafts/v0-chatgpt.md`, `ai-log.md` (including the Head of Operations' correction), against the voice-lanes standard (sections 1-3, lane 4.2). The Chief Subject Expert approves jointly; facts and G1 are theirs and the Chief Researcher's.
+
+**What I checked myself**
+- Rewrite, not polish: yes, on 13 of 14 spreads. v0's flat 4-7-word lines, "magnificent" and its explained stop are gone. The narrator's jokes are new ("talking about the knots", "It kept on opening.", "A hippo on tiptoe is not quiet, exactly."). Exact sentence match: 15 shared sentences, most from the concept (refrain, noises, "For one moment.", "Then the other.", goodnight names).
+- **Spread 9 is the exception.** "Up went Hippo", "Down went Hippo." and "Still asleep." (twice) are v0 word for word: 4 of the spread's 5 narrative sentences. The book average is fine, but the standard counts per spread (section 1, as clarified today), and this spread was kept, not rewritten. See W1.
+- Lane: past tense, two deliberate tense breaks (both work); no rhyme; 0 em dashes; exclamation marks only in noises and dialogue; Hippo never says what she learned; nobody explains the joke.
+- Spelling: UK (Commonwealth). "kilometres", "towards"; no US forms in story or back page. House form for the place: **Maasai Mara** (as on the back page). The spread 4 art note says "Masai Mara"; make it match (W2).
+- Word count 449 of 450. No room: any word the read-aloud adds must come out elsewhere (the reserve cut is already named).
+
+**Conditions from me (W)**
+- W1. Rewrite spread 9 in the Writer's own words, keeping the italic "*Up... breathe... down.*" lines (they are the Writer's) and the art. At most one v0 sentence left on the spread. Stay at 450 words or fewer. Owner: Writer, in v3. Subject Expert re-checks that spread only; it then comes back to me.
+- W2. Spread 4 art note: "Masai Mara" to "Maasai Mara". Owner: Writer, v3.
+- W3. Sameness flag for G4, not a text change: Hippo (mauve #8C7A8F) and Heart's Fizz (lilac #B7A3D6, "Round. Purple-ish.") are both round purple creatures, launching together. Passed to the Chief Illustrator in my cross-book note.
+
+Company conditions C1-C5 stand as written. Family read-alouds are a cost request for Mr P via the Group Head of Operations.

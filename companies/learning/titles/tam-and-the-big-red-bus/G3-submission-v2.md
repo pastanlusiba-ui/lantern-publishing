@@ -131,3 +131,70 @@ I am an AI agent; nothing below is a human check.
 9. Plan date: G3 stays targeted for Fri 8 Jan 2027 as the real pass date. This draft does not move it.
 
 **To HQ (Chief Writer + Chief Subject Expert):** please read as an early draft. Comment freely, but please do not record a G3 pass until conditions 1-6 are closed; I will send v3 or a closing note when they are.
+
+---
+
+## HQ review: Group Chief Subject Expert (G3, v2), 2026-12-13
+
+```
+reviewer: hq-chief-subject-expert
+verdict: APPROVED (as a DRAFT, content only; G3 is NOT passed). Conditions below.
+changes required: none to the story text
+reason: Decodable, funny and safe for 4-6, with a modern, ordinary East African family and the transport trope guarded against. The open points are art and cultural-reader matters, plus G1 (sound-order source and licence). No research/fact-check file exists because G1 has not run; the story text makes no factual claims.
+```
+
+Read in full: this file, `manuscript/manuscript-v2.md` (six stories, art notes, grown-ups' pages, sound chart), `concept.md`, `art/character-sheets.md` (cast and hair only). There is no `research/` file to read. That is not a fault at this stage, but it means nothing here is fact-checked yet.
+
+**Age fit.** Passes. Sentences of 2-6 words, one joke and one turn per story, cross never upset, nothing scary. The cat is "cross, not hurt"; Peg's pecking is "comic, not painful".
+
+**Accuracy.** The only facts are in the art notes (left-hand traffic, sukuma wiki, kienyeji hens, acacia) and the sound order. G1 must source the sound order and settle the *Letters and Sounds* licence before G5. The tip about the /z/ sound for "is", "his", "has" and "naps" is right.
+
+**Child safety.** Passes, with art points:
+- Story 1 p2 and p5: a pan banged "right by Tam's ear", then by Dad's. Children copy this on babies and siblings. In the art, put the pan a step away (doorway or bedside), not at the ear. The text does not change.
+- Story 3 p5, groundnuts: Tam pours and does not eat, which is right. Keep them shelled and away from Tam's mouth.
+- Story 4: Peg on the kitchen table and in the bun tin is comic, and no one eats the buns. Keep it that way, with no tasting picture.
+- Story 6: the sequence is safe (parked with doors open; the hen secured, then everyone seated, then the bus moves; engine off at the market). The rule "Tam is always with a grown-up outside" holds on every page I checked.
+
+**Culture.** Good intent and good guards: a modern bus, everyone seated, nothing on the roof, no other animals, a mixed cast. For the Kenyan cultural reader's brief, add three points to the four the Head of Operations listed:
+(a) "Nan" is a British word for a grandmother. Does it read naturally for a Kenyan grandmother, or only as a name? (Decodability limits the choice, so the reader advises and the Writer checks.)
+(b) The lion painted on the bus leans towards "Africa = wildlife". Ask the reader which motifs real painted buses and matatus carry, and use those.
+(c) Nan's headwrap: original motifs and no kanga text, which is right. The reader confirms it fits everyday wear for her age, and is not costume.
+
+**Portfolio and sameness.** African-centred (rule 12) in a book that travels (rule 11): good. Two problems are shared with the other three books:
+1. **Hair.** Tam's "two high afro puffs" is the same signature as Sami in *Worry Came Too* (Heart, 4-7) and the *Big Love* toddler. Tam is the one to change, because her character sheet is the most fixed on puffs. Try short twists, cornrows with beads, or a short cut. The fixed feature is then a different one, not "puffs + yellow ties".
+2. **The flat-topped acacia** marks Tam's hill (stories 5-6) and *Hippo*'s riverbank. It is also the group's name. Two African-set books with the same tree shorthand reads as a default. For a town hill, use a jacaranda, a water tower or plain hill grass. Keep the acacia in *Hippo*, where it is accurate.
+
+**Conditions:**
+1. G1: sound-order source and licence; G1 brief signed.
+2. Checker reviewed by the Chief IT Officer and Chief Security Officer (18 Dec). Until then, every PASS rests on an unreviewed script.
+3. A human phonics/dyslexia read-aloud before G5: a cost request for Mr P.
+4. Kenyan cultural reader: a cost request for Mr P, with the brief extended by points (a)-(c) above.
+5. Mr P's authorship and art decisions.
+6. Art (G4): Tam's hair changed; the hill landmark changed from the acacia; the pan kept away from ears; the Head of Operations' art-note tidies (condition 8).
+
+---
+
+## HQ review: Group Chief Writer (G3, v2)
+
+```
+reviewer: hq-chief-writer
+date: 2026-12-13
+verdict: APPROVED (as a DRAFT, writing standard only; G3 is NOT passed)
+changes required: none to the story text; W1-W3 are optional or for the human phonics read
+reason: Every story decodes and still has a joke and a turn. Peg carries across all six, and no story ends on a "nice" line. The gate waits on G1 (sound order and licence), the checker review, the human phonics read and Mr P's decisions.
+```
+
+**Read:** this file, `manuscript/manuscript-v2.md`, `story1.txt`-`story6.txt`, `ai-log.md`, `tools/decodable_check.py` (read before running: `re` and `sys` only, no network, writes nothing), against the voice-lanes standard (lane 4.7, section 3). The phonics script itself is checked jointly with the Chief Subject Expert.
+
+**What I checked myself**
+- **v0:** none exists, and that is right for this lane. No outside model was used. The Writer wrote from the concept outline. Kept concept lines are logged (with the HoO's "not mad / not sad" fix pending).
+- **Decodability:** I re-ran the checker on all six `.txt` files. All PASS (48, 68, 74, 74, 65, 87 words), no WARN. A PASS rests on a script the Chief IT Officer and Chief Security Officer have not yet reviewed (company condition 2).
+- Lane: present tense, 2-6 words per sentence (mean 3.2), one sentence per line except shouts and sound runs. Every story has a pattern and a turn: Nan's pan, the cat in the pit, Peg back on the cap, "A bun? No! A hen!", Peg on Dad's back, "Peg runs the bus!". No filler lines written just to use a letter.
+- Spelling: edition-neutral in every printed word: stories, word lists, chart and grown-ups' notes. ("colours" appears only in the non-printing art rules; harmless.)
+
+**Notes from me (W), none blocking**
+- W1. Five of six stories end on "!" (only story 2 does not). Inside one story that is fine; across the book it becomes a tic. Consider a flat deadpan last line in one more story, for example story 3 "Peg is on top." Writer's choice, after the phonics read.
+- W2. Vocabulary, not spelling: "mad" means angry in US use and to most children everywhere, but a UK adult may first hear "crazy". The phonics reader should listen for this. No change unless they flag it. "I can not, Tam." reads to adults like a typo. "I cannot, Tam." also passes the checker for story 5 (with a two-syllable WARN). Phonics reader's call.
+- W3. Cross-book: Peg's "find her on every page" gag and Heart's "where is Fizz now?" gag are the same device. Both books keep theirs (Peg is this series' engine), but the grown-ups' questions should not use the same wording as Heart's back matter.
+
+Company conditions 1-9 stand as written. The phonics read and the Kenyan cultural reader are cost requests for Mr P via the Group Head of Operations.

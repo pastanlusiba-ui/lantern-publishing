@@ -23,7 +23,7 @@ This standard gives each book a **lane**: a voice it must stay inside and that n
 
 1. **Log it.** Save the ChatGPT v0 as `companies/<slug>/titles/<title-slug>/drafts/v0-chatgpt.md` and log it in `ai-log.md` (tool, date, prompt summary). Text that started as ChatGPT output counts as AI-generated for KDP even after heavy editing (`ai-and-rights.md`), so disclosure applies. See the note at the end of this section.
 2. **Mine it, don't polish it.** Read v0 once for structure: beats, page breaks, any good image. Write those beats as a one-line-per-spread beat sheet. Then **close v0** and write v1 from the beat sheet in the lane voice. Editing v0 line by line keeps its rhythm, and the rhythm is the tell.
-3. **Keep a "kept lines" list.** If a v0 line survives word for word into v1, list it in `ai-log.md`. More than about one kept line per spread (or per 500 words in Stories) means it was not rewritten. Rewrite again.
+3. **Keep a "kept lines" list.** If a v0 line survives word for word into v1, list it in `ai-log.md`. Find them by an exact sentence match of the final story text against v0 (by script, not by memory: all three first-book logs missed some). Lines that match only because both copy the concept or the prompt are not counted; say which those are. Count per spread as well as in total: three kept sentences on one spread mean that spread was not rewritten, even if the book average is fine. More than about one kept line per spread (or per 500 words in Stories) means it was not rewritten. Rewrite again.
 4. **Run section 2** on v1 before anyone else sees it.
 5. **Read it aloud** (section 2, step 3) and fix every stumble.
 
@@ -121,7 +121,7 @@ Also count by hand: em dashes, exclamation marks, triplets ("X, Y and Z"), and a
 
 | Book | Standard | Why |
 |---|---|---|
-| Little Ones, *Big Love, Little One* | US English, written edition-neutral | No named home; ~220 words, so avoid split words entirely (no "colour", no "Mum/Mom"; Mama and Papa are neutral). |
+| Little Ones, *Big Love, Little One* | US English, written edition-neutral | No named home; about 230-260 words, so avoid split words entirely (no "colour", no "Mum/Mom"; Mama and Papa are neutral). |
 | Picture Books, *Hippo Goes to Bed at Breakfast* | UK (Commonwealth) English | Set on the Mara River (Kenya-Tanzania), named in the back matter. Few split words in the story anyway. |
 | Heart, *Worry Came Too* | US English | Unnamed city. Use US vocabulary too: "apartment" not "flat", "pajamas" (or "PJs"), and in back matter "doctor or nurse", not "health visitor". |
 | Comics, *Kinyo and Haraka* | UK (Commonwealth) English | Nairobi-like garden, Swahili names and proverb. "Colour" is the book's key word, so decide once: colour. |
@@ -154,7 +154,7 @@ A US or UK edition of any title can be made later as a separate edition with its
 **Lane: the call-and-response lullaby.** An adult asks, the picture answers, the child joins in.
 
 - **Stance and tense:** second person, present. The reader speaks to the child ("Little penguin, where do you sit?"). No narrator telling a story.
-- **Rhythm and length:** 20-30 words per spread, ~220 total. Lines of 3-7 words, two strong beats per line. Every spread has the same skeleton (question, answer, refrain, action), but vary the **middle** of three or four spreads so the pattern breathes: one with a sound word, one with a count ("one, two, three hops"), one with a whisper.
+- **Rhythm and length:** 20-30 words per spread; about 230-260 words in all (amended 2026-12-13, see the change note at the end). The per-spread range governs; the total follows from it. A spread may fall outside 20-30, or a spread may drop the refrain, only as a **named exception** with a reason, written in the manuscript and accepted by the Subject Expert (for example, the high-point hug spread kept short so the action has room). Lines of 3-7 words, two strong beats per line. Every spread has the same skeleton (question, answer, refrain, action), but vary the **middle** of three or four spreads so the pattern breathes: one with a sound word, one with a count ("one, two, three hops"), one with a whisper.
 - **Read-aloud devices:** the refrain "Big love, little one." is identical on every spread; never paraphrase it. The action prompt ("Can you waddle?") is the page-turn hook: the child does it, then the adult turns. Spread 18-19 is the rule of surprise: after seven animals, the question turns to the child.
 - **Rhyme:** allowed, not required. Keep a rhyme only if both rhyme words are the words you would use in plain speech. "On Papa's warm feet, a snug little fit!" fails (padding). "Like a furry boat" passes because it is a real picture. Where a rhyme fails, use repetition instead ("Up on his feet. Up, up, up.").
 - **Humour:** physical and shared: a waddle, a big yawn, the parent and child copying the animal. Nothing ironic.
@@ -393,3 +393,9 @@ Copy this into the G3 review. Tick each line or write what fails. The Subject Ex
 ---
 
 *Review date: after the first eight G3 reviews. I will update the blacklist with any new tells the reviews find and promote anything that works into a group skill (`group-write-voice-lane`).*
+
+## Change notes
+
+- **2026-12-13, lane 4.1 word count (Group Chief Writer).** Was "~220 total"; now "about 230-260". Reason: ~220 did not fit the lane's own per-spread range. Ten text spreads at 20-30 words, plus the opener and the last page, give roughly 215-315 words, and a spread at the middle of the range (about 25) gives about 260. The Little Ones Subject Expert and Head of Operations set 230-260 at G3 for *Big Love, Little One* (v2 is 250), and I agree. Named exceptions are now allowed in the lane text (see 4.1), so a short high-point spread is not read as a miss. Section 3 table updated to match. The 20-30 per spread, 3-7 words per line and identical refrain rules are unchanged.
+- **2026-12-13, section 1 (Group Chief Writer).** Kept lines are now found by exact sentence match and counted per spread too (first G3 reviews: Little Ones, Picture Books and Heart each under-logged one to four v0 sentences). v0 location: Little Ones and Heart keep `manuscript/v0-chatgpt.md` because every record cites it; accepted for those two. New titles use `drafts/v0-chatgpt.md`.
+- **2026-12-13, blacklist watch list (Group Chief Writer).** Not banned yet, watched at every G3: the fragment build "And in." / "And up." (found in two of the first four books); three-beat "third one breaks" in every lane; more than one book per launch ending asleep. Decide at the review after the remaining four G3s.

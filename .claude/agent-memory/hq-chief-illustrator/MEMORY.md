@@ -1,0 +1,1 @@
+- [G4 first four drafts](project_g4-first-four-drafts.md) — 2026-12-13 draft approvals, style-frame picks, cross-book hero hair ruling

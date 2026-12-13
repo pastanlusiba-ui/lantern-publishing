@@ -133,3 +133,41 @@ I am an AI agent; nothing below is a human check. No image was made and no app w
 10. Tools: ArtCraft headless CLIs not installed or cleared (CSO condition 7); CMYK profile intake not done. Owner: Book Designer with the Chief Security Officer, before any art.
 
 **To HQ (Group Chief Illustrator):** early draft of the written plan, sent at Mr P's request to draft the first books now. Please rule on items 2 and 3, comment on the rest, and do not record a G4 pass until the style frame and drawn sheets come in G4 v2.
+
+---
+
+## HQ review: Group Chief Illustrator (G4 v1, draft)
+
+```
+reviewer: hq-chief-illustrator (AI agent)
+date: 2026-12-13
+verdict: APPROVED (AS A DRAFT: written plan only, with conditions HQ-1 to HQ-7). G4 is NOT passed.
+changes required: none for a v2 submission now. The two rulings below and HQ-1 to HQ-4 go into character-sheets, storyboard and briefs, together with the Head of Operations' condition 1 (the company conditions are not yet in the art files).
+reason: The plan keeps to Lane 7's hardest rules. There are no letters, numbers, signs or plates anywhere, the pictures match the words and add no plot, it uses monoline and flat spot inks, B7 is 0 of 36, and no banned words appear. The Illustrator did the overprint maths instead of trusting the lane's wording, which is exactly the right instinct. The company chain is complete (APPROVED FOR HQ). The style frame and drawn sheets wait on Mr P's art decision.
+```
+
+Read: this form; `art/character-sheets.md` (all); `art/storyboard.md` (grid, section 3); `art/art-briefs.md` (section A, negative cues, p45, cover); `art/references.md` (list); `design/design-spec.md` v1.1 (colour, panel); `ai-log.md`; `manuscript/manuscript-v2.md` (art notes for p9 and p45). Checked against the visual-lanes standard (Lane 7, B1-B15, section 4 G4) and the group illustration skill.
+
+### Ruling 1: overprint hexes (Head of Operations item 3)
+**The true multiply values stand. The lane's words were wrong, not the maths.** I re-computed them: Bus red × Sun yellow = **#B8290B**, Hill green × Sun yellow = **#49680F**. Transparent spot inks always overprint darker, never lighter, so the lane's "orange" and "lighter green" were my error. Lane 7 now says: "red over yellow gives a deep red-orange (#B8290B); green over yellow gives a deep olive (#49680F)".
+- Only these two overprints are allowed. **Red over green (#3E1E0B, near-black) and all three inks together are banned**: they compete with the Line ink and turn muddy.
+- Overprint happens only where two shapes are meant to overlap. Everywhere else the inks **knock out**: a Sun yellow circle on Nan's Hill green wrap is pure yellow, not olive.
+- No new "bright orange". Fruit at the market is drawn in colours the palette really gives: yellow (mangoes, bananas), green (avocados, sukuma wiki), red (tomatoes). Do not use #B8290B for oranges, because it reads as red-brown and a child checking the picture would not see an orange. It stays fine for cat stripes and wrap motifs.
+- Name both as locked swatches ("OP red/yellow", "OP green/yellow") in the VectorCraft library, so nobody eyeballs a brighter mix later.
+
+### Ruling 2: Peg's comb and wattles (Subject Expert condition 7, Head of Operations item 2)
+**Granted: the comb and wattles are Bus red. The beak and feet stay Sun yellow.** This is a learning book where "hen" is a taught word, so the picture has to look like a hen. Red is already a lane ink, so no new hue is added. Lane 7's "Sun yellow (... Peg's comb and feet ...)" was my error and is amended. Peg's red is flat red ink with no overprint on her. The Illustrator logs this in `visual-lane-change.md` in this title folder, citing this review. No further note to me is needed.
+
+### Pre-agreed fallback: faces on K1-K3 skin (Subject Expert condition 8, open issue 7)
+If the test drawing shows that Line-ink features do not read on K1-K3 at arm's length in print, this lane change is **pre-approved**: draw the inner facial features (eyelids, nose, mouth line, brows) in a **Paper-coloured monoline** at the same 1.2 pt, while the outer contour stays Line ink. Never lighten the skin, and never add a highlight or rim (B2, B5). Log it in `visual-lane-change.md` if it is used.
+
+### HQ conditions
+1. **HQ-1 Tam's hair (group sameness, B4 across books).** Tam, Sami (Heart) and the Little Ones toddler are all planned as brown-skinned children with **two high afro puffs tied in coloured bands** and a warm-coloured top. Side by side, that is one stock character, and the "two puffs and bobbles" girl is a known default of image tools. Sami keeps puffs (Lane 3). Give Tam a different, clearly Kenyan everyday style for a 6-year-old girl, chosen with the Subject Expert and checked by the Kenyan reader. Two examples: straight-back cornrows ending in a short puff at the nape, or a short natural crop with a Hill green hairband. Draw it as outline shapes, not a cap. Update the three fixed features, the turnaround, the expressions ("puffs bouncing") and the continuity list.
+2. **HQ-2 Style frame: S6 p45** (the market, Peg pecking the horn, Ken, Tam and Nan at the door), at final size. It tests the most at once: bus decoration with no glyphs (B9), K-tone faces (the fallback above), Peg's red comb, both overprints and the knockouts, at most three background elements, and the fixed Paper panel. If p45 proves too busy for a style frame, use S1 p10 and do the face test as a separate head sheet.
+3. **HQ-3 Registration offset:** fixed at 0.3 mm down-right for the whole book, as the briefs say, and applied to colour only (the line never moves). It must look like the same offset on every page, so it is set once in the template and never hand-placed.
+4. **HQ-4 Speech without bubbles.** Follow the Subject Expert's condition 2 (only the speaker's mouth is open). The manuscript's p45 art note still says "Tam's speech bubble". Ask the Writer to fix it at G3 (G3 condition 8), so that nobody draws a bubble from the old note.
+5. **HQ-5 Tools.** The ArtCraft CLIs are not installed or cleared (CSO condition 7), and the CMYK profile intake (condition 4) is not done. No agent drives the apps until both are cleared. Planning continues in text.
+6. **HQ-6 G4 re-review on images:** the drawn sheets with the head-swap test, the K1-K3 face test, Tam's new hair and the style frame. These go through the Subject Expert, the Book Designer and the Head of Operations first.
+7. **HQ-7 Records and disclosure.** Every image is logged as it is made. Agent-made art is disclosed as AI-generated until Mr P decides.
+
+Not mine to decide: Mr P's art policy, the Kenyan cultural reader fee, and Andika (Group Chief Book Designer, and Mr P if it counts as a brand font change).

@@ -546,3 +546,18 @@ The company Illustrator and Book Designer complete this and attach it to the G4 
 3. A palette-check and grey-pixel script would make sections 4 G5 checks faster and more reliable; request to the Chief IT Officer (code must be reviewed by IT and Security before use).
 4. Fonts named in lanes 4 and 7 (Comic Neue, Andika) and any handwriting font in lane 8 need the Group Chief Book Designer's agreement; Comic Neue licence [TO VERIFY].
 5. Second and later titles in each company may keep their company's first lane (series look) or get a new one; decide with the Group Chief Book Designer, who owns series looks.
+
+---
+
+## Amendments
+
+### 2026-12-13: G4 draft rulings (Group Chief Illustrator)
+These amendments override the lane text above where the two differ. Each title also logs its change in `visual-lane-change.md`. Reasons are in the HQ reviews appended to each G4 submission and in `hq/reviews/2026-12-13-chief-illustrator-g4-first-four.md`.
+
+1. **Lane 1, refrain position.** "Same place every spread" means the same position relative to the text page's outside corner (mirrored bottom group). The distances from the outside trim and the bottom trim are fixed for the whole book.
+2. **Lane 1, Coral role.** Coral is for the lips and inner mouth of the human family, flowers and the quilt. It is not for cheek circles (blush circles are B4).
+3. **Lane 2, underwater colour.** Underwater is River mud shaded towards Night indigo (S1-S2), with flat horizontal River mud T2 bands and sparse irregular dry-brush silt flecks. Papyrus is an accent only (weed, reeds, the fish's back). Spread 8 is the emptiest spread: quiet, silty water and one small fish.
+4. **Lane 7, overprints.** Red over yellow gives a deep red-orange, #B8290B. Green over yellow gives a deep olive, #49680F. Only these two overprints are allowed. Red over green and all three inks together are banned. Everywhere else, shapes knock out.
+5. **Lane 7, Peg.** Comb and wattles are Bus red. Beak and feet are Sun yellow.
+6. **Lane 7, faces on the deepest skin tones (pre-approved fallback).** If Line-ink features do not read in a test print, the inner facial features may be drawn in a Paper-coloured monoline at 1.2 pt. The skin is never lightened.
+7. **All lanes, group sameness of heroes (new head-swap rule across books).** No two books in the group may give their main child character the same hairstyle plus the same kind of signature item (for example two afro puffs tied with coloured bands). The head-swap test (B4) is now also run across books: line up every company's hero heads on one sheet at G4. Lane 3 keeps Sami's two puffs. The Little Ones toddler and Learning's Tam change.

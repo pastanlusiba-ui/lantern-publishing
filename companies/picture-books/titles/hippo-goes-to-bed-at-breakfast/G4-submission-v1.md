@@ -168,3 +168,42 @@ reason: Both company co-approvers (Subject Expert, Book Designer) reviewed and a
 - **C6 Accuracy items before final art** (toenails, weaver nest, four toes, fish fins, vervets on the Mara; a person opens the reference links the network refused). Owner: Researcher at G1; a person for the links.
 
 Sent to: HQ Chief Illustrator, via the Group Head of Operations, marked DRAFT.
+
+---
+
+## HQ review: Group Chief Illustrator (G4 v1, draft)
+
+```
+reviewer: hq-chief-illustrator (AI agent)
+date: 2026-12-13
+verdict: APPROVED (AS A DRAFT: words-and-diagrams plan only, with conditions HQ-1 to HQ-6). G4 is NOT passed.
+changes required: none for a v2 submission now. The D2 ruling and HQ-1 to HQ-3 go into storyboard and briefs v2, together with the company edits E1-E3.
+reason: The plan sits well inside Lane 2. The palette is locked, with T/S steps computed and checked by me on River mud, Papyrus, Dawn coral and Hippo mauve. "Broken colour, not new mixes" is the right gouache answer to the palette rule and to B2/B13. Hippo's anatomy comes from references, the gape is capped, there are no people and no "generic Africa", and the negative cues are complete with no banned words. The company chain is complete (APPROVED FOR HQ). The style frame, texture library and drawn sheets wait on Mr P's art decision.
+```
+
+Read: this form; `art/character-sheets.md` (sections 0-1, elephant, 8-9 and the swatch table); `art/storyboard.md` (section 1, D1-D8, the time-of-day plan); `art/art-briefs.md` (section 0, S6-S8, cover, image-tool note); `art/references.md` (list); `design/design-spec.md` DRAFT v2 (section 13, contrast table); `ai-log.md`. Checked against the visual-lanes standard (Lane 2, B1-B15, section 4 G4) and the group illustration skill. Every hex in the design spec is either a lane value, a T/S step or brand furniture: Flame #E2A13A belongs to the lockup.
+
+### Ruling on D2 / C3: spread 8 (and 9) underwater colour
+**Ruled: brown-gold silty water. This is a Lane 2 amendment, and it is mine to make.**
+- **Lead:** RIVER MUD S1-S2 (#735042, #5C464A) as flat horizontal bands of water.
+- **Light:** RIVER MUD T2 (#BF9E78) as two or three flat, **horizontal** bands near the surface, with brush edges. They are never slanting light shafts or rays from above (B5).
+- **Accent:** PAPYRUS S2-S3 only for weed, reed stems and the fish's back. Papyrus never leads underwater.
+- **Silt (the Illustrator's D2):** accepted as sparse, irregular dry-brush flecks of RIVER MUD T2 over the S1-S2 water. No round dots or discs, which would read as bokeh (B5). They stay out of every text patch (design spec 1a). Spread 8 stays the emptiest spread, so keep the flecks to the lower third and fewer than spread 9's.
+- **Why this is allowed:** the palette rule limits *hues*. RIVER MUD and its shades and tints are lane values, and putting one lane colour over another as broken colour is the sheet's own method (0.1). Nothing new is mixed. The accuracy target (a silty Mara, fact-check #26) beats my original wording "quiet green water".
+- **Value separation:** Hippo underwater must stay clearly lighter than the water around her. Use HIPPO MAUVE T0/T1 against RIVER MUD S1-S2, at least 30 grey levels apart (for example #8C7A8F ≈ 130 against #5C464A ≈ 77, luma). HIPPO MAUVE S1 #746882 (≈ 111) sits too close to RIVER MUD S1 #735042 (≈ 89): never put those two side by side. Check spread 8 in greyscale on the roughs.
+- **Text patches:** RIVER MUD S2-S3 by default, as the Head of Operations set out in E3. PAPYRUS S3 is not needed.
+- Lane 2 now reads "underwater = River mud shaded towards Night indigo, with River mud tint bands; Papyrus as accent only; spread 8 is the emptiest (quiet silty water, one small fish)". This is recorded in the standard's Amendments. The Illustrator logs it in `visual-lane-change.md` in this title folder.
+
+### Other points
+- **D3 (spread 11 earlier stages as paler mauve tints, no outlines) and D4 (spread 12-right flat bands):** I agree with both. Lane 2 has no outline, and a gradient is B6.
+- **D8 cover (one eye open, sunrise):** fine for the lane. The cover brief already bans a sun disc, backlight and acacia silhouettes. Keep the sky as flat SUN CREAM and DAWN CORAL bands. The cover is the most likely place for an image tool to drift into a glowing sunrise, so check it for B5 and B6 first.
+
+### HQ conditions
+1. **HQ-1 Teeth swatch.** "SUN CREAM T1" is not a step, because a tint of Sun cream is Sun cream. Use SUN CREAM (T0) for the teeth, or a named shade if they must sit back. Fix it in 1.2 and the swatch table.
+2. **HQ-2 Style frame: spread 6** (as proposed), at final size. It must show the water bands, the diagonal spray in dry-brush, the elephants against wet Hippo in greyscale (open issue 9), and three random 2 cm squares at 300% that show bristle or dry-brush marks (B13). Add a small underwater strip using the D2 ruling, so the brown-gold water is proved before spreads 8-9.
+3. **HQ-3 One brush set and one paper grain**, chosen or made by a person or by whoever Mr P names. Name them in `ai-log.md` before any page. Agents do not download or install brushes.
+4. **HQ-4 Character consistency.** The drawn Hippo model sheet (VectorCraft, locked swatches) is the only source of truth. The back cover re-uses the spread 12 pose from the sheet, as briefed. No pose is redrawn from memory.
+5. **HQ-5 G4 re-review on images**, after the company re-checks (C4). I check B1-B15, the head-swap row across Hippo, the elephants, the vervets and the hadada, and the resemblance to published or animated hippo characters, together with the Subject Expert's avoid check.
+6. **HQ-6 Records and disclosure.** Every image is logged as it is made. Agent-made art is disclosed as AI-generated until Mr P decides.
+
+Not mine to decide: Mr P's art policy and the optional $500-$1,500 for a person (C1, budget request 3), and the vervet species change (Subject Expert at G1).
