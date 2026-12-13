@@ -47,6 +47,9 @@ This brief was set up by Claude (the orchestrator that starts each agent). The w
 6. Group Head of Operations: provisional greenlights (delegated), decisions log, morning briefing.
 
 ## Update 13 Dec, 01:00 EAT
-- Research v2 is ready (Google Doc): https://docs.google.com/document/d/1qZVg0aw3NjSpTSs7fWDuwE_ogEhZQC3fvYgoQWqvDkY/edit. Headline: Play and Faith show the strongest demand; Stories needs care (middle-grade sales dipped, hits depend on series); there is no reliable global market total.
+- Research v2 is ready: `/mnt/project-files/research/global-childrens-book-market-v2.md` (Google Doc https://docs.google.com/document/d/1qZVg0aw3NjSpTSs7fWDuwE_ogEhZQC3fvYgoQWqvDkY/edit). Headline: Play and Faith show the strongest demand; Stories needs care (middle-grade sales dipped, hits depend on series); there is no reliable global market total.
 - ChatGPT is not reachable tonight (Mr P's Mac is closed), so no ChatGPT cross-check was possible.
 - First books chosen at step 2 (title folders): little-ones/big-love-little-one, picture-books/hippo-goes-to-bed-at-breakfast, heart/worry-came-too, comics/kinyo-and-haraka-the-big-hide, play/big-lantern-activity-book, discover/our-solar-system-planet-by-planet, faith/a06-the-birth-of-jesus, learning/tam-and-the-big-red-bus, stories/rooftop-detectives-mango-cake.
+
+## Update 13 Dec, 05:05 EAT (compressed schedule)
+Work paused from 00:25 to 05:00 EAT because the account hit its usage limit. Step 3 (Finance Expert budget drafts and Marketer outlines) did not run tonight; plans must show those as the next tasks with owners and dates. Briefing is due at 06:00 EAT, so every agent must finish in about 10 minutes and keep files short.
