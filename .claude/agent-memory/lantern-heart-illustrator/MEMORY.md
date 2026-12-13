@@ -1,1 +1,1 @@
-- [Worry Came Too G4 state](project_worry-came-too-g4.md) — words-only G4 sent 2026-12-13; no art yet; open refs and flatplan diffs
+- [Worry Came Too G4 state](project_worry-came-too-g4.md) — v1 returned, v2 (11 fixes, words only) sent 2026-12-13; fixed decisions, open items

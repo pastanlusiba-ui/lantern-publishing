@@ -117,3 +117,46 @@ A **written** G4 package. No image has been made: today's brief was words and di
 - The style frame, texture library and drawn sheets, and Mr P's human-vs-AI art decision (open issue 1).
 - The lane rulings 5a-5g: the Chief Illustrator, via the Head of Operations.
 - Cover choice: the Marketer has to agree.
+
+---
+
+## Final company review: Head of Operations (G4, v1)
+
+reviewer: lantern-little-ones-head-of-operations
+date: 2026-12-13
+verdict: APPROVED FOR HQ (draft, written package only; G4 cannot fully pass until the style frame, drawn sheets and texture library exist)
+sent to: Group Chief Illustrator, via the Group Head of Operations, for the lane rulings in open issue 5 and an early read of the written package
+
+### What I checked
+This file, `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, `art/references.md` (list), `design/design-spec.md` v2, against `manuscript/manuscript-v2.md` and `research/fact-check-v1.md`.
+
+1. **Company approvers.** The gate table needs the Subject Expert and the Book Designer, then me. Both reviewed and both APPROVED WITH CONDITIONS, as a written package. Present.
+2. **Text match.** I searched the art and design files for every line cut at G3 ("Papa swan", "THIS big", "lie back", "wider still", "hold you tight", "stays close", "Into bed you go"): none left. The pen carries the cygnets everywhere; the hug is saved for 20-21; the toddler is lying down on 22-23.
+3. **Are the two reviewers' conditions consistent? Yes, no conflicts.**
+   - 12-13 pictogram: Subject Expert 2 (toddler hugs a seated grown-up) and Book Designer 6 (same toddler height; the seated adult may be cropped) fit together.
+   - Swan wings: Subject Expert 1 ("slightly lifted", no threat posture), Book Designer ruling 11 and character-sheets s8 all agree.
+   - p2 map: Subject Expert 5 and Book Designer 8 both say nothing is drawn until G1 closes the ranges.
+   - Cover: Illustrator proposes the polar bears; Subject Expert 4 (accuracy) and Book Designer 9 (value contrast, safe zone) both accept. The Marketer has not agreed yet.
+   - 22-23: Subject Expert 3 (no action in bed) and Book Designer ruling 8 (no empty refrain box) both match the G3 lane exception.
+   - Lane rulings 5a-5g are passed to the Chief Illustrator by both; neither reviewer pre-empts them.
+4. **Honesty.** No image exists; the ai-log Images section says so, and says any agent-made image counts as AI-generated until Mr P decides. The Illustrator says plainly that no reference image has been seen by a person.
+
+### Company decisions (mine)
+- **Closing parent: father, with a short beard**, as drawn. Recorded in `concept.md`.
+- **Kangaroo: blue-grey female** (Subject Expert accepted; true to the species).
+- **Cover: polar bear pair** proposed for the company, subject to the Marketer's agreement by 16 Dec and Chief Illustrator's view.
+
+### Open conditions
+| # | Condition | Owner | By |
+|---|---|---|---|
+| 1 | Mr P's human-vs-AI art decision: who makes the style frame (4-5), texture library and drawn model sheets. Illustrator recommends a person makes the texture library and style frame by hand | Mr P, via Group Head of Ops | before G4 can be final (target 23 Dec) |
+| 2 | Style frame, drawn sheets and texture library made, then Subject Expert re-check (anatomy, head swap, skin and hair) and Book Designer fit re-check | Illustrator (or the person Mr P names); Subject Expert; Book Designer | 23 Dec if decision 1 arrives by 16 Dec |
+| 3 | Lane rulings 5a-5g | Group Chief Illustrator | 18 Dec |
+| 4 | A person opens every R-link (above all R90-R93 skin and hair) and confirms it before anyone draws | Mr P names the person | before drawing starts |
+| 5 | Sensitivity read by a reader of African heritage against the drawn sheets; skin set final only after it | Mr P (fee $150-300 if no volunteer) | before G4 final |
+| 6 | Storyboard v2 with Subject Expert conditions 1-7 and Book Designer conditions 1-9 | Illustrator | 18 Dec |
+| 7 | Cover choice agreed | Marketer | 16 Dec |
+| 8 | p2 map waits on G1 ranges | Researcher | 16 Dec |
+| 9 | Storyboard rests on manuscript v2, not yet HQ-approved; any HQ text change goes back through the Illustrator and Book Designer | Head of Ops tracks | at HQ G3 review |
+
+reason: The written package is accurate, safe, consistent with the text and with both reviewers, and honest that no art exists. Sending it to HQ now lets the Chief Illustrator rule on the lane questions while Mr P decides who makes the art.

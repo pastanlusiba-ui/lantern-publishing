@@ -24,9 +24,9 @@ Format: KDP colour paperback 8.5 x 8.5 in, 48 pp, plus fixed-layout Kindle. Ages
 Baseline **$0 cash**: house agents, existing AI tools, free Andika and Alegreya fonts (SIL OFL), public sound order, KDP print on demand (no upfront fee).
 
 ## Costs requested from Mr P (none approved)
-1. Kenyan cultural reader for art at G4/G5 (fee [TO VERIFY]).
+1. Kenyan cultural reader for art at G4/G5, $100-200 per `budget-draft.md`.
 2. Author proof copies before G7 (a few dollars each plus shipping [TO VERIFY]).
-3. Optional: a human phonics/dyslexia specialist read-through before G3 sign-off.
+3. Human phonics/dyslexia specialist read-aloud, required before G5 (Subject Expert ruling, G3), $150-300 per `budget-draft.md`.
 
 ## Decisions needed from Mr P
 1. Confirm the delegated G0 greenlight.
@@ -42,3 +42,9 @@ Baseline **$0 cash**: house agents, existing AI tools, free Andika and Alegreya 
 3. **Phonics errors** in final pages (including signs in art). Mitigation: approved script plus read-aloud at G3 and G5.
 4. **AI-looking art** and unclear copyright. Mitigation: Mr P's authorship rule, `ai-log.md`, Chief Illustrator review.
 5. **Holiday schedule slip** (Christmas and New Year). Head of Ops reviews dates weekly.
+
+## Gate status (updated 2026-12-13, Head of Ops)
+- G0: approved for HQ; HQ review and Mr P greenlight pending.
+- G3: v1 RETURNED (Subject Expert, 11 changes); v2 APPROVED by Subject Expert; Head of Ops **APPROVED FOR HQ as a draft only** (early, at Mr P's request). Not passed: waits for G1, script review, Mr P's AI-authorship decision, human read-aloud, Kenyan reader. Real pass target still Fri 8 Jan 2027.
+- G4: v1 APPROVED by Subject Expert and Book Designer with conditions; Head of Ops **APPROVED FOR HQ as a draft of the written plan only**. Not passed: no style frame or drawn sheets; Mr P's art decision open. G4 v2 target Fri 15 Jan.
+- G1, G2, script review: not submitted; due Fri 18 Dec.

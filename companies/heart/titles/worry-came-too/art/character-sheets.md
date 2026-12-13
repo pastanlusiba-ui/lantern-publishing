@@ -1,6 +1,6 @@
 # Worry Came Too: character sheets (G4, in words)
 
-- Illustrator: lantern-heart-illustrator (Claude agent), 2026-12-13.
+- Illustrator: lantern-heart-illustrator (Claude agent), 2026-12-13. **Revised for G4 v2 the same day** to the Subject Expert's changes SE1-SE6 and rulings, and the Book Designer's changes BD1-BD5 (change log in `G4-submission-v2.md`).
 - Lane: **Lane 3, pencil drawing with loose watercolour wash** (`hq/standards/2026-12-13-visual-lanes.md`). No lane change.
 - Text source: `manuscript/manuscript-v2.md` (G3 not yet approved; see G4 submission open issues).
 - Status: written specification only. **No image has been made.** These sheets are the brief for the model sheets (turnaround, five expressions, proportion grid) that a person or a cleared app must draw before G4 can fully pass. Reference links are in `references.md` (codes like [R7]).
@@ -20,13 +20,13 @@ Tints = mixed with Warm paper #FFFDF7. Shades = mixed with Graphite #4A4A4A. Onl
 | Terracotta | #C66B4E | #DDA592 | #EED1C4 | #A1614D | Sami's top, backpack (shade), pajama piping, warm home accents |
 | Mustard | #D6A63A | #E6C986 | #F3E3BE | #AC8A3F | Lamp and hall light, Grandpa's cardigan, Sun costume, Teddy (tint) |
 | Fizz lilac | #B7A3D6 | #D4C7E3 | #E9E2ED | #9688AC | **Fizz and Fizz's speech bubbles only** |
-| Warm paper | #FFFDF7 | n/a | n/a | n/a | Background; all white areas |
+| Warm paper | #FFFDF7 | n/a | n/a | n/a | Background; all white areas. **Print copies: bare paper is 0% ink (pure white), never a #FFFDF7 fill or full-page grain layer** (BD4, spec 7). Ebook sRGB copies may keep #FFFDF7 |
 
 Brand furniture (lantern mark, Paper #FBF6EC panels, Ink #2F2A25 text) is outside the lane palette and is placed only by the Book Designer.
 
 ### 0.2 Skin and hair set (rule 3: drawn from life, not from the palette)
 
-Proposed values, chosen to sit inside the lane's slightly cool, airy temperature. **Each must be checked against life references [R10-R13] and approved by the Subject Expert** (and a sensitivity reader if Mr P approves one). In watercolour these are applied as one or two transparent layers over paper, so the printed result will be lighter than the hex at the edges; the hex is the value of the fully built-up area.
+Proposed values, chosen to sit inside the lane's slightly cool, airy temperature. **Status at G4 v2: not approved.** The Subject Expert approves skin only against life references (R10, R15), which are still missing. The values read as a plausible family; test them as **transparent wash on warm paper, not as hex fills**. **Each must be checked against life references [R10-R13] and approved by the Subject Expert** (and a sensitivity reader if Mr P approves one). In watercolour these are applied as one or two transparent layers over paper, so the printed result will be lighter than the hex at the edges; the hex is the value of the fully built-up area.
 
 | Code | Hex | Who |
 |---|---|---|
@@ -41,7 +41,7 @@ Proposed values, chosen to sit inside the lane's slightly cool, airy temperature
 | HR2 grey | Graphite tint 70% #C9C7C3 with graphite texture strokes | Grandpa |
 | HR3 dark brown | #4A3328 | Classmates |
 
-Skin is never one flat fill. Lay a light first wash, then a second, drier layer on the shadow side only (under chin, side of nose, back of hand) with a hard dried edge. No blush circles. No white highlight spot (B2). Lips are a slightly deeper layer of the same skin wash, not pink.
+Skin is never one flat fill. Lay a light first wash, then a second, drier layer on the shadow side only (under chin, side of nose, back of hand) with a hard dried edge. No blush circles. No white highlight spot (B2). Lips are a slightly deeper layer of the same skin wash, not pink. Skin shadows are always a deeper layer of the same skin wash, **never the blue-grey wash** (blue-grey on skin greys deep skin tones; Subject Expert, G4).
 
 ### 0.3 How Fizz differs from everything else (the core design idea)
 
@@ -82,11 +82,12 @@ Skin is never one flat fill. Lay a light first wash, then a second, drier layer 
 - Drawn as **hair, not a helmet**: the puff edge is built from many small tight graphite loops and broken arcs (coily texture, type 4 [R12]), denser at the edge and the underside, lighter on top. Visible hairline and short edges at the forehead and temples. The centre part is a clean line of scalp.
 - Wash: HR1 near-black, laid in two layers with paper left showing on the top third of each puff so it reads as volume without a shine spot.
 - Hair ties: terracotta shade #A1614D, small bands. Same every spread.
-- At bedtime (spread 10): puffs stay, slightly squashed against the pillow. A satin bonnet or scarf would also be accurate for many families; **Subject Expert to decide** (open question for G4).
+- At bedtime (spread 10 only): a **satin bonnet** (Subject Expert ruling, G4). Terracotta tint 70% #EED1C4 (not lilac), a simple soft shape with a gathered band, with the volume of the two puffs visible under it as two rounded lifts. No crushed puffs. Graphite line, one wash, a little paper left showing for the satin's sheen as a dried edge (no shine spot, B2).
 
 ### Clothes (continuity)
-- Day (spreads 1-5): terracotta long-sleeve top #C66B4E, blue-grey trousers #8FA9B8, warm-paper sneakers with graphite line and terracotta laces. Backpack terracotta shade #A1614D with one front pocket and one long zipper.
-- Pajamas (spreads 6-10): pale blue-grey tint #DDE4E4 top and trousers, terracotta piping on the cuffs (she pulls a cuff on spread 6).
+- Day (spreads 1-4, and 11-12 under the tabard): terracotta long-sleeve top #C66B4E, blue-grey trousers #8FA9B8, warm-paper sneakers with graphite line and terracotta laces. Backpack terracotta shade #A1614D with one front pocket and one long zipper (open on spread 1, pulled shut on spread 2).
+- Socks (SE1): **terracotta tint 40% #DDA592**, plain, no pattern. Seen once the sneakers are off: spread 3 (walking away in socks) and spread 4 (socked feet under the table). Sneakers back on for 11-12.
+- Pajamas (spreads 5-10): pale blue-grey tint #DDE4E4 top and trousers, terracotta piping on the cuffs (she pulls a cuff on spread 6). Bare feet with pajamas.
 - Play (spread 1 rehearsal): over her day clothes, the paper-plate sun on a string: a mustard tint #E6C986 plate, **twelve** cardboard rays (count them), each a narrow triangle in mustard with a graphite edge.
 - Play (spreads 11-12): mustard tint #F3E3BE tabard over day clothes, **front pocket on the lower right of the tabard** (Sami's right), the same twelve-ray plate on the chest. One ray (Sami's top-left) twisted in spread 11 and straightened in spread 12.
 
@@ -220,28 +221,28 @@ Relative size (Sami head = [H])
 (      ) 2.4 H (5, the mirror)
 ```
 
-Speech bubbles grow and shrink in step with Fizz: bubble height is about the same as Fizz's width on that page, with a minimum size the Book Designer needs to set live text at body size (Book Designer to give the minimum).
+Speech bubbles grow and shrink in step with Fizz: bubble height is about the same as Fizz's width on that page, **never below the minimum inside sizes in `design/design-spec.md` 4a** (floor 1.25 x 0.6 in inside; each bubble has its own minimum). Where the two disagree, the 4a minimum wins.
 
 ### Speech bubbles
-- Hand-shaped by the Illustrator (shape only), edged with a thin Fizz-lilac line, filled with Warm paper. The tail points to Fizz. Text inside is live type set by the Book Designer (lane rule 4, B9). Bubble outline wobbles slightly, like a wash edge, so it belongs to Fizz.
+- Hand-shaped by the Illustrator (shape only), **drawn round the Book Designer's bubble-text guide layer** (text box plus padding, spec 4a), with no line inside the padding; edged with a thin Fizz-lilac line, inside left as bare paper (0% ink in print, BD4). The tail points to Fizz. Text inside is live type set by the Book Designer (lane rule 4, B9). Bubble outline wobbles slightly, like a wash edge, so it belongs to Fizz.
 
 ### Turnaround notes
-- Fizz is soft and changes size, but its silhouette is fixed: front (bumps on top, two feet), three-quarter (one foot partly hidden, bumps foreshorten), side (a lower, longer loaf shape with both feet in a line), back (bumps, feet, no face). Fizz never changes shape to look like an object; it only hides in things (sneaker, cracker bowl, behind the TV, foam, pocket).
+- Fizz is soft and changes size, but its silhouette is fixed: front (bumps on top, two feet), three-quarter (one foot partly hidden, bumps foreshorten), side (a lower, longer loaf shape with both feet in a line), back (bumps, feet, no face). Fizz never changes shape to look like an object, and **objects never get Fizz's eyes**; it only hides in things (peeking out of the sneaker's opening, cracker bowl, behind the TV, foam, pocket).
 
 ### Expressions (at least five, eyes and mouth only)
-1. Peeking: eyes only, above an edge (p3, spread 1).
+1. Peeking: eyes and top bumps only, above an edge (p3, spread 1, spread 3a out of the sneaker's opening).
 2. Asking a small what-if: eyes wide (no lid), small O mouth (spreads 2, 3, 11).
 3. Squashed but fine: eyes open and round, body bulging, no pain lines, no tears (spread 4).
-4. Blinking big: two eyes in foam, one mid-blink as a curved line (spread 5). Silly, not looming.
+4. Blinking big: two eyes in foam, one mid-blink as a curved line (spread 5). Eyes stay at 1/6 of the foam Fizz's height: they look big only because the foam Fizz is 2.4 H (Subject Expert ruling). Silly, not looming.
 5. Listening: eyes slightly lidded, still, body settled on its feet (spreads 6-8).
 6. Yawning: eyes shut as curves, mouth a tall soft oval (spread 10).
 7. Snoring: eyes shut, one small round sleep-bubble (lilac edge) (spread 12).
 
 ### 4.4 Avoid-list check (concept and G4 checklist)
 - The comparable *Ruby Finds a Worry*: its worry is described as a **yellow blob with a frowning unibrow**, and the book drains colour to grey and white as the worry grows [R20]. Fizz is lilac, has **no brows at all**, never frowns, has feet, and is cloud-shaped with bumps. **This book never drains colour**: white paper is constant from the first page, and Sami's terracotta stays in every spread, so mood is carried by Fizz's size, not by desaturation.
-- The comparable *The Whatifs*: reviews describe "needling little monsters" [R21] but give no shape or colour. **I could not verify their look from public text without opening the book.** Fizz is single (never a group), never needling or pointy, and never monster-like. **Open issue:** the Subject Expert or Head of Operations should compare Fizz against the actual book (library copy) before G4 approval. I did not search for or view the book's interior art.
+- The comparable *The Whatifs*: **still open at G4 v2** (Subject Expert will not pass it from reviews; a person compares with a library copy, condition C). Reviews describe "needling little monsters" [R21] but give no shape or colour. **I could not verify their look from public text without opening the book.** Fizz is single (never a group), never needling or pointy, and never monster-like. **Open issue:** the Subject Expert or Head of Operations should compare Fizz against the actual book (library copy) before G4 approval. I did not search for or view the book's interior art.
 - Fizz must also not resemble any well-known cloud mascot, ghost or animated-film emotion character. Two dot eyes and no mouth at rest is a common mascot shorthand; the wash edge, feet and lack of outline are what make Fizz our own. The head-swap and silhouette tests at G4 should include Fizz.
-- Concept note: `concept.md` says Fizz has "big eyes". The lane (later, group standard) says "two small eyes (no catchlights)". **I follow the lane.** Fizz looks expressive through eyelids and size, not eye size. Flagged for the Subject Expert.
+- Concept note: **resolved at G4.** The Subject Expert ruled for the lane's two small eyes (safer: Fizz does not stare at the child) and updated `concept.md`. Fizz looks expressive through eyelids and size, not eye size.
 
 ---
 
@@ -289,18 +290,22 @@ Classmates: five different head shapes and hairstyles as listed. If two heads co
 
 | Item | Rule | Spreads |
 |---|---|---|
-| Sami's clothes | Day clothes 1-5 and 11-12 (under tabard); pajamas 6-10 | all |
+| Sami's clothes | Day clothes 1-4 and 11-12 (under tabard); pajamas 5-10 (SE2) | all |
+| Sami's feet | Sneakers 1-2 and 3 (kicked off in the hall); socks terracotta tint 40% #DDA592 on 3 after the kick-off and 4 (socked feet on Fizz under the table, SE1); bare feet 5-10; sneakers 11-12 | all |
+| Sneaker in the closet | Spread 3a: Fizz peeks out of one sneaker's opening; the sneaker itself has no eyes (SE4); that sneaker is shut in the closet | 3 |
+| Bedtime hair | Satin bonnet, terracotta tint 70% #EED1C4, puff volume visible under it | 10 only |
 | Sami's mole | Under her left eye | close-ups 5, 8, 11, 12, cover |
 | Puff ties | Terracotta shade, both puffs | all |
-| Backpack | Terracotta shade, zipper on top; on her knees on the bus | 1, 2 (3 dropped by door) |
+| Backpack | Terracotta shade, one long zipper on top: **zipper open** on the peg on 1 (SE6), pulled shut on her knees on 2 | 1, 2 (3 dropped by door) |
 | Sun plate | Twelve rays; on a string 1; on tabard 11-12; top-left ray twisted 11, straightened 12 | 1, 11, 12, cover |
-| Tabard pocket | Lower right (Sami's right); lilac bump inside | 11, 12 |
-| Which hand pats the pocket | Sami's right hand on pocket, left hand twists the ray | 11 |
+| Tabard pocket | Lower right (Sami's right); lilac bump inside, **visible to the reader** | 11, 12 |
+| Which hand pats the pocket | Sami's right hand on pocket, left hand twists the ray. Spread 11 wings: three-quarter side view facing the stage (right), so her right side, hand and pocket bump are on the near side (SE5) | 11 |
 | Grandpa's glasses | On nose 2, 4, 5, 7, 8, 9, 12; pushed up on head 6 (as he nods) | all with Grandpa |
 | Grandpa's cardigan | Mustard, three buttons, always on | all with Grandpa |
 | Teddy's ear | Left present, right missing | 9, 10 |
 | Fizz size | Per size chart | all |
-| Fizz location | Backpack 1-2; sneaker, cracker bowl, behind TV 3; under table 4; mirror foam 5-6a; soap dish 6b-8; arm of the big chair 9 (optional, watching); pillow 10; pocket 11-12 | all |
+| Fizz location | Backpack 1-2; peeking out of the sneaker's opening, cracker bowl, behind TV 3; under table 4; mirror foam 5-6a; soap dish 6b-8; arm of the big chair 9 (optional, watching); pillow 10; pocket 11-12 | all |
+| Soap dish | **One place: a low shelf beside the sink**, at Sami's eye level when she stands at the sink, low enough to see from the rug (SE3, BD ruling D5). Same dish shape and shelf in all three | 6, 7, 8 |
 | Pancake sign | Identical shape and bracket | 2, 12 |
 | Mama's bag | Terracotta shade, left shoulder | 11, 12 |
 | Hall light and door | Door ajar, mustard light wedge across quilt, nightlight on (safety requirement) | 10 |

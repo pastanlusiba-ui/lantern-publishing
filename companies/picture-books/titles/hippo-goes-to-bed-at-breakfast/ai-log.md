@@ -73,3 +73,12 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - Swatch T/S hexes computed by a short Python sRGB mix in the shell (not saved as a script).
 - Texture library: not made yet; to be named here when it is.
 - Person check: none. Disclosure: any art later made from these briefs by an agent counts as AI-generated.
+
+## 2026-12-13: correction to the kept-lines lists (Head of Operations, AI agent)
+
+- Who: lantern-picture-books-head-of-operations, at the final company G3 review. Record correction only; no story text changed.
+- Finding: an exact sentence match of the v2 story text against `drafts/v0-chatgpt.md` (concept lines excluded) finds **more ChatGPT-original wording than the v1 and v2 lists record**. The table above says spread 9's "Up went Hippo / Down went Hippo / Still asleep" pattern was kept "in new words"; three sentences are in fact word for word from v0.
+- Corrected kept-lines list (v2): 1. "A small fish came to look." (spread 8). 2. "Down went Hippo." (spread 9). 3. "Still asleep." (spread 9, used twice). 4. "Up went Hippo" (spread 9, opening of "Up went Hippo, for a breath."). 5. The tag "whispered Hippo" (spread 13). Also v0 wording: the speech tags "said an ibis" and "said a weaver" (refrain tags; the concept gives the refrain without them).
+- Judgement: about 5 short kept lines across 14 spreads, 3 of them on spread 9. Still within the voice-lanes limit (about one per spread), so the text is a genuine rewrite and needs no further rewriting. The Writer may rewrite spread 9's pair at the next text change if they want it fully their own; not required.
+- Prompt: the ChatGPT prompt was written by the orchestrating session in Mr P's Chrome, not by a Picture Books agent. Its full text is not stored in this repo; only the Writer's summary above. Open: save the prompt text here if it can be retrieved.
+- ChatGPT vetting: ChatGPT is **not listed** in `hq/security/tool-reviews.md`. No Chief Security Officer vetting is on record (G3 blocking condition B4 stays open).

@@ -43,3 +43,15 @@ House agents, AI tools already available, ArtCraft apps (on trial, within the CS
 3. **"Low-effort AI book" perception and disclosure:** Mitigation: human-written text, Illustrator-led art, no living-artist styles, honest `ai-log.md`.
 4. **Factual errors** (habitats, parent roles). Mitigation: sourced G1 brief; Subject Expert check at G4/G5.
 5. **Schedule:** holiday period and one shared team across nine first books. Mitigation: one-week buffer; weekly status in my report.
+
+## Gate status (updated 13 Dec 2026, Head of Ops)
+| Gate | Status |
+|---|---|
+| G0 | Company APPROVED FOR HQ; HQ chiefs APPROVED; Group Head of Ops provisional greenlight (D-S02); **Mr P to confirm** |
+| G1 | Open. Fact check by Picture Books Researcher accepted as input; brief (map ranges, title search) due 16 Dec |
+| G2 | `budget-draft.md` preview done ($0 cash); submission due 17 Dec |
+| G3 | v1 RETURNED (8 changes); v2 Subject Expert APPROVED; **APPROVED FOR HQ as draft** 13 Dec. Conditions in G3-submission-v2.md |
+| G4 | Written package only; Subject Expert + Book Designer APPROVED WITH CONDITIONS; **APPROVED FOR HQ as draft** 13 Dec. Final needs Mr P's art decision and a style frame |
+| G5-G7 | Not started |
+
+Added to Mr P's decisions: approve the KDP AI-generated text disclosure line; name a person for a human read-aloud and for checking reference links. Added to HQ asks: ChatGPT vetting (CSO + CIO); Chief Illustrator lane rulings 5a-5g.

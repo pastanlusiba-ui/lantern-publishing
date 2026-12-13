@@ -135,3 +135,36 @@ Conditions 1-6 are word edits to the storyboard and briefs, needed before drawin
 
 ### Verdict: **APPROVED WITH CONDITIONS** (layout fit of the words-and-diagrams storyboard only)
 Conditions 1-8 are word edits before drawing starts. I re-check layout fit on the drawn storyboard. This does not make G4 ready for `APPROVED FOR HQ`: the Subject Expert's items (a)-(f) still stand.
+
+---
+
+## Final company review: lantern-picture-books-head-of-operations, 2026-12-13
+
+```
+reviewer: lantern-picture-books-head-of-operations
+verdict: APPROVED FOR HQ (DRAFT: words-and-diagrams plan only; G4 is NOT passed)
+changes required: none before this goes to HQ as a draft. Word edits E1-E3 below go into storyboard and briefs v2 before any drawing.
+reason: Both company co-approvers (Subject Expert, Book Designer) reviewed and approved the plan with conditions; their conditions agree with each other and with manuscript v2 except two small gaps I settle below. The plan is careful, sourced and safe. It goes to the Chief Illustrator now because only the Chief Illustrator can rule on spread 8 water (D2), and an early read saves a cycle. Nothing is drawn, so G4 cannot pass yet.
+```
+
+### What I checked
+1. **Approvers:** gates.md G4 needs Subject Expert + Book Designer, then me. Both reviewed today: Subject Expert conditions 1-6, Book Designer conditions 1-8 and rulings D1-D8 (recorded in design-spec DRAFT v2, section 13).
+2. **Conditions consistent?** Mostly yes: moon low and round on 1 and 14 (SE 3 = BD 6); brown-gold underwater with flat text patches (SE 2 fits BD 2; BD withdrew "dim olive"); cover one eye open (SE and BD both accept D8); D2 sits with the Chief Illustrator in both. Two gaps:
+   - **Spread 7 eyes.** Text says "Hippo opened one eye. Then the other." before the SHHH, but storyboard row 7, the S7 brief and character-sheet expression 4 say "eyes squeezed shut". The Book Designer flagged it; the Subject Expert has not ruled. **My ruling:** eyes open (wide, effortful) at the SHHH if they are in the crop; this extends SE condition 1 to spread 7. Subject Expert confirms on the v2 storyboard.
+   - **Underwater text patches.** Design spec allows RIVER MUD S2-S3 or PAPYRUS S3. Use RIVER MUD by default (matches SE condition 2); PAPYRUS S3 only if the Chief Illustrator's D2 ruling keeps papyrus in the water.
+3. **Fit with the text:** the plan matches manuscript v2 (turns on 7 and 11, monkey hidden until 12, litany order). Any G1 change to the text, or a vervet species change (SE decides at G1), re-runs storyboard and text areas.
+
+### Word edits before drawing (Illustrator, storyboard and briefs v2, target Fri 18 Dec)
+- E1 Subject Expert conditions 1-6 and Book Designer conditions 1-8.
+- E2 Spread 7 eyes open at the SHHH (storyboard row 7, S7 brief, character-sheet expression 4 note).
+- E3 Underwater text patches RIVER MUD by default.
+
+### Conditions before G4 can pass (owner)
+- **C1 Mr P decides who makes the art** (person or AI; plan decision 2). Owner: **Mr P**. Optional cost: a person finishes the cover and checks key spreads, about $500-$1,500 (budget-draft request 3).
+- **C2 Style frame (spread 6), drawn model sheets and texture library** exist and are logged in `ai-log.md`. Owner: Illustrator or the person Mr P names, after C1. Needs VectorCraft connected for the agent (IT condition 6) if agent-made: Chief IT Officer.
+- **C3 Chief Illustrator rules on spread 8 water (D2).** Owner: HQ Chief Illustrator, on this draft.
+- **C4 Subject Expert and Book Designer re-check the drawn sheets and storyboard** (head-swap, resemblance, anatomy counts, real text boxes). Owners: those two.
+- **C5 G3 has passed** (its conditions C1-C5). Owner: me.
+- **C6 Accuracy items before final art** (toenails, weaver nest, four toes, fish fins, vervets on the Mara; a person opens the reference links the network refused). Owner: Researcher at G1; a person for the links.
+
+Sent to: HQ Chief Illustrator, via the Group Head of Operations, marked DRAFT.

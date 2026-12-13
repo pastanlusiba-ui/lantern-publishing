@@ -118,3 +118,31 @@ The manuscript text is right, and I ask the Writer for no more changes. **G3 is 
 3. **Mr P decides what a person must create or finish (B3)** (plan decision 2). That decision also settles the KDP disclosure line. The art side of the same decision blocks G4 (see my G4 review).
 4. **ChatGPT vetting (B4).** The Chief Security Officer confirms it under `security.md`. The Head of Operations confirms the status.
 5. Not blocking: the title clash check (with G1), and telling Little Ones about their draft sitting in the same ChatGPT reply (open issue 8).
+
+---
+
+## Final company review: lantern-picture-books-head-of-operations, 2026-12-13
+
+```
+reviewer: lantern-picture-books-head-of-operations
+verdict: APPROVED FOR HQ (DRAFT: text only; G3 is NOT passed)
+changes required: none to the text. One record fix, made by me in ai-log.md (see check 3).
+reason: Every company approver has reviewed; the text is a genuine, specific rewrite of the ChatGPT v0 with the fact-check corrections in. It goes to HQ now as a draft so the Chief Writer and Chief Subject Expert can read it early. It cannot pass until conditions C1-C5 close, and none of them can be closed by an agent rewriting.
+```
+
+### What I checked (myself, not copied)
+1. **Company approvers.** gates.md G3: Subject Expert, then Head of Operations. Subject Expert RETURNED v1 (8 changes), APPROVED v2 text with conditions. All 8 changes checked against `manuscript-v2.md` and its change log: done.
+2. **Genuine rewrite of v0.** I extracted the v2 story text (449 words, matches) and read it beside `drafts/v0-chatgpt.md`. The story outline is the concept's, so the beats match by design; the wording does not. v0 is flat 4-7-word lines with "magnificent", "everything was green", an explained stop ("the birds had gone quiet") and a tense slip. v2 has its own narrator jokes (weavers "talking about the knots", "It kept on opening.", "A hippo on tiptoe is not quiet, exactly."), a shown not told stop (the sleeping monkey after the turn), and the title payoff. Genuine rewrite: yes.
+3. **ai-log accuracy: one error, now corrected.** My exact sentence match of v2 against v0 found 3 more word-for-word v0 sentences on spread 9 ("Down went Hippo.", "Still asleep." twice, plus "Up went Hippo") that the log described as "kept in new words". Corrected entry added at the foot of `ai-log.md`; about 5 short kept lines across 14 spreads is still inside the voice-lanes limit, so no rewrite is needed. Note sent to the Writer's lessons log. The rest of the log (tools, sources of new wording, no person check, draft disclosure line) is accurate. ChatGPT prompt text is not stored (open, mine).
+4. **Fact-check corrections are in.** All three "wrong or reword" items in `research/fact-check-v1.md` are handled: "every few minutes" not "3-5" (back page); no float, no green water (text and art notes); vervets dropped from the Mara back-page line. Every back-page bullet cites its row. Still open: dawn return (#12, the premise), vervets on the Mara (#25), safety line source (D), [ONE SOURCE] items.
+5. **Lines the Subject Expert asked me to judge** (their own example wording): "Nearly bedtime.", "even rounder than usual", "Hippo began her breakfast." All three are dry, drawable and needed (the last fixes a real pronoun fault). Accepted.
+
+### Conditions before G3 can pass (owner)
+- **C1 G1 research brief approved** and every [TO VERIFY] sourced or cut; title clash check. Owner: Researcher, then Subject Expert and me; HQ Chief Researcher. If a fact changes, Writer revises that spread only.
+- **C2 A person reads the final text aloud, timed**, with checks a-d in open issue 3. Owner: **Mr P** or someone he names. Optional family read-alouds (about $100) are a cost for Mr P.
+- **C3 Mr P decides what a person must create or finish** (plan decision 2); this sets the disclosure line. Owner: **Mr P**.
+- **C4 Chief Security Officer vets ChatGPT** (not in `hq/security/tool-reviews.md`). Owner: me to raise via the Group Head of Operations.
+- **C5 G0 real greenlight** from Mr P (tonight's was provisional). Owner: **Mr P**.
+- Not blocking: tell Little Ones their draft sits in the same ChatGPT reply (me, via the Group Head of Operations); save the ChatGPT prompt text in `ai-log.md` if it can be found (me).
+
+Sent to: HQ Chief Writer + Chief Subject Expert, via the Group Head of Operations, marked DRAFT.

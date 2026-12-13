@@ -22,3 +22,7 @@
 - Returned / went wrong: v1 returned with 8 changes (listed in the entry above). Fixing change 5 by adding "Nearly bedtime" created a new tell (bed, bedtime, bed three times in one spread); I only saw it in the last-lines pass and cut "Time for bed." A fix can bring in a new repeat.
 - Next time: (1) after every requested change, re-read the whole spread, not just the changed line, for new repeats and pronoun drift; (2) count by `diff` of extracted text, never by adding up estimates; (3) when the reviewer offers example wording, log it in `ai-log.md` as theirs; (4) when near the word cap, name a reserve cut in the submission so a person's read-aloud changes have room.
 - Pattern check (last entries): "count with wc/diff, never estimate" now appears twice (v1, v2); "a person's read-aloud is required, never imply the AI read counts" twice. One more of either means a skill draft (`picture-books-check-manuscript-before-g3`).
+
+## 2026-12-13 Note from the Head of Operations (G3 v2 final company review, not a return)
+- The kept-lines list in `ai-log.md` missed three word-for-word v0 sentences on spread 9 ("Down went Hippo.", "Still asleep." x2, plus "Up went Hippo"). Corrected in the log by the Head of Operations.
+- Next time: run the kept-lines check by machine (exact sentence match of every story sentence against v0, then remove concept lines), not by eye, and list any line that matches even if it feels like "the same beat".

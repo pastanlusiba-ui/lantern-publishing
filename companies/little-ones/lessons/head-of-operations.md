@@ -2,3 +2,8 @@
 - Worked: read gates.md, every role file, the demand file and the concept before writing, so the plan table used the exact gate approvers and the review checked each open issue. Approved for HQ with numbered G1 conditions (owner and date) rather than returning a sound G0 for items that only G1 can close.
 - Returned / went wrong: step 3 (Finance budget draft, Marketer outline) did not run, so the plan has no real cost or price numbers yet; dates are targets set before the greenlight. No ai-log.md existed in the title folder.
 - Next time: create the title's ai-log.md at G0; check that each sample action prompt can be acted out by a toddler; put conditions in the review and in plan.md together so they are tracked in one place.
+
+## 2026-12-13 Big Love, Little One: final company review of G3 v2 and G4 v1
+- Worked: compared v0, v1 and v2 line by line before judging "genuinely rewritten", and grepped the art and design files for every line cut at G3, which proved the storyboard follows the current text. Sent both gates to HQ as drafts with a condition table (owner, date) instead of holding sound work for items only Mr P or people can clear.
+- Returned / went wrong: the concept's AI plan said "person-written, no disclosure" long after the text became AI-generated; it should have been corrected the moment ChatGPT v0 was used. A reviewer who wrote the replacement lines asked for a fresh-eyes check; that is easy to miss.
+- Next time: update the concept's AI plan and ai-log at the step that changes who made the work, not at the gate. When a reviewer's own lines go into the text, the Head of Ops reads those spreads independently and says so in the review.

@@ -51,7 +51,8 @@ I chose the Market Researcher's #1 (Candidate A, demand 5/5) but **adjusted the 
 - Vocabulary check at G3 against first-words lists. Only "cygnet" and "joey" are new words, and the pictures carry them.
 
 ## AI-use plan (ai-and-rights.md)
-- **Text:** written by a person (the Writer), with AI used only for brainstorming and editing, so it stays AI-assisted and needs no KDP text disclosure. The Writer keeps drafts in `ai-log.md`.
+- **Text (corrected 2026-12-13 by the Head of Operations at G3):** the text began as ChatGPT output and was rewritten by AI agents (Writer, Subject Expert); no person has written or edited it. Under KDP's rule it is **AI-generated text and needs disclosure**, even after a person edits it. If Mr P decides a person must write or finish the text, v2 is their starting draft and `ai-log.md` records what they change. Disclosure line drafted in `ai-log.md`; Mr P approves it.
+- **Closing parent (confirmed 2026-12-13 by the Head of Operations):** a father with a short beard.
 - **Illustrations:** AI image tools may produce drafts. If any AI image appears in the book, KDP image disclosure is required. A person (the Illustrator) must design the characters, keep animals consistent across spreads, fix anatomy, hands and eyes, and control the palette.
 - **Never** prompt for a living illustrator's style (for example, no "in the style of" Warnes, Rossner or Edwards' artists).
 - **People must check:** animal facts (Researcher, sources at G1), anatomy and habitat in every image (Subject Expert at G4/G5), the family depiction (sensitivity reader), and print proofs (needs Mr P's approval: author copies cost money).

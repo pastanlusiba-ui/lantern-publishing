@@ -73,3 +73,40 @@ read-aloud record: silent paced read by lantern-little-ones-writer (AI), 2026-12
 3. **Outside readers:** a sensitivity read of the closing family by a reader of African heritage, done at G4 against the drawn art (a fee is a cost request for Mr P). Also a market check that 20-21 echoes no other top comparable (Market Researcher, open issue 11).
 4. **Human authorship and AI disclosure:** every word is AI-written. Mr P must decide whether a person writes or finishes the text, and must approve the KDP AI-generated disclosure. ChatGPT also needs to be vetted by the Chief Security and IT Officers (open issues 5-7).
 5. **The Head of Ops tells the Chief Writer** about the word count decision (about 230-260 words, not about 220) and the two named lane exceptions (20-21 at 18 words; no refrain on 22-23).
+
+---
+
+## Final company review: Head of Operations (G3, v2)
+
+reviewer: lantern-little-ones-head-of-operations
+date: 2026-12-13
+verdict: APPROVED FOR HQ (draft: the text is sound; the gate cannot fully pass until the open conditions below clear)
+sent to: HQ Chief Writer + HQ Chief Subject Expert, via the Group Head of Operations
+
+### What I checked (read in full)
+This file, `manuscript/v0-chatgpt.md`, `manuscript/manuscript-v1.md`, `manuscript/manuscript-v2.md`, `reviews/G3-subject-expert-v1.md`, `research/fact-check-v1.md`, `ai-log.md`, `concept.md`, the G0 conditions, `hq/policies/gates.md` and `ai-and-rights.md`.
+
+1. **Company approvers.** The gate table needs the Subject Expert, then me. The Subject Expert RETURNED v1 (8 changes) and APPROVED v2. Present and in order.
+2. **Did the Writer genuinely rewrite the ChatGPT v0? Yes.** I compared v0 (both versions and the ending) with v2 line by line. v0 describes each animal from outside ("Where is the chick?"); v2 calls to the baby ("Little joey, little joey, where do you ride?"), which is the lane. The turn (18-19), the hug (20-21) and the goodnight spread (22-23) are new; v0's "How big is my love? / THIS big!" measuring device and "Here is your bed" lines are gone. Five v0 lines survive word for word, all short and listed: "Mama, with her trunk.", "Peek out, tuck in.", "On Mama's tummy,", "Holding on to Mama.", "I carry you." That is under the about-one-per-spread limit. No monotonous AI pattern: 0 banned-phrase hits, varied devices per spread (count, sound, whisper, joke, hug), only one rhyme.
+3. **Fresh-eyes check of 20-21 and 22-23** (the Subject Expert asked for one, as those lines are hers). Both read aloud cleanly in my silent paced read. "Open your arms, / wide as they go. / Now wrap them around me. / Big hug!" closes the arms into a hug and measures nothing. "Now curl up like the cub." passes the swap test. I accept 20-21 at 18 words and the missing refrain on 22-23 as two named lane exceptions.
+4. **Fact-check corrections are in.** Swan: "Mama does. / On her back" and the pen in the art note (#6). Penguin "newly hatched chick" (#1), joey size (#2) and orangutan clinging not hanging (#5a/b) are in the art notes. No sentence of the story text now rests on an unchecked claim. I accept `research/fact-check-v1.md` as G1 input for the seven behaviours, as the Subject Expert did. It was done by the Picture Books Researcher helping us, not by our own Researcher, and G1 itself is still open (see condition 1).
+5. **ai-log.md is accurate on everything that matters for disclosure:** every word is AI-written (ChatGPT, then Claude agents), no person has edited or read it aloud, five kept lines and two near-keeps listed, and the v2 lines are credited to the Subject Expert and the fact check. Two small gaps, not blockers: "I do." (18-19, Writer, new in v1) is not in the Writer's list of new lines, and "In Mama's pouch." is a near-keep of v0's "Inside Mama's pouch." Fix in condition 6.
+
+### Company decisions (mine, within the plan)
+- **Closing parent: father**, as drawn (Subject Expert and Illustrator both recommend it; balances six animal mothers). Recorded in `concept.md`.
+- **Word count:** about 230-260 words is the target for this book, not ~220. Chief Writer: 250 words is not a miss. Two named lane 4.1 exceptions: 20-21 at 18 words; no refrain on 22-23.
+- **v0 location:** keep it at `manuscript/v0-chatgpt.md`. Every file cites that path; moving it would break the record. Chief Writer to note the deviation from voice-lanes `drafts/v0-chatgpt.md`.
+- **Reading note** ("Do the actions on the floor. At bedtime, do them sitting down."): prints on page 2 under the map unless it does not fit, then the back cover. Book Designer fits it by G5.
+- **Concept AI plan corrected** today: the text is AI-generated and needs KDP disclosure unless Mr P decides a person writes or finishes it.
+
+### Open conditions (the gate is not fully passed until these clear)
+| # | Condition | Owner | By |
+|---|---|---|---|
+| 1 | G1 sign-off: page 2 range map (item 8) and title uniqueness (item 9) closed in the Little Ones G1 brief | Researcher; Subject Expert then Head of Ops approve | 16 Dec |
+| 2 | Human read-aloud at bedtime pace, ideally to a toddler 18m-3y. Not a G3 blocker for Little Ones (voice-lanes 2.6 step 3) but required by me before G5 | Mr P names the person (any fee is a cost request); Head of Ops raises | before G5 (6 Jan) |
+| 3 | Outside readers: sensitivity read of the closing family against the drawn art (cost request $150-300 if no volunteer); market check that 20-21 echoes no top comparable | Mr P (fee); Market Researcher (check) | sensitivity read at G4; market check 16 Dec |
+| 4 | Mr P decides whether a person writes or finishes the text, and approves the KDP "AI-generated text" disclosure line | Mr P, via Group Head of Ops | before G5 |
+| 5 | ChatGPT vetted (no entry in `hq/security/tool-reviews.md`; security.md rule 5) | HQ Chief Security Officer + Chief IT Officer, via Group Head of Ops | before any further ChatGPT use |
+| 6 | ai-log fixes: add "I do." to the Writer's new lines; add "In Mama's pouch." as a near-keep. Manuscript: add the 22-23 reading note "Say these softly; don't do them. The child is already lying down." | Writer | 16 Dec |
+
+reason: Genuinely rewritten, in lane, fact-checked, safe in words alone, honestly logged. Sound enough for HQ to review now as a draft; final pass waits on G1, a human read, outside readers and Mr P's authorship decision.

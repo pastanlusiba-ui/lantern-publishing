@@ -1,0 +1,77 @@
+gate: G4 Characters and storyboard
+title: Worry Came Too (working title)
+company: Acacia Lantern Heart
+submitted by: lantern-heart-illustrator (Claude agent)
+date: 2026-12-13
+version: v2 (second submission at G4; v1 RETURNED by the Subject Expert and by the Book Designer)
+approvers: Subject Expert + Book Designer, then Head of Operations (APPROVED FOR HQ), then Group Chief Illustrator
+what is submitted (all in words; still **no image has been made**):
+- companies/heart/titles/worry-came-too/art/character-sheets.md (revised)
+- companies/heart/titles/worry-came-too/art/storyboard.md (revised, incl. ASCII thumbnail grid)
+- companies/heart/titles/worry-came-too/art/art-briefs.md (revised)
+- companies/heart/titles/worry-came-too/art/references.md (R12 URLs tidied only)
+- companies/heart/titles/worry-came-too/ai-log.md (revision logged; no images)
+checked against: both v1 reviews (in `G4-submission-v1.md`); `design/design-spec.md` v1.1 (sections 4a, 5, 7, 12, 16); hq/standards/2026-12-13-visual-lanes.md (lane 3, B1-B15); group-illustrate-with-photocraft-vectorcraft v0.2; hq/policies/child-safety.md (G5 art checks prepared, not due yet)
+
+Note for the reviewers: this is the second submission at G4. Per the gate skill, a second RETURNED at this gate is escalated rather than returned again.
+
+## Change log
+
+All 11 required changes are made. I argue against none.
+
+### Subject Expert (SE1-SE6)
+
+| # | Change asked | What I did | Where |
+|---|---|---|---|
+| SE1 | Spread 4: socked feet, not sneakers; pick one sock colour and log it | Socks are **terracotta tint 40% #DDA592**, plain. Spread 4 crop now shows socked feet; Sami also walks away in socks on 3a after the kick-off. Added a "Sami's feet" row to the continuity list (sneakers 1-3, socks 3-4, bare feet 5-10, sneakers 11-12) | character-sheets 1 (Clothes) and 7; storyboard row 4; briefs spreads 3 and 4 |
+| SE2 | Day clothes 1-4 and 11-12, pajamas 5-10 | Changed in the clothes section and the continuity list. Spread 5 storyboard row now says pajamas, matching the brief | character-sheets 1 and 7; storyboard row 5 |
+| SE3 | One soap-dish spot for spreads 6-8 | **A low shelf beside the sink**, at Sami's eye level when she stands at the sink, visible from the rug. Same dish and shelf in 6, 7 and 8. On 7 it sits right page, outside, clear of the refrain, 0.5 in from trim. New "Soap dish" continuity row. D5 withdrawn | character-sheets 7; storyboard rows 6-8 and grid; briefs 6, 7, 8 |
+| SE4 | Spread 3a: Fizz hides in the sneaker; the sneaker gets no eyes | A small lilac shape (0.35 H) peeks out of one sneaker's opening, eyes and top bumps showing; the sneaker has no face. Added "objects never get Fizz's eyes" to Fizz's turnaround rule; peeking expression now lists 3a | character-sheets 4 and 7; storyboard row 3; brief spread 3 |
+| SE5 | Spread 11: pocket and lilac bump must be seen | Sami is now in **three-quarter side view facing the stage (right)**. Facing right puts her right side, right hand and the lower-right tabard pocket nearest the reader, so the pat and the bump are seen. Left hand still twists the top-left ray. Continuity row updated | character-sheets 7; storyboard row 11 and grid; brief spread 11 |
+| SE6 | Spread 1: backpack zipper open, not flap | "Flap open" is now "zipper open". Clothes section and continuity list say zipper open on 1, pulled shut on 2 | character-sheets 1 and 7; storyboard row 1; brief spread 1 |
+| Small | R12 URLs have stray capitals | Fixed to lower case | references.md R12 |
+
+Subject Expert's rulings, applied:
+- **Fizz's eyes (open issue 6):** two small eyes. Character-sheet note 4.4 marked resolved. Spread 5 brief drops "two big eyes": each eye is 1/6 of the foam Fizz's height and only reads big because the foam Fizz is 2.4 H.
+- **Bedtime hair (open issue 7):** satin bonnet, terracotta tint 70% #EED1C4, simple shape, puff volume visible under it. Spread 10 only. In the hair section, continuity list, storyboard row 10 and brief 10.
+- **Skin set SK1-SK7:** marked "not approved" in character-sheets 0.2, with the instruction to test as transparent wash on warm paper, not hex fills. I also added the reviewer's point that skin shadows use a deeper layer of the same skin wash, never blue-grey.
+- **The Whatifs check:** still open, marked in character-sheets 4.4.
+
+### Book Designer (BD1-BD5, spec v1.1)
+
+| # | Change asked | What I did | Where |
+|---|---|---|---|
+| BD1 | Spread 3: delete "top left"; keep lower-left step-up; moment (a) text ends 0.625 in above bottom trim | Deleted. The first reveal is now the lower-left step, the first thing seen after the turn. The 0.625 in rule is in the storyboard and the brief. Grid redrawn (sneaker lower left, bowl higher, TV upper right) | storyboard row 3 and grid; brief spread 3 |
+| BD2 | Spread 11: mark all three text areas calm | The brief and storyboard name all three: curtain fold left (narration), back wall upper right ("I AM THE SUN!"), bare stage floor lower outside right ("A pair of work shoes..."), each 30% tint or paler with no figures, texture or blooms. No audience and no Mama in that corner. Sami stands beside the narration, pocket hand 0.75 in off the spine. Grid moved Mama out of the corner | storyboard row 11 and grid; brief spread 11 |
+| BD3 | Spread 1: backpack and last lines collide | Peg and backpack are now above and to the inside of the last-line block, 0.5 in or more from the outside trim and outside the spine zone, with 0.25 in of calm paper round the last lines. Grid updated | storyboard row 1 and grid; brief spread 1 |
+| BD4 | Bare paper prints as pure white | New shared-block paragraph: 0% ink bare paper in print copies; grain only inside washed and drawn areas; no full-page layer or #FFFDF7 fill; spread 11 is the only fully painted page; ebook sRGB copies may keep #FFFDF7. Same rule in the palette table, storyboard geometry note, texture library line, bubble fill and cover brief | briefs shared block and cover; character-sheets 0.1 and 4; storyboard header |
+| BD5 | Reserve bubble space from spec 4a | Spread 4: the top 3.75 in of the right page stays calm, with the socked-feet crop below. Spread 5: glass at least 5.5 x 5.5 in inside the key-art zone, with a calm centre of at least 5.0 x 2.4 in (foam kept to the glass edges). Shared block: bubble outlines drawn round the bubble-text guide at or above the 4a minimums. The size chart now says the 4a minimum wins over "bubble height = Fizz width" | briefs shared block, spreads 4 and 5; storyboard rows 4-5; character-sheets 4 |
+| Cond. C (note) | p3 "feathered edge" | Not required, but I clarified it anyway: the p3 brief now says the soft edge comes from the wet-into-wet body, not from a feathered or masked vignette (spec 6.2) | brief p3 |
+
+Book Designer's rulings, applied: D1 and D4 stand; D2 now carries the condition in BD2; D3 is "no bubble of any kind" (cover brief updated, live-text option gone); D5 is superseded by SE3. The rulings are summarised at the top of storyboard section 3.
+
+## Lane 3 G4 checklist (changes since v1 only)
+
+| Item | v1 | v2 |
+|---|---|---|
+| Text areas marked; no text over busy art | Pass, spread 11 curtain pending | Pass: all three spread 11 areas named and calm; page-turn corners clear on 1, 4, 11 |
+| Continuity list | Pass | Pass, with 4 new rows (feet, sneaker in closet, bedtime bonnet, soap dish) and clothes 1-4 / 5-10 |
+| Fizz never becomes an object | Not stated | Stated and applied (3a) |
+| Bubble space vs spec 4a | Open (no minimum yet) | Pass on paper; outlines drawn round the guide layer |
+| Print paper colour | Not addressed | Pass on paper: 0% ink bare paper |
+
+Every other line is the same as v1: style frame, texture library and drawn model sheets are still **not made**; skin set still unapproved; the *Whatifs* check still needs a person.
+
+## Open issues (honest list)
+1. **Human vs AI art is Mr P's decision.** Until then any agent-made art is disclosed as AI-generated. Parts I recommend a person creates or finishes: Fizz's wash body, the final faces of Sami, Mama and Grandpa (skin tone, hair texture, the bonnet), the hand-shaped bubble outlines, and the cover. Head of Operations to raise with Mr P.
+2. **No images exist.** This package is a plan in words. Both reviewers say G4 cannot be final until the style frame, drawn model sheets (turnaround, five expressions, proportion grid) and texture library exist, and are reviewed again on the images (SE condition A, BD condition A).
+3. **Life references** for skin, faces and older-adult posture (R10, R14, R15) still missing; skin set SK1-SK7 not approved. Sensitivity reader is a cost item for Mr P if wanted (SE condition B).
+4. **The Whatifs comparable check** needs a person with a library copy before images are approved (SE condition C).
+5. **Bubble sizes are estimates** until the Book Designer sets text in DesignCraft (needs Alegreya installed; BD condition B). If the set text grows a bubble, spreads 4 and 5 may need more calm space.
+6. **G3 conditions still open** (human read-aloud, G1 record). Any text change reopens the storyboard (SE condition E).
+7. Tradition 3 (19th-century sketchbook reportage) has no reference yet.
+8. The text files still sit in `art/`, not `art/02-characters/` and `art/04-storyboard/`. I will move them when art files start.
+9. Sock colour (#DDA592) and bonnet colour (#EED1C4) are my choices inside the lane palette. Subject Expert to confirm they are fine.
+
+## For the Head of Operations
+Send to the Subject Expert and Book Designer first. I did not message HQ or anyone outside the company.

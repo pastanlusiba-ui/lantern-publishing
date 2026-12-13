@@ -26,7 +26,7 @@ Gap: no 19th-century sketchbook-reportage source found within the lookup budget 
 |---|---|---|
 | R10 | **Not yet found.** | Life photos for skin tone and facial structure (Sami, Mama, Grandpa, classmates). A licensed or Subject-Expert-supplied photo set is needed before skin swatches are approved. Open issue |
 | R11 | https://en.wikipedia.org/wiki/Afro_puffs | Afro puffs: centre part, gathered with a tie, puff shape. Sami's hair |
-| R12 | https://Www.Wikipedia.org/wiki/Afro and https://Www.Wikipedia.org/wiki/Bantu_knot (page: kinky/afro-textured hair) | Coil texture and how to describe it; for drawing hair as coils, not a smooth cap (Sami, Grandpa, Mama) |
+| R12 | https://www.wikipedia.org/wiki/Afro and https://www.wikipedia.org/wiki/Bantu_knot (page: kinky/afro-textured hair) | Coil texture and how to describe it; for drawing hair as coils, not a smooth cap (Sami, Grandpa, Mama) |
 | R13 | https://en.wikipedia.org/wiki/Box_braids and https://commons.flickr.org/tags/braids/ | Box braids: square parts, segmented rope look; Flickr Commons photos (check each licence). Mama's hair |
 | R14 | **Not yet found.** | Older-adult posture from life (Grandpa): seated, crouched, folding onto a tub edge. Life drawing or a licensed photo set needed. Open issue |
 | R15 | **Not yet found.** | Life photos for Mr. Lim's face and hair, to avoid stereotyped features. Open issue |

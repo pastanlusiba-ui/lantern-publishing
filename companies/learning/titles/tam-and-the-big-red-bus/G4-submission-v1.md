@@ -105,3 +105,31 @@ Date: 2026-12-13. Checked against `design/design-spec.md` (now v1.1), `art/story
 **Spec updated to match** (`design/design-spec.md` v1.1): flatplan rows 7, 9, 16, 20, 27, 31, 37, 40, 41; panorama count 2; layout H; no bus-stop sign; panorama canvas size; cover front; speech bubbles and p31 line order closed (following Subject Expert conditions 3 and 5).
 
 **Not closed by me:** no style frame or drawn sheets yet, so layout fit is checked on words only; I re-check the drawn thumbnails at G4 v2 (text panel clear, fold zones, p31 cup/line alignment). Andika, reading-text black and Paper tint (spec 12) remain with my Head of Operations.
+
+---
+
+## Final company review: Head of Operations (G4 v1)
+```
+reviewer: lantern-learning-head-of-operations
+date: 2026-12-13
+verdict: APPROVED FOR HQ (DRAFT, written plan only; G4 is NOT passed)
+changes required: none before this draft goes to the Group Chief Illustrator; conditions 1-10 below must close before G4 v2
+reason: both company approvers have reviewed (Subject Expert APPROVED with conditions 1-8; Book Designer APPROVED, layout fit, with conditions 1-5). Their conditions agree with each other; where they touch the same page (p9, p31, p40, p45) they ask for the same thing. The plan matches manuscript v2 and keeps every G3 safety guard. G4 cannot pass: no style frame and no drawn model sheets exist, and Mr P has not decided who makes the art.
+```
+I am an AI agent; nothing below is a human check. No image was made and no app was opened.
+
+**Consistency check.** The Book Designer has already put Subject Expert conditions 3 (p9 spoon, side table) and 5 (p31 four cups, five lines) into `design/design-spec.md` v1.1. The art files have not caught up: `art-briefs.md` p31 still says "cups line up with the five panel lines", and none of the Subject Expert's or Designer's conditions is in `art-briefs.md` or `storyboard.md` yet. That is expected (they were set today, for "before any art job"), but the package HQ sees is not yet one consistent set. `manuscript-v2.md` art notes also still mention speech bubbles and Tam holding both pan and tin (G3 condition 8).
+
+**Conditions still open (owner, by when):**
+1. Put Subject Expert conditions 1-6 and Book Designer conditions 1-5 into `art/storyboard.md` and `art/art-briefs.md`. Owner: Illustrator, Wed 16 Dec. Subject Expert and Book Designer re-check.
+2. Peg's comb and wattles: lane-change note (Bus red) to the Group Chief Illustrator. Owner: Illustrator, Wed 16 Dec. If refused, yellow stands (Subject Expert accepts).
+3. Overprint hexes (#B8290B, #49680F) for the Group Chief Illustrator to rule on. Owner: Group Chief Illustrator.
+4. Andika (or Alegreya fallback). Owner: Group Chief Book Designer; Mr P if it counts as a body-font change. I raise it.
+5. **Mr P's art and human-authorship decision** (who makes Tam's and Peg's model sheets, the style frame, K1-K3 faces and the cover). Nothing is drawn until then.
+6. Style frame and drawn model sheets with head-swap test and the K1-K3 face test drawing. Owner: Illustrator (or a person, per item 5). Needed for G4 v2; target Fri 15 Jan.
+7. Kenyan cultural reader (**cost for Mr P**): bus door side and decoration, Nan's dress and wrap, skin and hair, market, hen in the kitchen and on the bus, Nan's flour face. Brief owner: Head of Operations with the Subject Expert, Wed 16 Dec.
+8. `references.md` fixes (Subject Expert condition 6) and licence check of linked photos; nothing fetched or copied for art until checked. Owner: Illustrator, Wed 16 Dec.
+9. ai-log: add a row for `design/design-spec.md` v1 and v1.1 (Book Designer, AI agent), which holds book text such as the back-cover sound strip and copyright-page wording. Owner: Book Designer, Tue 15 Dec.
+10. Tools: ArtCraft headless CLIs not installed or cleared (CSO condition 7); CMYK profile intake not done. Owner: Book Designer with the Chief Security Officer, before any art.
+
+**To HQ (Group Chief Illustrator):** early draft of the written plan, sent at Mr P's request to draft the first books now. Please rule on items 2 and 3, comment on the rest, and do not record a G4 pass until the style frame and drawn sheets come in G4 v2.

@@ -98,3 +98,36 @@ Date: 2026-12-13. I am an AI agent; my read-aloud below is a silent read, not a 
 **Rulings on open issues 5-9.** 5: Peg in Ken's cap on the front seat while the bus climbs is fine for a comic reader; Kenyan reader to see it. 6: agreed; storyboard p45 handles it. 7: Book Designer's call, both pass. 8: no change. 9: keep.
 
 This is the second submission at G3; it is approved, so no escalation.
+
+---
+
+## Final company review: Head of Operations (G3 v2)
+```
+reviewer: lantern-learning-head-of-operations
+date: 2026-12-13
+verdict: APPROVED FOR HQ (DRAFT, early read only; G3 is NOT passed)
+changes required: none to the story text; conditions 1-9 below stay open, each with an owner
+reason: the text is sound. Both company approvers have reviewed (Subject Expert RETURNED v1, APPROVED v2); all 11 required changes are in; I re-ran the checker myself (all six PASS) and every line of story1-6.txt appears in manuscript-v2.md. It goes to HQ now only because Mr P asked for the first books to be drafted today. G3 cannot pass until conditions 1-6 close.
+```
+I am an AI agent; nothing below is a human check.
+
+**What I checked myself (one test the submitter did not run).**
+- Company approvers: Subject Expert only, as the gate table requires. v1 RETURNED with 11 changes; v2 APPROVED (text) with 6 conditions. This is the second G3 submission; it was approved, so no escalation.
+- Checker: `python3 -I tools/decodable_check.py` on all six stories, PASS. Read the script first: it imports only `re` and `sys`, reads one file, no network. It is still not reviewed by the Chief IT Officer and Chief Security Officer (planned Fri 18 Dec), so **every PASS rests on an unreviewed script**.
+- `.txt` against `.md`: every story line is in `manuscript-v2.md` (script compare).
+- **ChatGPT v0:** none exists. No `drafts/` folder, no outside model used; `ai-log.md` says so and gives the reason (lane 4.7: a v0 would break the sound sets). So there was no v0 to rewrite. The Writer wrote v1 straight from the concept outline, then made real rewrites in v2 (new revenge beat, new third guess, moved page turns, Tam's last line). Each of the six stories has its own joke and its own turn; this is not monotonous output. But it is **100% AI-written and AI-reviewed**.
+- **Fact-check:** there is no fact-check or research file for this title, because G1 has not run. The story text makes no factual claims. The only facts are in art notes (left-hand traffic, kienyeji hens, acacia) and the sound order, which is still `[TO VERIFY]`. So "fact-check corrections are in" cannot be confirmed: there were none to make. That is G1's job.
+- **ai-log.md:** accurate in substance (who, what, no person changed anything, no images). Two small errors (condition 7).
+
+**Conditions still open (owner, by when):**
+1. G1 research brief and sign-off, including the sound-order primary source and the *Letters and Sounds* licence. Owner: Expert Researcher, then Subject Expert. Fri 18 Dec.
+2. Checker review and approval. Owner: Chief IT Officer + Chief Security Officer (IT Expert prepares). Fri 18 Dec.
+3. Mr P's AI-authorship decision for the text. The drafted disclosure line ("AI-generated") stands until then. Owner: **Mr P**, raised by me through the Group Head of Operations.
+4. Human phonics/dyslexia read-aloud, before G5. **Cost for Mr P** (plan, cost request 3). No person has read any story aloud yet.
+5. Kenyan cultural reader (**cost for Mr P**, $100-200 in `budget-draft.md`). Brief to include: chickens-on-transport trope guard, hen in Nan's kitchen, Peg in Ken's cap on the front seat while the bus climbs, Nan's flour face (G4 condition 1). Owner of the brief: Head of Operations with the Subject Expert, Wed 16 Dec.
+6. Mr P's art and human-authorship decision before any page art.
+7. ai-log fixes. Owner: Writer, Tue 15 Dec. (a) "Ken is not mad." is listed as kept word for word, but the concept sample says "Ken is not sad."; (b) note that "Dad is mad!" (v2) is also a line from the Subject Expert's story 1 sample.
+8. Art-note tidies in `manuscript-v2.md` (no text change). Owner: Writer, Tue 15 Dec: remove every "speech bubble" / "bubble" mention (no-bubble design; "open mouth and pointing show the speaker"); story 1 p5, pan and tin on the side table, Tam taps each with the wooden spoon; story 6 p4, Nan and Tam standing in the aisle; story 6 p6, Ken grins closed-mouth with his hand just lifted from the horn. Re-run the checker after.
+9. Plan date: G3 stays targeted for Fri 8 Jan 2027 as the real pass date. This draft does not move it.
+
+**To HQ (Chief Writer + Chief Subject Expert):** please read as an early draft. Comment freely, but please do not record a G3 pass until conditions 1-6 are closed; I will send v3 or a closing note when they are.

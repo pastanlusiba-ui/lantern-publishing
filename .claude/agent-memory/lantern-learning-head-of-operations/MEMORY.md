@@ -1,0 +1,1 @@
+- [First book drafts at HQ](project_first_book_drafts.md) — G3/G4 sent as drafts 2026-12-13, not passed; open conditions
