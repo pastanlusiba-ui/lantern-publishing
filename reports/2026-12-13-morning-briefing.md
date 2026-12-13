@@ -5,7 +5,7 @@ Good morning, Mr P. You asked for a first-book plan for every company and finali
 ## 1. Overnight in five lines
 - All nine companies chose a first book, wrote a concept and a G0 submission, and passed company and HQ review.
 - Every company and all 13 HQ offices wrote down what they own and approve.
-- Honest gaps: work paused from 00:25 to 05:00 EAT because we hit the usage limit. Finance Expert budget drafts and Marketer outlines then ran and finished by 05:25 EAT (`budget-draft.md` and `marketing-outline.md` in each title folder). Every KDP price, print cost and royalty in them is still [TO VERIFY]; they are previews, not G2 or G6 submissions.
+- Honest gaps: work paused from 00:25 to 05:00 EAT because we hit the usage limit. Finance Expert budget drafts and Marketer outlines then ran and finished by 05:20 EAT (`budget-draft.md` and `marketing-outline.md` in each title folder). Every KDP price, print cost and royalty in them is still [TO VERIFY]; they are previews, not G2 or G6 submissions.
 - We did not use ChatGPT, because your Mac was closed. There was no second opinion.
 - Google and Amazon checks were blocked from the cloud, so much of the demand evidence is still marked [TO VERIFY].
 
