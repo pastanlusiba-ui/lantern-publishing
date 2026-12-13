@@ -1,0 +1,1 @@
+- [Voice lanes and spelling rule](project_voice-lanes-and-spelling.md) — 2026-12-13 spelling-per-edition rule; v0 ChatGPT drafts mined via beat sheet, not line-edited
