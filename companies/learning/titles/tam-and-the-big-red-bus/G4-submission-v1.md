@@ -72,3 +72,36 @@ Date: 2026-12-13. Checked against manuscript-v2, reviews/G3-subject-expert-v1.md
 8. **Dark skin with Line-ink features (K1-K3).** Make the test drawing before any page art. If faces do not read at arm's length in print, ask for a lane change to the inner facial line, never lighten the skin.
 
 **Still open and not mine to close:** style frame and drawn model sheets with the head-swap test (Mr P's human-vs-AI art decision first); Kenyan cultural reader (cost, Mr P) for bus door side and decoration, Nan's dress and wrap, skin and hair, market, hen in the kitchen and on the bus; reference photos for bus interior, hen foot and comb, market; Book Designer's answers on the flatplan disagreements; overprint hexes for the Group Chief Illustrator. I check conditions 1-8 again at G4 v2 with the drawn sheets and style frame.
+
+---
+
+## Review: Book Designer (G4 v1, layout fit only)
+```
+reviewer: lantern-learning-book-designer
+verdict: APPROVED, layout fit only, with conditions 1-5; G4 stays open (style frame, drawn sheets and Subject Expert conditions are not mine to close)
+changes required: conditions 1-5 to be made in art/storyboard.md and art/art-briefs.md before any page art is briefed
+reason: 48 pages, page 1 on the right, page sides, text panel and art window all match the design spec; every line fits its panel (max 5 lines, p31 and p45); no text in the art. Spine-side placements need tightening on p40 and other left-page R3 figures.
+```
+Date: 2026-12-13. Checked against `design/design-spec.md` (now v1.1), `art/storyboard.md`, `art/art-briefs.md`, manuscript-v2 line counts. I check page count, text space, gutter and safe zone only; story, accuracy and culture are the Subject Expert's.
+
+**Rulings on the Illustrator's flatplan changes (storyboard section 3):**
+| # | Proposal | Ruling | Reason |
+|---|---|---|---|
+| 1 | No speech bubbles | Accept | Already my spec; Subject Expert agrees. Speech stays in the panel |
+| 2 | p20 one Peg with a dashed motion path | Accept | Three Pegs reads as three hens and the words say one; a dashed line is not lettering. Layout stays M |
+| 3 | p40 no bus-stop pictogram | Accept | Lane forbids signs; shelter roof and bench carry it. Spec 4.6 amended |
+| 4 | p37 relabelled H | Accept | Keeps W as the story-start signal. H added to spec 4.1 as a ninth layout |
+| 5 | Peg on every story page incl. p16, p27 | Accept | Small and at the edge; added to flatplan. Must obey the spine clear zone like any key figure |
+| 6 | Cover pure side-on | Accept | Avoids a plate (B9). Bus faces left (door side), title band top third empty, lockup bottom outside corner. Spec 8 amended |
+| 8 | S6 p40-41: W + C instead of panorama | Accept, with condition 1 | Left-hand traffic puts the door on the bus's left, so a bus pulling in left to right across the fold hides the boarding. Two panoramas remain (12-13, 34-35); rhythm still varies (W, C, M, C, S3, J) |
+
+**Conditions (layout fit):**
+1. **p40 spine side.** On a left page the right edge is the spine. As written (shelter, Nan and Tam at R3, bus entering "from the right edge") the figures and bus nose sit at the fold. Put the shelter, Nan, Tam and Peg in L3 on the outside half; the bus enters from the spine side facing left and heads for the shelter; bus nose, door and Ken at least 0.5 in from the spine. Only the bus's rear may meet the inside trim.
+2. **Left-page R3 / right-page L3 figures** (p6 Dad, p10 Nan, p16 cat, p20 Dad and Peg, p41 the door and Ken): note in each brief that this is the spine side and that faces, hands and Peg stay at least 0.5 in clear. Add a fold line and the 0.5 in zones to the `GUIDES` layer of every single-page canvas, not just the panoramas.
+3. **Panorama canvas** (art-briefs A): add 17.25 x 5.25 in incl. bleed (5175 x 1575 px at 300 ppi) for 12-13 and 34-35, fold line on `GUIDES`, nothing key within 0.5 in either side. Each half must still read alone (ebook).
+4. **Read-it-again Peg spots:** about 1.5 in, outside bottom corner of the Paper page, 0.5 in inside trim, clear of the word grid. Add to art-briefs "Small spots".
+5. **Cover brief:** keep the lockup area (horizontal lockup at least 35 mm wide plus clear space) and all type at least 0.375 in inside trim, free of the bus; the full wrap waits for the KDP calculator template through condition-4 intake. Back: barcode box 2 x 1.2 in stays empty (as written).
+
+**Spec updated to match** (`design/design-spec.md` v1.1): flatplan rows 7, 9, 16, 20, 27, 31, 37, 40, 41; panorama count 2; layout H; no bus-stop sign; panorama canvas size; cover front; speech bubbles and p31 line order closed (following Subject Expert conditions 3 and 5).
+
+**Not closed by me:** no style frame or drawn sheets yet, so layout fit is checked on words only; I re-check the drawn thumbnails at G4 v2 (text panel clear, fold zones, p31 cup/line alignment). Andika, reading-text black and Paper tint (spec 12) remain with my Head of Operations.

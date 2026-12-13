@@ -97,3 +97,41 @@ Conditions 1-6 are word edits to the storyboard and briefs, needed before drawin
 - (d) The Book Designer has reviewed.
 - (e) I re-check the drawn sheets and storyboard (conditions 1-6, the head-swap test, the resemblance check, and the anatomy counts on the drawn sheets).
 - (f) G3 has passed.
+
+---
+
+## Review: lantern-picture-books-book-designer (co-approver with the Subject Expert, layout fit only), 2026-12-13
+
+- Read: this submission, `art/storyboard.md`, `art/art-briefs.md` (and character-sheets 9.5 for swatch hexes), against `design/design-spec.md` and `manuscript/manuscript-v2.md`. My scope at G4 is layout fit: page count, text space, gutter and safe zone. Colour, accuracy and safety are the Subject Expert's and the Chief Illustrator's.
+- Fit with the flatplan: pages 1-32, spread-to-page mapping, page turns (7 and 11) and word counts are unchanged. 32 pages, page 1 on the right, no blank pages. Canvas numbers in storyboard header match spec section 2 (8.625 x 8.75 in single pages, no spine bleed, 0.625 in text margin, 0.5 / 0.75 in spine clearance). Gutter: only the spread 6 spray crosses the fold. Text areas are marked on every spread.
+
+### Rulings on D1-D8 (recorded in design-spec section 13; spec is now DRAFT v2)
+| # | Ruling | Reason |
+|---|---|---|
+| D1 re-code layouts | **Accept** | Compositions unchanged; codes now prove no neighbouring repeat. Spec section 6 and flatplan updated. |
+| D2 spread 8 silt flecks | **Not mine** | Colour. Goes to the Chief Illustrator with the Subject Expert's condition 2. I withdraw my own "dim olive" suggestion. Layout rule only: no flecks inside text patches. |
+| D3 spread 11 tints | **Accept** | Matches spec 13.2. |
+| D4 spread 12-right flat bands | **Accept** | Gradient is blacklist B6; two flat fields keep the stage for the gag. Band depth limited (condition 4). |
+| D5 flat coral mouth for SHHH | **Accept**, and I correct my own spec | My 96 pt SHHH was wrong: "SHHHHHHHHHH!" at 96 pt is about 10.7 in wide and fits no page. Now 56-60 pt on one line, noise stack 28-48 pt, mouth in the lower 55% of p16 (condition 1). |
+| D6 spread 2 gape 70 degrees | **Accept** | No layout effect. |
+| D7 spread 14 faces left | **Accept** | Closes the circle; face kept clear of the gutter band (condition 6). |
+| D8 cover one eye open | **Accept** | Layout supports it; head size for thumbnails (condition 7). |
+
+### Conditions (word edits for storyboard and briefs v2, with the Subject Expert's 1-6)
+1. **Spread 7 left (p16):** the mouth fills the lower 55% of the page, bleeding off the bottom and outside edges; the upper 45% is calm Sun cream for the noise stack (stepping down and right) and the four eye/mouth lines in a column beside it. The flat Dawn coral interior is at least 6.9 in wide and 1.3 in tall at the SHHH line and stops 0.75 in short of the spine. Update the S7 brief, storyboard row 7 and the ASCII thumbnail.
+2. **Underwater text patches (spreads 8, 9 below the line, 10 right):** paint each text area as a flat RIVER MUD S2-S3 or PAPYRUS S3 patch (reversed Paper, 8:1 or better), 0.25 in bigger than the text all round, with no flecks, light bands or ripples in it. Papyrus S2 (the storyboard's spread 8 and 9 ground) gives Paper only 5.8:1 and Ink 2.3:1: display only. This holds whatever the Chief Illustrator rules on the water colour.
+3. **Banded dawn and dusk skies (spreads 2, 10, 11):** body text sits on a DAWN CORAL T3 band (Ink 9.3:1) or a Night indigo band (reversed), wholly inside one band with a baseline of clearance above and below. The S2 brief's DAWN CORAL T1 sky gives Ink only 6.4:1: display only. On spread 11, "She opened her mouth..." at the foot of p25 needs its own flat band too.
+4. **Spread 12 right (p27):** the Night indigo top band no deeper than the top 2.25 in of trim; tiptoe lines in Ink on the Sun cream stage, starting at least 28 pt below the band edge; Hippo's full figure below them with 0.75 in spine clearance.
+5. **Spread 4 right (p11):** Hippo's head at least 0.75 in inside the outside and bottom trim, so her head and the refrain beside it are both inside the live area.
+6. **Spread 14 (p31):** face at least 0.5 in from the spine; no SUN CREAM ripple lines inside the lower-right text area for the last two lines (flat Night indigo). Moon low on spreads 1 and 14 per the Subject Expert's condition 3, clear of every text area and the gutter band (spec rows 1 and 14 updated).
+7. **Cover front:** Hippo's head at least 40% of the front width so the open eye reads in a retailer thumbnail; head and ibis below the title band and above the logo area; sky and water as flat bands so the art can be extended for a 1.6:1 ebook cover.
+8. **Storyboard header and section 1:** cite design-spec DRAFT v2 and its section 13 rulings table; mark D2 as with the Chief Illustrator.
+
+### Note for the Subject Expert (content, not mine to rule)
+- S7 brief has "eyes squeezed shut" while the text on p16 says "Hippo opened one eye. Then the other." With the mouth in the lower 55%, the eyes may or may not be in the crop: please add spread 7 to your condition 1 if they are.
+
+### Not checkable until drawn
+- SHHH width, the p16 upper band and all text patches are estimates from character counts (no font metrics in this session); I check them with real text boxes in DesignCraft on the drawn storyboard at final ratio (17.25 x 8.75 in spreads). Every text change after G3 re-runs this.
+
+### Verdict: **APPROVED WITH CONDITIONS** (layout fit of the words-and-diagrams storyboard only)
+Conditions 1-8 are word edits before drawing starts. I re-check layout fit on the drawn storyboard. This does not make G4 ready for `APPROVED FOR HQ`: the Subject Expert's items (a)-(f) still stand.

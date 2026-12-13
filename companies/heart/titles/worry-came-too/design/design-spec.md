@@ -1,9 +1,9 @@
 # Worry Came Too: design spec
 
 - Acacia Lantern Heart. Book Designer: lantern-heart-book-designer (Claude agent). Written 2026-12-13.
-- Status: **draft, pre-G4**. Written before any app is opened, as the group skill requires (it also stands as this title's `design/spec.md`). No file has been made, nothing has been uploaded and no money has been spent.
+- Status: **draft, revised at G4 (v1.1, 2026-12-13)** after the Illustrator's storyboard and the Subject Expert's G4 review; rulings in section 16. Written before any app is opened, as the group skill requires (it also stands as this title's `design/spec.md`). No file has been made, nothing has been uploaded and no money has been spent.
 - Inputs: `concept.md`, `plan.md`, `budget-draft.md`, `manuscript/manuscript-v2.md` (746 story words, US English), visual lane 3 in `hq/standards/2026-12-13-visual-lanes.md`, `hq/policies/brand.md`, the skill `group-design-books-with-designcraft-pdfcraft` (v0.2, trial), and the CSO conditions in `hq/security/reviews/2026-12-12-artcraft-apps.md`.
-- No `art/storyboard.md` exists yet. Section 13 lists the points in the manuscript art notes and the concept that the Illustrator's storyboard needs to resolve.
+- `art/storyboard.md` and `art/art-briefs.md` now exist (G4-submission-v1). Section 13 records how each pre-storyboard point was resolved; section 16 records my rulings on the Illustrator's proposed changes D1-D5.
 
 ## 0. Sources and how current they are
 
@@ -82,12 +82,35 @@ No other faces are used. Neither font is installed on the workstation: there is 
 
 Dyslexia-friendly defaults: left aligned, no underlines, no running all-caps (only the short shouted lines the manuscript writes in caps), no text over busy art.
 
+### 4a. Minimum bubble size for live text (added at G4)
+
+- **Process:** I set each bubble's text at its size with my line breaks and give the Illustrator a bubble-text guide layer (text box plus padding) before finals. The Illustrator draws the bubble outline around that guide, not to a guess. Line breaks are mine; no bubble text is ever drawn in the art (B9).
+- **Rule:** clear inside of the drawn line = longest line + 0.6 em padding each side (width), and lines x 120% leading + 0.6 em top and bottom (height). The tail is extra. No pencil line or lilac edge within the padding. **Floor for any bubble: 1.25 x 0.6 in inside.** At most 2 lines for 14-23 pt bubbles and 3 lines for 28 pt and up.
+- **Estimated minimum inside sizes** (Alegreya, average 0.5 em per character, caps Bold about 0.68 em; I confirm from the set text before finals):
+
+| Spread | Text and size | Line breaks | Min inside (W x H) |
+|---|---|---|---|
+| 2 | "What if you forget?" 14 pt | What if / you forget? | 1.25 x 0.7 in |
+| 3a | "What if your shoe flies off?" 17 pt | What if your shoe / flies off? | 2.3 x 0.85 in |
+| 3b | "What if the grown-ups laugh?" 20 pt | What if the / grown-ups laugh? | 2.6 x 1.0 in |
+| 3c | "What if your voice switches off?" 23 pt | What if your voice / switches off? | 3.3 x 1.15 in |
+| 4 | "WHAT IF YOU FORGET?" 28 pt Bold | WHAT IF YOU / FORGET? | 3.4 x 1.4 in |
+| 4 | "WHAT IF EVERYONE LOOKS?" 34 pt Bold | WHAT IF / EVERYONE / LOOKS? | 3.1 x 2.3 in |
+| 5 | "WHAT IF YOU CAN'T?" 44 pt Bold | WHAT IF / YOU CAN'T? | 4.9 x 2.2 in |
+| 6 | "...what if?" 17 pt | one line | 1.4 x 0.6 in |
+| 10 | "What if...?" 14 pt | one line | 1.25 x 0.6 in |
+| 11 | "What if you forget?" 17 pt | What if / you forget? | 1.5 x 0.85 in |
+| 12 | "What if... pancakes?" 14 pt | What if... / pancakes? | 1.25 x 0.7 in |
+
+- **Space this reserves:** spread 4 right page keeps its top 3.75 in (inside the safe zones) calm for the two stacked bubbles, with the under-table crop below. Spread 5's mirror glass is at least 5.5 x 5.5 in, inside the key-art zone, with a calm centre of at least 5.0 x 2.4 in for the 44 pt bubble.
+
 ## 5. Text placement rules by page type
 
 - **Story text page:** text sits on unprinted paper or a pale, calm wash (no stronger than a 30% tint, so contrast stays at least 9.8:1; see section 11). It never sits over pencil line or texture-heavy areas. If no calm area exists, the Illustrator leaves one. A Paper #FBF6EC panel is a last resort only, because panels look templated.
 - **Text position varies on purpose.** No two consecutive spreads use the same text position (section 6). Text goes where the eye arrives: before the art it introduces, or after the beat it lands on before a page turn.
 - **Fizz bubbles:** the Illustrator draws the bubble shape in graphite line on a vector layer, with an optional thin Fizz-lilac edge (lilac is Fizz's colour, so it may touch Fizz's bubble and nothing else). The text inside is live. The tail points to Fizz. The bubble sits in the reading order where the manuscript puts it.
-- **Page-turn lines:** the last line before a turn sits at the outside bottom of the right page (spreads 1, 4, 11).
+- **Page-turn lines:** the last line before a turn sits at the outside bottom of the right page (spreads 1, 4, 11). On spreads 1 and 11 nothing drawn may share that corner: at least 0.25 in of calm paper or pale wash round the text.
+- **Full bleed (spread 11):** every text area is a calm area of 30% tint or paler with no figures or texture-heavy marks under the words (curtain fold left; back wall upper right; bare stage floor lower outside right). If a curtain area still reads busy, the Illustrator leaves a bare-paper gap, never a Paper panel.
 - **Front and back matter:** see section 9.
 
 ## 6. Making the pages not look templated (lane 3)
@@ -104,7 +127,8 @@ Lane 3 asks for pencil and loose wash, a lot of white paper, vignettes rather th
 ## 7. Colour and print
 
 - **Colour mode:** the Illustrator keeps the RGB layered masters on Drive (CSO condition 4). I convert flattened copies to CMYK with KDP's printer profile, but only after the profile has passed condition-4 intake, and soft-proof before placing. KDP does not publish an ICC profile on the pages I read [TO VERIFY]. Fallback: a generic coated or uncoated profile chosen by the Group Chief Book Designer.
-- **Paper colour:** the lane's Warm paper #FFFDF7 is left **unprinted** in print. KDP premium colour prints on white stock, and a full-page near-white tint would add ink, risk visible banding and leave white slivers at the trim. The ebook uses #FFFDF7 as its page colour.
+- **Paper colour:** the lane's Warm paper #FFFDF7 is left **unprinted** in print. **Delivered art (added at G4):** bare paper must be pure white (0% ink) in the flattened print files. The paper-grain texture sits only inside washed and drawn areas, never as a full-page layer; no #FFFDF7 fill on print files (spread 11, full bleed, is the only fully painted page). The sRGB ebook copies may keep #FFFDF7.
+- **Paper colour, reason:** KDP premium colour prints on white stock, and a full-page near-white tint would add ink, risk visible banding and leave white slivers at the trim. The ebook uses #FFFDF7 as its page colour.
 - **Rich black:** none. There are no large black areas in this lane. Graphite #4A4A4A line converts as the printer profile gives it, and I check the result.
 - **Text colour:** brand Ink #2F2A25. A four-colour build of Ink for 18-20 pt text risks fringing if the press registration drifts. **Recommendation (needs the Group Chief Book Designer, through my Head of Operations):** set print body text as a K-dominant build or 100% K, and keep exact Ink in the ebook. Until that is decided, the brand value stands (open issue 2).
 - **Ink limit:** KDP's pages give no total-ink limit [TO VERIFY]. House limit: **260%** total area coverage, with a 300% maximum, checked with `gs -sDEVICE=inkcov` (Ghostscript, CSO-cleared, `-dSAFER`). The lane is mostly light wash, so expect coverage well under the limit except on spread 11.
@@ -134,7 +158,7 @@ Lane 3 asks for pencil and loose wash, a lot of white paper, vignettes rather th
 **Spine:** no text, logo or mark. KDP requires at least 79 pages for spine text. With a 0.075 in spine and KDP's stated spine-shift tolerance (the page says "0.0125 in (3.2 mm)", which do not match each other [TO VERIFY]), the spine must be the **same background as the panels on either side**: unprinted or the same calm wash. A distinct spine colour would visibly wander onto front or back.
 
 **Front:**
-- Pencil-and-wash vignette on white. Sami in three-quarter view, walking with her backpack (not front-facing and not centred), and Fizz peeking out of the backpack with a tiny bubble. White cover space sets it apart from the saturated covers of comparable titles.
+- Pencil-and-wash vignette on white. Sami in three-quarter view, walking with her backpack (not front-facing and not centred), and Fizz peeking out of the backpack (eyes and two bumps). **No speech bubble on the cover** (G4 ruling D3). White cover space sets it apart from the saturated covers of comparable titles.
 - Title "Worry Came Too" in live Alegreya ExtraBold, Ink, in the upper third.
 - **Horizontal Heart lockup** at the foot, at least 35 mm wide, on clear white with clear space equal to the cap-A height.
 - All text and the lockup at least 0.375 in inside trim (KDP cover safe zone: 0.125 in in K2, 0.25 in in K3; house: 0.375 in).
@@ -174,17 +198,17 @@ Words = story words per spread, Fizz bubble text included (script count of manus
 | 1 | R | Title page | 3 | — | Small Fizz-free spot of the paper-plate Sun | Title upper third; stacked lockup at foot | — |
 | 2 | L | Copyright + AI note | ~80 | — | None | Lower third, 9/12 pt | — |
 | 3 | R | Dedication | TBD | F | Fizz peeking behind the line | Centre-low | First lilac |
-| 4-5 | spread | 1 Rehearsal | 51 | A | Wide vignette band across lower two-thirds: class in costumes (cloud in wheelchair, tree with hearing aid, moon, birds). Fizz drops into backpack at far right | Lines 1-4 upper left; "Sami's arms came down." mid-right; "Something small and lilac… Nobody saw." lower outside right, before the turn | Sami in the middle of the class line but on the left page's right third, so not centred on the spread |
+| 4-5 | spread | 1 Rehearsal | 51 | A | Wide vignette band across lower two-thirds: class in costumes (cloud in wheelchair, tree with hearing aid, moon, birds). Fizz drops into the backpack on a peg, right page, **above or inside of the last-line block**, at least 0.5 in from the outside trim | Lines 1-4 upper left; "Sami's arms came down." mid-right; "Something small and lilac… Nobody saw." lower outside right, before the turn, with 0.25 in calm round it | Sami in the middle of the class line, in the **middle third of the left page** (D1), clear of the 0.75 in spine zone and off the spread's centre |
 | 6-7 | spread | 2 Bus | 58 | D | Close crop of bus interior on right page: Grandpa's microphone hand, Sami, backpack, a sliver of Fizz lilac at the zipper. Window on left page with the pancake sign drawn as a pancake stack only | Narration in a left-page column beside the window; tiny bubble at the zipper; last 2 lines tight under the backpack (type touching art) | Seated, three-quarter, facing into the spread, at least 0.75 in from spine |
-| 8-9 | spread | 3 Home, three what-ifs | 64 | B | Three unboxed moments stepping up left to right: sneaker, cracker bowl, two feet behind TV. Fizz grows each time | Each moment's text sits under it; bubbles grow 17→20→23 pt | Sami never looks at Fizz; profile and back views |
-| 10-11 | spread | 4 Dinner | 54 | C | Left: tall vignette of table and soup, Grandpa over his glasses. Right: under-table crop, feet on bulging Fizz (comic, no pain) | Left top: narration. Right: the two biggest bubbles (28, 34 pt Bold). "Her spoon clattered. / Grandpa passed the bread." quiet at lower outside right | Sami seated side-on |
-| 12-13 | spread | 5 Mirror | 41 | E | Right page: the mirror, the book's only hard rectangle, Fizz-foam eyes filling it (turn reveal). Left: small Sami brushing; Grandpa on the tub edge, lower left | Left: lines 1-2 top; right: 44 pt bubble inside the mirror; "I'm not doing the play." and Grandpa's lines lower left beside him | Sami's normal reflection; bright, no looming |
-| 14-15 | spread | 6 Naming | 74 | C | Left: the same mirror redrawn at about 60% of spread 5's size (a visual rhyme for the shrink), Grandpa nodding. Right: soap dish with quiet Fizz, low, much white | Dialogue column left (18/27); bubble 17 pt by the mirror; last line beside the soap dish | Sami side-on, pulling her cuff |
-| 16-17 | spread | 7 Breathing | 96 | A | Sami on left page facing right, Grandpa on right page facing left: the gutter is the empty air the breath crosses. Hands at least 0.75 in from spine. Fizz small, top corner | Refrain stepped down the spread, three times, with extra space; "Oops. Sleepy candle." beside Grandpa's drooping finger | Profile; no key action in the gutter |
-| 18-19 | spread | 8 Both at once | 77 | D | Left: close crop at eye level of Sami and Fizz on the soap dish, Grandpa's shoulder cropped at the edge | Right page text on white (18/27); the white sits on the right this time | Sami three-quarter, looking at Fizz |
-| 20-21 | spread | 9 Practice | 79 | B | Three steps getting bigger: Teddy (small, left top), Grandpa (medium, left bottom), phone call with Mama in a break room (large, right) | Text by each step; the "the… the…" wobble line set with real spacing, not italics | Centred front-facing allowed once, here (arms up for Grandpa) |
+| 8-9 | spread | 3 Home, three what-ifs | 64 | B | Three unboxed moments stepping up from lower left to upper right: Fizz peeking out of a sneaker's opening (the sneaker gets no eyes), cracker bowl, two feet behind TV. Fizz grows each time | Each moment's text sits under it; moment (a)'s text ends at least 0.625 in above the bottom trim; bubbles grow 17→20→23 pt (sizes in 4a) | Sami never looks at Fizz; profile and back views |
+| 10-11 | spread | 4 Dinner | 54 | C | Left: tall vignette of table and soup, Grandpa over his glasses. Right: under-table crop, **socked** feet on bulging Fizz (comic, no pain) | Left top: narration. Right: the two biggest bubbles (28, 34 pt Bold) in the calm top 3.75 in of the page (4a). "Her spoon clattered. / Grandpa passed the bread." quiet at lower outside right | Sami seated side-on |
+| 12-13 | spread | 5 Mirror | 41 | E | Right page: the mirror, the book's only hard rectangle, Fizz-foam eyes filling it (turn reveal); glass at least 5.5 x 5.5 in with a calm 5.0 x 2.4 in centre for the bubble (4a). Left: small Sami brushing; Grandpa on the tub edge, lower left | Left: lines 1-2 top; right: 44 pt bubble inside the mirror; "I'm not doing the play." and Grandpa's lines lower left beside him | Sami's normal reflection; bright, no looming |
+| 14-15 | spread | 6 Naming | 74 | C | Left: the same mirror redrawn at about 60% of spread 5's size (a visual rhyme for the shrink), Grandpa nodding. Right: soap dish **on the low shelf beside the sink** (one place for spreads 6-8) with quiet Fizz, low, much white | Dialogue column left (18/27); bubble 17 pt by the mirror; last line beside the soap dish | Sami side-on, pulling her cuff |
+| 16-17 | spread | 7 Breathing | 96 | A | Sami on left page facing right, Grandpa on right page facing left: the gutter is the empty air the breath crosses. Hands at least 0.75 in from spine. Fizz small on the soap dish on the same low shelf, right page outside, clear of the refrain and at least 0.5 in from trim (replaces "top corner", D5) | Refrain stepped down the spread, three times, with extra space; "Oops. Sleepy candle." beside Grandpa's drooping finger | Profile; no key action in the gutter |
+| 18-19 | spread | 8 Both at once | 77 | D | Left: close crop at eye level of Sami and Fizz on the soap dish (same low shelf), Grandpa's shoulder cropped at the edge | Right page text on white (18/27); the white sits on the right this time | Sami three-quarter, looking at Fizz |
+| 20-21 | spread | 9 Practice | 79 | B | Three steps getting bigger: Teddy with Grandpa clapping its paws (small, left top), Sami practising to Grandpa on the rug (medium, left bottom), phone call with Mama in a break room (large, right) | Text by each step; the "the… the…" wobble line set with real spacing, not italics | Centred front-facing allowed once, here: centred on the left page only, never on the spread's centre |
 | 22-23 | spread | 10 Sleepy Fizz | 19 | F | Small bedroom vignette, lower right: door ajar, mustard wedge of hall light across the quilt, nightlight, thumb-sized Fizz yawning beside Teddy. Nothing dark | 24/34 pt, left page, low, lots of air | Eyes closed, side view |
-| 24-25 | spread | 11 Stage | 89 | **G (the only full bleed)** | Left: wings, curtain in a terracotta and mustard wash, Sami patting her pocket (lilac bump). Right: the stage from Sami's side, a friendly audience shown by overlap and value (no blur), a baby at the back, Mama mid-skid at the back door | Narration on calm curtain area left (contrast at least 7:1, or a reserved pale area); "I AM THE SUN!" 36 pt Bold right-page upper; "A pair of work shoes…" lower outside right | Sami from behind or three-quarter; second permitted centred moment not used |
+| 24-25 | spread | 11 Stage | 89 | **G (the only full bleed)** | Left: wings, curtain in a terracotta and mustard wash, 30% tint or paler under text (D2), Sami in **three-quarter side view** patting the tabard pocket so the hand and lilac bump are seen (Fizz 0.3 H, D4); Sami beside the text, never under it. Right: the stage from Sami's side, a friendly audience shown by overlap and value (no blur), a baby at the back, Mama mid-skid at the back door | Narration on calm curtain area left (contrast at least 7:1, or a reserved pale area); "I AM THE SUN!" 36 pt Bold on the calm back wall, right-page upper; "A pair of work shoes…" lower outside right on bare stage floor, no audience figures or Mama in that corner | Three-quarter side view in the wings, back to us on stage; second permitted centred moment not used |
 | 26-27 | spread | 12 Pancakes | 44 | A | Wide vignette by the classroom door, left of centre: Sami between Grandpa and Mama, the bent ray, the pocket lump. The same pancake-stack sign through the window, right | Right page upper; the last exchange at lower outside right, small sleep bubble 14 pt | Three-quarter, squeezed between adults |
 | 28-29 | spread | Sami's Brave Steps | 62 | B (path) | Five spots along a loose path, drawing frame right | Step labels Alegreya SC 500 | — |
 | 30-31 | spread | For grown-ups | 227 | text | One small pencil spot | 13/19.5 pt, two columns, one per page | — |
@@ -194,7 +218,7 @@ Layout sequence 1-12: A D B C E C A D B F G A. Same-type spreads never sit next 
 
 ## 13. Points the Illustrator's storyboard needs to resolve
 
-There is no storyboard yet, so these come from the manuscript art notes and the concept against lane 3:
+Written before the storyboard. **All eight are resolved in `art/storyboard.md` and `art/art-briefs.md` (checked at G4, 2026-12-13):** 1 looser, paler pencil audience, no blur; 2 flat lilac sliver; 3 picture-only sign; 4 two small eyes (Subject Expert ruled, concept updated); 5 middle third of the left page (D1); 6 flat mustard shapes; 7 spread 11 only; 8 text areas marked, with the spread 11 and spread 4 conditions in sections 4a and 5.
 
 1. **Spread 11 "audience soft and blurred"** (manuscript art note) conflicts with blacklist B5 (no blur; depth only through overlap, scale and colour). Draw the audience as looser, paler pencil instead.
 2. **Spread 2 "thin lilac glow at the zipper"** conflicts with B5 (no glow). Show a sliver of Fizz's flat lilac instead.
@@ -220,4 +244,18 @@ There is no storyboard yet, so these come from the manuscript art notes and the 
 5. All KDP figures come from stored copies dated 2026-10-27 and need a live recheck before G5. Gaps: ink limit, ICC profile, fixed-layout image size and the spine-shift figure.
 6. Credit line, dedication text and AI disclosure wording are Mr P's decisions.
 7. A printed proof (cost, Mr P) is the only reliable check of skin tone and Fizz lilac in print.
-8. No storyboard exists yet. This flatplan is the designer's proposal for the Illustrator to work with at G4, not a fixed instruction.
+8. ~~No storyboard exists yet.~~ Resolved at G4: flatplan updated to the accepted storyboard changes (section 16).
+9. Bubble sizes in 4a are estimates until I set the text in DesignCraft (needs the fonts, issue 1). I send the bubble-text guide layer before finals.
+
+## 16. G4 rulings on the Illustrator's proposed changes (2026-12-13)
+
+| ID | Proposal | Ruling | Reason |
+|---|---|---|---|
+| D1 | Spread 1: Sami in the middle third of the left page, not the right third | **Accept** | The right third of the left page runs into the 0.75 in spine zone, where her raised hands would fall. She is still off the spread's centre (B7). Flatplan updated |
+| D2 | Spread 11: curtain 30% tint or paler under text, stronger colour at the edges; bare-paper gap if still busy | **Accept**, with the condition that no figures, pencil texture or blooms sit under the words, on all three spread 11 text areas | Matches the contrast table (terracotta 30% tint 9.8:1, mustard 11.2:1) and the no-Paper-panel rule. Section 5 updated |
+| D3 | Cover: no bubble, or a live "What if...?" | **Accept "no bubble"; reject the live-text bubble** | At thumbnail size a small bubble reads as clutter next to the title, competes with it as a second line of type, and an empty one looks unfinished. The bare-paper cover is our difference from the comparables. Section 9 updated |
+| D4 | Spread 11 Fizz 0.3 H (was 0.2) | **Accept** | Keeps Fizz's size in step with the 17 pt "small" bubble (6.3). Bubble table unchanged. Subject Expert also accepted |
+| D5 | Spread 7: soap dish moves to a shelf top right | **Accept as superseded** by the Subject Expert's change 3 | One location (a low shelf beside the sink) for spreads 6, 7 and 8. Flatplan rows 6-8 updated; "top corner" withdrawn |
+| (unlisted) | Spread 9 medium step is Sami practising, not Grandpa | **Accept** | Closer to the text and keeps the one centred pose; centred on the left page only |
+| Bubble minimum | Asked for by the Illustrator (open issue 8) | **Set** in 4a | Bubble outline is drawn round my set-text guide layer |
+

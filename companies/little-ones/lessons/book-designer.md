@@ -1,0 +1,6 @@
+# Lessons: Book Designer (Acacia Lantern Little Ones)
+
+## 2026-12-13 Big Love, Little One: G4 storyboard review and spec v2
+- Worked: I checked each storyboard proposal against real numbers (column widths, baselines from the bottom trim, pictogram box) rather than accepting it in words. That found width and position clashes the storyboard's own checks missed. Logging every change in a spec change table (section 15) made the review form short.
+- Returned / went wrong: my own v1 spec had three errors. (1) It put the action prompt above the refrain, against the manuscript's line order. (2) It used 3-col blocks that cannot hold the 21-character refrain. (3) It named the wrong line as the longest. It also left the bottom-group zone undefined, so the storyboard's horizons (25% and 30%) and its bands ran through the refrain and the pictogram.
+- Next time: before handing the canvas spec to the Illustrator, (a) list every printed line with its character count and the narrowest block it lands in; (b) set the fixed slots in manuscript line order, on the baseline grid, given from the bottom trim; (c) define a calm zone round the fixed slots and a rule for bands and art that cross onto the text page; (d) check that the start position of each text block leaves room for any inset art. Measure with the real font as soon as the files are in the repo.

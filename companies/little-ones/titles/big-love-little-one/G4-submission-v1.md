@@ -74,3 +74,46 @@ A **written** G4 package. No image has been made: today's brief was words and di
 6. **References (open issue 2):** a person must open every R-link and confirm it shows what the list says before anyone draws from it. This applies above all to the skin and hair references (R90-R93) and the species references.
 7. **Skin and hair set:** I accept it **provisionally**: warm, deep tones, the parent and toddler on different tones, lighter palms. The final approval waits for the life references and the sensitivity read by a reader of African heritage, done against the drawn sheets. Mr P approves any fee.
 8. **Before G4 can be final:** the style frame, drawn model sheets and texture library must exist (Mr P's art decision), together with the Group Chief Illustrator's rulings (open issue 5) and my re-check of the drawn sheets.
+
+---
+
+## Review: Book Designer (G4, v1)
+
+- Reviewer: lantern-little-ones-book-designer (AI agent). Date: 2026-12-13. I did not write the storyboard, briefs or character sheets. I wrote `design/design-spec.md`, which the storyboard builds on.
+- Read: this submission, `art/storyboard.md`, `art/art-briefs.md` and `art/character-sheets.md` (continuity list only), against `design/design-spec.md` v1 and `manuscript/manuscript-v2.md`.
+- Scope: **layout fit only** (page count, text space, gutter, safe zone). The lane and style are for the Group Chief Illustrator, and accuracy and safety are for the Subject Expert.
+- **Verdict: APPROVED WITH CONDITIONS, as a written package only.** Page count (24), page 1 on the right, single-page export, gutter clearances and text-on-calm-ground all fit. The conditions below go into the next storyboard version. I re-check fit on the drawn thumbnails at the v2 guides before G5 thumbnails are signed off.
+- Spec updated to **`design/design-spec.md` v2** (section 15 lists every change). Line widths are estimates until the fonts are in the repo [TO VERIFY in layout].
+
+### Rulings on the Illustrator's proposals (storyboard s2-s4, open issues 5-6)
+
+| # | Proposal | Ruling | Reason |
+|---|---|---|---|
+| 1 | Mirrored bottom group (s4.2) | **Accept** (it was my proposal) | Still needs the Chief Illustrator's ruling (open issue 5a). |
+| 2 | Otter pair a long horizontal at 40%, not small (s4.3) | **Accept** the pair. **Reject** the 3-col text block | Neither the refrain (about 3.65 in) nor "Can you lie on your back?" (about 4.35 in) fits 3 cols (3.42 in). Page 10 goes to 4 cols, upper third, on a flat pale Sky tint, not open water. |
+| 3 | Polar bear pair on the cover, penguin on p1 (s4.4, issue 6) | **Accept** for layout | The Marketer still has to agree. Condition 9 covers the white-on-white value risk. |
+| 4 | Night wall behind faces on 22-24 (s4.5) | **Accept** | It keeps faces and text pieces legible. The lane reading goes to the Chief Illustrator (5c). |
+| 5 | Elephant herd of four, band 1 in short of the text (s4.6) | **Accept**, with a text move | Page 9's 5-col block starts at the fold, so the band cannot end 1 in before it horizontally. The story now starts on n=4 and the band runs in the top 1.7 in of page 9. |
+| 6 | 16-17 den as a Den-shadow circle in a Chalk drift (v1 spec: Chalk and Sky) | **Accept** | It passes greyscale (247/226 on 87). |
+| 7 | 20-21: parent kneels left of centre; two beats | **Accept** | Arms stay at least 0.5 in from the spine. The hug sits right of centre, clear of the refrain. Page 21 text goes to 4 cols (width). |
+| 8 | 22-23 full bleed, torn Chalk piece upper left, "refrain slot empty" | **Accept**, clarified | No empty Chalk box is drawn in the scene. Only quilt patches cross the fold, never a pair silhouette. |
+| 9 | 18-19 two insets in torn frames above the text on page 18 | **Accept in principle; fit problem** | Six lines plus the gap plus the fixed refrain mean the story starts on n=3, which leaves only a band about 1.1 in high above it. See condition 4. |
+| 10 | Horizons at 25% (4-5) and 30% (6-7) | **Accept on the pair pages** | On the text pages these edges would run through the bottom group. See condition 3. |
+| 11 | 12-13 trunk 1.5 in from the outside edge, Mama cropped at the knee; 14-15 cygnets between wings | **Accept** | Pair pages only. Wings only slightly lifted, as Subject Expert condition 1 says. |
+| 12 | p24 pair area 30% (issue 5f) | **Accept** for layout | The child and quilt go in the middle band, as in the thumbnail, not in the lower third the table names, because the closing lines sit low. |
+
+### Conditions (numbered; fix in storyboard v2, then I re-check)
+1. **Move the guides to spec v2 section 2.** The bottom group follows the manuscript order: refrain on n=10 (2.194 in above the bottom trim), prompt on n=11 (1.639 in), count line on 6-7 on n=12 (1.083 in). The calm zone runs from 0.875 to 2.75 in. This replaces the "refrain baseline 1.625 in" guide. The cause is my v1 error: it put the prompt above the refrain.
+2. **Text-block widths and positions as in the v2 flatplan.** Page 5 becomes 5 cols (cols 1-5). Page 10 becomes 4 cols. Page 18 becomes 4 cols, starting on n=3. Page 21 becomes 4 cols. Page 9's story starts on n=4. The left edge is column 1 on right pages and column 2 on left pages. Keep the marked text areas in the thumbnails to these.
+3. **Rule 9 on every text page.** Bands under text or the slot are flat pale tints (pages 6, 9, 10, 14). No horizon or band edge runs within 0.25 in of a text line. On pages 5 and 6 the edge runs at least 2.75 in or at most 0.75 in above the bottom trim where it passes the text, and may step back to 25% or 30% on the pair page. Art that crosses the fold ends at least 0.5 in from text and the slot (the tail on 6, the leaves on 13) and 1 in away on 9.
+4. **18-19 insets.** Either (a) two side-by-side waist-up scenes, each about 3.4 x 1.1 in, in the top band of page 18, or (b) propose moving them to the wall area of page 19 above the main image. Option (b) keeps page 18 calmer, and I would accept it if the pair still reads large. Do not shrink the story leading or move the refrain to make room.
+5. **16-17:** the torn Chalk piece on page 17 carries the whole block, the bottom group and the pictogram slot. Fix the thumbnail, which shows an empty slot `[--]`, to show the yawn pictogram.
+6. **Pictograms:** the toddler is the same height in every slot. On 12-13 the seated grown-up (Subject Expert condition 2) may be cropped by the box edge.
+7. **4-5:** the "fold" the chick peeks from is Papa's belly fold. Keep the chick and Papa's eye at least 0.5 in from the spine and say "belly fold" in the brief.
+8. **p2 map:** the map sits above the copyright block. Labels go on flat Chalk land or Sky sea (Ink on Sky 7.4:1 passes at 12 pt). Nothing is drawn until G1 closes the ranges (Subject Expert condition 5).
+9. **Cover:** the bears' outline reads against Midnight or against Bear-shade and snow-shadow pieces, not white on white. The front passes greyscale and a thumbnail test (about 150 px wide). The title piece and lockup sit inside the 0.375 in safe zone, the lockup on a flat Chalk area at least 45 mm wide. No spine colour edge sits within 0.125 in of either fold. The barcode box stays flat Chalk [size TO VERIFY on the condition-4 template].
+
+### Not mine to rule (passed on)
+- The style frame, texture library and drawn sheets, and Mr P's human-vs-AI art decision (open issue 1).
+- The lane rulings 5a-5g: the Chief Illustrator, via the Head of Operations.
+- Cover choice: the Marketer has to agree.

@@ -1,10 +1,10 @@
 # Design spec: Big Love, Little One
 
-- Acacia Lantern Little Ones. Book Designer (lantern-little-ones-book-designer, an AI agent). Draft v1, 2026-12-13.
+- Acacia Lantern Little Ones. Book Designer (lantern-little-ones-book-designer, an AI agent). Draft v1, 2026-12-13. **v2, 2026-12-13: reconciled with `art/storyboard.md` v1 at my G4 review (section 15 lists every change).**
 - Status: **draft, written before any app is opened** (skill `group-design-books-with-designcraft-pdfcraft` step 1). Not a gate submission. It feeds the Illustrator's canvas and storyboard (G4) and my layout (G5).
 - Sources read: `concept.md`, `plan.md`, `manuscript/manuscript-v2.md` (G3 resubmission draft, not yet approved), `budget-draft.md`, `hq/policies/brand.md`, `hq/brand/companies/little-ones/`, `hq/standards/2026-12-13-visual-lanes.md` (Lane 1), the CSO ArtCraft review and `hq/security/tool-reviews.md`.
 - This file serves as `design/spec.md` required by my role; the brief named it `design-spec.md`. If the Head of Operations wants both names, `spec.md` should point here, not duplicate it.
-- No `art/storyboard.md` exists yet, so there is nothing to reconcile. Section 12 lists the points the Illustrator must follow, or raise, when the storyboard starts.
+- v1 was written before `art/storyboard.md` existed. v2 takes in the Illustrator's accepted proposals and my own fit corrections found while checking the storyboard (section 15). Line widths in v2 are estimates (about 0.174 in per character at 30 pt Alegreya, from my v1 measure; the font files are not in the repo) and stay **[TO VERIFY in layout]**.
 - Group Chief Book Designer format specs: none exist in `hq/standards/` yet. Where this spec makes a house call (type sizes, safe zones), it is a proposal for the Chief Book Designer, via the Head of Operations.
 
 ## 0. KDP sources (fetched 2026-12-13)
@@ -55,10 +55,15 @@ Page geometry is in inches from the **trim** edge. KDP's numbers are minimums; f
 **Grid**
 - Baseline grid: 40 pt (= body leading, section 3), starting at the top margin. Text locks to it so lines back up across a spread.
 - Columns: 6 columns per page in the live area, 0.167 in gutters. Text blocks use 3, 4 or 5 columns depending on the layout (section 6); this is what lets the text block change shape from spread to spread without breaking alignment.
-- Fixed positions (the only things that do **not** move, Lane 1 G5 check):
-  - **Refrain slot:** "Big love, little one." on the text page, last line of the text block, baseline at 1.625 in above the bottom trim, aligned to the text block's left edge. Same height on every spread.
-  - **Pictogram slot:** 1.0 x 1.0 in box, bottom outside corner of the text page, its outer edge on the 0.75 in outside margin, its bottom on the 0.875 in bottom margin. The action prompt ("Can you waddle?") sits on the baseline immediately above the refrain, so the prompt, refrain and pictogram form one fixed bottom group.
-  - Because the pair alternates left and right (Lane 1), the text page alternates too. The bottom group is **mirrored** (outside corner on the left page, outside corner on the right page), so it is "the same place" relative to the page edge the reader's hand is on. This is my reading of Lane 1; the Chief Illustrator owns the lane, so the Head of Operations should confirm it with them at G4 (section 12, item 1).
+- Baseline positions used below: grid line n sits at 0.75 in + n x 40 pt from the top trim. Measured up from the bottom trim: n=10 is 2.194 in, n=11 is 1.639 in, n=12 is 1.083 in.
+- Fixed positions (the only things that do **not** move, Lane 1 G5 check). **v2: the order follows the manuscript (refrain first, then the action prompt), and the positions sit on the grid.**
+  - **Refrain slot:** "Big love, little one." on baseline **n=10, 2.194 in above the bottom trim**, on every text page that carries it. Same height on every spread.
+  - **Action prompt** ("Can you waddle?") on **n=11, 1.639 in**, right below the refrain. **Count line** (6-7 only, "One, two, three hops.") on **n=12, 1.083 in**; its descenders stay above the 0.875 in bottom margin.
+  - **Pictogram slot:** 1.0 x 1.0 in box in the outside column (column 6 on a right page, column 1 on a left page): outer edge on the 0.75 in outside margin, bottom on the 0.875 in bottom margin, top at 1.875 in. The prompt and count line sit beside it. The refrain's descenders clear its top.
+  - **Bottom-group zone:** 0.875 to 2.75 in above the bottom trim (lines plus 0.25 in clearance). It stays calm, as section 4 rule 9 says.
+  - **Left edge of every text block and of the bottom group:** column 1 (0.75 in from the fold) on a right-hand text page; column 2 (1.944 in from the outside trim) on a left-hand text page. So the text always uses the five columns the pictogram does not take. Story lines use 4 or 5 of those columns from that edge. The only exception is page 20, which has 3 columns.
+  - Because the pair alternates left and right (Lane 1), the text page alternates too. The bottom group is **mirrored** (outside corner on the left page, outside corner on the right page), so it is "the same place" relative to the page edge the reader's hand is on. The Illustrator agreed at G4 (storyboard s4 item 2). The Chief Illustrator owns the lane, so the Head of Operations should still confirm it with them (open issue 8).
+  - Story lines float above the bottom group. Where a block starts (top, upper third, middle) varies by spread. There is always at least one empty baseline (n=9) between the last story line and the refrain.
 
 ## 3. Typefaces, sizes and leading
 
@@ -90,7 +95,7 @@ Page geometry is in inches from the **trim** edge. KDP's numbers are minimums; f
 | Map labels (page 2) | Alegreya Medium | 12 / 14 pt | Ink | live text, never in art (Lane rule 4, B9) |
 | Brand line on back cover | Alegreya SC 500, 0.08em | 11 pt | Ink | |
 
-Line length: the longest manuscript line, "On her back, down the river." (27 characters), measures about 4.7 in at 30 pt, inside a 4-column block (about 4.6-4.7 in) or a 5-column block. I check the real measure in layout; if it is over, the block goes to 5 columns, and the line is never broken (G3 review, optional suggestion 4).
+Line length (v2, corrected): column widths are 1 col 1.03 in, 3 cols 3.42 in, 4 cols 4.61 in, 5 cols 5.81 in. At about 0.174 in per character at 30 pt, the limits are 3 cols ≤ 19 characters, 4 cols ≤ 26 and 5 cols ≤ 33. The longest lines are "Little penguin, little penguin," (31 characters, about 5.4 in, needs 5 cols), "Little cygnet, little cygnet," (29, about 5.0 in, needs 5) and "Can you hold on tight to me?" (28, about 4.9 in: bottom group, 5 cols beside the pictogram). The refrain itself (21 characters, about 3.65 in) does **not** fit 3 columns, so no block that carries the refrain is narrower than 4 columns. v1 named "On her back, down the river." as the longest line, which was wrong. No line is ever broken (G3 review, optional suggestion 4). If a real measure comes out over, the block widens by one column [TO VERIFY in layout].
 
 Most lines on one page: 7 lines + refrain (8-9 elephant) = 9 baselines with the gap = 360 pt = 5.0 in, inside the 6.875 in live height.
 
@@ -98,12 +103,13 @@ Most lines on one page: 7 lines + refrain (8-9 elephant) = 9 baselines with the 
 
 1. **Text always sits on a calm Chalk #FAF7F0 area or a torn Chalk paper piece**, never over art, texture, pattern or a value change (Lane 1 lettering; G4 "no text over busy art").
 2. **Text page vs pair page:** the pair goes on the page with less text; the other page is the text page and stays calm (Chalk or a pale tint of the spread's ground). The pair alternates: left on 4-5, right on 6-7, and so on (section 6).
-3. **Night spreads (16-17 onward):** Midnight takes over the ground (Lane 1). Text then sits on a **torn Chalk paper piece** laid on the Midnight ground: a collage element, in the lane, and inside the brand (Ink text on a light panel). Reversed text (Chalk on Midnight) is not planned; it would need the Group Chief Book Designer's agreement because brand text is Ink.
+3. **Night spreads (16-17 onward):** Midnight takes over the ground (Lane 1). On 22-24 the **wall behind the family's heads is Night wall (pale), and Midnight covers the window and floor**. This keeps dark skin clear of Midnight in greyscale (G4 storyboard, accepted; the lane reading goes to the Chief Illustrator). Text sits on a **torn Chalk paper piece** laid on the Midnight or Night ground. On 17 that piece carries the whole text block, the bottom group included, and the pictogram slot sits on Chalk (on the same piece or on its own piece): a collage element, in the lane, and inside the brand (Ink text on a light panel). Reversed text (Chalk on Midnight) is not planned; it would need the Group Chief Book Designer's agreement because brand text is Ink.
 4. **Paper-shadow edge:** the torn Chalk text piece gets the same 1-2 px hard offset in a darker tint the lane uses for all paper. Never a soft drop shadow (B5).
 5. **No text in the gutter zone** (0.75 in each side of the spine) and none across the fold.
 6. **Title page, copyright, map:** text on plain Chalk. The stacked lockup on the title page sits on Chalk (brand: mark on Paper, white or a calm area).
 7. **Live text only.** No word, letter, number or sign in any image (Lane rule 4; B9). The map labels and any quilt pattern stay wordless in the art.
-8. **The bottom group** (action prompt, refrain, pictogram) is in its fixed slot on every animal spread and on 18-19 and 20-21 (section 2). On 22-23 the refrain is absent by design (manuscript lane exception); the slot stays empty Chalk, so the reader feels the gap. On page 24 the closing two lines sit in the refrain slot.
+8. **The bottom group** (refrain, action prompt, pictogram) is in its fixed slot on every animal spread and on 18-19 and 20-21 (section 2). On 22-23 the refrain is absent by design (manuscript lane exception). v2: no empty Chalk box is drawn in the full-bleed scene. The gap is in the words, and the scene runs through. On page 24 the closing two lines sit on n=10 and n=11, the refrain's place.
+9. **Art next to text (v2, from the G4 storyboard).** On a text page, any band (ice, earth, grass, water, river, floor) that runs under a text line, the bottom-group zone or the pictogram slot is a **flat pale tint** (Chalk or a Chalk tint of that colour, grey value 195 or more): no torn edges, texture pieces or value changes there. No horizon, band edge or shape edge passes within 0.25 in of a text line or the slot. Any art mass that crosses the fold onto a text page (a tail, herd backs, leaves) ends at least 0.5 in from every text line and from the slot. On 8-9 it ends 1 in away, as the Illustrator proposed.
 
 ## 5. How type and art work together in Lane 1 (not templated)
 
@@ -112,7 +118,7 @@ The lane fixes a lot on purpose: one pair per spread, left/right alternation, fi
 - **Scale and crop change every spread.** Some pairs sit whole inside the page; some are cropped by an edge (the elephant too big for the page); one floats small in a lot of water (the otter). Pair area stays inside the lane's 40-60% of the spread.
 - **Horizon height changes:** low (penguin, sky dominant), high (otter, water dominant), none (orangutan, all-over vertical forest; polar den, a round shape).
 - **Shape of the main mass changes:** tall vertical (penguin, orangutan), long horizontal (kangaroo, swan), big block (elephants), circle (polar bear curl), diagonal (the hug spread).
-- **Text block changes shape and height** on the 6-column grid (3, 4 or 5 columns; top, middle or upper-third start), while the bottom group never moves. The reader gets something steady to hold and something new on each turn.
+- **Text block changes shape and height** on the 6-column grid (4 or 5 columns, 3 on page 20 only; top, upper-third or middle start), while the bottom group never moves. The reader gets something steady to hold and something new on each turn.
 - **What crosses the fold changes:** water, ground band, a tail, a herd's back, the quilt. Never a face (section 2).
 - **Direction of travel:** most movement goes left to right, towards the page turn (kangaroo hop, swan down the river). The polar bear curl turns inward to slow the book down.
 - **Colour lead changes by habitat** inside the six-colour palette: Sky and Chalk (Antarctica), Marigold shaded towards Midnight for red earth (Australia), Marigold-tint sky over a grey herd (savanna), Sky (Pacific), Fern (Borneo), Sky and Fern banks (river), Midnight (Arctic night onward).
@@ -128,19 +134,19 @@ The lane fixes a lot on purpose: one pair per spread, left/right alternation, fi
 | 1 | Title page | Title centred in upper third; one small cut-paper pair (penguin Papa and chick) below; stacked company lockup at foot | n/a | Title 54 pt | n/a | Chalk |
 | 2 | Copyright, AI disclosure, map, reading note | Simple wordless cut-paper world map (Sky water, Chalk land) with seven tiny pairs at their homes, penguin and polar bear at opposite poles; live labels beside each; copyright block below; reading note "Do the actions on the floor. At bedtime, do them sitting down." in 12 pt above the copyright if Head of Ops agrees | n/a | 9/13 pt block, bottom | no | Chalk, Sky |
 | 3 | Opener, 9 words | Seven small pairs in a loose arc round the text, no backgrounds, each pointable; text in the middle third | n/a | 2 lines, 5 cols, centred | no | Chalk |
-| 4-5 | Emperor penguin, 21 words | Low horizon; Papa tall and upright, a vertical figure filling the left page height; chick on his feet under the fold | Left | Right; 4 cols, starts at top margin | ice band | Sky and Chalk, Marigold neck patch |
-| 6-7 | Red kangaroo, 26 words | Long horizontal; Mama mid-hop moving right, joey's head and paws over the pouch rim; tail sweeps back across the fold | Right | Left; 4 cols, starts upper third | tail, earth band | Marigold shaded to red earth, pale Marigold sky |
-| 8-9 | African elephant, 28 words | Big block: Mama, Auntie and Grandma as a wall of grey cropped by the top edge, calf small between legs and trunk on the left page; herd backs cross the fold, faces out of gutter | Left | Right; 5 cols (most lines in the book); starts at top margin | herd backs, ground band | grey from Midnight + Chalk on pale Marigold sky |
-| 10-11 | Sea otter, 25 words | High horizon, wide calm Sky water; small horizontal pair floating, lots of empty water around them (the smallest pair, still inside 40%) | Right | Left; 3 cols, starts upper third | water | Sky, Chalk |
-| 12-13 | Orangutan, 26 words | No horizon: one vertical tree trunk full height on the left page, Mama climbing, baby clinging to her side; "Up, up, up the tree" is a normal line (no stepped type) | Left | Right; 4 cols, starts middle | leaf shapes only | Fern, Coral shaded to Midnight for orange fur |
-| 14-15 | Mute swan, 22 words | Low long horizontal: river band across both pages, Mama swan moving right with two or three cygnets in her back feathers; "On her back, down the river." on one line | Right | Left; 5 cols (for the long line), starts upper third | river band | Sky water, Fern banks, Chalk swan |
-| 16-17 | Polar bear, 24 words | Circle: den as a round Chalk-and-Sky shape on the left page, cub curled into Mama; Midnight sky with Chalk snow shapes outside the den mouth only | Left | Right; text on a torn Chalk piece on Midnight; 4 cols; whisper lines at 26 pt | Midnight ground | Midnight begins (Lane 1) |
-| 18-19 | The turn, 23 words | Home interior, early evening; one large image of parent and toddler waddling side by side, laughing; the hip carry and the lean-in as two smaller cut-paper scenes on the text page above the text (to be agreed with the Illustrator: section 12 item 3) | Right | Left; 3 cols, starts middle | floor band | Coral accents, Chalk, Midnight creeping in at the window |
-| 20-21 | Big hug, 18 words | The one two-beat spread: left page, kneeling pair, arms open wide; right page, the hug. Each figure group centred on its own page, clear of the gutter. Text split: "Open your arms, / wide as they go." on the left; "Now wrap them around me. / Big hug!" and the refrain on the right | both (sequence) | Both; 3 cols each, on Chalk floor/wall areas; bottom group on right page | floor band | Coral, Chalk, Midnight window |
-| 22-23 | Goodnight, 23 words | The one full-bleed scene: toddler curled on their side in their own bed, parent sitting beside; quilt with the seven pairs as simple cut shapes runs across the fold; no piled pillows or toys. Text on a torn Chalk piece at upper left. No refrain (lane exception); refrain slot empty | full spread | Left upper third; 4 cols on torn Chalk | quilt | Midnight night, Coral quilt, Marigold lamp |
-| 24 | "Big love, little one. / Goodnight." | Lamp off or one small Marigold light shape (flat, no glow, B5); child asleep, quilt animals; text in the refrain slot on a torn Chalk piece | n/a | 2 lines in refrain slot | n/a | Midnight |
+| 4-5 | Emperor penguin, 21 words | Low horizon (25% on the pair page); Papa tall and upright, a vertical figure filling the left page height; chick on his feet under his belly fold, at least 0.5 in from the spine. On page 5 the ice edge runs at least 2.75 in or at most 0.75 in above the bottom trim where it passes the text (rule 9) | Left | Right; **5 cols** (cols 1-5; v2: "Little penguin, little penguin," needs 5), starts at top margin, on pale Sky tint | ice band | Sky and Chalk, Marigold neck patch |
+| 6-7 | Red kangaroo, 26 words | Long horizontal; Mama mid-hop moving right, joey's head and paws over the pouch rim; tail sweeps back across the fold and ends at least 0.5 in from page 6 text and the slot (no more than about 1.4 in past the fold). Earth band on page 6 is a flat pale tint under the bottom group, or stays below 0.75 in | Right | Left; 4 cols (cols 2-5), starts upper third; count line on n=12 | tail, earth band | Marigold shaded to red earth, pale Marigold sky |
+| 8-9 | African elephant, 28 words | Big block: Mama, Auntie and Grandma as one family group (four animals, accepted for layout; lane ruling with the Chief Illustrator), cropped by the top edge, calf small between legs and trunk on the left page. Herd-pale backs cross the fold as a band in the **top 1.7 in of page 9**, ending 1 in above the first text line; no faces in the gutter | Left | Right; 5 cols (cols 1-5); **v2: story starts on n=4 (about 2.7 in from the top), not the top margin**, so the herd band has room above it | herd backs, grass band (flat pale under text) | grey from Midnight + Chalk on pale Marigold sky |
+| 10-11 | Sea otter, 25 words | High horizon (80%), wide calm Sky water; v2: the pair is a long thin horizontal at 40% of the spread (Illustrator, accepted), Mama's pale head against the Deep water band. The text area on page 10 is a **flat pale Sky tint**, not open Sky water, with no Deep water pieces behind any line | Right | Left; **4 cols** (cols 2-5; v2: 3 cols cannot hold the refrain or "Can you lie on your back?"), starts upper third | water | Sky, Chalk |
+| 12-13 | Orangutan, 26 words | No horizon: one vertical tree trunk full height on the left page, 1.5 in from the outside edge; Mama climbing, cropped at the knee; infant on her side; "Up, up, up the tree" is a normal line (no stepped type). The leaves at the edge of the text page end at least 0.5 in from text and the slot | Left | Right; 4 cols (cols 1-4), starts middle (n=5); the prompt (28 characters) uses the 5 columns beside the pictogram | leaf shapes only | Fern, Coral shaded to Midnight for orange fur |
+| 14-15 | Mute swan, 22 words | Low long horizontal: river band in the lower 35% across both pages, the pen moving right with two or three cygnets between wings that are only slightly lifted (Subject Expert condition 1). On page 14 the river is a flat pale tint under the bottom group and slot; Deep water only on page 15. "On her back, down the river." on one line | Right | Left; 5 cols (cols 2-6), starts upper third | river band | Sky water, Fern banks, Chalk swan |
+| 16-17 | Polar bear, 24 words | Circle: v2, the den is a round Den-shadow shape inside a Chalk drift on the left page (Illustrator, accepted: bears 247/226 on 87 pass greyscale); Mama curled in a C round the cub; Midnight with torn snowflakes outside the den mouth only | Left | Right; a torn Chalk piece on Midnight carries the whole block, the bottom group and the pictogram slot; 4 cols (cols 1-4); whisper lines at 26 pt | Midnight ground | Midnight begins (Lane 1) |
+| 18-19 | The turn, 23 words | Home interior, early evening; one large image of parent and toddler waddling side by side, laughing (page 19); the hip carry and the lean-in as two small scenes in torn-edge Chalk frames on page 18 (agreed). **Fit, v2:** six story lines plus the gap and the fixed refrain mean the story must start by n=3, so above the text only a band about 1.1 in high is left (top margin to 0.25 in above the first cap line), the full live width. The two scenes go there side by side (each about 3.4 x 1.1 in, waist-up crops), unless the Illustrator chooses a G4 condition option instead | Right | Left; **4 cols** (cols 2-5; v2: the refrain does not fit 3), **starts n=3**; pictogram slot empty Chalk | floor band | Coral accents, Chalk, Midnight creeping in at the window |
+| 20-21 | Big hug, 18 words | The one two-beat spread: left page, kneeling pair, arms open wide (the parent left of centre, Illustrator, accepted), hands and arms at least 0.5 in from the spine; right page, the hug, right of centre, at least 0.5 in clear of the refrain. Text split: "Open your arms, / wide as they go." on the left; "Now wrap them around me. / Big hug!" and the refrain on the right | both (sequence) | Left 3 cols (cols 2-4); **right 4 cols** (cols 1-4; v2: "Now wrap them around me." and the refrain do not fit 3); refrain on n=10 on page 21; on flat wall/floor tints | floor band | Coral, Chalk, Midnight window |
+| 22-23 | Goodnight, 23 words | The one full-bleed scene: toddler curled on their side in their own bed, parent sitting beside; Night wall behind both heads, Midnight window and floor; quilt runs across the fold, but only its patches cross: no pair silhouette within 0.5 in of the spine; no piled pillows or toys. Text on a torn Chalk piece at upper left. No refrain (lane exception); no empty slot drawn | full spread | Left upper third; 4 cols (cols 2-5) on torn Chalk | quilt patches | Midnight window and floor, Night wall, Coral quilt, Marigold lamp |
+| 24 | "Big love, little one. / Goodnight." | One small flat Marigold nightlight shape low left (no glow, B5); child asleep in profile under the quilt. v2: the child and quilt sit in the **middle band, above 3.0 in from the bottom trim**, as in the storyboard thumbnail, not "in the lower third" as the storyboard table says. Large calm Night wall above. Pair area 30% (lane exception, Chief Illustrator) | n/a | 2 lines on n=10 and n=11, cols 2-5, on a torn Chalk piece | n/a | Night wall, Midnight floor |
 
-Pictogram (toddler doing the action, same size and place every time, Lane 1): on 4-5, 6-7, 8-9, 10-11, 12-13, 14-15, 16-17. On 18-24 there is no action prompt, so no pictogram; the slot stays empty Chalk. The manuscript's art notes place some toddler vignettes "on the right-hand page" (10-11); by the lane's fixed-slot rule the pictogram goes on the text page, whichever side that is (section 12 item 2).
+Pictogram (toddler doing the action, same size and place every time, Lane 1): on 4-5, 6-7, 8-9, 10-11, 12-13, 14-15, 16-17. The toddler is the same height in every pictogram. On 12-13 the grown-up sits on the rug (Subject Expert condition 2) and may be cropped by the box edge so the toddler keeps that height. On 18-24 there is no action prompt, so no pictogram; the slot stays empty Chalk. The manuscript's art notes place some toddler vignettes "on the right-hand page" (10-11); by the lane's fixed-slot rule the pictogram goes on the text page, whichever side that is (section 12 item 2).
 
 ## 7. Colour and print
 
@@ -173,7 +179,7 @@ Pictogram (toddler doing the action, same size and place every time, Lane 1): on
 **Spine:** **no spine text**. KDP requires more than 79 pages for spine text (K2); at 24 pp the spine is 1.4 mm. Spine is a continuous colour band from the wrap art (KDP allows 0.0625 in variance each side of the fold, so no hard edge or stripe should sit on the fold).
 
 **Front** (8.5 x 8.5 in):
-- One pair, big, in the lane: the polar bear mother and cub or the penguin Papa and chick (Illustrator proposes at G4; the elephant is a strong "big and little" read too). Not the human family alone: the animals are the hook.
+- **v2: the polar bear pair** (Illustrator's G4 proposal, accepted for layout; the Marketer still has to agree): Mama lying on a Chalk drift outside the den with the cub at her chest, Midnight sky in the upper 55%, bears about 45% of the front, lower half. The penguin stays on page 1. **Value check:** white bears on a Chalk drift can vanish. The bears' outline must read against Midnight or against Bear-shade or snow-shadow pieces, and the front must pass a greyscale test and a thumbnail test (front about 150 px wide, as on a store page) before G5. No spine colour edge may sit within 0.125 in of either fold: the bands run straight across from the back to the front.
 - Title in Alegreya ExtraBold on a torn Chalk paper piece, upper half, inside a 0.375 in safe zone from trim (KDP minimum is 0.125-0.25 in; K2, K3).
 - Horizontal Acacia Lantern Little Ones lockup, bottom of the front, at least 45 mm wide (minimum 35 mm), on Chalk or a calm flat area, with clear space.
 - No badges, no "bestseller" style bursts, no sparkle, no gradient sky (B5, B6, B14).
@@ -213,9 +219,9 @@ The route is not decided (skill: DesignCraft documents PDF only). Two options fo
 - **Colour is never the only carrier of meaning** (the night turn is also shown by the den, the bed and the lamp).
 - **Greyscale contrast test** on every pair helps low-vision readers and toddlers alike.
 
-## 12. Notes for the Illustrator's storyboard (none exists yet)
+## 12. Notes for the Illustrator's storyboard (v1 notes; settled at G4, see section 15)
 
-No `art/storyboard.md` yet, so no conflicts to report. Points that may collide with the art notes or the lane, to settle at G4:
+Written before the storyboard existed. Items 1, 4 and 5 now wait on the Chief Illustrator's rulings (G4 open issue 5); items 2, 3 and 6 were agreed at G4.
 
 1. **Refrain "in the same place every spread" vs alternating text page.** I mirror the bottom group to the outside corner of the text page. If the Chief Illustrator means the literal same spot on the spread (for example always bottom right), the pair cannot alternate sides on every spread. Needs the Chief Illustrator's ruling via the Head of Operations.
 2. **Pictogram vs manuscript vignettes.** The manuscript calls each toddler action a "vignette" and places 10-11's on the right-hand page. In this spec the vignette is the lane's fixed pictogram, on the text page. The Writer's placement note is overruled for layout; the content (toddler, rug, action) stays.
@@ -225,36 +231,36 @@ No `art/storyboard.md` yet, so no conflicts to report. Points that may collide w
 6. **Gutter:** no faces, eyes, hands or the baby animal within 0.5 in of the spine; no text within 0.75 in. Canvas spec below.
 7. **No letters in art**, including the map, quilt and any book or toy in the bedroom (B9).
 
-**Canvas spec for the Illustrator** (before thumbnails): spread canvas 17.25 x 8.75 in (two 8.5 in pages + 0.125 in outside bleed each side; 0.125 in top and bottom), 300 ppi = 5,175 x 2,625 px; single pages 8.625 x 8.75 in = 2,588 x 2,625 px; guides at trim, 0.5 in each side of the spine (art), 0.75 in each side (text), house margins (section 2), pictogram slot and refrain slot; page count 24; working colour RGB layered master, CMYK conversion by me with the intake ICC profile [TO VERIFY profile]. The Illustrator works in spreads; I split to single pages for export.
+**Canvas spec for the Illustrator** (before thumbnails): spread canvas 17.25 x 8.75 in (two 8.5 in pages + 0.125 in outside bleed each side; 0.125 in top and bottom), 300 ppi = 5,175 x 2,625 px; single pages 8.625 x 8.75 in = 2,588 x 2,625 px; guides at trim, 0.5 in each side of the spine (art), 0.75 in each side (text), house margins (section 2), the 6-column grid, the pictogram slot (outside column, 0.875-1.875 in above the bottom trim) and, **v2**, the bottom-group lines (refrain 2.194 in, prompt 1.639 in, count line 1.083 in above the bottom trim; calm zone 0.875-2.75 in). These replace the v1 "refrain baseline 1.625 in" guide. The top of the zone hardly moves; page count 24; working colour RGB layered master, CMYK conversion by me with the intake ICC profile [TO VERIFY profile]. The Illustrator works in spreads; I split to single pages for export.
 
 ## 13. Flatplan
 
 | Page | Side | Content | Words | Text (style) | Art | Bleed | Refrain | Pictogram | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| Cover | wrap | Front, spine, back | blurb ~55 | title ExtraBold; blurb 16 pt | one pair, front; small scene, back | yes, 0.125 in | n/a | n/a | spine 0.0563 in, no spine text; barcode box back lower right [TO VERIFY] |
+| Cover | wrap | Front, spine, back | blurb ~55 | title ExtraBold; blurb 16 pt | polar bear pair, front (v2); quilt band, back | yes, 0.125 in | n/a | n/a | spine 0.0563 in, no spine text; barcode box back lower right [TO VERIFY] |
 | 1 | R | Title page | 4 + lockup | 54 pt ExtraBold | small penguin pair | no | no | no | stacked lockup 40 mm |
 | 2 | L | Copyright, AI line, map, reading note | ~80 | 9/13, labels 12 pt | wordless map, seven tiny pairs | optional | no | no | |
 | 3 | R | Opener | 9 | 30/40 | seven small pairs, no ground | no | no | no | |
 | 4 | L | Penguin: pair | 0 | | Papa and chick, tall | yes | | | pair left |
-| 5 | R | Penguin: text | 21 | 30/40, 4 cols, top | ice band continues | yes | yes | waddle | |
-| 6 | L | Kangaroo: text | 26 | 30/40, 4 cols, upper third | red earth band, tail | yes | yes | hop | count line |
+| 5 | R | Penguin: text | 21 | 30/40, **5 cols** (1-5), top | ice band continues | yes | yes | waddle | |
+| 6 | L | Kangaroo: text | 26 | 30/40, 4 cols (2-5), upper third | red earth band, tail | yes | yes | hop | count line |
 | 7 | R | Kangaroo: pair | 0 | | Mama mid-hop, joey peeking | yes | | | pair right |
 | 8 | L | Elephant: pair | 0 | | herd wall, calf | yes | | | cropped by top edge |
-| 9 | R | Elephant: text | 28 | 30/40, 5 cols, top | herd backs cross fold | yes | yes | trunk swing | sound line +40 tracking |
-| 10 | L | Sea otter: text | 25 | 30/40, 3 cols, upper third | calm water | yes | yes | lie on back | |
-| 11 | R | Sea otter: pair | 0 | | small floating pair, wide water | yes | | | pair right |
+| 9 | R | Elephant: text | 28 | 30/40, 5 cols (1-5), **from n=4** | herd backs cross fold | yes | yes | trunk swing | sound line +40 tracking |
+| 10 | L | Sea otter: text | 25 | 30/40, **4 cols** (2-5), upper third | flat pale Sky tint under text | yes | yes | lie on back | |
+| 11 | R | Sea otter: pair | 0 | | long floating pair (40%), wide water | yes | | | pair right |
 | 12 | L | Orangutan: pair | 0 | | trunk, Mama climbing, baby clinging | yes | | | pair left |
-| 13 | R | Orangutan: text | 26 | 30/40, 4 cols, middle | leaves | yes | yes | hug | |
-| 14 | L | Swan: text | 22 | 30/40, 5 cols, upper third | river band | yes | yes | flap | long line on one line |
-| 15 | R | Swan: pair | 0 | | Mama swan, cygnets on back | yes | | | pair right |
-| 16 | L | Polar bear: pair | 0 | | round den, cub curled | yes | | | night begins |
-| 17 | R | Polar bear: text | 24 | 30/40, whisper 26/40, torn Chalk piece | Midnight, snow outside | yes | yes | yawn | |
-| 18 | L | The turn: text + 2 small scenes | 23 | 30/40, 3 cols, middle | carry, lean-in (small) | yes | yes | none | |
+| 13 | R | Orangutan: text | 26 | 30/40, 4 cols (1-4), middle | leaves | yes | yes | hug | |
+| 14 | L | Swan: text | 22 | 30/40, 5 cols (2-6), upper third | river band, flat pale under text | yes | yes | flap | long line on one line |
+| 15 | R | Swan: pair | 0 | | pen, cygnets between slightly lifted wings | yes | | | pair right |
+| 16 | L | Polar bear: pair | 0 | | round Den-shadow den in Chalk drift, cub curled | yes | | | night begins |
+| 17 | R | Polar bear: text | 24 | 30/40, whisper 26/40, 4 cols (1-4), torn Chalk piece holding bottom group and slot | Midnight, snow outside | yes | yes | yawn | |
+| 18 | L | The turn: text + 2 small scenes | 23 | 30/40, **4 cols** (2-5), **from n=3** | carry, lean-in (small, top band) | yes | yes | none | |
 | 19 | R | The turn: pair | 0 | | waddling side by side | yes | | | pair right |
-| 20 | L | Big hug: arms open | ~7 | 30/40, 3 cols | kneeling, arms wide | yes | no | none | two-beat spread |
-| 21 | R | Big hug: hug | ~11 | 30/40, 3 cols | the hug | yes | yes | none | |
-| 22-23 | spread | Goodnight | 23 | 30/40, 4 cols, torn Chalk piece, upper left | full-bleed bed and quilt | yes | **no** (lane exception) | none | slot left empty |
-| 24 | L | Last page | 5 | 30/40 in refrain slot | lamp, sleeping child, quilt | yes | yes (as closing line) | none | KDP end page? [TO VERIFY] |
+| 20 | L | Big hug: arms open | 7 | 30/40, 3 cols (2-4) | kneeling, arms wide | yes | no | none | two-beat spread |
+| 21 | R | Big hug: hug | 11 | 30/40, **4 cols** (1-4) | the hug | yes | yes | none | |
+| 22-23 | spread | Goodnight | 23 | 30/40, 4 cols, torn Chalk piece, upper left | full-bleed bed and quilt; Night wall behind heads | yes | **no** (lane exception) | none | no empty slot drawn |
+| 24 | L | Last page | 5 | 30/40 on n=10-11, cols 2-5 | nightlight, sleeping child and quilt in the middle band | yes | yes (as closing line) | none | KDP end page? [TO VERIFY] |
 
 Word total: 250 story words (manuscript v2). Pages with art and bleed: 2 (optional), 4-24 and cover.
 
@@ -267,8 +273,27 @@ Word total: 250 story words (manuscript v2). Pages with art and bleed: 2 (option
 5. Barcode area size not given on the fetched cover page: working 2.0 x 1.2 in lower right [TO VERIFY on template].
 6. Ebook route (Kindle Create vs EPUB 3 FXL) and the tools for it are not vetted: CSO and Chief IT Officer.
 7. Font files need to be brought into the repo through the Head of Operations or Chief IT Officer.
-8. Refrain/pictogram "same place" interpretation needs the Chief Illustrator (section 12 item 1).
+8. Refrain/pictogram "same place" interpretation (mirrored bottom group) needs the Chief Illustrator (section 12 item 1); the Illustrator agrees.
 9. Author credit and AI disclosure wording on page 2: Head of Operations and Mr P.
 10. Manuscript v2 is not yet G3-approved; any text change after G3 means I re-check line lengths and the flatplan.
 11. No Group Chief Book Designer format spec exists yet; the house margins and type sizes here are proposals for them.
 12. No ArtCraft app has been opened for this title; when I do, I record app and version (DesignCraft 0.22.0, PdfCraft 0.23.2, PhotoCraft 0.24.6, VectorCraft 0.25.3 pinned in the CSO install record) in `design/production-notes.md`, and the headless CLIs are not cleared (not installed).
+13. Line widths in v2 are estimates (0.174 in per character at 30 pt). Measure them in DesignCraft once the font files are in the repo; any block that comes out over widens by one column [TO VERIFY].
+14. 18-19 inset size (about 3.4 x 1.1 in) may be too small for the scenes to read; see the G4 condition for the options.
+
+## 15. Changes in v2 (G4 storyboard reconciliation, 2026-12-13)
+
+| # | Change | Source | Sections |
+|---|---|---|---|
+| 1 | Cover pair is the polar bear pair; greyscale and thumbnail test on the front; no spine colour edge near the folds | Illustrator proposal, accepted | 9, 13 |
+| 2 | Otter pair is a long horizontal at 40%, not small; text block 4 cols, not 3; flat pale Sky tint under text | Illustrator proposal accepted; 3-col block rejected (does not fit) | 6, 13 |
+| 3 | Night wall behind heads on 22-24; Midnight on window and floor | Illustrator proposal, accepted | 4, 6, 13 |
+| 4 | Elephant herd of four as one group; herd band in the top 1.7 in of page 9, 1 in clear; story starts n=4 | Illustrator proposal, accepted with a text move | 6, 13 |
+| 5 | Den is a Den-shadow circle in a Chalk drift; torn Chalk piece on 17 carries bottom group and slot | Illustrator proposal, accepted | 4, 6, 13 |
+| 6 | 20-21: parent left of centre; hug right of centre; page 21 text 4 cols | Illustrator proposal accepted; my width correction | 6, 13 |
+| 7 | 22-23: no empty slot drawn; quilt patches cross the fold, pair silhouettes do not | Illustrator proposal, clarified | 4, 6, 13 |
+| 8 | p24: child and quilt in the middle band, text below | storyboard table vs thumbnail: thumbnail accepted | 6, 13 |
+| 9 | Bottom group order follows the manuscript (refrain n=10, prompt n=11, count n=12); positions on the grid | my correction (v1 put the prompt above the refrain, against the manuscript) | 2, 12 |
+| 10 | Text-block left edge column 1 (right pages) / column 2 (left pages); 4-col minimum wherever the refrain appears | my correction (refrain does not fit 3 cols) | 2, 3, 5, 6, 13 |
+| 11 | Page 5 to 5 cols; page 18 to 4 cols from n=3 | my correction (line widths) | 6, 13 |
+| 12 | Rule 9: bands under text are flat pale tints; edges 0.25 in clear; crossing art 0.5 in clear | my rule, from storyboard horizons at 25% and 30% and the bands on 6, 9, 10, 14 | 4, 6 |

@@ -81,3 +81,31 @@ Storyboard vs flatplan: follows the Book Designer's layout sequence A D B C E C 
 - C. Person-led comparable check against *The Whatifs* (R21) before images are approved.
 - D. Book Designer's verdict on D1-D5 and minimum bubble size (my only view: D5 is replaced by change 3).
 - E. G3 conditions still open (human read-aloud, G1 record). Any text change reopens the storyboard.
+
+---
+
+## Review: lantern-heart-book-designer, 2026-12-13
+
+- Scope: **layout fit only** (page count, text space, gutter and safe zone), per my role. Read `art/storyboard.md`, `art/art-briefs.md`, the character-sheet size chart (section 9) and the Subject Expert's review, against `design/design-spec.md` and `manuscript/manuscript-v2.md`.
+- **Verdict: RETURNED** (my first return at G4). The storyboard fits the book: 32 pages, layout sequence A D B C E C A D B F G A, one full bleed, page 1 on the right, key art held 0.75 in off the spine, and the Fizz size chart matches my bubble table line for line. Five small layout changes below need edits to the storyboard and briefs. They can go in the same v2 as the Subject Expert's six.
+
+### Rulings on D1-D5 (spec updated to v1.1; full table in `design/design-spec.md` section 16)
+- **D1 accepted.** Sami in the middle third of the left page. The right third runs into the spine zone.
+- **D2 accepted,** on the condition in change 2 below.
+- **D3: no bubble on the cover. The live-text "What if...?" option is rejected:** it competes with the title at thumbnail size, and the bare cover is what sets us apart.
+- **D4 accepted** (0.3 H on spread 11, bubble table unchanged).
+- **D5 superseded** by the Subject Expert's change 3. One soap-dish spot, a low shelf beside the sink, for spreads 6-8. My "top corner" note is withdrawn.
+- Unlisted change accepted: on spread 9 the medium step is Sami practising. She is centred on the left page only.
+- **Minimum bubble size (open issue 8):** set in spec section 4a. Floor 1.25 x 0.6 in inside, with a minimum for each bubble. I send a bubble-text guide layer, and the outlines are drawn round it.
+
+### Required changes (numbered)
+1. **Spread 3: fix the contradiction.** The table says the sneaker reveal sits "top left", but the composition (and the brief) steps up from **lower left**. Keep the lower-left step-up. Delete "top left". Moment (a)'s text sits under it and ends at least 0.625 in above the bottom trim.
+2. **Spread 11: mark all three text areas as calm in the brief** (the brief names only the curtain). Curtain fold on the left page for the narration. Back wall, upper right, for "I AM THE SUN!". **Bare stage floor at lower outside right** for "A pair of work shoes...": no audience figures and no Mama in that corner. 30% tint or paler, no pencil texture or blooms under words. With the Subject Expert's change 5 (three-quarter side view), Sami stands beside the narration, not under it, and her pocket hand stays 0.75 in off the spine.
+3. **Spread 1: the backpack and the last lines collide.** The peg and backpack ("far right") and the page-turn lines ("lower outside right") share a corner. Put the peg and backpack above or inside of the last-line block, at least 0.5 in from the outside trim, with 0.25 in calm round the text.
+4. **Bare paper prints as pure white.** Add to the shared block (Canvas): in the flattened print copies bare paper is 0% ink. The paper-grain texture sits only inside washed and drawn areas, never as a full-page layer or #FFFDF7 fill. A full-page tint adds ink, bands on POD and leaves slivers at the trim (spec section 7). Spread 11 is the only fully painted page. The sRGB ebook copies may keep #FFFDF7.
+5. **Reserve bubble space from spec 4a in the briefs.** Spread 4 right page: the top 3.75 in stays calm for the 28 and 34 pt bubbles, with the under-table crop (socked feet) below. Spread 5: mirror glass at least 5.5 x 5.5 in inside the key-art zone, with a calm centre of at least 5.0 x 2.4 in. Add one line to the shared block: bubble outlines are drawn round the Book Designer's bubble-text guide, at or above the 4a minimums.
+
+### Conditions (not for v2; for the Head of Operations)
+- A. G4 layout fit is re-checked on the images (style frame, then roughs at size with the GUIDES layer), after Mr P's art decision.
+- B. Bubble sizes in 4a are estimates until I set the text in DesignCraft, which needs Alegreya installed (spec open issue 1).
+- C. Non-blocking note for the Group Chief Illustrator: the p3 brief says "feathered edge". That is fine for Fizz's wet-into-wet body, but not as a feathered or masked vignette edge (spec 6.2).

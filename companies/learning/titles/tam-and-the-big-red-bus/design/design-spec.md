@@ -1,6 +1,6 @@
 # Design spec: Tam and the Big Red Bus (Lantern First Readers, Stage 1)
 
-Owner: lantern-learning-book-designer (AI agent). Date: 2026-12-13. Status: draft for the Illustrator (canvas spec) and for G4 layout-fit review; not a gate submission.
+Owner: lantern-learning-book-designer (AI agent). Date: 2026-12-13. Status: draft for the Illustrator (canvas spec) and for G4 layout-fit review; not a gate submission. **v1.1, 2026-12-13:** flatplan and page rules updated after my G4 v1 review of the Illustrator's storyboard (see `G4-submission-v1.md`, Book Designer review).
 Lane: **Lane 7, Learning** (`hq/standards/2026-12-13-visual-lanes.md`): monoline pen line plus three overprinting spot inks on Paper.
 Sources read: `concept.md`, `plan.md`, `manuscript/manuscript-v2.md` and `story1-6.txt` (the checked text), `budget-draft.md`, `hq/policies/brand.md`, `hq/brand/companies/learning/`, the visual-lanes standard, the `group-design-books-with-designcraft-pdfcraft` skill, the CSO's ArtCraft review and `hq/security/tool-reviews.md`.
 No app has been opened. This file is the "spec first" step (skill step 1) and stands in for `design/spec.md`.
@@ -40,7 +40,7 @@ All measured from the trim edge. Mirror on left/right pages.
 | Columns | one column for story pages; a 4-column grid (gutter 0.2 in) for the sound chart, word lists and back matter | |
 
 ### The two zones of every story page
-- **Art window:** the top **5.125 in** of the trim, plus 0.125 in bleed at the top and the outside edge (and across the fold on the three planned panorama spreads, section 5). Art lives only here.
+- **Art window:** the top **5.125 in** of the trim, plus 0.125 in bleed at the top and the outside edge (and across the fold on the two planned panorama spreads, 12-13 and 34-35, section 5). Art lives only here.
 - **Text panel:** a band of Paper #FBF6EC across the bottom **3.375 in** of the trim, running into the bottom and outside bleed (and across the fold, so a spread reads as one continuous paper strip). **Same place and size on every story page**, as the lane and the concept require. Art never runs under it. The panel edge is a straight horizontal line; the art window's bottom edge is where art stops, with the lane's 0.2-0.4 mm registration offset allowed on the art side only.
 - Panel size is set by the longest pages: story 4 p6 and story 6 p6 have five lines. Five lines at 26/40 pt plus 0.3 in top padding and 0.45 in bottom margin = 3.33 in. Every other page has 1-4 lines and leaves calm Paper below; the first line always starts on the same baseline, so the child's eye knows where to go.
 
@@ -97,20 +97,21 @@ Text never on art, never across the fold, never within 0.75 in of the spine.
 ## 4. How type and art work together in Lane 7 (avoiding a templated look)
 The fixed panel is a reading aid, so all the variety goes into the art window, deliberately and by plan, not by chance:
 
-1. **Eight layouts for the art window, rotated so no layout appears on more than two pages in a row:**
+1. **Nine layouts for the art window, rotated so no layout appears on more than two pages in a row:**
    - **W** Wide establishing: full window to bleed, low horizon, figures small. Used at the start of each story (lane rule) and nowhere else in that story.
    - **M** Mid shot at Tam's eye level, hero off-centre (left or right third).
    - **C** Close-up crop: a face, hands or an object cropped by the window edge.
    - **S3** Strip of three panels inside the window, Paper gutters 4 mm, read left to right, for "and then, and then" beats.
    - **V** Vignette on Paper: figures with no background float on Paper, so the window and the panel read as one quiet page. Used for calm or big-joke beats.
-   - **P** Panorama: the art window crosses the fold on a spread (faces and Peg kept 0.5 in clear of the spine). Three in the book, one each in stories 2, 5 and 6.
+   - **H** High wide view: from above and behind, figures small, for a wide scene inside a story so W stays the story-start signal (p37). Added at G4.
+   - **P** Panorama: the art window crosses the fold on a spread (faces and Peg kept 0.5 in clear of the spine). Two in the book: stories 2 (12-13) and 5 (34-35). The S6 panorama was dropped at G4: in Kenya (left-hand traffic) the door side shows only on a bus facing left, so it cannot pull in left to right across the fold.
    - **T** Thought bubbles: picture-only bubbles (story 2 p3).
    - **J** Joke page: the biggest, simplest figures in the book on a flat ground of one ink (lane: "the biggest, simplest picture"). Last page of each story.
-2. **Hero position alternates** (left third / right third / small in a wide scene). Tam centred and front-facing on at most 1 page in 4 (B7); the flatplan names the position for each page.
+2. **Hero position alternates** (left third / right third / small in a wide scene). R3 on a left page and L3 on a right page are the spine side: figures there keep faces, hands and Peg at least 0.5 in from the spine. Tam centred and front-facing on at most 1 page in 4 (B7); the flatplan names the position for each page.
 3. **One lead ink per story**, so the six stories feel like six places, inside the fixed five-colour palette: S1 Sun yellow (a sunny room), S2 Hill green (Nan's plot), S3 Bus red (Dad's cap) on yellow sun, S4 Paper and white flour (the quietest, most open pages), S5 Hill green with the town small below, S6 Bus red.
 4. **Scale shifts at the page turn:** wide to close, close to wide; never two same-scale shots in a row inside a story (comics rule borrowed for rhythm).
 5. **Ground plane changes:** flat colour ground, Paper ground (vignette), horizon line, interior wall; at most three background elements per page (lane).
-6. **No letters, numbers or signs anywhere in the art**: newspaper as grey lines, the bus-stop sign a bus pictogram, the bus decoration patterns, stars and a lion only, market stalls by fruit and cloth. G5 re-runs the decodable check on laid-out pages.
+6. **No letters, numbers or signs anywhere in the art**: newspaper as grey lines, no bus-stop sign at all (shelter roof and bench show the stop; ruled at G4), the bus decoration patterns, stars and a lion only, market stalls by fruit and cloth. G5 re-runs the decodable check on laid-out pages.
 7. **Colour-blind safety:** Bus red and Hill green are nearly the same lightness (contrast 1.25:1), so a red bus on a green hill (S6 p5) can merge for red-green colour-blind readers. Always separate them with the line ink outline and a strip of Paper or Sun yellow (road, sky), and never use red against green as the only clue to anything.
 
 ---
@@ -129,41 +130,41 @@ Story pages run R-L-R-L-R-L for stories 1, 3, 5 and L-R-L-R-L-R for stories 2, 4
 | 4 | L | Sound chart "Sounds in this book" | - | none | faces story 1 p1 |
 | 5 | R | S1 p1 "Tam naps." | 2 + title | W: sunny room, Tam on mat small left, Peg asleep on sill right | lead ink yellow |
 | 6 | L | S1 p2 "Dad taps a pan." | 2 | M: Dad right third, pan by Tam's ear; Peg's eyes pop | sound lines only, no letters |
-| 7 | R | S1 p3 "Tam is mad." | 2 | C: Tam upright, arms folded, cropped at waist, left third | speaker shown by pose (open issue 3) |
+| 7 | R | S1 p3 "Tam is mad." | 2 | C: Tam upright, arms folded, cropped at waist, left third | speaker shown by pose and open mouth; only the speaker's mouth open (agreed at G4) |
 | 8 | L | S1 p4 "Dad sits." | 3 | S3: sits / sips / naps; Tam in doorway in panel 3 | one panel per line |
-| 9 | R | S1 p5 "Tam taps a pan." | 4 | M: Dad upright right, Tam left with pan and tin (no words on tin) | mirror of p3 |
+| 9 | R | S1 p5 "Tam taps a pan." | 4 | M: Dad upright right; pan and plain tin on a side table by Dad's ear, Tam left tapping each with the wooden spoon (no words on tin) | mirror of p7 (G4: Subject Expert condition 3) |
 | 10 | L | S1 p6 "Nan taps a pan!" | 3 | J: sofa sleepers, Nan big in doorway with the biggest pan, Peg on her shoulder | after turn |
 | 11 | R | Read it again, story 1 | list | Peg spot | |
 | 12 | L | S2 p1 "Nan and Tam dig." | 2 + title | **P (12-13)**: Nan's plot across the spread, sukuma wiki rows; Nan left page, Tam right page | lead ink green; faces 0.5 in from spine |
 | 13 | R | S2 p2 "Tam digs a pit." | 3 | P continued: Tam's spade on the pot rim, Tam pointing back to Nan | |
 | 14 | L | S2 p3 "Is it a map?" | 3 | T: three picture bubbles (map with dotted path and star, no X; tin can; dog); ear over the rim | one bubble per line, same order as the lines |
 | 15 | R | S2 p4 "Tam tips the pot." | 3 | M: Nan and Tam tilting the pot, low angle, both off-centre | ellipsis before the turn |
-| 16 | L | S2 p5 "It is a cat!" | 2 | C: ginger cat close, fur up; Nan and Tam leaning back at frame edge | after turn |
+| 16 | L | S2 p5 "It is a cat!" | 2 | C: ginger cat close R3 (spine side: keep 0.5 in clear), fur up; Nan and Tam leaning back at the outside edge; Peg small at the edge | after turn |
 | 17 | R | S2 p6 "The cat digs." | 4 | J: cat asleep in the pit, Tam in the pot, Peg on the rim | |
 | 18 | L | Read it again, story 2 | list | Peg spot | faces S3 p1 |
 | 19 | R | S3 p1 "Dad gets a red cap." | 2 + title | W: yard, bench, sun; Dad small, right | lead ink red on yellow; newspaper as grey lines |
-| 20 | L | S3 p2 "Peg runs up." | 3 | M with motion sequence: Peg up leg, arm, shoulder (three ghost positions in one image) | |
+| 20 | L | S3 p2 "Peg runs up." | 3 | M: Dad on bench R3 (spine side: Dad's face and Peg 0.5 in clear); one Peg settling on the cap, a dashed motion path from the ground up his leg, arm and shoulder | G4: one Peg, no ghost copies |
 | 21 | R | S3 p3 "Get up, Peg!" | 3 | C: Dad's face cross-eyed, Peg asleep on the cap; Tam enters at edge | |
 | 22 | L | S3 p4 "Tam tugs." | 4 | S3: Tam tugs / Dad tugs / cap comes off with Peg on it | nobody pulls Peg |
 | 23 | R | S3 p5 "Tam gets nuts in a cup." | 4 | M: cap on the ground, Tam pouring nuts left, Peg running right | |
 | 24 | L | S3 p6 "Dad gets the cap." | 4 | J: Dad smug, Peg back on top, Tam laughing small | after turn |
 | 25 | R | Read it again, story 3 | list | Peg spot | |
 | 26 | L | S4 p1 "Nan gets a big bag." | 3 + title | W: Nan's kitchen, Peg on the fridge, plain flour bag | lead: Paper and flour white; no oven |
-| 27 | R | S4 p2 "Tam tips the bag." | 2 | C: flour cloud, Tam's face peeking through | cloud is Paper with line, not a gradient |
+| 27 | R | S4 p2 "Tam tips the bag." | 2 | C: flour cloud, Tam's face peeking through; Peg's tail at the table edge | cloud is Paper with line, not a gradient |
 | 28 | L | S4 p3 "Peg the hen hops up." | 3 | M: Peg on table pecking; Nan's hand from the edge | |
 | 29 | R | S4 p4 "Peg is a mess." | 3 | S3: Peg / Tam / Nan, each whiter | one portrait per line |
 | 30 | L | S4 p5 "Nan and Tam pat the buns." | 3 | V: hands, dough, bun tin on Paper; no hot surface | |
-| 31 | R | S4 p6 "A bun." x3, "A bun?", "No! A hen!" | 5 | J: the bun tin in a row left to right, Peg as the last "bun"; Tam's finger | five panel lines, in the same left-to-right order as the cups. Writer's fallback "A bun, a bun, a bun." not needed (panel holds 5) |
+| 31 | R | S4 p6 "A bun." x3, "A bun?", "No! A hen!" | 5 | J: the bun tin, four cups left to right, three buns then floury Peg as the fourth "bun"; Tam's finger from the right | panel lines 1-4 match cups 1-4 in order; line 5 "No! A hen!" answers the whole row. Writer's fallback "A bun, a bun, a bun." not needed (panel holds 5) |
 | 32 | L | Read it again, story 4 | list | Peg spot | faces S5 p1 |
 | 33 | R | S5 p1 "A big hill!" | 3 + title | W: hill, path, flat-topped acacia at the top; Peg already on Dad's back | lead ink green |
 | 34 | L | S5 p2 "Up, up, up." | 4 | **P (34-35)**: the path climbs left to right across the spread; Tam ahead, Dad behind | |
 | 35 | R | S5 p3 "Dad sits on a rock." | 3 | P continued: Dad on rock, right of spine, Peg behind his head | Dad clear of the fold |
 | 36 | L | S5 p4 "Tam tugs Dad up." | 2 | M: Tam leaning back pulling, Dad rising | |
-| 37 | R | S5 p5 "Tam gets to the top." | 4 | W (top): town small below, Dad bent over, Peg half hidden | question on last line before the turn |
+| 37 | R | S5 p5 "Tam gets to the top." | 4 | H: summit from above and behind, town small below (roof blocks, no signs), Tam arms up, Dad bent over, Peg half hidden | question on last line before the turn; relabelled W to H at G4 |
 | 38 | L | S5 p6 "Peg sits on Dad!" | 1 | J: Dad straight, turned away, Peg on his back, Tam pointing | the only one-line page: big Paper area is intended |
 | 39 | R | Read it again, story 5 | list | Peg spot | |
-| 40 | L | S6 p1 "Nan and Tam sit and sit." | 3 + title | **P (40-41)**: bus shelter left, bus pulling in across the fold to the right; decoration patterns only | lead ink red; bus front stays out of the gutter |
-| 41 | R | S6 p2 "Nan gets on." | 3 | P continued: boarding at the door, Ken waving, passengers seated | |
+| 40 | L | S6 p1 "Nan and Tam sit and sit." | 3 + title | W: from the kerb; shelter (roof and bench, no sign) with Nan, Tam and Peg in L3 on the outside half; the bus arrives side-on **facing left**, door side toward us, entering from the spine side and heading for the shelter; decoration patterns only | lead ink red. Bus nose, door, Ken and all figures at least 0.5 in from the spine; only the bus's rear may meet the inside trim. G4: panorama dropped |
+| 41 | R | S6 p2 "Nan gets on." | 3 | C: close on the open front door from the kerb: Nan's foot on the step, Tam holding her hand, Peg hopping up behind; Ken waving through the door; two seated passengers | door and faces 0.5 in from the spine (left edge of this page) |
 | 42 | L | S6 p3 "No, Peg! Get off the bus!" | 3 | M: inside, Peg hopping seat back to Ken, bus parked, doors open | |
 | 43 | R | S6 p4 "Ken runs the bus." | 3 | C: Ken turned round, laughing, Peg on his cap, hands off wheel | |
 | 44 | L | S6 p5 "Ken pops Peg into his cap." | 3 | S3 (2 panels): cap-nest on front seat / bus going up the hill, same acacia | red bus on green hill: keep a Paper road and line between them |
@@ -172,7 +173,8 @@ Story pages run R-L-R-L-R-L for stories 1, 3, 5 and L-R-L-R-L-R for stories 2, 4
 | 47 | R | "Where is Peg?" answer key (grown-ups) and "Next: Stage 2" | - | small wordless thumbnails | grown-up text |
 | 48 | L | About Acacia Lantern Learning; stacked lockup; final picture: Peg asleep in Ken's cap | - | V | logo on Paper |
 
-Count of centred, front-facing Tam: planned 0 of 36 story pages (B7 limit 9). Panoramas: 3 spreads.
+Count of centred, front-facing Tam: planned 0 of 36 story pages (B7 limit 9). Panoramas: 2 spreads (12-13, 34-35). Peg appears on every story page, small and at the edge where the text does not name her (G4).
+Read-it-again Peg spots: about 1.5 in, in the outside bottom corner of the Paper page, clear of the word grid and 0.5 in inside trim.
 
 ---
 
@@ -184,7 +186,7 @@ Count of centred, front-facing Tam: planned 0 of 36 story pages (B7 limit 9). Pa
 - **No rich black** on text or lines. Rich black, if ever needed for a large dark area, stays under the 240% working limit.
 - **Paper panel #FBF6EC** prints as a very light tint on white KDP paper (the concept notes the paper is white). Very light tints can band or nearly disappear on digital presses [TO VERIFY with a proof copy, which is cost request 2 in `plan.md`]. If it bands, the fallback is to deepen the panel tint slightly; that needs the Chief Book Designer because Paper is a brand colour.
 - **Ink coverage:** check every page with Ghostscript `inkcov` (CLEARED in `hq/security/tool-reviews.md`) against 240%. Flat overprint areas are the most likely to run high.
-- **Images:** art at 300 ppi at final size: full page with bleed 2588 x 2625 px; art window (with top and outside bleed) 2588 x 1575 px; panorama windows double width less nothing (the fold is inside). The Illustrator keeps the RGB master; I convert to CMYK with the checked ICC profile and fix any out-of-gamut orange in the red-over-yellow overprint by eye.
+- **Images:** art at 300 ppi at final size: full page with bleed 2588 x 2625 px; art window (with top and outside bleed) 2588 x 1575 px; panorama windows (12-13, 34-35) 17.25 x 5.25 in = 5175 x 1575 px, with the fold line and a 0.5 in clear zone each side on the `GUIDES` layer. The Illustrator keeps the RGB master; I convert to CMYK with the checked ICC profile and fix any out-of-gamut orange in the red-over-yellow overprint by eye.
 
 ---
 
@@ -212,7 +214,7 @@ Built later from the KDP cover calculator template for 48 pp premium colour, whi
 | Barcode area | Back cover, lower right, **2 x 1.2 in** (50.8 x 30.5 mm), white, at least 0.25 in from spine and trim; keep a Paper/white box with no art | [KDP checked] G5HDYGP4BXLX4RUW; lower-right position [TO VERIFY on the template] |
 | Images | 300 ppi, CMYK, at 100% | [KDP checked] |
 
-- **Front:** the big red bus, side-on and slightly three-quarter, parked at the stop (decoration patterns, stars and a lion: no words, numbers or plates). Tam and Nan at the open door; Peg on Ken's cap seen in the windscreen. Nothing on the roof (G3 cliché ruling). Title on a calm Paper or Sun yellow sky area at the top, Alegreya Bold, never on the bus. Series line "Lantern First Readers · Stage 1" in Alegreya SC 500, Ink, 0.08em. **Horizontal Learning lockup** at least 35 mm wide on a Paper area, bottom outside corner, clear space respected. "Ages 4-6" small, near the series line.
+- **Front:** the big red bus, **pure side-on, facing left** (door side; a three-quarter view would show a number plate, B9; agreed at G4), parked at the stop on a Paper road, filling the lower two-thirds (decoration patterns, stars and a lion: no words, numbers or plates). Tam and Nan at the open front door in the front (left) third; Peg on Ken's cap seen through the cab side window. Nothing on the roof (G3 cliché ruling). Title on a calm Paper or Sun yellow sky area at the top, Alegreya Bold, never on the bus. Series line "Lantern First Readers · Stage 1" in Alegreya SC 500, Ink, 0.08em. **Horizontal Learning lockup** at least 35 mm wide on a Paper area, bottom outside corner, clear space respected. "Ages 4-6" small, near the series line.
 - **Back:** blurb space (about 60 words, grown-up text, Alegreya 12/17 pt) in the upper half on Paper; a strip "Sounds in this book: s a t p i n m d g o c k ck e u r h b f ff l ll ss" in Andika lowercase (the concept: name the sounds, not a programme); a small wordless picture of Peg; barcode box bottom right; horizontal or mark-alone lantern only if space allows minimum sizes.
 - **Colour:** Bus red leads the front, Sun yellow sky, Hill green ground with a Paper road between red and green (colour-blind rule).
 
@@ -239,16 +241,16 @@ Built later from the KDP cover calculator template for 48 pp premium colour, whi
 | Decodable check on layout | At G5 extract text from the print PDF (PdfCraft or Poppler `pdftotext`, cleared) and diff against `story1-6.txt`; Writer re-runs `decodable_check.py` |
 
 ## 11. Conflicts and notes for others
-- **Illustrator's storyboard:** `art/storyboard.md` does not exist yet, so there is nothing to compare. When it arrives I will check it against section 5 (layouts, hero positions, panoramas, page sides, 0.5 in fold clearance, art window 5.125 in high).
-- **Manuscript art notes vs lane (open issue 3):** the art notes ask for speech bubbles (S1 p3, S2 p2, S3 p3, S4 p1, S5 p1/p3/p4, S6 p3, S6 p6). The lane allows no lettering in art and the concept wants text in one fixed panel. My proposal: all speech stays in the panel in quotation marks; the art shows the speaker by pose and open mouth; no empty bubbles. Needs the Subject Expert's agreement at G4.
-- **S4 p6 bun lines:** the art note asks for one "A bun." under each bun. Putting text in the art window breaks the fixed panel. Proposal: five lines in the panel in the same left-to-right order as the cups; fallback line not needed.
+- **Illustrator's storyboard:** checked at G4 v1 (2026-12-13). Accepted: S6 panorama replaced by p40 W + p41 C; no bus-stop sign; p20 one Peg with a motion path; p37 relabelled H; cover pure side-on; Peg on every story page. Section 5 updated to match. Layout-fit conditions are in my review in `G4-submission-v1.md`.
+- **Manuscript art notes vs lane (open issue 3):** the art notes ask for speech bubbles (S1 p3, S2 p2, S3 p3, S4 p1, S5 p1/p3/p4, S6 p3, S6 p6). The lane allows no lettering in art and the concept wants text in one fixed panel. All speech stays in the panel in quotation marks; the art shows the speaker by pose and open mouth (only the speaker's mouth open); no empty bubbles. **Agreed by the Subject Expert and Illustrator at G4 v1.**
+- **S4 p6 bun lines:** the art note asks for one "A bun." under each bun. Putting text in the art window breaks the fixed panel. Ruled at G4: four cups match panel lines 1-4 in order; line 5 "No! A hen!" sits under them; fallback line not needed.
 - **S2 p3 thought bubbles:** pictures only; the map has a dotted path and a star, no X (G3 ruling).
 - Finance: confirm large-trim premium colour print cost at 48 pp (`budget-draft.md` was from memory).
 
 ## 12. Open issues (for my Head of Operations)
 1. **Andika** needs the Group Chief Book Designer's agreement (and Mr P if treated as a body-font change). Fallback specified: Alegreya Medium 28/42 pt, panel 3.5 in.
 2. **Reading-text black:** print in 100% K or a black-dominant Ink build instead of four-colour #2F2A25? Brand-colour question for the Chief Book Designer.
-3. **Speech bubbles** in the art notes conflict with the lane's no-lettering rule and the fixed panel (section 11).
+3. ~~Speech bubbles~~ **Closed at G4 v1:** no bubbles; speech in the panel (section 11).
 4. **Paper panel tint** may band on white paper; only a proof copy (cost request 2, Mr P) settles it.
 5. **Cover template and ICC profile** must come through condition-4 intake; I have downloaded nothing.
 6. **Folios:** page numbers are numbers on the page, though not in the art. Proposed only in the panel corner at 10 pt for grown-ups using the contents page; Subject Expert to confirm they do not confuse the decodable rule.
