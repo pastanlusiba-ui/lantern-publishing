@@ -5,7 +5,7 @@ Good morning, Mr P. You asked for a first-book plan for every company and finali
 ## 1. Overnight in five lines
 - All nine companies chose a first book, wrote a concept and a G0 submission, and passed company and HQ review.
 - Every company and all 13 HQ offices wrote down what they own and approve.
-- Honest gaps: work paused from 00:25 to 05:00 EAT because we hit the usage limit. Finance Expert budgets and Marketer outlines were still running at briefing time; they are the first tasks this week.
+- Honest gaps: work paused from 00:25 to 05:00 EAT because we hit the usage limit. Finance Expert budget drafts and Marketer outlines then ran and finished by 05:25 EAT (`budget-draft.md` and `marketing-outline.md` in each title folder). Every KDP price, print cost and royalty in them is still [TO VERIFY]; they are previews, not G2 or G6 submissions.
 - We did not use ChatGPT, because your Mac was closed. There was no second opinion.
 - Google and Amazon checks were blocked from the cloud, so much of the demand evidence is still marked [TO VERIFY].
 
@@ -47,7 +47,7 @@ All in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md` (D-S01 to D-S09)
 5. **"Lantern" in names.** The Comms Lead flags three names that use "Lantern" alone: the Play title, "Lantern First Readers" (Learning) and "A Lantern Bible Stories" (Faith). This is a brand question, so it is yours.
 6. **Andika font** for Learning's reading pages only (free). The Chief Book Designer recommends yes.
 7. **Formats.** KDP has no board books, and its hardcover needs about 75 pages [TO VERIFY]. So Little Ones starts as a paperback and Picture Books has no hardback. Do you accept that for the first books?
-8. **Cost requests** (rough sizes; the Finance Experts price them this week):
+8. **Cost requests** (rough sizes; each title's `budget-draft.md` has a first estimate and break-even, still to verify):
    - Printed proof copies, one per title: small, about $5-15 each [TO VERIFY].
    - Expert reader for Heart (psychologist or counsellor): medium [TO VERIFY].
    - Cultural readers: Swahili (Comics), Kenyan (Learning, Stories): small to medium each [TO VERIFY].
@@ -61,7 +61,7 @@ All in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md` (D-S01 to D-S09)
 When you have a moment: read-only Amazon and Google checks (title clashes first) that only your Mac can run. List: `hq/reviews/2026-12-13-demand-ranking.md`.
 
 ## 6. What happens this week
-- **Mon 14 Dec:** A06 budget and marketing outline first. The other Finance Experts and Marketers start.
+- **Mon 14 Dec:** Finance Experts check their draft KDP figures against the KDP calculator; Heads of Operations review the budget drafts and marketing outlines.
 - **Tue 15 Dec:** your A06 text OK. Title-uniqueness checks on all nine. Discover's Market Researcher signs off on choosing space over African animals.
 - **Wed 16 Dec:** the remaining budget drafts and marketing outlines are in. Clash checks finish, and any renames happen before writing starts.
 - **17-18 Dec:** G1 research briefs begin on greenlit titles. The CIO and CSO review Play's puzzle scripts.
