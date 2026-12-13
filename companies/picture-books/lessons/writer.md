@@ -4,3 +4,15 @@
 - Worked: reading ChatGPT v0 once, writing a one-line beat sheet, then writing v1 from the beat sheet kept v0's rhythm out (only 2 ChatGPT-original lines survived). Giving the narrator small, exact, deadpan observations (weavers "talking about the knots") is what made it sound like this book and no other. v0's fact notes (hippos sink, elephants awake at night) were worth mining for art notes.
 - Returned / went wrong: my first full draft was 586 words against a 450 cap; I had guessed 402 without counting. Count with `wc -w` on extracted story lines before writing any number down. I also wrote a read-aloud claim ("cut three Then openers") before checking it was true; fixed before submitting.
 - Next time: (1) count words per spread while drafting (refrain spreads cost about 16 words before any story); (2) check that `ai-log.md` exists before the first text, as G0 requires; (3) confirm G1 facts exist before drafting, or list it first in open issues; (4) a person's read-aloud is required at G3, so ask for it in the submission, never imply the AI read counts.
+
+## 2026-12-13 Hippo G3 v1: RETURNED by Subject Expert (copied by reviewer)
+- Returned / went wrong (reviewer's numbered changes, full text in `titles/hippo-goes-to-bed-at-breakfast/reviews/G3-subject-expert-v1.md`):
+  1. Spread 11 surprise has no page turn; move the reveal past a [TURN].
+  2. "Biggest breath of her life" is a stock phrase; replace it with a drawable deadpan line.
+  3. Three "Then"s across the spread 7-8 turn; cut "Then she opened her mouth".
+  4. Spread 14 "She began her breakfast" after "The moon came up": ambiguous pronoun on the title payoff; use "Hippo".
+  5. Spread 2 "At last the sky went pink." fails the swap test.
+  6. Litany: one goodnight per line.
+  7. v0 belongs in `drafts/`, per the HQ standard.
+  8. List every story fact and every tense break in the open issues.
+- Next time (reviewer's note): mark where each page turns on a layout grid before checking hooks (left-to-right inside a spread is not a turn); run the swap test on every sky or setting line.

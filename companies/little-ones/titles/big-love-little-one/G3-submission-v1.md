@@ -29,3 +29,20 @@ open issues:
 
 section 2.6 step 1 hit list: none on the story text. One hit in an art note ("nestled"), rewritten to "sitting in".
 read-aloud record: silent paced read by lantern-little-ones-writer (AI), 2026-12-13, untimed. Human read: not done (issue 1).
+
+---
+
+reviewer: lantern-little-ones-subject-expert
+date: 2026-12-13
+verdict: RETURNED
+changes required (full reasons and proposed lines in reviews/G3-subject-expert-v1.md):
+  1. 8-9: "who stays close?" -> "who keeps you close?" (the kept v0 line "Mama, with her trunk." no longer answers the question).
+  2. 14-15: singular call to match the refrain: "Little cygnet, little cygnet, / who carries you? / Papa does." (fallback "Mama does." per G1).
+  3. 10-11: "Can you lie back?" -> "Can you lie on your back?" (toddler phrase; matches the rug vignette).
+  4. 12-13: "Can you hold on tight?" -> "Can you hold on tight to me?" (hug in the words, not only the art; text follows a climb).
+  5. 20-21: replace the arms-wide measuring device ("Wide, and wider, / and wider still. / THIS big!"). It echoes Guess How Much I Love You, measures love (lane 4.1 never-1), and "wider still" is not plain speech. Make the open arms close into a hug (one option in the review). Concept line; my miss at G0.
+  6. 18-19: if 5 makes the hug the high point, "I hold you tight." -> "I keep you close." (echoes the elephant).
+  7. 22-23: "All done now. / Into bed you go." fails the swap test; replace with a book-only line (option: "Now curl up like the cub.").
+  8. Art and honesty fixes: toddler action vignette on 4-5, 6-7, 8-9, 16-17; all action vignettes on floor or rug, never a bed or sofa, plus a reading note; rumble reading note on 8-9; refrain appears on 10 units (40 words), not 11 (44); record the 22-23 refrain gap as a deliberate lane exception; add "Holding on to Mama." to the ai-log kept-lines list (5 kept lines).
+decisions: word count. The per-spread range governs, no cuts required, and the concept will be corrected to about 230-260 words (Head of Ops to tell the Chief Writer). Human read-aloud is not a G3 blocker for Little Ones under voice-lanes 2.6 step 3, but is recommended before G5 (Head of Ops to raise with Mr P).
+reason: Genuinely rewritten from v0, in lane, safe in intent, and every G0 condition met. But two transplanted or mismatched lines (1, 2), two prompts that are unclear or rely on the art for safety (3, 4), one comparable echo (5), and two stock bedtime lines (7) need fixing. Facts stay [TO VERIFY] until the G1 brief (16 Dec). Resubmit as G3-submission-v2.md.

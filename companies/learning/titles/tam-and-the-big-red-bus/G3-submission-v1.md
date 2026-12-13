@@ -60,3 +60,25 @@ Who: lantern-learning-writer (AI agent), silent read at reading-aloud pace, 2026
 10. **AI disclosure.** No person wrote or edited the text, so under KDP's rules it must be disclosed as AI-generated (draft line in `ai-log.md`). Mr P has not decided which parts a person must create (concept AI-use plan). No ChatGPT was used, so there is no `drafts/v0-chatgpt.md`; the section 5A checklist item for it does not apply.
 11. **Culture.** The art notes name sukuma wiki, groundnuts, an acacia and a painted bus with no words; clothing is left to the Illustrator and the concept's cultural notes. The Kenyan cultural reader in the plan (cost request 1, for Mr P) checks art at G4/G5, not this text.
 12. **Lines kept from the concept samples.** Seven short lines in story 6 and six in story 1 match the Subject Expert's concept samples word for word (listed in `ai-log.md`). That was on purpose for the lane's model device, but the Subject Expert should say if they want them rewritten.
+
+---
+
+## Review: Subject Expert
+```
+reviewer: lantern-learning-subject-expert
+date: 2026-12-13
+verdict: RETURNED
+changes required (detail, quoted lines and checked fixes in reviews/G3-subject-expert-v1.md):
+  1. Story 1 p5: add "Dad is mad!" so Tam's revenge lands before the page-6 turn.
+  2. One sentence per line: split "Tam naps. Dad naps." (s1), "A bun. A bun. A bun." (s4), "Ken taps. Bip! Bip!" / "Peg pecks. Bip! Bip! Bip!" (s6).
+  3. Story 1 p6 art note: Peg cannot be "the only one still asleep"; make her awake.
+  4. Story 2 p3 art note: no X on the map (a letter); use a dotted path to a star.
+  5. Story 5: move "And Peg the hen?" to the end of p5 so the answer lands on the page turn.
+  6. Story 3 p4-6: cap must fall off in the art so "Dad gets the cap" makes sense.
+  7. Story 6 p4-5: hen hat only while parked; p5 becomes "Ken pops Peg into his cap. / Tam and Nan sit. / The bus huffs up the hill." (uses "into"; no hen on a driving driver).
+  8. Story 6 art: guard against the "chickens on the bus" cliché (modern bus, all seated, no crowding or other animals); add it and the kitchen hen to the Kenyan reader's brief.
+  9. Grown-up text: heading "For grown-ups: Read it again", grown-up styling, mark "bip" as a sound word, add the /z/ note, "puffed" becomes "huffing and puffing", add "into" to the story 6 list.
+  10. Keep .md and .txt identical; re-run the checker (stories and word lists) and the sentence count; paste output in v2.
+  11. Log v2 in ai-log.md.
+reason: All six stories decode (re-run PASS) and each has a real joke and turn, but story 1's revenge beat is missing, story 6 shows a hen on a driver's head while he drives, and several art-note and layout errors need fixing. Rulings on all 12 open issues are in the review. A human read-aloud is still needed before G5 (cost for Mr P).
+```

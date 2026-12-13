@@ -56,3 +56,23 @@ Also: Grandpa's greeting is now "How do you do, Fizz?"; Sami herself asks a what
 9. **White space.** The lane says "some spreads" should be 20 words or fewer. Only spread 10 comes close (33). Staying at or below 750 words with 12 full beats left no room. If the Subject Expert wants a near-wordless spread, my suggestion is to move spread 11's opening ("Behind the curtain...") to pictures only, which saves about 20 words.
 10. **Mean sentence length 5.3** is at the bottom edge of the lane's 5-12 band. See Numbers above for why. I'd like the Subject Expert's ruling on whether the counter's method or the lane's target governs.
 11. **Not mine to close but affects the text:** title clearance on Amazon US/UK (Marketer, before G3 per plan risk 1); series name; Fizz's art must not look like comparable titles' worry creatures (G4).
+
+---
+
+reviewer: lantern-heart-subject-expert
+verdict: RETURNED
+changes required: (full text, examples and rulings in `reviews/G3-subject-expert-v1.md`)
+1. Spread 6: Sami names Fizz as a worry ("It's a worry. It fizzes. So it's called Fizz."). The word appears only once in the story now.
+2. Spread 7: the "Oops. Strong breath." joke praises a hard blow right after "soft and long". Move the joke onto Grandpa's candle ("Sleepy candle").
+3. Spread 7 and art: make the flower and candle doable (cupped hand plus one finger on the other hand).
+4. Spread 11: "put her hand over her pocket" reads as muffling. Use "patted her pocket".
+5. White space: cut spread 10 to 20 words or fewer (door and hall light go to the art). The proposal to cut spread 11's opening is rejected.
+6. Pancakes ending accepted on condition: seed pancakes once earlier (6 words or fewer; option a, spread 2 bus list, or option b, Mama on spread 12).
+7. Replace "Even the baby stopped to listen." (stock, and triumphal). Suggestion: "At the back door, two work shoes stopped running."
+8. Rewrite at least 3 of the 6 fronted-place sentences, including both inversions ("Into her backpack... dropped", "From inside... came").
+9. Fix "a voice no bigger than a crumb" and "two hugs waiting", and the dangling "Mama's [hug], still in her work shoes".
+10. Art notes: spread 5 mirror not scary (eyes in foam on the glass, normal reflection, bright); spread 4 squash comic; spread 6 nod or soap continuity; soap or soap dish; costume pocket.
+11. Tag "Praise the try, not the result." for G1. No back-matter claim changes until G1.
+Also accepted: "You can come. But I'm saying my line."; keep the squash; concept changes (a)-(e). Narration-only sentence length governs (mean 6.3: pass).
+Blocking, for the Head of Operations: (A) G1 not done; (B) a person must read the final text aloud before G3 approval (Mr P names who); (C) expert reader is a cost request for Mr P, not arranged.
+reason: A strong, sound rewrite with a real voice. The worry never vanishes and the caregiving is shown, not told. But the core tool has two accuracy slips (2, 4), the naming beat lacks the word "worry", there is no white-space spread, the ending needs a seed, and a few stock or machine-rhythm lines remain. G1 and a human read-aloud are prerequisites for approval in any case.

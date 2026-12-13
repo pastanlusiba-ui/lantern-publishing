@@ -53,3 +53,24 @@ open issues:
 9. **Spread 9** depends on art: a sleeping hippo that pushes up to breathe has to read clearly as asleep. Illustrator to confirm at G4.
 10. **Title clash check** still not done (moved to G1 by the Head of Operations).
 11. **Not my company:** the same ChatGPT reply also contains a full draft of Little Ones' *Big Love, Little One*. I did not copy it. Head of Operations may want to tell Little Ones it exists, so it is logged in their `ai-log.md` too.
+
+---
+
+## Review: Subject Expert
+
+```
+reviewer: lantern-picture-books-subject-expert
+date: 2026-12-13
+verdict: RETURNED
+changes required:
+  1. Spread 11: the surprise has no page turn ("She opened her mouth..." ends the left-hand page). Restructure: spread 10 ends "Hippo walked into the shallows."; spread 11 is the breath alone, ending "She opened her mouth..." at the foot of the right-hand page [TURN]; the sleeping monkey, mouth closing and Hhhhhhhh open spread 12 (tiptoe on 12-right or merged with the litany on 13). Update art notes and [TURN] marks.
+  2. Spread 11: replace the stock phrase "the biggest breath of her life" with a deadpan, drawable line (e.g. "She breathed in until she was even rounder than usual."). Keep "good-morning honk".
+  3. Spreads 7-8: three "Then"s across the turn. Cut the middle one: "She opened her mouth. It kept on opening."
+  4. Spread 14: "The moon came up. / She began her breakfast." "She" points back to the moon, and this is the title payoff. Use "Hippo began her breakfast." Keep "So you don't have to be." as the last line.
+  5. Spread 2: "At last the sky went pink." fails the swap test. Rewrite so the narrator treats dawn as bedtime as if obvious (e.g. "At last the sky went pink. Nearly bedtime.").
+  6. Spread 13: one goodnight per line (split "Goodnight, weavers. Goodnight, monkeys."). Re-run 2.6 checks and recount; stay at or under 450.
+  7. Move v0 to drafts/v0-chatgpt.md per the voice-lanes standard; update paths in ai-log, the manuscript header and v2 submission.
+  8. Open issues must list every story fact (ear and nostril closing, honk, weaver knots, hadada dawn calls and roosts, vervets sleeping in trees) and spread 12's present-tense aside as a second deliberate tense break.
+blocking conditions (Head of Operations to raise with Mr P; G3 cannot be approved until met): B1 G1 brief approved and every [TO VERIFY] sourced; B2 a person's timed read-aloud of the final text (family read-alouds are a cost request); B3 Mr P's decision on what a person must create or finish; B4 Chief Security Officer's vetting of ChatGPT.
+reason: Strong, specific deadpan draft with an identical refrain and a true wind-down. But the book's key surprise has no page turn, a few lines are generic or ambiguous, and G1 facts and a person's read-aloud are missing. Full review: reviews/G3-subject-expert-v1.md
+```

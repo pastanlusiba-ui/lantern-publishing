@@ -7,7 +7,7 @@ Acacia Lantern Little Ones. Subject Expert, 13 Dec 2026 (overnight sprint, step 
 - **One-line pitch:** Seven animal parents from around the world show their babies love in seven real ways, and then a toddler finds out who loves *them*, in a gentle question-and-answer read-aloud with a refrain toddlers can say.
 - **Age band:** 18 months to 3 years, read together with an adult. Pages are paper, so not for unsupervised babies.
 - **Format:** KDP paperback, 8.5 x 8.5 in square trim, premium colour, 24 pages (KDP minimum), with bleed. Kindle fixed-layout ebook from the same files. No board book: KDP doesn't offer one (see demand file).
-- **Text:** about 20-30 words per spread, about 220 words total. Large type, 26 pt or more (final size set by the Book Designer).
+- **Text:** about 20-30 words per spread, about 230-260 words total (corrected 2026-12-13 at G3 by the Subject Expert: the original "about 220" conflicted with the per-spread range; the per-spread range governs). Large type, 26 pt or more (final size set by the Book Designer).
 
 ## Reader need
 A short, warm "I love you" read-aloud and gift: the biggest proven baby/toddler cluster (*I Love You to the Moon and Back*, 485k US units in 2025; Nicola Edwards' *You're My Little...* series, 8 titles at 100k+; demand file). The profile asks for books written for toddlers from the start, with rhythm, repetition and large fonts.
