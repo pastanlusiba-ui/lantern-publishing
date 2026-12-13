@@ -203,7 +203,7 @@ Unit = Sami's head height H. Width of Fizz's body (not counting bubble).
 
 ```
 Spread:  p3  1   2   3a  3b  3c  4    5     6a  6b  7   8   9   10  11  12
-Width H: .3  .3  .3  .35 .5  .7  1.2  2.4*  .6  .4  .4  .4  .3  .2  .2  .2
+Width H: .3  .3  .3  .35 .5  .7  1.2  2.4*  .6  .4  .4  .4  .3  .2  .3  .2
          .   .   .   .   :   :   #    ####  :   .   .   .   .   .   .   .
          Fizz grows ------------> peak    named -> calm ----> sleepy, pocket
 * spread 5: Fizz is the foam on the mirror; 2.4 H is the spread of the foam eyes and bubbles,
@@ -314,3 +314,13 @@ Classmates: five different head shapes and hairstyles as listed. If two heads co
 - Wheelchair: large rear wheels with push rims, small front casters, footplate [R16].
 - Hearing aid: behind-the-ear body, tube, earmould [R17].
 - Skin: proposed set in 0.2; all values for Subject Expert approval against life references.
+
+---
+
+## 9. Completion notes (resumed session, 2026-12-13)
+
+- Sheet checked against the lane 3 G4 checklist after the earlier session was cut off: sections 0-8 were complete; no section redone.
+- **One change:** Fizz on spread 11 is now **0.3 H** (was 0.2 H). The manuscript gives Fizz a "small" bubble there (17 pt in the Book Designer's table), one step up from sleepy spread 10. A worry that rises a little backstage is truer than a flat line, and it keeps Fizz's size and bubble size in step (design-spec section 6.3). Spread 12 returns to 0.2 H.
+- **Fizz size chart vs bubble table (line by line):** p3 none · 1 none (no line) · 2 0.3 H / 14 pt · 3a 0.35 / 17 · 3b 0.5 / 20 · 3c 0.7 / 23 · 4 1.2 / 28 and 34 Bold · 5 2.4 (foam) / 44 Bold · 6 0.6 then 0.4 / 17 · 7-8 0.4 / none · 9 0.3 / none · 10 0.2 / 14 · 11 0.3 / 17 · 12 0.2 / 14. Matches `design/design-spec.md` section 4.
+- References [R6]-[R21] are now listed in `references.md`. Gaps there (R10, R14, R15: no life-photo set chosen yet) are open issues in the G4 submission.
+- Proportion grids are given in words (head-heights per character). The drawn grid is part of the model sheet a person or a cleared app makes; not done today.

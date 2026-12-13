@@ -23,7 +23,7 @@
 
 - **Tint** = a palette colour mixed with SUN CREAM. **Shade** = a palette colour mixed with NIGHT INDIGO. Nothing else.
 - **Broken colour, not new mixes.** Where a creature needs an in-between colour (grey-brown ibis, grizzled vervet, grey elephant), paint one palette colour (or its tint/shade) and dry-brush a second over it so both show. An eyedropper then lands on palette values, and the in-between colour happens in the eye. This is also how gouache really looks, and it stops the smooth "blended" AI finish (B2, B13).
-- Each character gets a **locked swatch set** below, with tint/shade steps named T1-T3 (25, 50, 75% SUN CREAM) and S1-S3 (25, 50, 75% NIGHT INDIGO). The hex values for each step are to be computed and pasted into the VectorCraft swatch library once, then never typed by hand again.
+- Each character gets a **locked swatch set** below, with tint/shade steps named T0 (the pure palette colour), T1-T3 (25, 50, 75% SUN CREAM) and S1-S3 (25, 50, 75% NIGHT INDIGO). The hex values for each step are to be computed and pasted into the VectorCraft swatch library once, then never typed by hand again.
 - Skin set (lane rule 3): **N/A**. There are no people in this book.
 - HIPPO MAUVE is used on Hippo and nowhere else, so she always reads as herself. It is a grey-mauve, never lilac (lilac belongs to Heart, lane 3).
 
@@ -158,7 +158,7 @@ Do not paint the red "blood sweat" secretion (R10): children would read it as bl
 ### 2.2 Palette
 | Part | Swatch |
 |---|---|
-| Body (grey-brown, R13) | RIVER MUD S1 base with HIPPO MAUVE dry-brush? **No: HIPPO MAUVE is Hippo's only.** Use RIVER MUD S1 base with NIGHT INDIGO T2 dry-brushed over it (broken grey-brown) |
+| Body (grey-brown, R13) | RIVER MUD S1 base with NIGHT INDIGO T2 dry-brushed over it (broken grey-brown). Not HIPPO MAUVE: that is Hippo's only |
 | Wing-covert patch (green/purple sheen in life, R13) | a flat patch of PAPYRUS S1. **Painted flat. No iridescence, no sheen** (B2) |
 | White cheek stripe ("moustache") | SUN CREAM, one short dry stroke under the eye, not reaching the bill corner (R13) |
 | Bill | NIGHT INDIGO S2, with a DAWN CORAL ridge on the top of the upper bill's base half (breeding season, R13) |
@@ -194,7 +194,7 @@ Choice: **village weaver**, because the male's black face mask gives a clear, di
 ### 3.2 Palette
 | Part | Swatch |
 |---|---|
-| Male body and underparts (yellow in life) | SUN CREAM S1? **No: shades go towards indigo and turn it green-grey.** Use DAWN CORAL T3 (a warm pale gold, as the lane says: "Sun cream shaded towards Dawn coral") with SUN CREAM dry-brush on the belly |
+| Male body and underparts (yellow in life) | DAWN CORAL T3 (a warm pale gold, as the lane says: "Sun cream shaded towards Dawn coral") with SUN CREAM dry-brush on the belly. Not SUN CREAM S1: indigo shading turns it green-grey |
 | Wings | DAWN CORAL T3 with NIGHT INDIGO S2 broken strokes for the black wing markings |
 | Face mask (black head) | NIGHT INDIGO S2, edged with a RIVER MUD stroke at the nape (chestnut edge) |
 | Bill | NIGHT INDIGO S3 |
@@ -260,10 +260,10 @@ Roofed oval or kidney shape, hanging below a fork in a branch, **entrance at the
 ### 5.2 Palette
 | Part | Swatch |
 |---|---|
-| Body (grey, R18) | NIGHT INDIGO T3 (a cool grey, clearly not HIPPO MAUVE) |
+| Body (grey, R18) | NIGHT INDIGO T2 #918A87 (neutral grey), shadow side NIGHT INDIGO T1 #605E70. Corrected 2026-12-13 after computing the steps: T3 is beige, not grey. T2 sits close in value to HIPPO MAUVE, so on spread 6 the elephants stay on the bank (light, dusty) and Hippo is wet (HIPPO MAUVE S2, darker); check the pair in greyscale |
 | Dust and mud on legs and back | RIVER MUD T1 dry-brush |
-| Wet skin after spraying | NIGHT INDIGO T2 flat patches, no sheen |
-| Inside ears | DAWN CORAL T3 thin edge, only when backlit by nothing: never glow |
+| Wet skin after spraying | NIGHT INDIGO T1 flat patches, no sheen |
+| Inside ears | DAWN CORAL T3 thin flat edge; never a glow or backlight (B5) |
 | Tusks | SUN CREAM S1 (ivory toned down), flat |
 | Eyes | NIGHT INDIGO S3, no catchlight, small, with 2-3 lash strokes on the calf only |
 | Spray | SUN CREAM T0 and NIGHT INDIGO T2 in stylised drop and band shapes (water as pattern, lane 2), never photographic spray or mist (B5) |
@@ -332,3 +332,37 @@ Fish do not act. Only: curious approach (nose to Hippo, spread 8); just below th
 | 14 | small, munching | grass in mouth corners (echo of 1) | Hippo | night, moon |
 
 Small monkey's tuft: spreads 5, 12, 13. Half fig: spreads 12, 13. Fig tree position: bank, right of the river bend, every time it appears.
+
+---
+
+## 9. Finishing notes (added 2026-12-13, second session)
+
+### 9.1 Turnarounds for the supporting cast
+Every recurring creature gets front, three-quarter, side and back on its sheet (lane rule 5):
+- **Vervets:** side (walking on all fours, tail arc), three-quarter sitting (main acting view), front (face ring reads as a pale oval), back (tail rising from the base of the spine, never mid-back: B10). Small monkey: same four views, tuft visible in all.
+- **Elephants:** side (concave back, ear over shoulder), three-quarter (both tusks visible on adults), front (ears spread, trunk centred; used small only), back (rump, tail with tuft, ear edges showing). Calf: same four views, always overlapping an adult's leg.
+- **Weaver:** side perched, three-quarter perched, front (mask and cone bill), back, plus hanging-upside-down at nest entrance.
+- **Fish:** side and three-quarter only (front and back are not used in the book); recorded as N/A.
+
+### 9.2 Five expressions rule
+Hippo 8, ibises 5, weavers 5, vervets 5, elephants 5. Fish: N/A by design (fish do not act; two poses only). Subject Expert to confirm the N/A.
+
+### 9.3 Head-swap test (B4), on paper
+Result on the line-up in 0.3: **Pass in plan.** Box head (Hippo), scimitar bill (ibis), cone bill plus mask (weaver), black face in pale ring (vervet), ears plus trunk (elephant), spindle with low mouth (fish). To be repeated on the drawn sheet.
+
+### 9.4 Avoid-list check
+The concept names no specific characters to avoid. Rule kept: Hippo must not resemble any published or animated hippo character. Our identifiers (grey-mauve, box muzzle, lid-only acting, no clothes, no props, female, smile crease on left only) are chosen to be our own. Subject Expert to run a resemblance check on the drawn sheet; names of other characters are kept out of every brief and prompt (lane rule 1).
+
+### 9.5 What is still missing (open for G4)
+1. The **drawn** model sheet (VectorCraft 0.25.3, pinned and notarized per the CSO install record) with turnarounds, expressions and proportion grid. Not started: today is words only.
+2. Swatch steps below were computed by straight sRGB mixing (script, 2026-12-13). Load them into the VectorCraft swatch library once and check them on screen there; the app's values win if they differ. (SUN CREAM tints and NIGHT INDIGO shades are the colour itself; NIGHT INDIGO T3 and SUN CREAM S3 meet in the middle.)
+
+| Colour | S3 | S2 | S1 | T0 | T1 | T2 | T3 |
+|---|---|---|---|---|---|---|---|
+| RIVER MUD | #453B52 | #5C464A | #735042 | #8A5A3B | #A47C5A | #BF9E78 | #DAC196 |
+| HIPPO MAUVE | #464366 | #5D5674 | #746882 | #8C7A8F | #A69498 | #C0AEA2 | #DAC9AC |
+| PAPYRUS | #414B51 | #54664A | #678042 | #7A9A3A | #98AC59 | #B7BE78 | #D6D196 |
+| DAWN CORAL | #5D4559 | #8C5A5A | #BA6E5A | #E9825A | #EC9A71 | #EEB288 | #F1CB9E |
+| NIGHT INDIGO | #2E3159 | #2E3159 | #2E3159 | #2E3159 | #605E70 | #918A87 | #C2B69E |
+| SUN CREAM | #605E70 | #918A87 | #C2B69E | #F4E3B5 | #F4E3B5 | #F4E3B5 | #F4E3B5 |
+3. Second sources marked [TO VERIFY] / [ONE SOURCE] above and in `references.md` section C.

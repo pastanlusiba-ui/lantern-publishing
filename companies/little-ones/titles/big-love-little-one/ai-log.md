@@ -45,4 +45,10 @@ Per `hq/policies/ai-and-rights.md` and `hq/standards/2026-12-13-voice-lanes.md` 
 - ChatGPT has no entry in `hq/security/tool-reviews.md` (checked 2026-12-13). Its vetting by the Chief Security Officer and Chief IT Officer is open (`security.md` rule 5).
 
 ## Images
-No images made yet.
+No images made yet (2026-12-13). No image tool was used; PhotoCraft and VectorCraft were not opened.
+
+| Date | Part | Tool / who | What it produced | What a person changed |
+|---|---|---|---|---|
+| 2026-12-13 | `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, `art/references.md` | lantern-little-ones-illustrator (Claude, AI agent); WebSearch for reference links | written model sheets, palette hexes, ASCII thumbnails, art briefs, reference list (text only) | none yet |
+
+Until Mr P decides the human-vs-AI art policy, any image an agent makes from these briefs counts as AI-generated. Recommended for a person to create or finish: paper texture library, style frame, family hair and faces, final anatomy and palette checks.

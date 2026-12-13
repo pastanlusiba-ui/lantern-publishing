@@ -64,3 +64,12 @@ Re-run on v2 story lines against `drafts/v0-chatgpt.md`. No new matches. Still 2
 
 ### Person check
 Still none. No person has written, edited or read any of the text. The disclosure line above stays a draft until Mr P decides what a person creates or finishes (`plan.md` decision 2).
+
+## 2026-12-13: G4 art package in words (Illustrator, AI agent)
+
+- Tool: lantern-picture-books-illustrator (Claude, an AI agent), with WebSearch/WebFetch for references. Not a person.
+- **Images made: none.** No image tool, PhotoCraft or VectorCraft was used. No outside image was downloaded or used as input.
+- Outputs (text and ASCII diagrams only): `art/character-sheets.md` (begun in an earlier session, finished today: section 9, computed swatch steps, elephant grey corrected), `art/storyboard.md`, `art/art-briefs.md`, `art/references.md`, `G4-submission-v1.md`.
+- Swatch T/S hexes computed by a short Python sRGB mix in the shell (not saved as a script).
+- Texture library: not made yet; to be named here when it is.
+- Person check: none. Disclosure: any art later made from these briefs by an agent counts as AI-generated.

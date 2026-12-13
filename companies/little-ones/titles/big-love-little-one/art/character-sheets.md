@@ -283,7 +283,8 @@ The action pictogram on every animal spread (lane 1 composition rule) is **the s
 
 | Page | Characters | What must stay the same | What changes here |
 |---|---|---|---|
-| p1 | none (quilt patch motif) | quilt patch shapes are the same as 22-24 | |
+| Cover | Mama polar bear, cub (outside the den, on snow) | same as 16-17 model sheet | outside the den: Midnight sky, torn Chalk flakes |
+| p1 | Papa penguin, chick, small (design spec section 6) | same as 4-5 | |
 | p2 | seven baby animals as map markers | same silhouettes as their spreads, small | |
 | p3 | seven pairs, small | each pair matches its spread's model sheet; same colours | |
 | 4-5 | Papa penguin, chick; toddler pictogram (waddle) | chick on Papa's feet under the fold | |
