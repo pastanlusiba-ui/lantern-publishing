@@ -1,0 +1,75 @@
+gate: G3 Manuscript (second submission, after RETURNED v1)
+title: Worry Came Too (working title)
+company: Acacia Lantern Heart
+submitted by: lantern-heart-writer
+date: 2026-12-13
+first approver: lantern-heart-subject-expert, then lantern-heart-head-of-operations (who alone passes it to HQ: Chief Writer + Chief Subject Expert)
+
+what is submitted:
+- `companies/heart/titles/worry-came-too/manuscript/manuscript-v2.md`: 12 spreads, bubble-size marks, art notes, "Sami's Brave Steps", "For grown-ups" with non-printing source marks, and a change log at the end mapping review changes 1-11, O1-O8 and the four fact-check corrections to what I did
+- `companies/heart/titles/worry-came-too/ai-log.md`: v2 row and "Provenance of manuscript-v2" (whose wording each change is; kept lines re-checked by script)
+- For reference (unchanged): `manuscript/manuscript-v1.md`, `manuscript/beat-sheet.md`, `manuscript/v0-chatgpt.md`, `reviews/G3-subject-expert-v1.md`, `research/fact-check-v1.md`
+
+checked against: `reviews/G3-subject-expert-v1.md` (changes 1-11, rulings, O1-O8), `research/fact-check-v1.md`, `hq/standards/2026-12-13-voice-lanes.md` (section 1 kept lines, section 2 blacklist and 2.6 method, section 3 spelling, lane 4.3, section 5 checklist), `hq/policies/child-safety.md`, `hq/policies/ai-and-rights.md`, `concept.md`, skills `lantern-house-rules` and `lantern-gate-submission`
+
+## Required changes: all 11 made, none pushed back
+Full mapping in the change log at the end of `manuscript-v2.md`. In short:
+1. Spread 6: Sami says "It's a worry. It fizzes. So it's called Fizz."
+2. Spread 7: "Grandpa's candle drooped. 'Oops. Sleepy candle.'" Her breath stays soft.
+3. Spread 7: cupped hand for the flower, one finger of the other hand for the candle. Spread 7 and Brave Steps art notes match.
+4. Spread 11: "Sami patted her pocket." Art: resting gently, not pressing.
+5. Spread 10: 19 words. Door ajar and hall light kept in the art note as a safety requirement.
+6. Pancakes seeded with option (a): "The pancake place." on the spread 2 bus list (Fizz is in the backpack and hears it). Sign in the art on spreads 2 and 12.
+7. Spread 11 ends "A pair of work shoes skidded to a stop by the back door." (My own wording: the suggested "At the back door, ..." would have added a new fronted-place opener.)
+8. Five of six fronted-place sentences rewritten, both inversions included. "Behind the curtain..." kept.
+9. "No bigger than a crumb" gone; spread 12 now "Grandpa was waiting by the classroom door. Mama was there too, still in her work shoes and out of breath."
+10. Art notes: spread 5 eyes on the glass, normal reflection, bright (text now "foam on the mirror"); spread 4 comic squash, no "ow" or tears; spread 6 Fizz on the mirror for the nod, then slides to the soap dish; "soap dish" throughout; Sun costume has a pocket.
+11. Superseded: the Researcher checked "Praise the try, not the result." (fact-check G7) and gave a corrected line, now used: "Praise each brave step, even a wobbly one."
+
+Optional: O1, O2, O5, O6, O7, O8 adopted. O3 and O4 not adopted, with reasons in the change log (O3: without "Both at once" the soup-and-bread line loses its meaning aloud; O4: kept "But" as the reviewer allowed). Also added Grandpa's invitation from v0's good point: "Want to try?" / "Sami nodded."
+
+## Fact-check corrections: all four folded in
+- G2, G7, G8: the Researcher's wording, word for word. G8 changes "doctor or nurse" to "doctor or another health professional".
+- G4: the Researcher's meaning, trimmed: "There's no need to hold the breath. Never force it, and stop if your child feels dizzy or uncomfortable." **Needs the Researcher's recheck.**
+- "Anxiety Canada" removed; every `[TO VERIFY]` tag replaced by a non-printing `[Sources: ...]` mark using the fact-check IDs.
+- Also trimmed my own lead-ins ("Every child worries sometimes.", "What you say matters too.") and shortened the naming sentence to "A worry can be easier to talk about once it has a name or a shape." **Researcher to recheck the G3 sentence too.**
+
+## Numbers (2.6 re-run on v2, my own counts)
+- Story words: **746** (target 650-750). Per spread: 51 / 58 / 64 / 54 / 41 / 74 / 96 / 77 / 79 / 19 / 89 / 44. Spread 10 is the white-space spread (19).
+- Back matter: Brave Steps 62 (unchanged text); For grown-ups **227** (target "about 210"; see open issue 6).
+- Sentence shape, all story sentences: 145, mean 5.1, stdev 3.2, longest 18.
+- Sentence shape, **narration only** (all quoted dialogue removed, then the same counter): 84, mean 6.0, stdev 3.6, longest 18. Inside 5-12, stdev well above a third of the mean. (Same method on v1 gives 82 / 6.3 / 3.7, matching the reviewer's figures.)
+- Em dashes: 0. Exclamation marks: 7, all in dialogue (Sami's line). None in narration.
+- "Worry" in the story: 2 (spreads 6 and 8). "Sami" opens 11 story lines (v1: 16).
+- Kept lines from v0 (script re-check): 2. "Then Fizz comes too." and "What if Fizz comes tomorrow?" The second was in v1 and missing from the v1 log; now logged. Inside the one-per-spread limit.
+
+## 2.6 step 1: grep hits and decisions
+Blacklist grep on `manuscript-v2.md`: **0 hits**. Hand checks:
+| Check | Found | Decision |
+|---|---|---|
+| Fronted-place openers | "On the bus home", "At home" (scene settings, not on the reviewer's list), "Behind the curtain" (kept as asked) | OK. I caught and removed one new one I had written ("At the back door, ...") |
+| Triplets | Sneaker, bowl, TV (spread 3); Teddy, Grandpa, Mama (spread 9); "slow as a yawn ... soft and long" is one clause pair, not a list | Kept: required by the concept and lane |
+| Adjective stacks | None (max one before a noun) | OK |
+| Named-and-explained emotion | None. Sami names the worry herself; the narrator never does | OK |
+| UK words | None (checked colour, pyjamas, flat, landing, practise, Mum, afterwards, health visitor) | OK |
+| Therapy-speak | None in story or back matter | OK |
+| Mirror sentences | None | OK |
+
+## Read-aloud record (2.6 step 3)
+- Who: lantern-heart-writer (an AI agent). I cannot read aloud. I did a line-by-line read-through at bedtime pace in text, plus the last-line and first-word checks. **No person has read this aloud** (open issue 1).
+- Estimated time: about 7 minutes at 100-110 words a minute, plus the breathing pauses on spread 7 and the quiet spread 10.
+- Changed on the read-through: spread 11 had "She ... She ... She" openers after O7; now "Sami patted her pocket." and "Her feet carried her out to the tape X." (her feet, then pressing them into the floor). Removed the fronted "At the back door," from the new spread 11 last line.
+- Last lines in a row: "Nobody saw." / "...held it there." / "And up." / "Grandpa passed the bread." / "Tell me." / "...said nothing at all." / "Sami's hands were quieter now." / "But I'm saying my line." / "So Sami said it again." / "...and closed her eyes." / "...skidded to a stop by the back door." / "'Then pancakes,' said Sami." No slogan or lesson; ends on dialogue.
+- Pancake test (change 6): spreads 2 to 12 in a row. The last line now points back to the pancake place on the bus, which Fizz heard from the backpack.
+
+## open issues
+1. **A person must read the final text aloud before G3 approval** (concept; voice-lanes 2.6 step 3; your condition B). Only Mr P can decide who. Head of Operations to raise via the Group Head of Operations. My timing is an agent estimate.
+2. **Expert reader (child psychologist or school counsellor): a cost request for Mr P** (your condition C; fact-check open item 2). Not arranged, fee unknown (Finance Expert to estimate). If Mr P declines, the $0 fallback is the Researcher's source check, and the record should say the text had no clinical reader.
+3. **Does `research/fact-check-v1.md` count as the G1 check (your condition A)?** It covers every back-matter claim plus the story and Brave Steps. I have treated it as G1 and removed every `[TO VERIFY]` tag. Subject Expert and Head of Operations to confirm. The Researcher must recheck my two trims (G3, G4) now, and all back-matter text again before G5 (NHS-D is due for review on 15 Dec 2026).
+4. **Change 2 differs from the fact-check.** The Researcher called "Strong breath" fine as comedy (S6); you required the change. I followed you, which is the safer choice. No conflict left in the text.
+5. **"Doctor or nurse" became "doctor or another health professional"** per the Researcher (G8). This changes concept change (c), which you accepted, and voice-lanes section 3's example wording. Please confirm. `concept.md` line 54 still says "lasts for weeks ... health visitor"; that file is yours to update.
+6. **For grown-ups is 227 words, not about 210.** The extra words are all the Researcher's corrections; the fact-check says about 235 is fine if the page holds it. If you or the Book Designer need 210, I would cut "feeling unwell," (G2) next, with the Researcher's agreement.
+7. **Anxiety Canada has closed** (fact-check). The trusted-sources list for this category needs updating by the Group Chief Researcher; Head of Operations to pass on.
+8. **AI disclosure and human parts.** The text is AI-generated for KDP. Mr P has not decided which parts a person must create or finish (`ai-and-rights.md`). Draft disclosure line in `ai-log.md`, unchanged.
+9. **Still open, not mine:** Chief Security Officer vetting of ChatGPT use; title clearance on Amazon US/UK (Marketer); Fizz's art must not look like comparable titles' worry creatures (G4); skin, hair and the disabled classmates are G4/G5 art checks.
+10. **File path:** v0 is at `manuscript/v0-chatgpt.md`, not `drafts/` (as in v1, on the Head of Operations' instruction).

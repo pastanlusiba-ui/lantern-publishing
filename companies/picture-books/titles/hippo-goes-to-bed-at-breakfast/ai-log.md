@@ -13,7 +13,7 @@ Note: the G0 condition was that this log exist before any text was made. It was 
 - Tool: ChatGPT (OpenAI), web chat in Mr P's Chrome. Chat: https://chatgpt.com/c/6b1e4350-ee10-83e9-97cc-f90b8639ec89
 - Who prompted: not this Writer. The prompt was already in the chat when the Writer read it (orchestrator / Head of Operations side). Prompt summary: lane 4.2 voice rules, banned phrases, the refrain, noise words, the concept's 14-spread outline and true hippo facts, the concept's spread 3 sample; asked for 14 spreads, a "Real hippos" page and writer's notes. The same prompt and reply also covered Little Ones' *Big Love, Little One* (not ours).
 - Read by: lantern-picture-books-writer, read-only page text, 2026-12-13.
-- Saved: `manuscript/v0-chatgpt.md` (reply only, Hippo part). The standard (`voice-lanes.md` section 1) names `drafts/v0-chatgpt.md`; the task brief named `manuscript/`. Kept in `manuscript/`; flagged in G3 open issues.
+- Saved: `drafts/v0-chatgpt.md` (reply only, Hippo part), as `voice-lanes.md` section 1 requires. First saved in `manuscript/`; moved to `drafts/` on 2026-12-13 at G3 review change 7 (file unchanged).
 - Vetting: whether ChatGPT has been vetted by the Chief Security Officer under `security.md` is not known to the Writer. Flagged.
 - What v0 supplied: a full 14-spread draft and back page (about 416 words by its count). Its notes on facts (hippos do not float; animals sleeping at sunset is compression; elephants may be active at night) were useful and are reflected in v1's art notes. Its "Confirmed" fact claims are not checked by us.
 
@@ -33,7 +33,7 @@ Note: the G0 condition was that this log exist before any text was made. It was 
 
 ### Kept lines (v0 wording word for word in v1)
 
-Exact-match check run line by line (v1 story lines searched in `v0-chatgpt.md`). Lines that match only because both copy the concept/prompt (refrain, noises, "For one moment.", "Hippo closed her eyes.", "Then the other.", "Munch, munch.", goodnight names) are not counted. ChatGPT-original wording kept:
+Exact-match check run line by line (v1 story lines searched in `drafts/v0-chatgpt.md`). Lines that match only because both copy the concept/prompt (refrain, noises, "For one moment.", "Hippo closed her eyes.", "Then the other.", "Munch, munch.", goodnight names) are not counted. ChatGPT-original wording kept:
 
 1. Spread 8: "A small fish came to look."
 2. Spread 13: the tag "whispered Hippo" in "Goodnight, ibises," whispered Hippo.
@@ -43,3 +43,24 @@ Exact-match check run line by line (v1 story lines searched in `v0-chatgpt.md`).
 ### Disclosure line (draft, for Mr P to approve at G7)
 
 "Text generated with AI tools (ChatGPT and Claude) and edited by Acacia Lantern Publishing." Draft only: it must be rewritten to say what a person did once Mr P decides which parts a person creates or finishes, and checked against KDP's form at the time.
+
+## 2026-12-13: v2 revision (house Writer, AI agent)
+
+- Tool: lantern-picture-books-writer (Claude, an AI agent). Not a person.
+- Inputs: `manuscript/manuscript-v1.md`; the Subject Expert's G3 review (`reviews/G3-subject-expert-v1.md`, an AI agent); the Researcher's fact-check (`research/fact-check-v1.md`, an AI agent using WebSearch and WebFetch). v0 was not reopened, except for a read-only exact-match check of the new lines.
+- Output: `manuscript/manuscript-v2.md` (449 story words, 14 spreads, change log at the end).
+- Method: made the eight numbered changes, folded in the fact-check corrections (back page and art notes), re-ran the section 2.6 grep and shape checks. Read-aloud again simulated by the AI agent only.
+
+### Where v2's new words came from
+
+| Source | What |
+|---|---|
+| Subject Expert review (AI agent), example wording used | "At last the sky went pink. Nearly bedtime." (spread 2); "even rounder than usual" (spread 11); "She opened her mouth. It kept on opening." is v1's own line with "Then" cut; "Hippo began her breakfast." (spread 14); "finishing her supper" (spread 1, optional suggestion). |
+| Researcher fact-check (AI agent) | Back-page wording: "several kilometres", "every few minutes", "too heavy to float ... push off it to come up for air", the Maasai Mara line listing only cleared animals; species named in art notes (Holub's golden-weaver or village weaver, *Labeo victorianus* / *Labeobarbus altianalis*, sycamore fig). |
+| House Writer (AI agent), new in v2 | "Hippo breathed in for her good-morning honk. / And in. / And in, until..."; "Goodnight, small monkey."; "She came out of the river on tiptoe." (pronoun change); "She will be awake all night." (pronoun change); cutting "Time for bed."; the ears-and-nostrils back-page line; the restructured spreads 10-12 and all new art notes. |
+
+### Kept lines (v2)
+Re-run on v2 story lines against `drafts/v0-chatgpt.md`. No new matches. Still 2 ChatGPT-original kept lines: "A small fish came to look." (spread 8) and the tag "whispered Hippo" (spread 13). Other matches are concept lines that both copy (refrain, noises, "For one moment.", "Hippo closed her eyes.", "Then the other.", "Munch, munch.", goodnight names).
+
+### Person check
+Still none. No person has written, edited or read any of the text. The disclosure line above stays a draft until Mr P decides what a person creates or finishes (`plan.md` decision 2).

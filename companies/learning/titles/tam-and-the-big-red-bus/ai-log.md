@@ -6,6 +6,7 @@ Per `hq/policies/ai-and-rights.md`. One line per tool use or human change. Newes
 |---|---|---|---|---|
 | 2026-12-13 | Concept sample lines (story 1, story 6 opening) | lantern-learning-subject-expert (AI agent) | Sample text in `concept.md` and `tools/samples/` | Not yet reviewed by a person |
 | 2026-12-13 | Manuscript v1, all six stories, art notes, "Read it again" pages, sound chart text (`manuscript/`) | lantern-learning-writer (AI agent, Claude) | All story text, written directly from the concept outline and a beat sheet. Checked with `tools/decodable_check.py` (all six PASS). | Not yet reviewed by a person |
+| 2026-12-13 | Manuscript v2 (`manuscript/manuscript-v2.md`, `story1.txt`-`story6.txt`): all 11 required changes and optional 1, 2, 3, 5 from `reviews/G3-subject-expert-v1.md` (an AI review by lantern-learning-subject-expert) | lantern-learning-writer (AI agent, Claude) | New or changed lines: "Dad is mad!" (s1), "Is it a dog?" (s2), "Ken pops Peg into his cap." (s6, the Subject Expert's wording, used as given), line splits and moves in s1, s4, s5, s6; art-note and grown-up text fixes. Checker re-run: all six PASS; word lists and chart PASS. | Not yet reviewed by a person (the review that drove these changes is AI, not a human edit; the disclosure line stands as drafted) |
 
 ## ChatGPT
 No ChatGPT (or other outside model) was used for this book. There is no `drafts/v0-chatgpt.md`: the Learning voice lane (4.7) says a v0 would break the sound sets, so the Writer wrote v1 without one.

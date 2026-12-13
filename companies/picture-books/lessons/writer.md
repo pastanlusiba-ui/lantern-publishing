@@ -16,3 +16,9 @@
   7. v0 belongs in `drafts/`, per the HQ standard.
   8. List every story fact and every tense break in the open issues.
 - Next time (reviewer's note): mark where each page turns on a layout grid before checking hooks (left-to-right inside a spread is not a turn); run the swap test on every sky or setting line.
+
+## 2026-12-13 Hippo Goes to Bed at Breakfast, manuscript v2 (G3 resubmission)
+- Worked: making each numbered change, then writing a change-log table in the manuscript mapping change number to what I did, made the resubmission easy to check. Diffing extracted v1 and v2 story text line by line caught my own count error (I estimated 448; it was 449, because "having" became "finishing her", two words). Folding the fact-check in as source tags on every back-page bullet (fact-check row numbers) made it clear which facts are cleared and which are still [TO VERIFY].
+- Returned / went wrong: v1 returned with 8 changes (listed in the entry above). Fixing change 5 by adding "Nearly bedtime" created a new tell (bed, bedtime, bed three times in one spread); I only saw it in the last-lines pass and cut "Time for bed." A fix can bring in a new repeat.
+- Next time: (1) after every requested change, re-read the whole spread, not just the changed line, for new repeats and pronoun drift; (2) count by `diff` of extracted text, never by adding up estimates; (3) when the reviewer offers example wording, log it in `ai-log.md` as theirs; (4) when near the word cap, name a reserve cut in the submission so a person's read-aloud changes have room.
+- Pattern check (last entries): "count with wc/diff, never estimate" now appears twice (v1, v2); "a person's read-aloud is required, never imply the AI read counts" twice. One more of either means a skill draft (`picture-books-check-manuscript-before-g3`).

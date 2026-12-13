@@ -1,0 +1,1 @@
+- [G3 review patterns](feedback_g3_review_patterns.md) — what the Heart Subject Expert returns for; narration-only sentence length

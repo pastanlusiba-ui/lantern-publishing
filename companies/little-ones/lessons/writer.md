@@ -15,3 +15,8 @@
 7. 22-23: replace "All done now. / Into bed you go." (swap test).
 8. Art notes: toddler vignettes on every action spread, actions on floor not bed, rumble note. Fix refrain count (10, not 11) and add "Holding on to Mama." to kept lines.
 - Next time (reviewer's note): when a kept v0 line moves under a new question, read the pair aloud to check it still answers; run the swap test on every line of the last two spreads.
+
+## 2026-12-13 Big Love, Little One, manuscript v2 (G3 resubmission)
+- Worked: making a change-log table with one row per numbered change before editing, then ticking each off. Reading the fact check before applying change 2 meant the swan line went straight to the fallback ("Mama does.") instead of a second round. Re-counting each spread with a tool (awk on `>` lines) caught my own hand-count errors again (I wrote 249 and 21; the tool said 250 and 22).
+- Returned / went wrong: G3 v1 RETURNED with 8 changes (listed in the entry above). The root causes were: a kept v0 line moved under a new question, a plural that broke the singular refrain, an adult phrase ("lie back"), safety carried only by the art, a famous comparable's device (arms-wide measuring), and two stock bedtime lines on the most important spread. Also: putting the 2.6 banned-word list in my own check notes makes the whole-file grep hit itself.
+- Next time: before G3, for every action prompt ask "is it safe heard without the picture?"; swap-test every line of the last two spreads; check the high point against the top 5 comparables' central devices; check refrain agreement (singular/plural) on every spread; count words per spread with a tool after every edit. When a fact fix swaps a parent, check the Mama/Papa balance across the book and flag it.

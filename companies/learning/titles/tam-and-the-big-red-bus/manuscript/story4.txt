@@ -19,6 +19,8 @@ Nan and Tam pat the buns.
 Pat, pat, pat.
 Tam sets buns in a tin.
 --- 6 ---
-A bun. A bun. A bun.
+A bun.
+A bun.
+A bun.
 A bun?
 No! A hen!

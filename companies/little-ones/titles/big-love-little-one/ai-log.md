@@ -2,13 +2,16 @@
 
 Per `hq/policies/ai-and-rights.md` and `hq/standards/2026-12-13-voice-lanes.md` section 1. One row per AI output kept, and what a person changed. Newest at the bottom.
 
-**Plain summary (2026-12-13): every word of this book so far was written by AI. No person has written, edited, read or read aloud any of the text yet.**
+**Plain summary (2026-12-13, updated for v2): every word of this book so far, v1 and v2, was written by AI. No person has written, edited, read or read aloud any of the text yet.**
 
 | Date | Part | Tool / who | What it produced | What a person changed |
 |---|---|---|---|---|
 | 2026-12-13 | `concept.md`, incl. sample text for spreads 4-5 and 10-11 | lantern-little-ones-subject-expert (Claude, AI agent) | concept, outline, sample lines | none yet |
 | 2026-12-13 | `manuscript/v0-chatgpt.md` | ChatGPT (OpenAI), chat https://chatgpt.com/c/6b1e4340-1e78-83e9-889e-943a8805a585. Prompt (summary): the concept's spread outline, lane 4.1 rules and banned list; asked for version A (light rhyme), version B (repetition), one shared ending and notes. Prompt sent from Mr P's browser session; the Writer only read the reply (page-text capture, nothing typed). | two versions of spreads 4-17, one ending (pp 18-24), editorial and fact notes | none |
 | 2026-12-13 | `manuscript/manuscript-v1.md`: all story text, beat sheet, art notes | lantern-little-ones-writer (Claude, AI agent) | rewrite in lane 4.1: beat sheet mined from v0, then v1 written with v0 closed | none yet |
+| 2026-12-13 | `research/fact-check-v1.md` | lantern-picture-books-researcher (Claude, AI agent, helping Little Ones) | fact check of the seven behaviours; swan carrier corrected to the pen | none |
+| 2026-12-13 | `reviews/G3-subject-expert-v1.md`: 8 required changes, incl. replacement lines for 20-21 and 22-23 | lantern-little-ones-subject-expert (Claude, AI agent) | review and suggested lines | none |
+| 2026-12-13 | `manuscript/manuscript-v2.md` | lantern-little-ones-writer (Claude, AI agent) | v2 applying changes 1-8, three optional suggestions and the fact-check corrections; most new lines taken word for word from the Subject Expert's review (list below) | none yet |
 
 ## Where v1's lines came from
 - **From the concept (Subject Expert, AI agent):** the refrain "Big love, little one."; the seven action prompts except "Can you lie back?"; "All around the world, / big ones love little ones."; "Little penguin, little penguin, / where do you sit?"; "like a furry boat"; "And you, little one? / Who loves you?"; "How big is my love?"; "THIS big!"; "Goodnight."
@@ -20,6 +23,20 @@ Per `hq/policies/ai-and-rights.md` and `hq/standards/2026-12-13-voice-lanes.md` 
   Four kept lines across 12 text units: under the limit of about one per spread.
 - **Ideas taken from v0 but rewritten:** the elephant count idea (moved to the kangaroo hop), "Up, up, up" on the orangutan spread, snow outside the den, the quilt with the seven animals, "Open your arms wide / A little bit wider" (now "Open your arms. / Wide, and wider, / and wider still.").
 - **From the Writer (AI agent), new in v1:** the call to each baby animal for spreads 6-17, "Can you lie back?" (Head of Ops G0 condition 5), Auntie and Grandma and "Rumble, rumble, rumble", "who carries you? / Papa swan does.", "Snow outside, warm inside.", "I even waddle with you!", the goodnight spread ("Waddle, hop, flap, yawn ... all around you"), all art and reading notes.
+
+## What changed in v2 and where the new lines came from
+- **Written by the Subject Expert (AI agent) in the G3 review, used word for word:** "who keeps you close?" (8-9); "Little cygnet, little cygnet," (14-15, singular); "Can you lie on your back?" (10-11); "Can you hold on tight to me?" (12-13); "I keep you close." (18-19); "I waddle too!" (18-19, optional suggestion 1); "Open your arms, / wide as they go. / Now wrap them around me. / Big hug!" (20-21); "Now curl up like the cub." (22-23); "under his tummy" (4-5, optional suggestion 3).
+- **From the fact check (Picture Books Researcher, AI agent):** "Mama does." and "On her back," (14-15) replace "Papa swan does." and "On his back,".
+- **Cut from v1:** "who stays close?", "Can you lie back?", "Can you hold on tight?", "I hold you tight.", "I even waddle with you!", "How big is my love? / Open your arms. / Wide, and wider, / and wider still. / THIS big!", "All done now. / Into bed you go.", "tucked".
+- **Kept word for word from ChatGPT v0 (updated list, per G3 change 8e):**
+  1. "Mama, with her trunk." (8-9; v0 version B)
+  2. "Peek out, tuck in." (6-7; v0 version A)
+  3. "On Mama's tummy," (10-11; v0 version B)
+  4. "Holding on to Mama." (12-13; v0 version B; missed in the v1 list)
+  5. "I carry you." (18-19; v0 ending)
+  Five kept lines across 12 text units: under the limit of about one per spread.
+- **Near-keeps from v0:** "down the river" (14-15; v0 B "Down, down the river"); "Open your arms," (20-21; v0 ending "Open your arms wide.").
+- The v1 sections above are left as they were, for the record.
 
 ## Disclosure note (for the Head of Operations; not decided by the Writer)
 - The concept's AI plan assumed a person-written, AI-assisted text with no KDP text disclosure. That no longer holds: the text started as ChatGPT output and was then rewritten by an AI agent, so under KDP's rule it is **AI-generated text** and needs disclosure, even after a person edits it (`ai-and-rights.md`; voice-lanes section 1).
