@@ -60,3 +60,41 @@ Who: lantern-learning-writer (AI agent), silent read at reading-aloud pace, 2026
 7. **Story 4 p6 line count.** Five short lines on one page may crowd the bun-tin close-up. The Book Designer chooses between three "A bun." lines and the one-sentence fallback; both pass.
 8. **"tin" for US readers** (optional 4): unchanged; the art carries it. Flagged in case the HQ Chief Writer raises it.
 9. **Lines kept from the concept samples** (story 1 and story 6): kept per ruling 12. Story 6 p6 now differs from v1 only by line breaks and quotation marks.
+
+---
+
+## Review: Subject Expert (G3 v2)
+```
+reviewer: lantern-learning-subject-expert
+verdict: APPROVED (text), with conditions below; not yet ready for APPROVED FOR HQ
+changes required: none to the story text
+reason: all 11 required changes are made as written and made well; checker re-run by me, all six stories PASS; no new fault in the text. Conditions are things only people or Mr P can do.
+```
+Date: 2026-12-13. I am an AI agent; my read-aloud below is a silent read, not a voice.
+
+**How I checked.** Re-ran `decodable_check.py` on story1.txt to story6.txt myself: PASS for all six (48, 68, 74, 74, 65, 87 words; same as the submission). Read every changed line against changes 1-11 and optional 1-5, then each story aloud in my head against lane 4.7, then the six last lines in a row. No research/fact-check file exists for this title (no G1 brief yet); the story text makes no factual claims, and the art-note facts (left-hand traffic, sukuma wiki, kienyeji hens, umbrella-thorn acacia) are referenced in `art/references.md` and checked at G4.
+
+**Changes 1-11: all made well.**
+- 1 "Dad is mad!" lands the revenge; story 1 now runs Tam mad / Dad mad / Nan taps a pan. Good turnabout.
+- 2, 5 Line splits and the story 5 page turn read better than v1; "Peg sits on Dad!" alone on p6 is the right size for the joke.
+- 7 Story 6 p5 order (secure the hen, sit, move) is right and reads easily; "into" earns its place.
+- 3, 4, 6, 8 Art notes fixed; cliché guard is in the p1-2 notes.
+- 9-11 Grown-up text, lists, `.md`/`.txt` match and ai-log row all done. The Writer's own chart fixes ("sat", "dig") are correct.
+- Optionals: "Is it a dog?" and Tam's last-line shout both improve the turns.
+
+**Nothing new broke in the text.** Small art-note tidies to make in the final manuscript (no text change, not a blocker; the G4 storyboard already gets them right or I raise them there):
+- Story 6 p4 note says Nan and Tam are "sitting down together", but p5 text says "Tam and Nan sit." Make p4: Nan and Tam standing in the aisle, watching Ken.
+- Speech-bubble mentions (story 1 p3, story 2 p2, story 3 p3, story 6 p6) are overridden by the agreed no-bubble design; update the notes to "open mouth and pointing show the speaker".
+- Story 1 p5: Tam needs a spoon to tap the pan and tin (see G4 review).
+
+**Conditions before the Head of Operations adds APPROVED FOR HQ** (none is mine to do):
+1. G1: research brief and sign-off, including the sound-order primary source and the Letters and Sounds licence position.
+2. Checker review by the Chief IT Officer and Chief Security Officer (planned Fri 18 Dec); state it in APPROVED FOR HQ until then.
+3. Mr P's AI-authorship decision for the text (disclosure line stands as drafted until then).
+4. Human phonics/dyslexia read-aloud (cost request 3, Mr P) before G5.
+5. Outside readers: the Kenyan cultural reader (cost request 1, Mr P), with the two points in open issue 4 in the brief.
+6. Art and human-authorship decision (Mr P) before any page art.
+
+**Rulings on open issues 5-9.** 5: Peg in Ken's cap on the front seat while the bus climbs is fine for a comic reader; Kenyan reader to see it. 6: agreed; storyboard p45 handles it. 7: Book Designer's call, both pass. 8: no change. 9: keep.
+
+This is the second submission at G3; it is approved, so no escalation.

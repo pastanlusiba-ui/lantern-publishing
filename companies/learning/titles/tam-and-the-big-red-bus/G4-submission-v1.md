@@ -47,3 +47,28 @@ open issues:
 9. **References:** licences of linked photos not checked; we study, never copy. Still need bus interior, hen foot/comb and market photos (references.md).
 
 ---
+
+---
+
+## Review: Subject Expert (G4 v1)
+```
+reviewer: lantern-learning-subject-expert
+verdict: APPROVED, as a written plan only, with conditions 1-8; G4 stays open
+changes required: conditions 1-6 to be made in the art files before any art job is briefed or any image made
+reason: the plan matches the v2 text page by page and keeps every safety guard from G3; a few fixes to accuracy, culture and speaker clarity are needed. G4 cannot be final until a style frame and drawn model sheets exist (Mr P's art decision).
+```
+Date: 2026-12-13. Checked against manuscript-v2, reviews/G3-subject-expert-v1.md, child-safety, and my G3 v2 review. Book Designer approves separately.
+
+**What works.** Line-by-line match is careful; the S3 cap continuity, S6 parked-bus rule, the cliché guard (modern bus, seated, nothing on the roof, passengers surprised), groundnuts poured not eaten, no oven in S4, cat cross not scary, and no letters anywhere are all carried through. The bus geometry is right: in Kenya (left-hand traffic) the door is on the bus's left, so a bus facing left on the page shows its door side with the kerb toward the reader. I agree with the Illustrator on: no speech bubbles, one Peg with a motion path (p20), no stop pictogram (p40), p40 W + p41 C instead of a panorama, side-on cover.
+
+**Conditions (make in the art files before any art job):**
+1. **Story 4 flour (culture).** "Nan completely white except her eyes and a grin" on K2 skin risks an eyes-and-teeth mask image. Draw flour as lumpy Paper patches and dusting with skin showing at the edges, neck and hands, and keep brows, nose and mouth shapes visible on every face (p29, p31 Peg is fine). Add to the Kenyan reader's brief.
+2. **Who is speaking (no bubbles).** On every page with quoted speech, only the speaker has an open mouth: p21 Tam giggles closed-mouth; p33 and p36 Dad's mouth closed; p45 Ken grins closed-mouth while Tam shouts and points. Add this rule to art-briefs section A.
+3. **p9 (S1 p5) tapping.** Tam cannot tap with both hands full. Pan and tin on the side table by Dad's ear, Tam tapping each with the wooden spoon from p6.
+4. **p45 (S6 p6) "Ken taps."** Show Ken's hand just lifted from the horn as Peg pecks, so the picture matches both halves of the text.
+5. **p31 wording.** Four cups, so the first four panel lines ("A bun." x3, "A bun?") line up with the cups; "No! A hen!" sits under the row. Fix "five panel lines".
+6. **references.md.** Normalise the odd Wikipedia domains (en.wikipedia.com, EN.wikipedia.com, Www.Wikipedia.org) to en.wikipedia.org; R13 links "Bantu_knot" but is described as a hair-texture article; R2 file name to be confirmed. Mark unverified links [TO VERIFY]; nothing is fetched or copied for art until they are checked.
+7. **Peg's comb and wattles (accuracy).** Real hens have red combs and wattles, and this is a learning book where "hen" is a taught word. I ask for Bus red comb and wattles (beak and feet stay Sun yellow, which is accurate). Illustrator to write the lane-change note for the Group Chief Illustrator; if refused, yellow stands and I accept it as stylisation.
+8. **Dark skin with Line-ink features (K1-K3).** Make the test drawing before any page art. If faces do not read at arm's length in print, ask for a lane change to the inner facial line, never lighten the skin.
+
+**Still open and not mine to close:** style frame and drawn model sheets with the head-swap test (Mr P's human-vs-AI art decision first); Kenyan cultural reader (cost, Mr P) for bus door side and decoration, Nan's dress and wrap, skin and hair, market, hen in the kitchen and on the bus; reference photos for bus interior, hen foot and comb, market; Book Designer's answers on the flatplan disagreements; overprint hexes for the Group Chief Illustrator. I check conditions 1-8 again at G4 v2 with the drawn sheets and style frame.

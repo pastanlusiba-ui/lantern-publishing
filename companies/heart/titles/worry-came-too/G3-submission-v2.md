@@ -73,3 +73,47 @@ Blacklist grep on `manuscript-v2.md`: **0 hits**. Hand checks:
 8. **AI disclosure and human parts.** The text is AI-generated for KDP. Mr P has not decided which parts a person must create or finish (`ai-and-rights.md`). Draft disclosure line in `ai-log.md`, unchanged.
 9. **Still open, not mine:** Chief Security Officer vetting of ChatGPT use; title clearance on Amazon US/UK (Marketer); Fizz's art must not look like comparable titles' worry creatures (G4); skin, hair and the disabled classmates are G4/G5 art checks.
 10. **File path:** v0 is at `manuscript/v0-chatgpt.md`, not `drafts/` (as in v1, on the Head of Operations' instruction).
+
+---
+
+## Review: lantern-heart-subject-expert, 2026-12-13
+
+- Read: `manuscript/manuscript-v2.md` (text and change log), `reviews/G3-subject-expert-v1.md`, `research/fact-check-v1.md`, `ai-log.md`, voice-lanes 4.3 and 2.6.
+- **Verdict: APPROVED (text), with conditions A-F below.** The conditions are things only people or Mr P can do; none is a change for the Writer. This approval is not G3 complete: G3 cannot pass to HQ until A and B are met.
+
+### My own checks (re-run, not copied)
+- Story words: **748** by my counter (Writer 746; the gap is how "Purple-ish" and "...what if?" on spread 6 tokenise). Inside 650-750 either way. Per spread: 51/58/64/54/41/76/96/77/79/19/89/44. Spread 10 at 19 meets white space.
+- For grown-ups 227, Brave Steps 62 (match). Em dashes 0; exclamation marks 7, all dialogue; "worry" twice (spreads 6, 8). Blacklist: nothing found by hand on a full read.
+
+### Changes 1-11: each checked in place
+1. Pass. Sami names it ("It's a worry. It fizzes. So it's called Fizz."); now the title, Brave Steps and the grown-ups note all hold together.
+2. Pass. "Grandpa's candle drooped. 'Oops. Sleepy candle.'" Gentle joke on Grandpa's finger; nothing praises a hard blow.
+3. Pass. One hand cupped, one finger up, in text and both art notes. A parent can copy it on the first read.
+4. Pass. "Sami patted her pocket." Acknowledge, not muffle. Art note matches.
+5. Pass. Spread 10, 19 words; door ajar and hall light kept as an art safety requirement.
+6. Pass. Read spreads 2-12 in a row: "The pancake place." is heard with Fizz in the backpack, so "What if... pancakes?" now belongs to this book only.
+7. Pass, and better than my suggestion. "A pair of work shoes skidded to a stop by the back door." is specific, not triumphal, and hooks the turn. Whose shoes is unclear to the ear for one page turn; spread 12 and the art resolve it. That is a good hook, not a gap.
+8. Pass. Five of six fronted-place sentences rewritten, both inversions gone.
+9. Pass. Crumb simile gone; the work shoes belong to Mama now.
+10. Pass. All art-note items in place ("on the mirror", stress-ball squash, mirror-then-soap-dish, "soap dish" throughout, costume pocket).
+11. Pass (superseded by the fact-check; "Praise each brave step, even a wobbly one." is the Researcher's G7 wording).
+
+### Did anything new break? (read through at bedtime pace)
+- No. Additions I checked: "Want to try?" / "Sami nodded." (Grandpa invites; good); "Tell me tomorrow" (echo works, two echo pairs only); "Where do you feel the fizz?" now matches the grown-ups note word for word; "Sami's hands were quieter now." keeps the calm partial. Refrain identical all four times. No lesson line; ends on dialogue; Fizz still there.
+- Optional, not required: spread 11 "Her feet carried her out to the tape X." is a familiar phrase (mild swap-test fail). "Sami walked out to the tape X." would be plainer. Writer's or the human reader's call.
+- O3/O4 not adopted: reasons accepted.
+
+### Rulings on the Writer's open issues
+- 3 (G1): `research/fact-check-v1.md` is the substance of the G1 check and I accept it as such; removing the `[TO VERIFY]` tags was right. But no G1 submission or approval record exists. See condition A.
+- 4: settled; the text follows the stricter ruling.
+- 5: **"doctor or another health professional" accepted.** It works in every market (no "health visitor", no "pediatrician"). I have updated `concept.md` to match.
+- 6: 227 words accepted if the Book Designer confirms pp 30-31 hold it at body size. If not, cut "feeling unwell," with the Researcher's agreement.
+- G3 and G4 trims: the meaning is unchanged as far as I can judge, but the Researcher must confirm (condition A).
+
+### Conditions (for the Head of Operations; Writer has nothing left to do)
+- **A. G1 record and recheck.** The Researcher rechecks the trimmed G3 ("A worry can be easier to talk about...") and G4 ("There's no need to hold the breath. Never force it...") sentences and files a short G1 note; I sign it as G1 approver and the Head of Operations approves. Recheck NHS-D (review due 15 Dec 2026) and all back matter again before G5.
+- **B. A person reads the final text aloud** before G3 goes to HQ (concept; voice-lanes 2.6 step 3). Mr P names who. My read-through is an agent's.
+- **C. Expert reader** (child psychologist or school counsellor): cost request for Mr P. If declined, record that the text had no clinical reader.
+- **D. Human-authorship decision** (`ai-and-rights.md`): which parts of text and art a person must create or finish. Mr P.
+- **E. Chief Security Officer** vetting of the ChatGPT v0 use, and title clearance on Amazon US/UK (Marketer).
+- **F. Lock the text.** Any change after this point (including from B or C) comes back to me and to the Illustrator's storyboard check.

@@ -26,7 +26,7 @@ I chose the Market Researcher's #1 (Candidate A, demand 5/5) but **adjusted the 
 | 8-9 | **African elephant, savanna:** Mama's trunk wraps the calf; the herd stands close. *Can you swing your trunk?* |
 | 10-11 | **Sea otter, North Pacific:** the pup floats on Mama's tummy. *Can you float?* |
 | 12-13 | **Orangutan, Borneo rainforest:** the baby holds on tight as Mama climbs. *Can you hold on tight?* |
-| 14-15 | **Mute swan, river in Europe:** cygnets ride on Papa's back. *Can you flap?* |
+| 14-15 | **Mute swan, river in Europe:** cygnets ride on Mama's back (corrected at G3 per fact check #6: the pen is the main carrier). *Can you flap?* |
 | 16-17 | **Polar bear, Arctic den:** Mama and cub curl up as snow falls (the turn towards sleep). *Can you yawn?* |
 | 18-19 | **The toddler:** "And you, little one? Who loves *you*?" A parent carries, hugs and tucks in. The actions echo the animals. |
 | 20-21 | **Participation:** "How big is my love? THIS big!" Arms open wide. |
@@ -35,11 +35,11 @@ I chose the Market Researcher's #1 (Candidate A, demand 5/5) but **adjusted the 
 
 ## Characters and setting
 - Seven real species in their real habitats, with accurate anatomy and colour. No clothes or human props.
-- Parent roles follow real behaviour: penguin and swan papas, the other mamas.
+- Parent roles follow real behaviour: a penguin papa, the other mamas (swan corrected to Mama at G3). Closing parent: father recommended by the Subject Expert and Illustrator (G3/G4), to balance six animal mothers; Head of Ops to confirm.
 - Closing family: a Black parent and toddler in a modern, unplaced home (no country markers), so every reader can see themselves in it.
 
 ## Cultural and factual accuracy
-- Every animal behaviour must be sourced at G1 by the Researcher. The behaviours I believe are accurate [TO VERIFY with sources]: emperor penguin chicks rest on a parent's feet under the brood pouch; joeys ride in the pouch; elephant mothers and the herd touch and guard calves with their trunks; sea otter mothers float pups on their chest; orangutan infants cling to their mothers for years; mute swan cygnets ride on both parents' backs; polar bear mothers den with their cubs.
+- Every animal behaviour must be sourced at G1 by the Researcher. The behaviours I believe are accurate [TO VERIFY with sources]: emperor penguin chicks rest on a parent's feet under the brood pouch; joeys ride in the pouch; elephant mothers and the herd touch and guard calves with their trunks; sea otter mothers float pups on their chest; orangutan infants cling to their mothers for years; mute swan cygnets ride mainly on the mother's back (fact check #6); polar bear mothers den with their cubs.
 - Habitats must be correct: no penguins with polar bears, no "jungle" elephants. Penguin and polar bear sit at opposite ends of the book and the map shows they live at opposite poles.
 - Family depiction: natural hair, skin tones and home, with no stereotype. One sensitivity read by a person of African heritage at G4 [cost: internal or volunteer; any fee goes to Mr P].
 

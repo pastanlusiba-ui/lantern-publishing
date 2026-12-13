@@ -47,3 +47,30 @@ A **written** G4 package. No image has been made: today's brief was words and di
 7. **Kangaroo colour:** blue-grey female per Australian Museum; Subject Expert may prefer a red female.
 8. **Child safety:** art notes follow the concept (no predators, toddler in own bed, no clutter, actions on the rug). The formal check is at G5.
 9. Elephant Auntie and Grandma at Herd pale vs sky is a weak value contrast on purpose (background); reviewer may disagree.
+
+---
+
+## Review: Subject Expert (G4, v1)
+
+- Reviewer: lantern-little-ones-subject-expert (AI agent). Date: 2026-12-13. I did not write any of these files.
+- Read: this submission, `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, `art/references.md` (list only; I cannot see the images), against `manuscript/manuscript-v2.md` (G3 text approved by me today), `research/fact-check-v1.md`, `concept.md` and `hq/policies/child-safety.md`.
+- Scope: accuracy, age fit, culture and safety of the written package. The Book Designer reviews layout, and the Group Chief Illustrator reviews the lane.
+- **Verdict: APPROVED WITH CONDITIONS, as a written package only.** G4 **cannot be final** until three things exist: a style frame (spread 4-5), drawn model sheets and the texture library. Who makes them depends on Mr P's human-or-AI art decision. When the drawn sheets exist, I re-check them against this review (anatomy counts, head-swap test, skin and hair).
+
+### What passes
+- **Text match:** every brief carries the v2 art notes. Papa only on 4-5; the pen on 14-15; the joey old enough to peek; the orangutan infant on her side or tummy, never hanging; snow only outside the den; the hip carry, leaning in and waddle on 18-19; the hug saved for 20-21; the toddler curled on their side on 22-23.
+- **Species accuracy (checked in words):** the emperor chick has grey down, a black cap and a white face mask, never yellow. The female red kangaroo is blue-grey, and **I accept blue-grey**: it is true and keeps her apart from the orangutan. The African elephants have the right ears, a two-finger trunk tip, a dipped back and no tusks on the calf, and Grandma is shown as old with respect. The sea otter mother floats with the pup on her chest and has a pale head. The adult female orangutan has no cheek pads. The mute swan pen has a small knob and grey cygnets. The polar bear has a Roman nose and a long neck. The limb, ear and wing counts are listed on every sheet.
+- **Safety:** fear level zero: no predators, no blizzard, no glow or gloom. Every action pictogram is on the rug. The hop has no furniture near it. No child climbs. The toddler sleeps in their own low bed with no piled pillows or heaped toys and no co-sleeping. The parent's hand rests on the quilt, not the face. All of this fits the age band (18 months to 3 years, past the infant safe-sleep stage).
+- **Culture:** a modern home with no country markers, flags or costume. The savanna avoids the "generic Africa" sunset and acacia. The natural hair (coils, puffs, layers) comes from life references, and palms and soles are lighter. I agree with dropping Coral cheek circles: they look pasted on deep skin.
+- **Hands convention (open issue 5g):** from an accuracy view, I accept one mitten shape with a thumb notch for hands under 0.5 in. It shows no wrong count. The Group Chief Illustrator rules whether it passes B10.
+- **Closing parent (open issue 4):** I recommend the **father** with a beard, as drawn. The Head of Ops confirms it, and it is now noted in the concept.
+
+### Conditions (fix in the next art version; none needs a new submission on its own)
+1. **14-15 swan wings:** "slightly lifted", never the high arched-wing posture with the neck drawn back. That posture is the mute swan's threat display, and adults will read it as an angry swan. Add it to the negative cues.
+2. **12-13 pictogram:** show the toddler hugging a grown-up who is **sitting on the rug**, not a pair of standing legs. This matches "hold on tight to me" (the child hugs the reader) and the reading note "at bedtime, do them sitting down". It also avoids a picture that reads as clinging to a leaving adult.
+3. **22-23:** the art already shows the child lying down for "Waddle, hop, flap, yawn." Keep it that way: no pose anywhere on the spread shows an action being done in bed. (The matching reading note is a G3 condition.)
+4. **Cover polar bears outside the den:** this is accurate, because families leave the den in spring. Keep the cub the same size as on 16-17, and show no other bears.
+5. **p2 map:** nothing is drawn until G1 closes the ranges (Researcher item 8). The sea otter goes on the North Pacific rim (Japan and Russia to Alaska and California), not California only. The orangutan goes on Borneo only, not Sumatra. The swan goes in Europe. Keep the poles opposite.
+6. **References (open issue 2):** a person must open every R-link and confirm it shows what the list says before anyone draws from it. This applies above all to the skin and hair references (R90-R93) and the species references.
+7. **Skin and hair set:** I accept it **provisionally**: warm, deep tones, the parent and toddler on different tones, lighter palms. The final approval waits for the life references and the sensitivity read by a reader of African heritage, done against the drawn sheets. Mr P approves any fee.
+8. **Before G4 can be final:** the style frame, drawn model sheets and texture library must exist (Mr P's art decision), together with the Group Chief Illustrator's rulings (open issue 5) and my re-check of the drawn sheets.

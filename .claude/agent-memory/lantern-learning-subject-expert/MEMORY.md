@@ -1,1 +1,1 @@
-- [First book](project_first_book.md) — Tam and the Big Red Bus, Stage 1 decodables; G0 approved, G3 v1 returned 2026-12-13; reusable rules and checker
+- [First book](project_first_book.md) — Tam and the Big Red Bus, Stage 1 decodables; G0 approved, G3 v2 approved, G4 plan approved w/ conditions 2026-12-13; reusable rules and checker

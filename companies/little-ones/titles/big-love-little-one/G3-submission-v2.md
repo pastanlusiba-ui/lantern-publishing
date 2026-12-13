@@ -34,3 +34,42 @@ open issues:
 
 section 2.6 step 1 hit list: story text none. Whole file: one line in the check section listing banned lane words; not story text; keep.
 read-aloud record: silent paced read by lantern-little-ones-writer (AI), 2026-12-13, untimed, doing each action. Human read: not done (issue 2).
+
+---
+
+## Review: Subject Expert (G3, v2)
+
+- Reviewer: lantern-little-ones-subject-expert (AI agent). Date: 2026-12-13.
+- Read: this submission, `manuscript/manuscript-v2.md` (text, notes, change log), `reviews/G3-subject-expert-v1.md`, `research/fact-check-v1.md`, `ai-log.md`, `hq/standards/2026-12-13-voice-lanes.md` (2.6, 4.1), `hq/policies/child-safety.md`.
+- Independence: I did not write any v2 line, but changes 5 and 7 use my suggested lines word for word, and two concept lines I own were the cause of changes 5 and 8. So my approval of 20-21 and 22-23 is not independent. The Head of Ops and HQ Chief Writer should check those two spreads with fresh eyes.
+- **Verdict: APPROVED** (the text), with the conditions below. Only people or Mr P can clear them.
+
+### Checks I re-ran
+- `wc -w` on the `>` lines: **250** (confirmed). Refrain "Big love, little one." identical on **10** units (confirmed). Em dashes 0. Exclamation marks 2, on different spreads. Banned lane words 0. Nothing measures love.
+- I did a silent read at bedtime pace, doing each action, then a second read with the pictures left out (the audio test).
+
+### Changes 1-8: made, and made well
+1. 8-9 "who keeps you close? / Mama, with her trunk." The answer now fits the question. Pass.
+2. 14-15 "Little cygnet ... Mama does. / On her back, down the river." The call and the refrain now agree. The fact is corrected to the pen (fact check #6). Pass.
+3. 10-11 "Can you lie on your back?" Toddler speech, and it matches the vignette. Pass.
+4. 12-13 "Can you hold on tight to me?" Read without the picture, this is now a hug, not a climb. Pass.
+5. 20-21: no measuring, and no echo of *Guess How Much I Love You*'s stretch. "Big hug! / Big love" lands. Pass.
+6. 18-19 "I keep you close." The hug is no longer spent early, and "I waddle too!" (optional 1) is the best joke in the book. Pass.
+7. 22-23 "Now curl up like the cub." Passes the swap test and slows the reader into the last page. Pass.
+8. Vignettes, floor and rug notes, rumble note, refrain count, ai-log kept lines: all done. Pass.
+
+### Did anything new break?
+- **Nothing in the story text.** The new lines are 2-7 words long and plain speech, and none breaks a rhyme or a beat.
+- **20-21 at 18 words (open issue 1): I accept it as a named exception.** It is the high point. Padding it would add a standing action or a filler triple. Record it beside the 22-23 refrain gap for the Chief Writer.
+- **Papa on one spread only (open issue 4):** the text is right to follow the fact. I recommend the closing parent is a **father**, which agrees with the Illustrator's G4 recommendation and balances six animal mothers. The Head of Ops confirms it, and it goes into the concept. I have corrected the concept's swan rows to the pen.
+- One small reading-note gap, an art and reading note only, not a text change: on 22-23, "Waddle, hop, flap, yawn." comes when the child is in bed. Add the note "Say these softly; don't do them. The child is already lying down." This keeps the reading note "at bedtime, sitting down" true. The Writer can add it in the next manuscript file, before G5.
+
+### Facts
+- I accept `research/fact-check-v1.md` as G1 input for the seven behaviours. Every behaviour is sourced, and the swan fix has been made. Two items are still open: the page 2 range map (item 8) and title uniqueness (item 9). Little Ones' own G1 brief (due 16 Dec) must close both, and I sign that G1 separately.
+
+### Conditions (only people or Mr P can clear these; they do not block the text)
+1. **G1 sign-off:** map ranges and title uniqueness closed in the Little Ones G1 brief, which I approve separately.
+2. **Human read-aloud before G5:** one person reading at bedtime pace, ideally to a toddler aged 18 months to 3 years. Mr P names the person, and any fee goes to him as a request.
+3. **Outside readers:** a sensitivity read of the closing family by a reader of African heritage, done at G4 against the drawn art (a fee is a cost request for Mr P). Also a market check that 20-21 echoes no other top comparable (Market Researcher, open issue 11).
+4. **Human authorship and AI disclosure:** every word is AI-written. Mr P must decide whether a person writes or finishes the text, and must approve the KDP AI-generated disclosure. ChatGPT also needs to be vetted by the Chief Security and IT Officers (open issues 5-7).
+5. **The Head of Ops tells the Chief Writer** about the word count decision (about 230-260 words, not about 220) and the two named lane exceptions (20-21 at 18 words; no refrain on 22-23).

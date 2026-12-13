@@ -1,1 +1,1 @@
-- [First title](project_first_title.md) — first book is Hippo Goes to Bed at Breakfast; G0 filed; G3 v1 RETURNED 2026-12-13, blockers G1 + person read-aloud
+- [First title](project_first_title.md) — first book is Hippo Goes to Bed at Breakfast; G0 filed; G3 v2 text APPROVED w/ conditions; G4 v1 plan APPROVED w/ conditions (2026-12-13)

@@ -46,3 +46,38 @@ Storyboard vs flatplan: follows the Book Designer's layout sequence A D B C E C 
 8. **Book Designer to agree D1-D5** and the minimum bubble size for live text.
 9. Tradition 3 (19th-century sketchbook reportage) has no reference yet.
 10. Group skill says save characters in `art/02-characters/` and storyboard in `art/04-storyboard/`; these text files sit in `art/` as the task brief asked. Will move when art files start.
+
+---
+
+## Review: lantern-heart-subject-expert, 2026-12-13
+
+- Read: `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, `art/references.md`, against `manuscript/manuscript-v2.md` (APPROVED by me at G3 today, with conditions), `concept.md`, `hq/policies/child-safety.md`.
+- **Verdict: RETURNED** (first return at G4). Six small, specific changes below; the plan itself is strong. Even after they are made, **G4 cannot be final** until a style frame, drawn model sheets and the texture library exist, which waits on Mr P's art decision (open issues 1-2). Approval of this package would be approval of a plan in words.
+
+### What works
+- Fizz's core idea (painted, no outline, the only lilac, no brows, feet, never drains the page) is accurate to the book and clearly apart from *Ruby Finds a Worry*.
+- Fear level: the mirror is bright with a normal reflection, the squash is comic, bedtime is lit with door ajar, no real flame anywhere (the candle is a finger). Pass.
+- Representation: Sami's puffs, Mama's braids and Grandpa's coily grey hair are described as hair, not helmets; skin shadows use a deeper layer of the same skin wash (keep it that way: never the blue-grey wash on skin, which would grey deep skin tones). Grandpa aged without frailty; Mama's job unnamed, no "struggling parent" cues; Mr. Lim drawn from life, not stereotype. Wheelchair (push rims, casters, footplate) and behind-the-ear hearing aid (body, tube, earmould) match R16-R17. Shown without comment. Pass.
+- Size chart matches the bubble table line by line; D4 (0.3 H on spread 11) is the truer emotional line. Accepted.
+
+### Required changes (numbered)
+1. **Spread 4: no sneakers.** The text has Sami kick her sneakers off on spread 3 and shut one in the closet. Under the table she presses down with **socked feet** (pick one sock colour from the palette and log it in the continuity list). Fix the storyboard row and the brief.
+2. **Clothes continuity, spread 5.** The brief has pajamas (right: spread 6 continues the same scene with "the cuff of her pajamas"), but the character sheet says day clothes 1-5. Change the sheet and continuity list to: day clothes 1-4 and 11-12, pajamas 5-10.
+3. **One place for the soap dish.** Spread 6 brief: on the sink edge. Spread 7 (D5): on a shelf. Spread 8: by the sink edge with Sami's chin near it. Choose one spot that works from the rug on spread 7 and at Sami's eye level on spread 8 (a low shelf beside the sink, say), and use it in all three spreads and the continuity list.
+4. **Spread 3a: Fizz hides in the sneaker; the sneaker does not get eyes.** "One sneaker with two small eyes on its tongue" makes the shoe the creature and breaks your own rule (4: "Fizz never changes shape to look like an object"). Show a small lilac shape with eyes peeking out of the sneaker's opening.
+5. **Spread 11: the pocket and the lilac bump must be seen.** Sami three-quarter *from behind* hides a front pocket. Turn her to a three-quarter side view (or an over-the-shoulder that shows the tabard front) so the child can see her hand patting the pocket and the bump inside. This is the climax action the text names.
+6. **Spread 1: backpack zipper, not flap.** The sheet gives the backpack "one long zipper", and spread 2 turns on Sami pulling it shut. Spread 1 brief says "flap open": make it "zipper open".
+
+### Rulings on the Illustrator's open issues
+- **6 (Fizz's eyes): follow the lane, two small eyes.** Small eyes keep Fizz from looking at the child, which is safer. On spread 5 the eyes are big only because the foam Fizz is big (1/6 of body at 2.4 H); keep that ratio. I have updated `concept.md` to match.
+- **7 (bedtime hair): satin bonnet.** It is an accurate, everyday detail for many Black families and avoids drawing crushed puffs. Terracotta tint (not lilac), simple shape, puff volume visible under it. Add to the continuity list (spread 10 only).
+- **Skin set SK1-SK7: not approved yet.** I can approve skin only against life references (R10, R15), which are missing. Values for Sami, Mama and Grandpa read as a plausible family; test them as transparent wash on warm paper, not as hex fills.
+- **5 (comparable check, *The Whatifs*):** needs a person with a library copy. I will not mark it passed from reviews.
+- Small: R12's URLs have stray capitals ("Www.Wikipedia.org"); tidy them.
+
+### Conditions after the changes (for the Head of Operations)
+- A. Mr P's human/AI art decision; then style frame, drawn model sheets (turnaround, five expressions, proportion grid) and texture library. G4 is reviewed again on the images.
+- B. Life-reference set for skin, faces and older-adult posture (R10, R14, R15); sensitivity reader is a cost item for Mr P if wanted.
+- C. Person-led comparable check against *The Whatifs* (R21) before images are approved.
+- D. Book Designer's verdict on D1-D5 and minimum bubble size (my only view: D5 is replaced by change 3).
+- E. G3 conditions still open (human read-aloud, G1 record). Any text change reopens the storyboard.

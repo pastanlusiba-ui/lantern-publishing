@@ -13,7 +13,7 @@ Parents of worried 4-7s want a story that opens a conversation and gives them on
 
 ## Characters and setting
 - **Sami** (6): funny and lively, but quiet tonight. Brown skin, natural hair in puffs. She plays the Sun in tomorrow's class play and has one line.
-- **Fizz**, the worry: small, round, lilac, as soft as a cloud, with big eyes and no teeth or claws. Fizz is a too-loud helper, not a villain. Its speech bubbles grow when it is ignored or squashed and shrink when it is noticed.
+- **Fizz**, the worry: small, round, lilac, as soft as a cloud, with two small eyes (visual lane 3; ruled at G4, 2026-12-13) and no teeth or claws. Fizz is a too-loud helper, not a villain. Its speech bubbles grow when it is ignored or squashed and shrink when it is noticed.
 - **Grandpa**: lives with the family, calm and a bit silly. He listens and doesn't rescue her. **Mama** works late shifts and arrives at the end.
 - **Setting:** a flat, a bus and a school in a mixed city neighbourhood. No named country and no uniform. "Class play" works in both US and UK English.
 
@@ -51,7 +51,7 @@ p1 title · p2 copyright and AI note · p3 dedication (Fizz peeking)
 - No shaming. No adult says "silly" or "nothing to worry about".
 - No promise that worry never returns. Breathing is gentle, with no breath-holding.
 - The routine scenes are teeth-brushing and pyjamas, not bath time.
-- Back matter: no links or QR codes. "If worry stops daily life (sleep, school, eating) or lasts for weeks, talk to your child's doctor or health visitor." No real children's data.
+- Back matter: no links or QR codes. Referral line as fact-checked (G8) and accepted at G3 v2: "If worry is very strong, keeps getting worse, or gets in the way of everyday life ..., talk to your child's doctor or another health professional." No real children's data.
 
 ## AI-use plan
 - **AI does:** the draft text (Writer), character sheets, storyboard, art and layout support. Under KDP rules this counts as AI-generated text and images, so it **must be disclosed**.

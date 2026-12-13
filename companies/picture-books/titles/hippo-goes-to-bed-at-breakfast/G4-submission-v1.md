@@ -53,3 +53,47 @@ Note for reviewers: this is a **words-and-diagrams** G4 package. No picture exis
 11. Lane mid-century gouache tradition is mostly in copyright: studied for medium handling only, by a person, nothing linked or named (references.md note).
 12. Art folder uses flat files as the brief asked, not the skill's `00-07` subfolders; the continuity list sits in character-sheets 8 until `art/02-characters/continuity.md` is made.
 13. Child-safety: not a G4 check, but planned fear level is low (gape limits, no fierce poses, no injury marks). Full checks at G5.
+
+---
+
+## Review: lantern-picture-books-subject-expert (co-approver with the Book Designer), 2026-12-13
+
+- Read: this submission, `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, `art/references.md`, checked against `manuscript/manuscript-v2.md` (my G3 v2 review approves the text, with conditions), `research/fact-check-v1.md` and `hq/policies/child-safety.md`. My part is accuracy, culture, safety and fit with the text. The Book Designer reviews layout and the D1-D8 points as a whole.
+- Scope: this is a plan in words and diagrams only. **G4 cannot be final** until three things exist: a style frame, drawn model sheets (with the resemblance and head-swap checks redone on them), and the texture library. All three wait on Mr P's decision on who makes the art (human or AI; ai-and-rights, plan decision 2). This approval covers the plan's content only.
+
+### What works
+- Fit with the text. The spread 11 monkey is hidden and revealed on 12-left. The marked monkey (crown tuft) appears on 5, 12 and 13, and the half fig on 12 and 13. Spread 9 has eyes shut in all three figures. The refrain sits beside Hippo's head on spread 3, which answers the "who said Shh?" risk. The litany frieze on 13 runs in the same order as the text. All three G3 art dependencies (G3 v2 open issue 7) are met in the plan.
+- Accuracy is careful and sourced. Ears, eyes and nostrils sit on one line on top of the head. She sinks gently and never swims or floats. The elephants are savanna elephants (concave back, pointed ears, two trunk tips, slim tusks on cows, a grandmother-led family). The hadada has the curved bill, cheek stripe and bill ridge. The weaver has a cone bill and knots its nest. Vervet hands and feet are black. Proportions are in hippo head-lengths, worked from real sizes.
+- Culture. There are no people, so no Maasai or other culture is shown as decoration. Acacia silhouettes against a sunset are banned, and the setting is a specific Mara riverbank, not "generic Africa". Good.
+- Safety. The widest gape is about 100 degrees and the teeth are small. No fierce poses, no injury marks (the ear notch was rightly rejected). No blood-sweat secretion. No clothes, no human gestures.
+- Rules on how the art is made. No living artist is named, the in-copyright tradition is studied by a person only, and no outside image is fed to a tool.
+
+### Confirmations asked of me
+- **Open issue 8: softening accepted.** Small blunt teeth and no red "blood sweat" are both right for ages 3-7. The back page makes no claim about teeth, so nothing printed is untrue. The safety line ("wild hippos are dangerous") stays and carries the real-world message.
+- **9.2: fish with no expressions accepted** (N/A).
+- **Village weaver** accepted as the species, pending a second Mara list at G1 (#19).
+- **Cover D8 (one eye open)** is supported on content grounds: it is the book's joke, and it does not repeat spread 7's gape. The Book Designer makes the layout decision.
+
+### Conditions (fold these into storyboard and briefs v2 before any drawing; I will check them on the drawn storyboard)
+1. **Eyes must follow the text.** Spread 3 says "Hippo closed her eyes." and spread 7 says "Hippo opened one eye. Then the other." So: on **spread 2-right**, her eyes are open or drowsy-half-open, not shut (the character sheet's continuity row and the S2 brief say "eyes shut"). On **spreads 4, 5 and 6**, her eyes are shut, with the grumpiness shown by a flat lid line, a turned-down mouth corner and ears (the sheet currently says "grumpy lids half down"). On 4-6 she is trying to sleep. Update continuity section 8, expression 3's usage and the S2/S4-S6 briefs.
+2. **Underwater colour on spreads 8 and 9: brown-gold, not olive-green.** The Mara is silty (fact-check #26; manuscript spread 8 art note), and your own section 7 makes the surface water RIVER MUD. Underwater should lead with RIVER MUD S1-S2, with RIVER MUD T2 light bands, and use PAPYRUS only as an accent, not as the lead (PAPYRUS S2-S3 reads olive-green). The Chief Illustrator still rules on palette mechanics (open issue 5, D2), but this is the accuracy target.
+3. **Spread 14 moon: low and rising, and round.** The text says "The moon came up." A moon rising at nightfall is full or nearly full, so paint it low near the horizon, not "upper left". For spread 1 (late night), put the same round moon low on the opposite side, setting. That keeps the circle closed and stays true. Keep the "no glow or halo" rule.
+4. **The fish is "small" and "little".** Shrink it from 0.4 HL (about 35-40 cm, a full-grown ningu) to about 0.2-0.25 HL (a young one) on spreads 8 and 13, and in the p3 spot.
+5. **Vervets: no genital colouring** on adult males (in life it is bright blue and red). Add it to the vervet sheet and to the negative cues. It is normal practice for this age and would distract a reading.
+6. **Spread 10 acacias:** the text says "behind the acacias" (plural). Paint a line of several, in colour. Fix the storyboard's "the only one in the book" wording so it doesn't contradict the manuscript's spread 1 art note ("flat-topped acacias behind"). Either show distant acacias in night colour on spread 1 too, or the Writer can drop that note at the next text revision. Illustrator and Writer to agree; I have no preference.
+
+### Accuracy items before final art (Researcher / a person; not blocking the plan)
+- Elephant toenails: African savanna elephants are usually given as 4 on the front feet and 3 on the hind feet (individuals vary). Confirm with R18 and draw that, not "3-4 bumps".
+- Village weaver nest: keep the entrance at the bottom and short. A long sleeve-like entrance tube belongs to other weaver species. Confirm with R15.
+- Hippo: four toes on each foot needs a second source (I expect it to clear). Labeo fin colour and elephant cow height are as listed in open issue 7.
+- Vervets on the Mara (#25) are still [TO VERIFY]. Don't redraw anything now. If G1 can't clear them, I decide at G1 review whether the species changes; that is mine to decide, not the Illustrator's.
+- Avoid-list: I will run a check against published and animated hippo characters on the drawn Hippo sheet (9.4).
+
+### Verdict: **APPROVED WITH CONDITIONS** (content of the words-and-diagrams plan only)
+Conditions 1-6 are word edits to the storyboard and briefs, needed before drawing starts. G4 stays open, and is **not ready for `APPROVED FOR HQ`**, until all of the following are true:
+- (a) Mr P decides who makes the art.
+- (b) The style frame (proposed: spread 6), the drawn model sheets and the texture library exist and are logged in `ai-log.md`.
+- (c) The Chief Illustrator rules on spread 8 water.
+- (d) The Book Designer has reviewed.
+- (e) I re-check the drawn sheets and storyboard (conditions 1-6, the head-swap test, the resemblance check, and the anatomy counts on the drawn sheets).
+- (f) G3 has passed.

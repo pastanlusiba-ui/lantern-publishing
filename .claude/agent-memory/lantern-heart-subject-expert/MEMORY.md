@@ -1,2 +1,2 @@
-- [First book: Worry Came Too](project_first_book.md) — Heart title 1 chosen 2026-12-13, why, and what to keep or avoid
+- [First book: Worry Came Too](project_first_book.md) — Heart title 1: why, what to keep or avoid, gate status and rulings
 - [G3 review method](feedback_g3_review.md) — demanding-editor G3 checks: own counts, tool fidelity, seeded callbacks, blockers apart

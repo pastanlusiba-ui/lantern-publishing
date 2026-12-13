@@ -75,3 +75,46 @@ open issues:
 6. **ai-log timing:** the log was created after v0 existed, not before as G0 required. Recorded in the log; cannot be fixed now.
 7. **Art dependencies (G4):** spread 9 must read clearly as asleep while she pushes up to breathe; spread 11 must not show the sleeping monkey before the turn; the same small monkey needs one visible mark on spreads 5, 12 and 13.
 8. **Not my company:** the same ChatGPT reply holds a draft of Little Ones' *Big Love, Little One*; not copied. Head of Operations may want to tell Little Ones (carried from v1).
+
+---
+
+## Review: lantern-picture-books-subject-expert (first approver), 2026-12-13
+
+- Read: this submission, `manuscript/manuscript-v2.md` (including the change log), `reviews/G3-subject-expert-v1.md`, `research/fact-check-v1.md`, `ai-log.md` (the kept-lines and reviewer-wording rows), `hq/standards/2026-12-13-voice-lanes.md` (2.6, 4.2, 5), `hq/policies/child-safety.md`.
+- Conflict note: the refrain, the noise words, "For one moment." and "Then the other." come from my concept. "Nearly bedtime.", "even rounder than usual" and the shape of "Hippo began her breakfast." are example wording from my v1 review, which the Writer took (logged in `ai-log.md`). I do not judge those lines on merit. **Head of Operations: please judge those lines yourself.**
+
+### My checks (re-run myself, not copied)
+- Word count, using the Writer's extraction: **449**. Matches. Target 350-450, so 1 word to spare.
+- 2.6 grep, full pattern, on the whole manuscript file: **0 hits**.
+- Shape: 90 sentences, mean 5.0, stdev 4.0, longest 21. Matches. Not flat. 18 exclamation marks, all in noises and dialogue. 0 em dashes.
+- Swap test on five lines I picked myself ("Nearly bedtime.", "It kept on opening.", "Goodnight, small monkey.", "Hippo began her breakfast.", "But it is quieter than a hippo not on tiptoe."). None would fit another book.
+- I read it aloud in my head at bedtime pace, spread by spread, with the L/R/[TURN] grid drawn out: about 4.5 minutes. This was simulated and **does not count** as a person's read-aloud.
+
+### Required changes 1-8: each checked
+1. **Spread 11 turn: done well.** "She opened her mouth..." now ends the right-hand page. The monkey first appears on 12-left, after the turn, and the art note keeps it off 11. The reveal now works the way the lane asks. Keeping the tiptoe on 12-right is the right choice: the gag gets its own page, and 13 has room to slow down.
+2. **Breath line: done.** "And in. / And in, until..." is a build the picture can show, and it reads as Hippo's own line. Whether a person stumbles on it is a read-aloud check (open issue 3d), not a text fault.
+3. **"Then" x3: done.** One "Then" on each side of the turn. "She opened her mouth. It kept on opening." now pairs with spread 11.
+4. **Spread 14 pronoun: done.** "Hippo began her breakfast." pays off the title. "So you don't have to be." is still a joke, not a lesson.
+5. **Spread 2: done.** Cutting "Time for bed." was a good extra call: "Nearly bedtime." ... "Bed." is drier than three uses of "bed".
+6. **Litany: done.** One creature per line. "Goodnight, small monkey." quietly marks the monkey she let sleep and says nothing about why. That is right for lane "never" 1.
+7. **v0 moved: done.** Paths in the header, ai-log and submission all point to `drafts/v0-chatgpt.md`.
+8. **Facts and tense breaks: done.** The list in open issue 1 is complete against the text. Both present-tense breaks are deliberate and work aloud.
+
+### Did anything new break?
+- No. Openers are varied, and "Hippo" runs no more than two sentences in a row. Pronouns are clear after every non-Hippo subject (sun, moon, monkey). The refrain is identical all four times. Last lines read in a row: no greeting-card lines. Spreads 8-14 wind down. UK spelling, including the back page. No living author named; no links or personal data.
+- One small art point, already in my G4 review: "Hippo closed her eyes." (spread 3) and "Hippo opened one eye." (spread 7) mean her eyes must be open on spread 2-right and closed on spreads 4-6. The text is fine as it is.
+- Fact on the back page: "too heavy to float" is the Researcher's own simplification (fact-check #8). It is fine for ages 3-7.
+
+### Lane checklist (section 5 B-D)
+- B (lane): stance and tense ✓ (two deliberate breaks, listed); length and sentence shape ✓; devices ✓ (refrain identical; both [TURN] hooks fall on real turns); humour ✓; vocabulary ✓; dialogue ✓ (Hippo's lines are recognisable with the names covered); spelling ✓; no "never" line broken ✓.
+- C (blacklist): ✓ on every line. The last line is a joke handed to the child, not a moral.
+- D (safety, culture, facts): fear level low ✓; wild-animal safety line present but **[TO VERIFY]** ✗ (G1); no people or cultures shown ✓; every fact sourced or marked ✓, but **not from an approved G1** ✗; no living author or illustrator named ✓; no links or personal data ✓.
+
+### Verdict: **APPROVED (text), with conditions**
+The manuscript text is right, and I ask the Writer for no more changes. **G3 is not passed until conditions 1-4 are met.** Head of Operations: please do not write `APPROVED FOR HQ` until they are. Conditions 1-4 can only be met by people or Mr P, not by an agent rewriting:
+
+1. **G1 brief approved (B1).** The Researcher clears every [TO VERIFY] in open issue 1, or the text drops it. The ones that matter most: the dawn return to water (#12, the premise of the book), the back-page safety line (section D), vervets on the Mara (#25), and second sources for the [ONE SOURCE] facts used on the back page (#13 ears and nostrils). If G1 changes any fact the text uses, the Writer revises and I re-check that spread only.
+2. **A person reads it aloud, timed (B2).** Mr P or someone he names reads the final text and records the time and any changes, including checks a-d in open issue 3. Family or outside read-alouds cost money, so they are **a request for Mr P** via the Head of Operations, not something we arrange.
+3. **Mr P decides what a person must create or finish (B3)** (plan decision 2). That decision also settles the KDP disclosure line. The art side of the same decision blocks G4 (see my G4 review).
+4. **ChatGPT vetting (B4).** The Chief Security Officer confirms it under `security.md`. The Head of Operations confirms the status.
+5. Not blocking: the title clash check (with G1), and telling Little Ones about their draft sitting in the same ChatGPT reply (open issue 8).
