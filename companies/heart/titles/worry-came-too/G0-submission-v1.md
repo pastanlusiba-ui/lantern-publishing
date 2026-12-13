@@ -32,3 +32,27 @@ changes required: none. Conditions set by Head of Operations (schedule and prior
 2. At G3, change "doctor or health visitor" in the back matter to wording that works in every market (for example "doctor, nurse or school counsellor"), because "health visitor" is a UK-only term.
 3. Open issues 3-5 (expert reader cost, which parts a person must create, KDP format facts) go to Mr P and the Finance Expert as listed in `plan.md`. G3 does not start until Mr P has decided which parts a person must create.
 reason: Every company approver in the gate table has approved (Subject Expert, 2026-12-13), and I checked the submission independently. The demand case is honest and directional, and the concept is accurate (the worry is coped with, not removed), safe for ages 4-7, distinct from the comps, and achievable at $0. The page plan adds up to 32 pp. The only weakness is that the demand evidence is still [TO VERIFY]; condition 1 deals with it early. Any greenlight given tonight is delegated and pending Mr P.
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; provisional, "delegated, pending Mr P")
+conditions before Mr P's final greenlight:
+1. Amazon US/UK autocomplete for "books about worry for kids" and "anxiety books for kids 4-7"; Google Trends 5-year, US/UK/NG/KE.
+2. BSR and 1-3 star review mining of Ruby Finds a Worry and 2 other comps; confirm or drop the "fixes it too fast" complaint, which is the book's main point of difference.
+3. Amazon title and series-name clearance ("Worry Came Too", "Sami and Her Feelings").
+reason: Search-led demand for anxiety/emotions books is real (Research v1/v2 autocomplete, 12 Dec), but the gap claim is untested. Agree with the Head of Operations that a weak result stops work before G3.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. Coping strategies shown are sourced at G1 against public clinical guidance (NHS, Child Mind Institute or equivalent); the book never promises the worry disappears and gives no diagnosis or medical advice.
+2. Back matter points to trusted adults with market-neutral wording ("doctor, nurse or school counsellor"); no helpline numbers or links unless checked per market at G5.
+3. Expert reader (psychologist or counsellor) request goes to Mr P; if refused, the Chief Subject Expert reviews G3 against the G1 sources.
+4. Head of Operations condition 1 (title, series name and demand checks at G1) stands.
+5. Portfolio: global title. *Amara's First Day* stays Heart's planned African-centred second title.
+reason: Accurate, story-first, safe for 4-7, strong demand, no overlap with other first books.

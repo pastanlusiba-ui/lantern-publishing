@@ -33,3 +33,27 @@ changes required: none at G0. Conditions carried into `plan.md` as named tasks w
 3. KDP 7 x 10 in premium-colour trim, print cost and list price (Finance Expert, G2 by 16 Dec 2026).
 4. Mr P decides which parts a person must create and who approves the script, before G4.
 reason: Independent check done. The only company approver in the G0 row (Subject Expert) has approved; I read the concept, demand case and AI log. Category demand is sourced (Research v1); the choice of the researcher's #2 is argued honestly (Discover overlap, portfolio mix) and both scored 4/5. The concept fits ages 6-8, is achievable at $0 on KDP, carries low child-safety risk and has a true fact driving the plot. Open issues are listed honestly; the weak points (all search data [TO VERIFY], discoverability, AI copyright, fourth East African animal book for the Chief Subject Expert's mix call) are for HQ to weigh, not reasons to return. Sent to the Chief Subject Expert and Chief Market Researcher; Mr P greenlights.
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; provisional, "delegated, pending Mr P")
+conditions before Mr P's final greenlight:
+1. Amazon US/UK autocomplete for "graphic novels for kids 6-8" and "funny comics for kids no potty humor"; BSR of Narwhal and Jelly, Cat Kid Comic Club, InvestiGators.
+2. Mine 1-3 star reviews of Dog Man and Cat Kid for the potty-humour complaint the concept depends on.
+3. Title and character-name clash search ("Kinyo and Haraka", "The Big Hide").
+reason: Choosing the researcher's #2 is acceptable: both scored 4/5, and #2 avoids overlap. Category growth is the best in the group, but the shelf is brand-led, so discoverability is the real risk; the Marketer must answer it at G6.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. Swahili names and proverb checked by a Swahili speaker before G3 (Head of Operations condition 1).
+2. Chameleon omen beliefs are neither mocked nor shown; Kinyo stays plainly lovable. Source the belief claim at G1 or drop the note.
+3. Child safety at G3: the mango-juice "paint job" must read as a joke between the animals, with nothing a child could copy on a real pet or tortoise.
+4. Keep the city unnamed and modern (no safari or poverty images); species and plants match one real East African garden habitat (G1).
+5. Portfolio: counted as an African-centred title. Kept as set, since it differs from Picture Books by age (6-8), format (comic) and genre.
+reason: Low fear, kindness without preaching, true fact drives the plot, fits 6-8, avoids Discover's ground.

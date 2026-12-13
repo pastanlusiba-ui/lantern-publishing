@@ -38,3 +38,28 @@ conditions for HQ and Mr P (tracked in plan.md):
 5. Book Designer to fix the flatplan at G4 so the 4 one-sided colouring pages (blank backs) keep the book at 120 pp or the count is updated.
 date: 2026-12-13
 sent to: Chief Subject Expert + Chief Market Researcher (HQ), copy Group Head of Operations
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; provisional, "delegated, pending Mr P")
+conditions before Mr P's final greenlight:
+1. Amazon US/UK autocomplete and BSR for "activity book ages 4-8", "puzzle book for kids 4-8", "screen free activity book".
+2. Mine 1-3 star reviews of 3 top activity-book comps (expect: wrong answer keys, repetitive pages, bleed-through) to confirm the "proved-correct answer key" angle.
+3. Name the PW 16.7m units, +18% figure only as [TO VERIFY] until someone reads the article; it must not appear in marketing until then.
+4. "Glim" character-name clash check.
+reason: Strongest category signal in Research v2 (Circana names activity books as a growth driver). The shelf is full of cheap copycats, so price and the answer-key promise must hold up. The "drawn by a person" claim stays out of marketing (Head of Operations condition 4).
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. Each habitat stop shows only animals and plants that live there (G4 check list from the Researcher).
+2. Children in spot art drawn without costume or national clichés; the Savanna stop shows no generic "Africa" imagery.
+3. Head of Operations conditions 1-5 stand, especially no "hand-drawn" claim unless Mr P's art decision makes it true.
+4. "How we made this book" page states AI use honestly; no links or QR codes.
+5. Portfolio: global title. Big Safari stays Play's planned African-centred second title.
+reason: Safe for 4-8 (no cut-outs, small parts or scary mazes), difficulty levelled, provable answers, global.

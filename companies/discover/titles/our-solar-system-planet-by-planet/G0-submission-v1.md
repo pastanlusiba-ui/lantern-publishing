@@ -41,3 +41,27 @@ changes required: none before HQ review. Conditions, which must be met before Mr
 4. Spread 18 stays on hold until every name and tradition has a source. Drop anything that cannot be sourced.
 5. Costs (astronomer, ISBNs, proof copies) and the AI-ownership rule go to Mr P as requests; nothing is spent.
 reason: This is my independent company review, which covers open issue 10 (the Subject Expert's approval is not independent). The concept is age-appropriate (5-8 sits inside 4-14), safe (Sun warning, no links, calm on scary topics), honest about AI, can be made at $0, and rests on a sound accuracy method that answers readers' top complaint. The demand case is thinner than for #1 because we picked the researcher's #2 and have no rank or review data. The reason for the pick (overlap with four African-animal launches, rule 11 balance) is a fair portfolio call, but it is recorded as a condition and not waved through. Both company approvers in the gate table (Subject Expert, then Head of Operations) have now approved. Sent to the Chief Subject Expert and the Chief Market Researcher.
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; provisional, "delegated, pending Mr P")
+conditions before Mr P's final greenlight:
+1. Amazon US/UK BSR, ratings and autocomplete for "solar system book for kids" and "planets book for kids 5-8", run for both Candidate B and Candidate A ("African animals book for kids"), so the choice of B over A rests on evidence.
+2. Mine 1-3 star reviews of NG Little Kids First Big Book of Space and 2 other comps to test the "out-of-date facts" gap.
+3. Market Researcher signs the B-over-A note (Head of Operations condition 1). If B's BSR is clearly weaker than A's, Discover reopens the choice before G1.
+reason: The evidence is topic-level only (planets appear in autocomplete; publishers keep reissuing the topic), and the shelf is dominated by NG, DK and Usborne. Choosing #2 is defensible on portfolio grounds, but this is the weakest-evidenced non-fiction case.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. Two-source fact table at G1 for every fact; moon counts date-stamped and kept off the main text (Head of Operations conditions 1-5 stand).
+2. Sun-viewing warning stays on the Sun spread; black holes, impacts and the Sun's end are handled calmly with time scales, no fear framing.
+3. Spread 18 names and sky traditions included only with a native-speaker or scholarly source; drop otherwise; traditions shown as knowledge, never as "myths" set against science.
+4. The B-over-A choice is a demand question for the Chief Market Researcher; from the content standard, B is the better portfolio fit.
+5. Portfolio: global title. *Africa's Wild Places* (habitat-led, not savanna) stays Discover's planned African-centred second title.
+reason: Accurate, checkable, safe for 5-8, removes the Comics/Discover overlap.

@@ -39,3 +39,27 @@ changes required: none to pass G0. Conditions carried forward (tracked in `plan.
 4. The checker was built and run before Chief IT Officer / Chief Security Officer review. Use it only as a local aid until they approve it (target 18 Dec); the read-aloud check stays the binding test.
 5. Open issues 1, 3, 4, 5 settled before G3 as the Subject Expert set out; "Nan" may read as a name in the US: Marketer and Subject Expert to confirm in the edition-neutral check.
 reason: Independent check done (issue 10). Demand case is real and sourced (PW, Goodreads complaints), the gap (decodable and funny, colour, dyslexia-friendly) is specific, it fits $0 POD, rules 11 and 12 are met in one global title, and open issues are honestly listed. Both company approvers (Subject Expert, Head of Operations) have approved. Sent to the Chief Subject Expert and Chief Market Researcher; Mr P greenlights.
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; provisional, "delegated, pending Mr P")
+conditions before Mr P's final greenlight:
+1. Amazon US/UK autocomplete and BSR for "decodable books", "phonics books for kids", "early reader books kindergarten"; BSR of Bob Books Set 1 and 2 other comps.
+2. Mine Amazon 1-3 star reviews of Bob Books to confirm the "dull stories, one-colour art" gap (Goodreads already supports it).
+3. Amazon search for existing "Tam" readers and the title; pick a UK- or US-first edition (phonics terms differ) before G1.
+reason: Clear, evidenced complaint gap against Bob Books, and an evergreen parent need ("learning to read" in Research v1/v2 searches). The risk is discoverability against Scholastic and Bob Books, plus price for a thin colour book.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. Head of Operations conditions 1-5 stand ("lift" rewrite, story 6 length, parked-bus and pavement safety, checker local-only, "Nan").
+2. Read-aloud decodability check stays the binding test at G3 and G5.
+3. Cast drawn as a modern Black East African family and mixed town with no poverty or village clichés; cultural reader request goes to Mr P, else an internal check against sourced references.
+4. Andika reading-font exception goes to the Chief Book Designer before G5.
+5. Portfolio: counted as an African-centred cast in an edition-neutral global book.
+reason: Strong demand, sound phonics method, safe for 4-6, meets rules 11 and 12 in one title.

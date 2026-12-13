@@ -34,3 +34,28 @@ reviewer: lantern-stories-head-of-operations
 verdict: APPROVED FOR HQ
 changes required: none. Conditions carried into `plan.md`: (1) Research v2 says Stories "needs care" and is not cited in the submission, so HQ should read this G0 with that caution; plan.md adds a go/no-go review after G3. (2) Title collision check and keyword test by the Marketer before G6. (3) Kenyan cultural reader, AI-authorship split and spelling are queued for Mr P; G3 cannot pass without the cultural check or the setting fallback. (4) Sykes' monkeys, Kilimani details and KDP specs verified at G1.
 reason: Independent check against gates.md, house rules 1-3, 8, 11-13 and child-safety.md. The demand case exists and is ranked #1, with gaps honestly marked [TO VERIFY]. The $0 KDP route is realistic. The concept is age-safe (no murder, roof only with an adult, the askari is never the culprit) and series-ready, which answers v2's "hits depend on series". The only company approver (Subject Expert) has approved. Send to Chief Subject Expert + Chief Market Researcher; the greenlight stays Mr P's (delegated provisional only).
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; provisional, "delegated, pending Mr P"), with the weakest evidence of the nine
+conditions before Mr P's final greenlight:
+1. Amazon US/UK BSR for 5 MG mystery comps (e.g. Murder Most Unladylike Mysteries Junior, Agatha Oddly), compared with humour MG, to size the mystery shelf.
+2. Amazon autocomplete for "mystery books for kids 8-12" and "detective books for kids"; 1-3 star review mining of 2 comps.
+3. Title and series-name clash search ("The Rooftop Detectives").
+4. The plan must name book 2 before book 1 launches (Research v2: middle-grade hits depend on series; MG print was soft in 2024 [TO VERIFY]).
+reason: There is no keyword or sales data for MG mystery yet, and Research v2 flags middle grade as needing care. The setting angle is distinctive, but the score of 4/5 is not yet earned. If item 1 shows a thin shelf, re-score before G1.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. A Kenyan cultural reader at G3, or the setting fallback in concept.md, before G3 can pass (Head of Operations condition 3).
+2. Child safety at G3: roof only with Cucu; filming others' things without asking shown as wrong without shaming Kevin; the askari and Mr Kamau are cleared on the page and never played for class or ethnic jokes; the joke stays on Tom, never on Kenya.
+3. Monkeys stay a red herring only; no harm to or from wildlife; Sykes' monkey behaviour sourced at G1.
+4. Research v2 caution for middle grade noted; the go/no-go review after G3 stays in plan.md.
+5. Portfolio: counted as the group's urban, contemporary African-centred title; it is the only 8-12 first book.
+reason: Murder-free fair-play mystery, age-safe for 8-12, distinct setting from the animal titles.

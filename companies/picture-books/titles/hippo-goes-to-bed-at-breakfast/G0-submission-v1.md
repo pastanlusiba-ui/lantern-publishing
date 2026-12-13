@@ -31,3 +31,26 @@ reviewer: lantern-picture-books-head-of-operations
 verdict: APPROVED FOR HQ
 changes required: none
 reason: Every company approver in the G0 row has approved (Subject Expert, then Head of Operations). I read the demand case, concept and open issues independently: demand for funny animal bedtime books is real, the fact-led twist fixes Candidate A's wildlife error, the $0 KDP paperback-plus-ebook route works, and the risks are listed honestly. Conditions carried into `plan.md`: (1) no manuscript until the G1 brief sources every fact in open issue 2; (2) the title-clash check moves from G6 to G1, so a name change does not ripple; (3) `ai-log.md` is created before any text or image; (4) Mr P decides what a person must create before G3. Two points for HQ: open issue 3 (portfolio mix, fourth African-animal pick) is the Chief Subject Expert's call, with a fallback ready; and several demand points are [TO VERIFY] because tonight's research could not reach autocomplete. Any greenlight tonight is provisional ("delegated, pending Mr P"). Sent to the Chief Subject Expert and Chief Market Researcher.
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; provisional, "delegated, pending Mr P")
+conditions before Mr P's final greenlight:
+1. Amazon US/UK autocomplete for "funny bedtime books for kids" and "hippo books for kids"; BSR of 3 funny-bedtime comps.
+2. Mine 1-3 star reviews of 2 funny-bedtime comps (complaints marked [TO VERIFY] in the demand file).
+3. Amazon title and series-name clash search ("Hippo Goes to Bed", "Hippo Can't...").
+reason: Category demand is proven (bedtime backlist units; humour the top want for kids and parents, Scholastic Canada), but nothing is title-level yet. Portfolio mix is the Chief Subject Expert's call.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. No manuscript until G1 sources every wildlife fact in open issue 2 and confirms the species share one Mara habitat.
+2. Never "Africa" as one place; the Mara is named correctly in back matter; flora matches the habitat.
+3. Keep the wild-hippo safety line in back matter; the story never shows a child near hippos or water.
+4. Portfolio: counted as one of the group's African-centred titles (animal cast, global bedtime theme). Kept; no rebalance needed. Little Ones' book no longer has a hippo lead.
+reason: Fact-led joke fixes Candidate A's error, low fear, fits 3-7, distinct from Little Ones and Comics by age, genre and format.

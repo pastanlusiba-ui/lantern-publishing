@@ -38,3 +38,28 @@ conditions for G1 (owner, date):
   4. Create `ai-log.md` in the title folder before any drafting (IT Expert, 15 Dec).
   5. G3 note for the Writer: "Can you float?" cannot be acted out by a toddler on land; swap it for an action they can do (e.g. "Can you lie back?").
 notes for HQ and Mr P: (a) a paperback is outside the profile's board/tactile formats; this is a $0 trade-off for Mr P to accept or fund a board edition; (b) Mr P has not yet decided which parts a person must create, which sets KDP AI disclosure; (c) any greenlight tonight is "delegated, pending Mr P"; costs (proofs, board printer, sensitivity fee) are requests only.
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand case only; supports a provisional greenlight, "delegated, pending Mr P")
+conditions before Mr P's final greenlight:
+1. Amazon US/UK title search for "Big Love, Little One"; switch to the fallback on any clash.
+2. Amazon US/UK autocomplete for "I love you books for toddlers" and "baby gift book"; note BSR of the top 3 comps.
+3. Mine 1-3 star reviews of I Love You to the Moon and Back and I Love You Like No Otter; feed complaints into G3.
+4. Market Researcher one-line re-score of the global-animals version (HQ view: still 5/5; affection demand does not depend on setting).
+reason: Strongest evidence in the group (title-level Circana 2025 units, several 300-485k). Main risk is format (paperback vs board book), which is a Mr P cost decision, not a demand gap. US-only data; UK check in item 2.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (content standard; idea only, Mr P greenlights)
+conditions:
+1. Head of Operations conditions 1-5 stand; the "Can you float?" swap is required at G3.
+2. Every animal behaviour, including both-parent swan carrying and penguin papa brooding, is sourced at G1 or rewritten.
+3. Safe sleep at G4/G5: toddler in own bed, no pillows or loose bedding near an infant, no infant co-sleeping image.
+4. Listing and cover say "for reading together"; paper pages are not for unsupervised babies.
+5. Portfolio: counted as a global title. *Hush, Little One* (African home) stays the company's planned African-centred second title.
+reason: Age fit (18m-3y), zero fear, real-animal accuracy plan and a global cast that cuts group overlap. Meets rules 1, 11 and 12.

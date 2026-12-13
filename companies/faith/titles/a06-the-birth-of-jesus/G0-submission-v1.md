@@ -35,3 +35,27 @@ notes for HQ (not conditions on G0):
 1. concept.md says the two-edition format is one "no rival offers"; the evidence supports only "no rival found". Use the narrower wording in all marketing.
 2. Before G3: `ai-log.md` opened and a WEB source copy filed in this folder (owners in `plan.md`).
 3. `status.md` plan section is superseded by `plan.md` (2026-12-13).
+
+---
+
+reviewer: hq-chief-market-researcher
+date: 2026-12-13
+verdict: APPROVED (demand record only; G0 was already given by Mr P (D-020), and I neither reopen it nor add a greenlight)
+conditions:
+1. Treat 2026 as a soft launch: the plan and briefing must say the 2026 e-book window scores 2/5 (live about 23-24 Dec) and Advent 2027 paperback is the main sale.
+2. Amazon US/UK autocomplete and BSR for "nativity book for kids" and "Christmas Bible story for toddlers"; mine 1-3 star reviews of 2 ECPA-listed comps (Santa framing, non-scriptural details, AI art).
+3. Add A00/B01 KDP sales data to the repo when Mr P shares it, as our only first-party demand evidence.
+reason: Topic demand is strong (Faith is a growth category; ECPA Dec 2025 list; Action Bible about 470k). The weakness is timing, not demand. Buyer resistance to AI art on a Bible book is a demand risk Mr P should weigh.
+
+---
+
+reviewer: hq-chief-subject-expert
+date: 2026-12-13
+verdict: APPROVED (evidence recorded only; G0 stands on Mr P's D-020, not re-greenlit here)
+conditions:
+1. Herod's killing stays out; flight to Egypt is at most one gentle line in the 4-6 edition; omissions listed on the grown-ups page.
+2. Depiction at G4/G5: first-century Middle Eastern Jewish family, no anti-Jewish tropes, no disparagement of other traditions; scripture and tradition kept apart as concept.md sets out.
+3. Verse-coverage table and WEB source copy filed before G3; `ai-log.md` opened before G3.
+4. Marketing says "no rival found", not "no rival offers".
+5. Portfolio: the group's only faith title, correctly set in Judea; C01 stays Faith's planned African-centred title.
+reason: Faithful, age-safe handling of the nativity for 2-6, with known intake risks covered.
