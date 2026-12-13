@@ -28,7 +28,7 @@ Five global and four African-centred books, which meets rules 11 and 12. A06 is 
 - One-page matrix of all 13 HQ offices and the 10 company roles: `hq/responsibilities/README.md`.
 - HQ offices: `hq/responsibilities/<office>.md`. Mine is `group-head-of-operations.md`.
 - Companies: `companies/<slug>/responsibilities.md`, one per company.
-- Agents are not regenerated yet; Claude runs `tools/make_company.py` next.
+- All 90 company agents were regenerated from the finalised role templates (`tools/make_company.py`).
 
 ## 4. Decisions I took for you
 All in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md` (D-S01 to D-S09), each with how to reverse it. Top six:
