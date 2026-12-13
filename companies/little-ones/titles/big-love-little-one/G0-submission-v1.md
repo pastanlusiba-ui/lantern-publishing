@@ -63,3 +63,17 @@ conditions:
 4. Listing and cover say "for reading together"; paper pages are not for unsupervised babies.
 5. Portfolio: counted as a global title. *Hush, Little One* (African home) stays the company's planned African-centred second title.
 reason: Age fit (18m-3y), zero fear, real-animal accuracy plan and a global cast that cuts group overlap. Meets rules 1, 11 and 12.
+
+
+---
+## Review: Group Head of Operations (delegated decision-maker)
+verdict: PROVISIONAL GREENLIGHT (delegated by Mr P 13 Dec, pending his confirmation)
+conditions that must clear before Mr P's final greenlight:
+1. Amazon US/UK title search for "Big Love, Little One"; switch to the fallback "I Love You, Little Cub" on a clash (Chief Market Researcher pull 1).
+2. Autocomplete, BSR and 1-3 star review pulls as listed by the Chief Market Researcher, plus the Market Researcher's one-line re-score of the global version.
+3. Mr P accepts a paperback first book (no board book at $0) and decides whether a board edition is a cost request.
+4. Mr P's human-vs-AI art decision before G3/G4 (interim default D-S05: every agent image disclosed as AI-generated, no "hand-drawn" claims).
+5. Mr P confirms or changes this greenlight in the morning briefing.
+reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, acting under Mr P's overnight delegation (00:13 EAT, BRIEF.md)
+checked: company `APPROVED FOR HQ` present; Chief Subject Expert and Chief Market Researcher both APPROVED with conditions; plan.md has owners and dates; $0 cash baseline holds.
+note: this is not Mr P's greenlight. It lets G1 work start tomorrow and is reversible. Nothing is spent, uploaded or sent. Logged as D-S02 in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md`.

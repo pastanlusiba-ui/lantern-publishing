@@ -59,3 +59,15 @@ conditions:
 4. Marketing says "no rival found", not "no rival offers".
 5. Portfolio: the group's only faith title, correctly set in Judea; C01 stays Faith's planned African-centred title.
 reason: Faithful, age-safe handling of the nativity for 2-6, with known intake risks covered.
+
+
+---
+## Review: Group Head of Operations (delegated decision-maker)
+verdict: PROVISIONAL GREENLIGHT (delegated by Mr P 13 Dec, pending his confirmation). For the record: G0 already stands on Mr P's own decision D-020. I do not re-greenlight or reopen it; this entry only confirms the sprint plan for A06 as Faith's first book.
+conditions that must clear before Mr P's final confirmation of the plan:
+1. Mr P OKs the A06 texts by Tue 15 Dec. This is the first and most urgent item; without it the Christmas e-book (G7 20 Dec, live about 23-24 Dec) cannot happen.
+2. 2026 is a soft launch (demand 2/5 for the window); Advent 2027 paperback is the main sale. The briefing says so.
+3. A fixed-layout e-book build route is vetted (Chief Book Designer, CSO) and run on Mr P's Mac by 19 Dec; KDP account and upload are Mr P's only.
+4. `ai-log.md` and a WEB source copy filed before G3; Mr P's art decision (interim: disclose all as AI).
+5. Marketing says "no rival found", never "no rival offers".
+reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, under Mr P's overnight delegation. Logged as D-S02. Nothing spent, uploaded or sent.

@@ -54,3 +54,17 @@ conditions:
 3. Keep the wild-hippo safety line in back matter; the story never shows a child near hippos or water.
 4. Portfolio: counted as one of the group's African-centred titles (animal cast, global bedtime theme). Kept; no rebalance needed. Little Ones' book no longer has a hippo lead.
 reason: Fact-led joke fixes Candidate A's error, low fear, fits 3-7, distinct from Little Ones and Comics by age, genre and format.
+
+
+---
+## Review: Group Head of Operations (delegated decision-maker)
+verdict: PROVISIONAL GREENLIGHT (delegated by Mr P 13 Dec, pending his confirmation)
+conditions that must clear before Mr P's final greenlight:
+1. Title and series-name clash search ("Hippo Goes to Bed") moved to G1.
+2. Autocomplete, BSR and 1-3 star review pulls for funny-bedtime comps.
+3. Mr P confirms paperback-only (hardback deferred, needs money).
+4. Mr P's human-vs-AI art decision before G3/G4 (interim default D-S05: every agent image disclosed as AI-generated, no "hand-drawn" claims).
+5. Mr P confirms or changes this greenlight in the morning briefing.
+reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, acting under Mr P's overnight delegation (00:13 EAT, BRIEF.md)
+checked: company `APPROVED FOR HQ` present; Chief Subject Expert and Chief Market Researcher both APPROVED with conditions; plan.md has owners and dates; $0 cash baseline holds.
+note: this is not Mr P's greenlight. It lets G1 work start tomorrow and is reversible. Nothing is spent, uploaded or sent. Logged as D-S02 in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md`.

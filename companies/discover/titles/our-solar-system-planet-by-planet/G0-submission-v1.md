@@ -65,3 +65,17 @@ conditions:
 4. The B-over-A choice is a demand question for the Chief Market Researcher; from the content standard, B is the better portfolio fit.
 5. Portfolio: global title. *Africa's Wild Places* (habitat-led, not savanna) stays Discover's planned African-centred second title.
 reason: Accurate, checkable, safe for 5-8, removes the Comics/Discover overlap.
+
+
+---
+## Review: Group Head of Operations (delegated decision-maker)
+verdict: PROVISIONAL GREENLIGHT (delegated by Mr P 13 Dec, pending his confirmation)
+conditions that must clear before Mr P's final greenlight:
+1. BSR, autocomplete and review pulls for both Candidate B (solar system) and A (African animals); Market Researcher signs the B-over-A note by 15 Dec. If B is clearly weaker, Discover reopens the choice before G1.
+2. Distinct subtitle if "Our Solar System" is a common title (Chief Marketing Officer check by 15 Dec).
+3. Costs (astronomer, ISBNs, proofs) stay requests for Mr P.
+4. Mr P's human-vs-AI art decision before G3/G4 (interim default D-S05: every agent image disclosed as AI-generated, no "hand-drawn" claims).
+5. Mr P confirms or changes this greenlight in the morning briefing.
+reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, acting under Mr P's overnight delegation (00:13 EAT, BRIEF.md)
+checked: company `APPROVED FOR HQ` present; Chief Subject Expert and Chief Market Researcher both APPROVED with conditions; plan.md has owners and dates; $0 cash baseline holds.
+note: this is not Mr P's greenlight. It lets G1 work start tomorrow and is reversible. Nothing is spent, uploaded or sent. Logged as D-S02 in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md`.

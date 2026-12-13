@@ -57,3 +57,17 @@ conditions:
 4. Keep the city unnamed and modern (no safari or poverty images); species and plants match one real East African garden habitat (G1).
 5. Portfolio: counted as an African-centred title. Kept as set, since it differs from Picture Books by age (6-8), format (comic) and genre.
 reason: Low fear, kindness without preaching, true fact drives the plot, fits 6-8, avoids Discover's ground.
+
+
+---
+## Review: Group Head of Operations (delegated decision-maker)
+verdict: PROVISIONAL GREENLIGHT (delegated by Mr P 13 Dec, pending his confirmation)
+conditions that must clear before Mr P's final greenlight:
+1. Title and character-name clash search ("Kinyo and Haraka", "The Big Hide").
+2. Autocomplete, BSR and potty-humour review pulls listed by the Chief Market Researcher.
+3. Swahili speaker check of names and proverb is planned before G3 (cultural reader is a cost request).
+4. Mr P's human-vs-AI art decision before G3/G4 (interim default D-S05: every agent image disclosed as AI-generated, no "hand-drawn" claims).
+5. Mr P confirms or changes this greenlight in the morning briefing.
+reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, acting under Mr P's overnight delegation (00:13 EAT, BRIEF.md)
+checked: company `APPROVED FOR HQ` present; Chief Subject Expert and Chief Market Researcher both APPROVED with conditions; plan.md has owners and dates; $0 cash baseline holds.
+note: this is not Mr P's greenlight. It lets G1 work start tomorrow and is reversible. Nothing is spent, uploaded or sent. Logged as D-S02 in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md`.

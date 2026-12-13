@@ -56,3 +56,17 @@ conditions:
 4. Head of Operations condition 1 (title, series name and demand checks at G1) stands.
 5. Portfolio: global title. *Amara's First Day* stays Heart's planned African-centred second title.
 reason: Accurate, story-first, safe for 4-7, strong demand, no overlap with other first books.
+
+
+---
+## Review: Group Head of Operations (delegated decision-maker)
+verdict: PROVISIONAL GREENLIGHT (delegated by Mr P 13 Dec, pending his confirmation)
+conditions that must clear before Mr P's final greenlight:
+1. Amazon title and series-name clearance ("Worry Came Too", "Sami and Her Feelings") by G1 (17 Dec).
+2. Autocomplete, Google Trends and 1-3 star review pulls that test the "fixes it too fast" gap; a weak result stops work before the manuscript.
+3. Mr P decides the expert-reader cost request (else Chief Subject Expert reviews G3 against G1 sources).
+4. Mr P's human-vs-AI art decision before G3/G4 (interim default D-S05: every agent image disclosed as AI-generated, no "hand-drawn" claims).
+5. Mr P confirms or changes this greenlight in the morning briefing.
+reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, acting under Mr P's overnight delegation (00:13 EAT, BRIEF.md)
+checked: company `APPROVED FOR HQ` present; Chief Subject Expert and Chief Market Researcher both APPROVED with conditions; plan.md has owners and dates; $0 cash baseline holds.
+note: this is not Mr P's greenlight. It lets G1 work start tomorrow and is reversible. Nothing is spent, uploaded or sent. Logged as D-S02 in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md`.

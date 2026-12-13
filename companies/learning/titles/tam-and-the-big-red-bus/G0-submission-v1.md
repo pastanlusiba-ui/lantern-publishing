@@ -63,3 +63,17 @@ conditions:
 4. Andika reading-font exception goes to the Chief Book Designer before G5.
 5. Portfolio: counted as an African-centred cast in an edition-neutral global book.
 reason: Strong demand, sound phonics method, safe for 4-6, meets rules 11 and 12 in one title.
+
+
+---
+## Review: Group Head of Operations (delegated decision-maker)
+verdict: PROVISIONAL GREENLIGHT (delegated by Mr P 13 Dec, pending his confirmation)
+conditions that must clear before Mr P's final greenlight:
+1. Amazon search for existing "Tam" readers and the title; choose UK- or US-first edition before G1.
+2. Autocomplete, BSR and Bob Books review pulls.
+3. Mr P rules on the Andika reading font and the "Lantern First Readers" series name; both stay provisional in dummies until then.
+4. Mr P's human-vs-AI art decision before G3/G4 (interim default D-S05: every agent image disclosed as AI-generated, no "hand-drawn" claims).
+5. Mr P confirms or changes this greenlight in the morning briefing.
+reviewer: hq-head-of-operations (Group Head of Operations), 13 Dec 2026, acting under Mr P's overnight delegation (00:13 EAT, BRIEF.md)
+checked: company `APPROVED FOR HQ` present; Chief Subject Expert and Chief Market Researcher both APPROVED with conditions; plan.md has owners and dates; $0 cash baseline holds.
+note: this is not Mr P's greenlight. It lets G1 work start tomorrow and is reversible. Nothing is spent, uploaded or sent. Logged as D-S02 in `hq/plans/2026-12-13-first-book-sprint/decisions-log.md`.
