@@ -11,7 +11,7 @@
 2. **Both, p11.** Now: "Elizabeth's baby leaped for joy" (2-3); "her baby leaped for joy" (4-6). Change: say the baby inside Elizabeth's tummy jumped for joy. Why: a toddler can read it as a baby outside the body; Luke 1:41, 1:44 "in her womb".
 3. **4-6, p21.** Now: about 70 miles straight line, "perhaps about 90 miles" walking. Change: cut the walking distance. Keep 70 miles only with a map source; mark [TO VERIFY] until then. Why: not in Scripture; house rule 3. (My rough sum from town coordinates gives about 69 miles, but that is from memory, not a source.)
 4. **4-6, p21.** Now: the Bible "does not name an innkeeper or a donkey." Change: "does not mention". Why: "name" suggests they exist; Luke 2:7 has neither.
-5. **4-6, p20.** Now: a long dash after "Immanuel". Change: "Immanuel means \"God with us.\"" Why: house style; Matthew 1:23.
+5. **4-6, p20.** Now: a long dash after "Immanuel". Change: "Immanuel means 'God with us.'" Why: house style; Matthew 1:23.
 
 ## Optional
 - 4-6 p8: add "since she was a virgin" (ChatGPT's corrected text does). WEB Luke 1:34 and 1:27 support it. Doctrine call for Mr P.
