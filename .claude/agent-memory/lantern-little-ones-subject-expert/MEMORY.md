@@ -1,0 +1,1 @@
+- [First book choice](project_first_book.md) — Big Love, Little One chosen 2026-12-13; global animals to avoid African-animal overlap

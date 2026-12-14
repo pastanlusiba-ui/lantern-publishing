@@ -1,0 +1,1 @@
+- [Tam Lane 7 decisions](project_tam_lane7_decisions.md) — G4 v1 choices (Peg colours, bus faces left, caps) and open lane questions, 2026-12-13

@@ -1,0 +1,2 @@
+- [Voice lanes and spelling rule](project_voice-lanes-and-spelling.md) — 2026-12-13 spelling-per-edition rule; v0 ChatGPT drafts mined via beat sheet, not line-edited
+- [G3 review practice](feedback_g3-review-practice.md) — re-run checks, kept lines by script per spread, cross-book sameness, W-conditions not 2nd RETURN

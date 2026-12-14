@@ -1,0 +1,2 @@
+- [Acacia imprint intake](project_acacia_imprint.md) — Faith owns 33 Acacia titles if imprint kept; A06 Christmas go/no-go by 2026-12-15
+- [Pilot catch-up review](project_pilot_catchup.md) — A00/B01 live: stay live, one bundled fix update; waiting on Mr P for disclosure and listing export

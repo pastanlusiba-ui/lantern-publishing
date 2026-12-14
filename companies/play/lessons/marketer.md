@@ -1,0 +1,4 @@
+## 2026-12-13 The Big Lantern Activity Book (marketing outline, G6 preview)
+- Worked: reading the Comms Lead flags and the G0 open issues first stopped two bad claims ("Lantern" alone in the title, "hand-drawn") before drafting.
+- Returned / went wrong: autocomplete could not be re-run, so keywords, comps and prices are all [TO VERIFY]; BISAC codes written from memory.
+- Next time: check the current BISAC list and the Finance Expert's price draft before writing; offer a title option that avoids any open brand question; keep every claim in the blurb traceable to the concept's checking process (the blurb says "checked by computer", not "by hand", because only some puzzles are hand-solved).

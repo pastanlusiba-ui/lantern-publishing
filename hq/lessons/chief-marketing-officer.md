@@ -1,0 +1,11 @@
+# Lessons: Chief Marketing Officer
+
+## 2026-12-12 Group skill: trailers and audio with FilmCraft and SoundCraft (trial)
+- Worked: built the skill from the evidence file and approved policies only (voice-and-messaging outbox procedure, brand lockups and minimum sizes, child safety, AI log); stated undocumented app features (SoundCraft noise reduction, export formats) as "test first" instead of assuming; pointed to the CSO conditions file as overriding, without restating it.
+- Returned / went wrong: nothing reviewed yet. The CSO review file did not exist yet and ArtCraft is not yet cleared in tool-reviews.md, so the skill gates all use on that clearance. Platform safe-zone sizes and audiobook specs change, so they are marked [TO VERIFY] / separate check. Registry row not added: skill is trial and level-group promotion needs the People & Skills Lead's review.
+- Next time: before writing a tool skill, check tool-reviews.md and the CSO review; keep platform numbers as defaults to verify; run the test cases on a real title before moving status from trial.
+
+## 2026-12-13 Overnight sprint: finalise CMO responsibilities
+- Worked: kept edits to the two named sections only; added a title-uniqueness check before G0 is final to both my file and the Marketer template; listed the missing Marketer outlines as dated next tasks.
+- Returned / went wrong: Marketer outlines did not run, so no G6 previews exist; uniqueness of the 9 titles not yet checked (common titles flagged [TO VERIFY]).
+- Next time: put the uniqueness check into the G0 submission checklist itself (ask Group Head of Operations to add it to gates.md); build `hq/marketing/` metadata standard before the first G6.

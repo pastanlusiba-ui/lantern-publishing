@@ -1,0 +1,1 @@
+- [First book choice](project_first_book.md) — Big Lantern Activity Book chosen 2026-12-13; Big Safari is the African-centred follow-on

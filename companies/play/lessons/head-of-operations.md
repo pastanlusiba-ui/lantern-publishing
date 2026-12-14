@@ -1,0 +1,6 @@
+# Lessons: lantern-play-head-of-operations
+
+## 2026-12-13 First-book plan, responsibilities and G0 final review (Big Lantern Activity Book, overnight sprint)
+- Worked: checking the submission's arithmetic myself (page plan 4+100+16, activity counts = 100) before approving; turning open issues into tracked conditions in plan.md instead of returning a sound G0; putting the script approval (CITO + CSO) in the gate table as its own row so it cannot be missed; one table per file kept both files under 600 words.
+- Returned / went wrong: no reviewer feedback yet. Step 3 (budget, marketing outline) did not run, so G2 and G6 inputs are next tasks, not inputs. Spotted that one-sided colouring pages add blank backs not counted in the 120-page plan; caught by the HoO, not the producer.
+- Next time: start every review with the gate row (who must have approved) and a numbers check; flag selling points in research that the team cannot deliver; ask for budget and marketing drafts before the HoO plan so dates and prices are real.

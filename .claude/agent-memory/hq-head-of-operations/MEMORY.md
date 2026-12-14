@@ -1,0 +1,2 @@
+- [Acacia triage](project_acacia_triage.md) — 2026-12-12 Acacia Lantern Books triage: all to Faith, no e-book company, 8 Mr P decisions pending
+- [First-book sprint](project_first_book_sprint.md) — 2026-12-13 nine provisional greenlights, D-S01..D-S09 pending Mr P

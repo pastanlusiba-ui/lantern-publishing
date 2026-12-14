@@ -1,0 +1,2 @@
+- [Research access](reference_research_access.md) — autocomplete hosts blocked (403); where verified Research v1 lives
+- [First-book candidates](project_first_book_candidates.md) — 2026-12-13 ranking: Hippo Can't Sleep first; $0 KDP constraints
