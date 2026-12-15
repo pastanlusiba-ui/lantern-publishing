@@ -9,3 +9,8 @@
 - Worked: kept edits to the two named sections only; added a title-uniqueness check before G0 is final to both my file and the Marketer template; listed the missing Marketer outlines as dated next tasks.
 - Returned / went wrong: Marketer outlines did not run, so no G6 previews exist; uniqueness of the 9 titles not yet checked (common titles flagged [TO VERIFY]).
 - Next time: put the uniqueness check into the G0 submission checklist itself (ask Group Head of Operations to add it to gates.md); build `hq/marketing/` metadata standard before the first G6.
+
+## 2026-12-15 A06 The Birth of Jesus: production and late records (done by Claude Duet acting as hq-chief-marketing-officer)
+- Worked: honest AI disclosure in the metadata, tied to ai-log.md.
+- Returned / went wrong: an old blurb with wrong content stayed in the outline until G6.
+- Next time: retire superseded drafts as soon as the final copy is approved.

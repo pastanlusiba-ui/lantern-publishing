@@ -15,3 +15,8 @@
 - Returned / went wrong: step 3 (Finance, Marketer) did not run, so G2 and G6 are only tasks with dates. The decisions log did not exist yet, so D-020 was checked against the intake README only. I still have not read the A06 texts. The Advent 2027 live target (1 Nov 2027) is my estimate.
 - Next time: check that concept wording does not go beyond the evidence ("no rival offers" vs "no rival found"). When an upstream step is skipped, put its owner, file and due date in the plan at once.
 - Pattern check: "Mr P is the single point of failure (texts, Mac pipeline, uploads, outside contacts)" appears in all three entries. Not a procedure, so no skill draft; raised as a risk in the plan instead.
+
+## 2026-12-15 A06 The Birth of Jesus: production and late records (done by Claude Duet acting as lantern-faith-head-of-operations)
+- Worked: one records check (records-check-2026-12-15.md) listed every missing item, and closing them as gate files made the gaps visible instead of hidden.
+- Returned / went wrong: G2 to G7 were all recorded after the work. Every review was again written by one AI acting in each role (fourth time: intake, pilot, G0, now). The paperback was made at Mr P's request but fails our print standard.
+- Next time: open each gate file before its work starts and fill the review the day it happens. Pattern check: "reviews not independent" has now appeared four times. It is a structural limit, not a procedure, so no skill draft; it is raised to Mr P in the G7 open issues.

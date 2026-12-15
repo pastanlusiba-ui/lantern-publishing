@@ -11,7 +11,9 @@
 1. From Nazareth to the Manger (working title as subtitle)
 2. A Bible Christmas Story for Little Ones
 
-## Blurb draft (60 words, ages 4-6 edition)
+## Blurb draft (60 words, ages 4-6 edition): RETIRED 2026-12-15
+
+**Do not use.** It mentions shepherds, but the book ends at the manger. Use the approved descriptions in `kdp-metadata.md` (G6, 15 Dec 2026).
 > An angel visits Mary in Nazareth. Mary and Joseph travel to Bethlehem, and baby Jesus is born and laid in a manger. Shepherds hurry to see him. This gentle retelling follows Luke and Matthew closely, for children aged 4 to 6. A grown-ups page lists the Bible references and marks what comes from tradition. Created with AI tools; see disclosure.
 
 ## BISAC [codes TO VERIFY]

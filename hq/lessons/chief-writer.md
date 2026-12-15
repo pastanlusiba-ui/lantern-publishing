@@ -13,3 +13,8 @@
 - Worked: re-running the checks myself, not copying them. An exact sentence match of v0 against v2 (excluding lines from the concept or prompt) found kept lines that all three logs missed (Little Ones +1, Heart +3, Hippo spread 9 = 4 of 5 sentences). A pairwise match across the four books proved the texts don't share any sentences, so the sameness question moved to shape and theme. Re-running the decodable checker and testing alternative words ("cannot") with it before suggesting them.
 - Returned / went wrong: nothing returned, all four APPROVED as drafts with W-conditions. My own standard caused two problems. Lane 4.1's "~220" contradicted its 20-30 per spread (now fixed to 230-260 with named exceptions). Asking every lane for a refrain plus a "third one breaks" device made that device a house tic. Three of four books end asleep; two have a find-the-creature gag; two have purple round leads (Chief Illustrator).
 - Next time: check that the numbers in a standard agree with each other before publishing it. Count kept lines per spread, not only per book. Run the sameness check at G0 (endings, gags, lead colours, devices across the launch), not just at G3. A human read-aloud is the one test no agent here can stand in for, so ask for it early.
+
+## 2026-12-15 A06 The Birth of Jesus: production and late records (done by Claude Duet acting as hq-chief-writer)
+- Worked: word counts by script made the age-band check exact.
+- Returned / went wrong: reviewed after publication files existed, so any change would have meant a rebuild.
+- Next time: refuse to review G3 once layout has started without a note on why.

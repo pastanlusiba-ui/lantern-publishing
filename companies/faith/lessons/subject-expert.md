@@ -9,3 +9,8 @@
 - Worked: page text of the ChatGPT tab came out whole via get_page_text (saved to a file); javascript_tool output is cut at about 1,000 characters. WEB json on raw.githubusercontent.com works when ebible.org returns 403.
 - Went wrong: I did not read the Drive texts myself, so "current text" is only as ChatGPT quoted it.
 - Next time: ask for repo copies of both texts before any review; verify every quote by script against the WEB file; keep quotes exact and mark paraphrase.
+
+## 2026-12-15 A06 The Birth of Jesus: production and late records (done by Claude Duet acting as lantern-faith-subject-expert)
+- Worked: the tradition list from G0 (no stable, kings, donkey, innkeeper as fact; Jewish setting) turned the art check into a yes or no for each picture.
+- Returned / went wrong: G3, G4 and G5 company reviews were all written after the fact, by the same AI that made the work.
+- Next time: review each batch of pages as it is made, not at the end.

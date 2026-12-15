@@ -12,3 +12,8 @@
 - Worked: read all 9 concept.md files first and grouped them into 4 format specs, so responsibilities name real trims, not generic duties. Checked tool-reviews: Poppler and Ghostscript are now cleared and all four apps are pinned, so preflight can be required.
 - Returned / went wrong: no tool for fixed-layout ebooks is vetted, and 7 of 9 titles plus A06's Christmas e-book depend on one. This should have been raised when the design skill was written on 12 Dec.
 - Next time: when a skill says "route not yet decided", open a CSO review request right away. Treat font exceptions (Andika) as brand changes: recommend, scope them narrowly, and queue them for Mr P.
+
+## 2026-12-15 A06 The Birth of Jesus: production and late records (done by Claude Duet acting as hq-chief-book-designer)
+- Worked: the layout, trim, bleed and spine were right first time from the kit settings.
+- Returned / went wrong: no spec before art; resolution found at the end.
+- Next time: require design/spec.md at G4, and a proof copy request before any paperback goes live.
