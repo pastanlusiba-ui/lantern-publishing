@@ -52,3 +52,13 @@ No images made yet (2026-12-13). No image tool was used; PhotoCraft and VectorCr
 | 2026-12-13 | `art/character-sheets.md`, `art/storyboard.md`, `art/art-briefs.md`, `art/references.md` | lantern-little-ones-illustrator (Claude, AI agent); WebSearch for reference links | written model sheets, palette hexes, ASCII thumbnails, art briefs, reference list (text only) | none yet |
 
 Until Mr P decides the human-vs-AI art policy, any image an agent makes from these briefs counts as AI-generated. Recommended for a person to create or finish: paper texture library, style frame, family hair and faces, final anatomy and palette checks.
+
+
+## What changed in v3 (2026-12-15, done by Claude Duet acting as Writer)
+- **Story text unchanged from v2** (250 words, checked by script).
+- **Corrections to the v2 lists (G3 v2 condition 6 and Chief Writer W1):**
+  - "I do." (18-19) is a new line by the Writer (AI agent) in v1; it was missing from the Writer's list.
+  - Kept word for word from ChatGPT v0, now **6**: add 6. "under his tummy" (4-5; v0 line 26 "Under his tummy,"), which came back through the Subject Expert's optional suggestion 3. Six kept lines across 12 text units: still under about one per spread.
+  - Near-keeps from v0, now 3: add "In Mama's pouch." (6-7; v0 line 95 "Inside Mama's pouch.").
+- **ChatGPT read-aloud critique** (Mr P's ChatGPT Plus, temporary chat in his Chrome, 15 Dec): produced a critique only; no words used in the book. Checked point by point in `reviews/G3-chatgpt-read-aloud-check-2026-12-15.md`. It led to one art note (12-13, seated grown-up).
+- **Authorship decided by Mr P (15 Dec 2026):** all parts AI-created, with a human review. KDP disclosure for text: AI-generated (tools: ChatGPT, Claude).

@@ -12,3 +12,8 @@
 - Worked: re-ran wc -w and the refrain count rather than trusting the change log. Then I read the text twice, once with the pictures and once without (the audio test), which confirmed that changes 1-8 hold. At G4 I checked each brief against the approved text's art notes line by line, then checked species details (cheek pads, bill knob, chick colour, kangaroo female colour) and real behaviour behind poses. That caught the swan wing posture, which reads as a threat display.
 - Returned / went wrong: nothing returned. Two misses of mine surfaced. The concept still said "swan papas" after the fact check (now corrected). Changes 5 and 7 used my own lines, so my G3 approval of those spreads is not independent; I said so in the review. A recap line ("Waddle, hop, flap, yawn.") falls in bed; I fixed it with a reading note, not a return.
 - Next time: when a fact check changes a fact, update the concept the same day. Check every pose against the animal's real behaviour signals (threat displays, distress), not only its anatomy. Check that each pictogram matches the reading-position note (sitting at bedtime).
+
+## 2026-12-15 Big Love, Little One: G1 and G3 v3 reviews (done by Claude Duet acting as Subject Expert)
+- Worked: checking each action line against the floor-or-rug rule and the picture that goes with it found the one remaining risk (12-13 'hold on tight' next to a tree) and fixed it with a seated grown-up in the art note.
+- Returned / went wrong: nothing returned; the 22-23 softly note was required at G3 v2 and should have been in v2.
+- Next time: when a line asks the child to hold or hug, say in the art note where the grown-up is (seated, on the floor).

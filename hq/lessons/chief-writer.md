@@ -18,3 +18,8 @@
 - Worked: word counts by script made the age-band check exact.
 - Returned / went wrong: reviewed after publication files existed, so any change would have meant a rebuild.
 - Next time: refuse to review G3 once layout has started without a note on why.
+
+## 2026-12-15 Big Love, Little One: G3 v3 HQ review (done by Claude Duet acting as Chief Writer)
+- Worked: W1-W3 closed by tracing lines to v0 and writing the read-aloud checks where the reader will see them.
+- Returned / went wrong: an AI critique is not a read-aloud; the human read stays open.
+- Next time: ask that an AI critique always be filed with its point-by-point check beside it.

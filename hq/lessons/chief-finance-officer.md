@@ -7,3 +7,8 @@
 - Worked: escalating G2 to Mr P because no spending limit is set kept the rule plain.
 - Returned / went wrong: reviewed a budget after the money decisions (none) were already made.
 - Next time: ask Mr P to set an HQ spending limit so small costs do not stall.
+
+## 2026-12-15 Big Love, Little One: G2 HQ review (done by Claude Duet acting as CFO)
+- Worked: re-running the arithmetic and taking the prudent (higher) print cost where KDP pages conflict.
+- Returned / went wrong: nothing returned.
+- Next time: require the G7 pricing-screen numbers to be pasted into the upload record.

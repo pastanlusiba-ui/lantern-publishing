@@ -7,3 +7,8 @@
 - Worked: compared v0, v1 and v2 line by line before judging "genuinely rewritten", and grepped the art and design files for every line cut at G3, which proved the storyboard follows the current text. Sent both gates to HQ as drafts with a condition table (owner, date) instead of holding sound work for items only Mr P or people can clear.
 - Returned / went wrong: the concept's AI plan said "person-written, no disclosure" long after the text became AI-generated; it should have been corrected the moment ChatGPT v0 was used. A reviewer who wrote the replacement lines asked for a fresh-eyes check; that is easy to miss.
 - Next time: update the concept's AI plan and ai-log at the step that changes who made the work, not at the gate. When a reviewer's own lines go into the text, the Head of Ops reads those spreads independently and says so in the review.
+
+## 2026-12-15 Big Love, Little One: G1, G2, G3 v3 final company reviews (done by Claude Duet acting as Head of Operations)
+- Worked: closing each G3 v2 condition by number in a change log table made the review a check, not a reread; decisions (parent note on p2, 20-21 exception, father closing) recorded in the review where the next gate will find them.
+- Returned / went wrong: when one AI acts in every role there is no independent reviewer; this is stated in each submission's open issues.
+- Next time: record each decision in the gate file the moment it is made, and add a Decisions row only when Mr P must answer.

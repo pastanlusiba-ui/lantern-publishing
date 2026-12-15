@@ -14,3 +14,8 @@
 - Worked: the G0 conditions (Herod out, scripture vs tradition, Jewish setting) were all met and easy to check.
 - Returned / went wrong: the p21 distance still has no map source.
 - Next time: make a source for every number on a notes page a G3 condition.
+
+## 2026-12-15 Big Love, Little One: G3 v3 HQ review (done by Claude Duet acting as Chief Subject Expert)
+- Worked: the softly note on 22-23 and the seated grown-up on 12-13 close the last bedtime and climbing risks.
+- Returned / went wrong: nothing returned.
+- Next time: carry hair and quilt conditions straight into the G4 model-sheet checklist.
