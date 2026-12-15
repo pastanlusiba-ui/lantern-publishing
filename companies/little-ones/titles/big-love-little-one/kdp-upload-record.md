@@ -2,7 +2,7 @@
 
 (done by Claude Duet acting as lantern-little-ones-head-of-operations), 2026-12-15
 
-## Status: E-BOOK DRAFT HAS DETAILS, FILES, PREVIEW AND PRICES. PAPERBACK DRAFT HAS DETAILS ONLY. Awaiting Mr P
+## Status: E-BOOK DRAFT HAS DETAILS, FILES, PREVIEW AND PRICES. PAPERBACK DRAFT HAS DETAILS, PRINT OPTIONS AND COVER. Awaiting Mr P
 
 Mr P signed in to KDP in his Chrome on 15 Dec (about 15:16 UTC) and chose Publishing Rights at about 15:26 UTC. Claude worked in its own tab only, on the KDP site, and pressed only "Save as Draft" and "Save and Continue" on Details (a save, not a publish).
 Nothing was published, nothing was accepted, nothing was paid. No password, tax, bank or ISBN step was touched.
@@ -32,17 +32,23 @@ Before the step I searched Mr P's Gmail and Calendar for KDP, Kindle Direct Publ
 - "Save as Draft" showed "Save Successful!".
 - **Left for Mr P:** KDP Select (unticked); Territories (rights choice, left as KDP shows); the "Account Information Incomplete" box on this page (tax and payment details; KDP says publishing waits on it).
 
-### 2. Paperback draft (title AGS7MWK3ZRC): Details only
-- Made with "+ Create paperback" on the same title, so KDP copied title, subtitle, author, description, keywords and reading age. Edition 1. Not low-content, not large-print. Release now.
-- Categories (2): Books > Children's Books > Animals > Fiction; Books > Children's Books > Growing Up & Facts of Life > Family Life > Parents > Fiction.
-- **Publishing Rights is NOT set on the paperback** (checked 15 Dec about 15:40 UTC: both radios empty). The rights choice Mr P made reached the e-book only. As asked, I left it, so KDP keeps the paperback Content and Pricing pages shut: no cover, print options or price are on it yet. I did not press "Assign ISBN".
+### 2. Paperback draft (title AGS7MWK3ZRC)
+**Details: COMPLETE.** Made with "+ Create paperback" on the same title (KDP copied title, subtitle, author, description, keywords, reading age). Edition 1. Not low-content, not large-print. Release now. Categories (2): Books > Children's Books > Animals > Fiction; Books > Children's Books > Growing Up & Facts of Life > Family Life > Parents > Fiction. Publishing Rights: Mr P chose it himself on 15 Dec about 16:15 UTC (I opened the page for him; checked "I own the copyright" selected and Details Complete).
+
+**Content: partly filled, saved as draft.**
+- Print options: Premium color interior with white paper; trim 8.5 x 8.5 in; Bleed (PDF only); Matte cover. All still set after a reload.
+- Cover: "Upload a cover you already have", Big-Love-Little-One_Paperback-Cover_KDP.pdf: "uploaded successfully! Please provide an ISBN so that we may start processing your file." "Does your cover include a barcode?" left unticked, so KDP adds the barcode in the box we left clear.
+- "Save as Draft": "Your changes have been saved as a draft."
+- **Left for Mr P:** ISBN ("Get a free KDP ISBN" is preselected; I did not press "Assign ISBN"); interior PDF upload (20.6 MB, too big for me); AI-generated content questions. KDP processes the cover and opens the previewer only after the ISBN and the interior are in.
+
+**Rights & Pricing: not reachable yet.** KDP shows "We found an issue on an earlier page… Go Back" until Content is complete, so the paperback prices (USD 10.99, GBP 8.99, EUR 10.99; Expanded Distribution off) are not set.
 
 ## Mr P's steps, in order
 1. E-book > Content: choose DRM; answer the AI-generated content questions (text: yes, images: yes, per his decision); check accessibility; tick the accuracy box. Save as Draft.
 2. E-book > Pricing: KDP Select (his choice); check Territories. Save as Draft.
 3. KDP account: complete tax and payment information (the "Account Information Incomplete" box) and Two-Step Verification.
-4. Paperback > Continue setup > Details: choose Publishing Rights, Save and Continue. Then tell Claude, and Claude sets the print options, uploads the cover PDF and fills prices; or do it as below.
-5. Paperback Content: ISBN (free KDP ISBN is his choice); premium colour, white paper; 8.5 x 8.5 in; bleed yes; matte. Manuscript Big-Love-Little-One_Paperback-Interior_KDP.pdf (20.6 MB, attached to the task; too large for Claude to upload). Cover: "Upload a cover you already have", Big-Love-Little-One_Paperback-Cover_KDP.pdf. AI questions. Launch Previewer; check the barcode area on the back.
+4. Paperback Details: done (rights chosen 15 Dec).
+5. Paperback Content (print options and cover already set by Claude): press Assign ISBN if he wants the free KDP ISBN; upload Big-Love-Little-One_Paperback-Interior_KDP.pdf (20.6 MB, attached to the task); answer the AI questions; Save as Draft. Launch Previewer; check the barcode area on the back. Then tell Claude, and Claude fills the paperback prices.
 6. Paperback Pricing: USD 10.99, GBP 8.99, EUR 10.99; Expanded Distribution off. Save as Draft.
 7. Proof copies (D-011) cost money: his choice.
 8. Press Publish himself, only after the proof and the open reviews.
@@ -52,4 +58,4 @@ Before the step I searched Mr P's Gmail and Calendar for KDP, Kindle Direct Publ
 - The bookshelf shows a KDP banner asking to complete account information and Two-Step Verification. That is Mr P's to do; I did not open it.
 
 ## What is Mr P's alone at G7
-Paperback publishing-rights tick; DRM; accessibility and accuracy box; AI-content answers; author name; KDP Select; any new terms; tax and bank details; ISBN choice; Territories; interior PDF upload; proof copies; account banner and Two-Step Verification; pressing Publish.
+DRM; accessibility and accuracy box; AI-content answers; author name; KDP Select; any new terms; tax and bank details; ISBN choice; Territories; interior PDF upload; proof copies; account banner and Two-Step Verification; pressing Publish.

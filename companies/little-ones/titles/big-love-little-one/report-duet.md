@@ -3,7 +3,7 @@
 (done by Claude Duet acting as lantern-little-ones-head-of-operations), 15 Dec 2026
 
 ## Where it stands
-The book is built and every gate up to G6 has passed. G7: the Kindle e-book draft now has its details, the e-book file, the cover and prices saved, and KDP's previewer shows the pages with no quality issues. The paperback draft has its details only, because its Publishing Rights choice is still empty. Nothing was published or paid.
+The book is built and every gate up to G6 has passed. G7: the Kindle e-book draft now has its details, the e-book file, the cover and prices saved, and KDP's previewer shows the pages with no quality issues. The paperback draft has its details, print options and cover; it waits on your ISBN choice and the interior upload before KDP opens its pricing. Nothing was published or paid.
 
 ## What is done
 - 18 pictures made in ChatGPT (one chat, "Big Love, Little One art"), each checked against its brief and logged in ai-log.md. All are in the Drive book folder.
@@ -25,17 +25,17 @@ Drive: https://drive.google.com/drive/folders/1j8uQVS2GvtotQuQ_HJdgsj5qDSaVy_L7
 | G4 Characters and storyboard | APPROVED WITH CONDITIONS v2 (HQ Chief Illustrator) |
 | G5 Final art and layout | APPROVED WITH CONDITIONS (HQ Chief Illustrator, Chief Book Designer) |
 | G6 Metadata and launch plan | APPROVED (HQ CMO) |
-| G7 KDP drafts | AWAITING MR P: e-book draft complete apart from your answers; paperback needs your rights choice; then Publish |
+| G7 KDP drafts | AWAITING MR P: e-book draft complete apart from your answers; paperback needs ISBN and interior; then Publish |
 
 ## Not done, and why
-- Paperback content and pricing: the paperback's Publishing Rights choice is empty, so KDP keeps its Content page closed; no cover, print options or price are on it yet. The e-book is done up to your answers. See kdp-upload-record.md.
+- Paperback pricing: KDP opens it only after the ISBN and the interior PDF are in, so the paperback has no price yet. Its print options and cover are saved. See kdp-upload-record.md.
 - The art was generated at about 1536 px across a spread and scaled up to 300 ppi, so the paperback may print soft. Only a printed proof shows how much.
 - Colour is RGB, not CMYK (no printer profile in the repo; KDP converts). The text is part of each page image, not live type.
 - Not run: epubcheck and Ghostscript (not installed). KDP's barcode size page was down, so the barcode box size is unverified; KDP's previewer will show it.
 - The Kindle cover is square (2560 x 2560), above KDP's minimum but not its ideal 1.6:1 shape.
 
 ## Only you can do these
-1. On KDP, open the Big Love paperback draft, choose Publishing Rights and press Save and Continue. Then tell me, and I'll set its print options, upload its cover and fill its prices.
+1. On the Big Love paperback Content page: press Assign ISBN (free KDP ISBN) if you want it, upload the interior PDF, answer the AI questions and press Save as Draft. Then tell me, and I'll fill its prices.
 2. Download the interior PDF from the task and put it in Drive > Final package (and upload it to KDP; it's too big for me to upload).
 3. Pick the title (D-009): keep "Big Love, Little One" or rename to "Who Loves You, Little One?".
 4. Choose your KDP author name (the drafts say "Acacia Lantern Little Ones" for now), and answer KDP's AI-content questions.
