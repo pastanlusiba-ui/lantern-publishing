@@ -44,7 +44,8 @@ No manuscript, cover, previewer or price was set on either draft. The AI-generat
 8. Press Publish himself, only after the proof and the open reviews.
 
 ## Also seen
-The bookshelf shows a KDP banner asking to complete account information and Two-Step Verification. That is Mr P's to do; I did not open it.
+- KDP weekly limit on new Kindle titles: the Birth of Jesus work reported, about 15:25 UTC, that KDP refused a new Kindle title because the account's weekly limit is reached (it resets Sunday 20 Dec, 03:00 Kampala time). The Big Love e-book was created and saved before that, so it is not affected; the paperback was made on the same title and saved too.
+- The bookshelf shows a KDP banner asking to complete account information and Two-Step Verification. That is Mr P's to do; I did not open it.
 
 ## What is Mr P's alone at G7
 Publishing-rights tick; AI-content answers; author name; KDP Select; any new terms; tax and bank details; ISBN choice; interior PDF upload; proof copies; account banner and Two-Step Verification; pressing Publish.
