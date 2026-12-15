@@ -36,11 +36,10 @@ Drive: https://drive.google.com/drive/folders/1j8uQVS2GvtotQuQ_HJdgsj5qDSaVy_L7
 
 ## Only you can do these
 1. On KDP, open the Big Love paperback draft, choose Publishing Rights and press Save and Continue. Then tell me, and I'll set its print options, upload its cover and fill its prices.
-1b. On the e-book draft: choose DRM, answer the AI and accessibility questions and tick the accuracy box (Content), decide KDP Select and check Territories (Pricing), and complete KDP's tax and payment information.
 2. Download the interior PDF from the task and put it in Drive > Final package (and upload it to KDP; it's too big for me to upload).
 3. Pick the title (D-009): keep "Big Love, Little One" or rename to "Who Loves You, Little One?".
 4. Choose your KDP author name (the drafts say "Acacia Lantern Little Ones" for now), and answer KDP's AI-content questions.
-5. (Done for the e-book; the paperback is step 1.)
+5. On the e-book draft: choose DRM, answer the accessibility questions and tick the accuracy box (Content), check Territories (Pricing), and complete KDP's tax and payment information.
 6. Decide on KDP Select, and on the free KDP ISBN.
 7. Review four flagged pictures: the orangutan mother's face is lighter than real (pages 12-13); the snowflakes on 16-17 could read as stars; the toddler's hand is close to the fold on 20-21; the elephant sits in central Africa on the map (page 2).
 8. Arrange the sensitivity read of the family pictures (D-012) and a human read-aloud.
