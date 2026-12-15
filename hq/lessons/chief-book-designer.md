@@ -17,3 +17,8 @@
 - Worked: the layout, trim, bleed and spine were right first time from the kit settings.
 - Returned / went wrong: no spec before art; resolution found at the end.
 - Next time: require design/spec.md at G4, and a proof copy request before any paperback goes live.
+
+## 2026-12-15 Big Love, Little One: G5 (done by Claude Duet acting as chief-book-designer)
+- Worked: checking trim, bleed and spine against KDP's own Help pages with dates; a Poppler preflight saved in design/.
+- Returned / went wrong: Ghostscript and epubcheck were not available; KDP's cover Help page was down, so the barcode size is unverified.
+- Next time: keep a dated copy of the KDP cover template numbers in the format spec so one page being down does not leave a gap.

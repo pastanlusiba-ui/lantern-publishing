@@ -17,3 +17,8 @@
 - Worked: taking G6 early, while art generated, kept the gates moving.
 - Returned / went wrong: G6 was approved before G5 art existed, so the description must be re-read after G5.
 - Next time: mark early gates as "re-check after G5" in status.md.
+
+## 2026-12-15 Big Love, Little One: G4 v2 and G5 sign-off (done by Claude Duet acting as head-of-operations)
+- Worked: answering every v1 condition in one table made the v2 review quick; keeping human-only items (art review, sensitivity read, proof) on Mr P's list instead of blocking the gate.
+- Returned / went wrong: nothing returned; known gaps (upscaled art, RGB, no epubcheck) were carried, not fixed.
+- Next time: settle the art method (human or AI) before G4 v1, so the written package and the art are made once.

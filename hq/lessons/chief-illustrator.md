@@ -24,3 +24,8 @@
 - Worked: the depiction rules held on all 20 AI pictures.
 - Returned / went wrong: art made at 1254 px fails print. Pattern: "Mr P still to decide the human-made share" is now in five of my entries; still a decision, not a procedure.
 - Next time: make the 300 ppi pixel size a G4 condition for every book that may go to print.
+
+## 2026-12-15 Big Love, Little One: G4 v2 and G5 (done by Claude Duet acting as chief-illustrator)
+- Worked: ruling on HQ-4 and the shadow difference in writing, so the title could move on under Mr P's AI decision.
+- Returned / went wrong: none returned; two lane rules (texture library, hard shadow) were accepted as differences for this title.
+- Next time: write a lane note for AI-made art, so texture and shadow rules say what an image generator must show.

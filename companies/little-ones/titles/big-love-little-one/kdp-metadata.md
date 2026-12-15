@@ -75,7 +75,7 @@ Ink and paper: premium colour, white paper. Trim 8.5 x 8.5 in. Bleed: yes. Cover
 
 ## 7. Kindle settings
 
-Fixed-layout EPUB 3 (pre-paginated, 1600 x 1600 px pages, live alt text per page). Kindle cover 2560 px JPG. DRM: Mr P's choice.
+Fixed-layout EPUB 3 (pre-paginated, 1400 x 1400 px pages, alt text per page; text is part of each page image). File: Big-Love-Little-One_Kindle-FXL.epub, 3.42 MB. Kindle cover 2560 px JPG. DRM: Mr P's choice.
 
 ## 8. Launch angles (drafts only; see `marketing/launch-plan-draft.md`)
 

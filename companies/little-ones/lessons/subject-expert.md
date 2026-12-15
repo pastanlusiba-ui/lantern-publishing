@@ -17,3 +17,8 @@
 - Worked: checking each action line against the floor-or-rug rule and the picture that goes with it found the one remaining risk (12-13 'hold on tight' next to a tree) and fixed it with a seated grown-up in the art note.
 - Returned / went wrong: nothing returned; the 22-23 softly note was required at G3 v2 and should have been in v2.
 - Next time: when a line asks the child to hold or hug, say in the art note where the grown-up is (seated, on the floor).
+
+## 2026-12-15 Big Love, Little One: G4 v2 and G5 review (done by Claude Duet acting as subject-expert)
+- Worked: checking each picture against fact-check-v1 one animal at a time; checking every pictogram action is on a rug.
+- Returned / went wrong: small species details slip in generated art (kangaroo muzzle stripe, orangutan face colour, map placement).
+- Next time: put the two or three tell-tale species marks into each art prompt, and check the map last against the range list.
