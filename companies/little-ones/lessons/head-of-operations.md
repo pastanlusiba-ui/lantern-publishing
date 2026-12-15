@@ -12,3 +12,8 @@
 - Worked: closing each G3 v2 condition by number in a change log table made the review a check, not a reread; decisions (parent note on p2, 20-21 exception, father closing) recorded in the review where the next gate will find them.
 - Returned / went wrong: when one AI acts in every role there is no independent reviewer; this is stated in each submission's open issues.
 - Next time: record each decision in the gate file the moment it is made, and add a Decisions row only when Mr P must answer.
+
+## 2026-12-15 Big Love, Little One G6 sign-off (done by Claude Duet acting as Head of Operations)
+- Worked: taking G6 early, while art generated, kept the gates moving.
+- Returned / went wrong: G6 was approved before G5 art existed, so the description must be re-read after G5.
+- Next time: mark early gates as "re-check after G5" in status.md.

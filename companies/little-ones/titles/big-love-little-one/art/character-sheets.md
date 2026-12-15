@@ -36,7 +36,7 @@ Named mixes. Tint = mixed with Chalk; shade = mixed with Midnight; never anythin
 | Fern | base | #4C9A2A | 118 | leaves, river bank |
 | Coral | base | #F07F6B | 159 | swan bill, quilt, human lips and inner mouth |
 | Sky | base | #8FC1E3 | 182 | sky, water |
-| Elephant | Midnight T55 | #7F828F* | 131 | Mama elephant |
+| Elephant | Midnight T45 | #7F828F* | 131 | Mama elephant |
 | Calf grey | Midnight T62 | #A5A6AD | 166 | elephant calf, penguin chick down (T60 #A1A2AA) |
 | Herd pale | Midnight T72 | #BCBCBF | 188 | Auntie and Grandma (background family) |
 | Cygnet grey | Midnight T50 | #8A8D98 | 141 | cygnet down |
@@ -169,7 +169,7 @@ Baby-to-parent area ratios (area of the cut silhouette as drawn on its spread):
 - Auntie: like Mama, slightly smaller, in Herd pale.
 - **Grandma (clearly older):** like Mama in size, in Herd pale, plus three age marks: (a) a hollow at the temple (a small darker cut piece above the eye), (b) a torn notch in the ear edge, (c) a longer, slightly worn tusk. Head carried a little lower.
 
-**Palette.** Mama Elephant (Midnight T55 #7F828F); calf Calf grey (#A5A6AD); Auntie and Grandma Herd pale (#BCBCBF), so the main pair reads first and the family reads as one background mass. Tusks Chalk. Ground Grass gold (Marigold T45); sky Sky T50 (#C4DCEA).
+**Palette.** Mama Elephant (Midnight T45 #7F828F); calf Calf grey (#A5A6AD); Auntie and Grandma Herd pale (#BCBCBF), so the main pair reads first and the family reads as one background mass. Tusks Chalk. Ground Grass gold (Marigold T45); sky Sky T50 (#C4DCEA).
 
 **Expressions.** 1 eyes open, ears relaxed; 2 head lowered to the calf, trunk resting on the calf's back; 3 ears spread (attentive, never charging); 4 eyes closed; 5 calf: trunk raised a little, mouth open ("rumble").
 

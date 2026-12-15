@@ -7,3 +7,8 @@
 - Worked: searching the exact title, reversed word order and each alternative found two 2026 near-identical titles and cleared both alternatives.
 - Returned / went wrong: the working title was chosen at G0 without a clash search.
 - Next time: search reversed and shortened forms of the title, not only the exact phrase.
+
+## 2026-12-15 Big Love, Little One G6 metadata and launch plan (done by Claude Duet acting as Marketer)
+- Worked: ChatGPT drafted the description and keywords in a temporary chat; a script checked keyword length and title-word overlap before use.
+- Returned / went wrong: ChatGPT's subtitles and "cosy" wording were not used; "valentines day" is a less useful search phrase than "valentines gift".
+- Next time: write metadata after G5 so the description can name what the pictures really show; verify categories in the live KDP picker.

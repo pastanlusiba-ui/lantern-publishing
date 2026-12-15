@@ -14,3 +14,8 @@
 - Worked: honest AI disclosure in the metadata, tied to ai-log.md.
 - Returned / went wrong: an old blurb with wrong content stayed in the outline until G6.
 - Next time: retire superseded drafts as soon as the final copy is approved.
+
+## 2026-12-15 Big Love, Little One G6 review (done by Claude Duet acting as Chief Marketing Officer)
+- Worked: launch plan kept draft-only, with no paid reviews and no posting.
+- Returned / went wrong: approved ahead of final art; categories still need checking in the KDP picker.
+- Next time: require a categories screenshot from the KDP draft as G7 evidence.
