@@ -27,6 +27,11 @@ All nine first books were planned on 13 Dec. Four reached the same stage (text a
 - Closing parent in the art: Subject Expert recommends a father; Head of Operations to confirm.
 - Mr P decisions: confirm the greenlight, accept paperback first (no board book yet), which parts a person must create (sets KDP AI disclosure), $0 spend.
 
+## Mr P decisions, 15 Dec 2026 (16:29 EAT, in writing)
+1. Greenlight for Big Love, Little One: CONFIRMED (G0 passed, no longer provisional).
+2. Paperback first (no board book yet): ACCEPTED.
+3. Creation: ALL parts (text, art, layout, cover) are AI-created; a human (Mr P) reviews everything and gives the go-ahead. KDP AI disclosure: text, images and translations as applicable = AI-generated; record this in ai-log.md and kdp-metadata.md.
+
 ## Prompt
 See the block in the thread reply, also saved below.
 
