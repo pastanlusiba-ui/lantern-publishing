@@ -22,3 +22,8 @@
 - Worked: answering every v1 condition in one table made the v2 review quick; keeping human-only items (art review, sensitivity read, proof) on Mr P's list instead of blocking the gate.
 - Returned / went wrong: nothing returned; known gaps (upscaled art, RGB, no epubcheck) were carried, not fixed.
 - Next time: settle the art method (human or AI) before G4 v1, so the written package and the art are made once.
+
+## 2026-12-15 Big Love, Little One: G7 KDP drafts (done by Claude Duet acting as head-of-operations)
+- Worked: once Mr P signed in, both drafts (e-book, then paperback via "+ Create paperback" on the same title, which copies the details) were saved in one sitting, in a tab of their own.
+- Returned / went wrong: KDP keeps the Content page shut until the Details page is complete, and Publishing Rights is a required Details answer. Because that answer is Mr P's, no file, previewer or price could be added.
+- Next time: ask Mr P to choose Publishing Rights on the Details page in the same sitting as his sign-in, so the content and pricing steps can follow straight away.
