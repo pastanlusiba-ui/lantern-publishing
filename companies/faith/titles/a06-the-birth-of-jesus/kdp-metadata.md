@@ -55,7 +55,9 @@ None repeats the title, names another author or book, or makes a claim. Search v
 2. Children's Books > Holidays & Celebrations > Christmas
 3. Children's Books > Religions > Christianity > Holidays (or the nearest Christian holiday category the picker shows)
 
-[TO VERIFY at upload] KDP's picker names change; we could not open it. Pick the nearest match for each. Matching BISAC codes for the paperback: JNF049150 (Juvenile Nonfiction / Religion / Bible Stories / New Testament) and JNF026020 (Juvenile Nonfiction / Holidays & Celebrations / Christmas & Advent) [TO VERIFY].
+Used in the Ages 2-3 KDP draft on 15 Dec (picker checked live): Children's eBooks > Religions > Christianity > Jesus; Children's eBooks > Holidays & Celebrations > Christmas > Nonfiction; Children's eBooks > Religions > Christianity > Bible > Stories. Use the same three for Ages 4-6.
+
+[Earlier note] KDP's picker names change; we could not open it. Pick the nearest match for each. Matching BISAC codes for the paperback: JNF049150 (Juvenile Nonfiction / Religion / Bible Stories / New Testament) and JNF026020 (Juvenile Nonfiction / Holidays & Celebrations / Christmas & Advent) [TO VERIFY].
 
 ## E-book price per marketplace (recommended)
 

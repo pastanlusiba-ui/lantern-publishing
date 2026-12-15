@@ -6,7 +6,14 @@
 - Final package (Drive): https://drive.google.com/drive/folders/1Xfexcc4O-1F_lO0infILbZ7_w83AYoLC
 
 ## Current gate
-**G7: ready for Mr P to upload the e-books.** Nothing is uploaded, listed or submitted.
+**G7: Ages 2-3 e-book saved as a KDP draft (details page only, 15 Dec). Ages 4-6 not in KDP yet.** Nothing is published or submitted.
+
+KDP state, 15 Dec (done by Claude Duet acting as lantern-faith-head-of-operations, in Mr P's Chrome, Save as Draft only):
+- Ages 2-3 Kindle e-book: Details saved as draft (title, subtitle, author "Acacia Lantern Books", description, adult content No, reading age 2-3, Amazon.com, 3 categories, 7 keywords, release now). Bookshelf shows it as Draft.
+  - Categories used: Children's eBooks > Religions > Christianity > Jesus; Holidays & Celebrations > Christmas > Nonfiction; Religions > Christianity > Bible > Stories.
+  - Publishing Rights: left blank by us. After the save, KDP shows "I own the copyright" selected (KDP's stored default). Mr P must check this answer himself.
+  - Content and Pricing pages not reached: KDP only opens them after "Save and Continue" on Details, which submits the rights answer. Left to Mr P.
+- Ages 4-6 Kindle e-book: all details filled but KDP refused to save: "weekly title creation limit reached for this format", resets Sunday 20 Dec 00:00 UTC (03:00 Kampala). Not created.
 
 | Gate | Record | Result |
 |---|---|---|
@@ -27,12 +34,13 @@ G2 to G7 were all recorded late, on 15 Dec, after the work was done. Every revie
 - Paperback interiors (22 MB each): project files only, too big for the Drive connector. Mr P to drag them into the package.
 
 ## Only Mr P can do
-1. KDP account, author name and the imprint "Acacia Lantern Books".
-2. KDP AI-content answer: yes, AI-generated text, images and cover.
-3. Prices and categories (recommendations in kdp-metadata.md).
-4. Upload both e-books by 20 Dec (stop rule: after that, Advent 2027).
-5. Paperback: list now or wait for 300 ppi art in 2027 (we advise waiting). If now: ISBN and cover finish.
-6. Sign off G7.
+1. Ages 2-3 draft: confirm the Publishing Rights answer, Save and Continue; upload the EPUB (6.43 MB, too big for our browser upload) and the Kindle cover; answer the AI-content questions (AI-generated text, images, cover); run the previewer; set prices (kdp-metadata.md); KDP Select and territories.
+2. Ages 4-6: create the title after the KDP limit resets (Sun 20 Dec, 03:00 Kampala), using kdp-metadata.md, then the same steps as above.
+3. KDP account notice: two-step verification and payment/tax details, which KDP says are needed for royalties.
+4. Series link to Lantern Bible Stories (an existing series is in review).
+5. Press Publish by 20 Dec (stop rule: after that, Advent 2027). The imprint field exists only for the paperback.
+6. Paperback: list now or wait for 300 ppi art in 2027 (we advise waiting). If now: ISBN and cover finish.
+7. Sign off G7.
 
 ## Done
 - 4-6 page 8: Mr P chose "Keep as is" (15 Dec).
