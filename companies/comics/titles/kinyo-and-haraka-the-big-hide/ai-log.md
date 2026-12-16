@@ -80,3 +80,8 @@ No images made yet.
 
 ## 16 Dec 2026, MS-SIDECAST (done by Claude Duet acting as lantern-comics-illustrator)
 - The first try stalled at 99% after a dropped connection; a reload showed it stuck on "Thinking". Stopped it and asked ChatGPT to make the same image again (no change to the brief). Waiting for the image.
+- 16 Dec, second try came back. Check: sunbird with long thin down-curved bill, green head, blue back and wings, magenta breast band, cream belly (yes); hornbill mostly black with cream belly and cheek patch, big pale ochre casque on the bill, long tail, friendly face (yes); three ants with three body parts, six legs and two antennae each (yes, counted at zoom); skink darker ochre with two cream stripes and four legs (yes); every animal whole, one ground line, no text.
+- Sizes: chameleon to sunbird to hornbill roughly right (Jackson's chameleon about 25 cm with tail, a sunbird about 12-15 cm, a large hornbill about 70 cm). The ants are drawn about five times too big (about one fifth of Kinyo's length; a real ant is about 1 cm, one twenty-fifth). Page prompts must say ants no longer than Kinyo's eye.
+- Kinyo on this sheet has round feet and a cross mouth, so this sheet is NOT a Kinyo reference; pages use MS-KINYO and the pincer-feet sheet.
+- Verdict: KEEP as the side-cast guide for the sunbird, hornbill, ants and skink only. Downloaded as kinyo-MS-SIDECAST-v1.png.
+- Sent STYLE-FRAME (prompt as in art/prompts, unchanged).

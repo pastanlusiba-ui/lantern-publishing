@@ -112,3 +112,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Measured: Jupiter's left limb reaches 54.3% of the width, so it touches the centre band (45-55%) by 0.7% at mid-height. Outline only, no detail. Fix at G5: shift the art about 15 px right (Jupiter already runs off the right edge, the left side is empty sky).
 - Verdict: KEEP with that G5 note. Downloaded as solar-S9-v1.png.
 - Sent Spread 10 (Saturn and the edge-on inset).
+
+## 16 Dec 2026, Spread 10 (Saturn) v1 (done by Claude Duet acting as lantern-discover-illustrator)
+- Check: tilt about 25 degrees, rings with one dark gap (Cassini Division), rings in front of the planet at the bottom and behind it at the top, edge-on inset with the rings as a thin straight line: all right.
+- Faults: (1) the bands are bright cream, rust and blue with swirls, like Jupiter; NASA images show Saturn as smooth, pale butterscotch with faint bands, and children compare the two spreads; (2) the planet's shadow on the rings (asked for) is missing; (3) measured, the left ring tip reaches 52.1% of the width, 3% inside the centre band.
+- Verdict: RETURN with those three fixes (pale low-contrast bands on both views, add the shadow, move Saturn so the rings start at 58% or more). Nothing downloaded.
