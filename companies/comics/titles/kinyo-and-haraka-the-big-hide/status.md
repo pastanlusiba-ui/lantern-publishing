@@ -1,13 +1,13 @@
 # Kinyo and Haraka: The Big Hide: status
 
-Updated 2026-12-16 by Claude Duet acting as lantern-comics-head-of-operations.
+Updated 2026-12-16 (G3 approved) by Claude Duet acting as lantern-comics-head-of-operations.
 
 | Gate | Verdict | File | Date |
 |---|---|---|---|
 | G0 Idea and demand | Greenlit by Mr P ("work on all the books at once", 16 Dec) | G0-submission-v1.md | 2026-12-13 / 16 |
 | G1 Research | APPROVED (HQ Chief Researcher); re-check captions against G1 section 8 at G3 and G5 | G1-submission-v1.md | 2026-12-16 |
 | G2 Budget | APPROVED (HQ CFO): 7 x 10 in, 48 pp premium colour; $10.99 / £8.99 / €10.99; Kindle $4.99 at 70% if file 12 MB or less; $0 cash; re-check on the KDP pricing screen at G7 | G2-submission-v1.md | 2026-12-16 |
-| G3 Script | NOT SUBMITTED. Waiting for ChatGPT script v2 (chatgpt-tasks.md task 1). Plan: manuscript/revision-plan-v2.md (943 to 1,550-1,650 words, proverb on pp14, 28, 42) | (G3-submission-v1.md after v2 is checked) | |
+| G3 Script | APPROVED at HQ (Chief Writer, Chief Subject Expert): 1,609 words, checks in the submission | G3-submission-v1.md, manuscript/manuscript-v2.md | 2026-12-16 |
 | G4 Characters and storyboard | PREP ONLY: art/character-sheets.md; model sheet, style frame and cover prompts in art/prompts/chatgpt-image-prompts.md. Page prompts and storyboard wait for v2 | | |
 | G5-G7 | not started | | |
 
@@ -26,4 +26,4 @@ Open for Mr P (Decisions):
 8. KDP weekly new-title limit until Sun 20 Dec 2026 03:00 Kampala time: nothing uploaded.
 
 Re-check after G5: G1 (captions and back matter against section 8), G2 (Kindle file size, KDP pricing screen).
-Next step: coordinator runs task 1; the Writer checks v2 and submits G3 to the Subject Expert.
+Next step: G4. Model sheets, style frame and cover in the book's ChatGPT chat when an art slot opens (art/prompts/chatgpt-image-prompts.md), then task 2 (page art prompts from script v2).

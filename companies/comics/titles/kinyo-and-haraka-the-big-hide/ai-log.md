@@ -15,3 +15,8 @@
 AI disclosure for KDP (Mr P's 15 Dec creation policy): text AI-generated; images AI-generated, cover included.
 
 No images made yet.
+
+### 2026-12-16, task 1: script v2 (done by Claude Duet acting as lantern-comics-writer)
+- Asked in Mr P's ChatGPT, in a new chat used only for this book ("Kinyo and Haraka: The Big Hide - Acacia Lantern"), with the task 1 prompt from chatgpt-tasks.md attached word for word as kinyo-task1.txt. Reply saved word for word as manuscript/v2-chatgpt.md.
+- Checked myself with a line parser (not ChatGPT's tables): 1,609 story words; all pages within 5 of target; panel, balloon and word limits met; no dashes or banned words; every caption matches G1 section 8 word for word; proverb exact in all places; safety lines present.
+- One fault found: p31 kept two version 1 balloons (both counting lines). Fixed by me in manuscript/manuscript-v2.md ("Sixteen, seventeen..." to "Seventeen, eighteen..."). ChatGPT's count was 1,608; mine is 1,609.
