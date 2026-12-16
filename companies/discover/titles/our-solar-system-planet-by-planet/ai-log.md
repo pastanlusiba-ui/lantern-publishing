@@ -26,3 +26,6 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Page 47: 76 words (50-80), says only the four required points; no web address. Page 48: 45 words (40-60), no claims of awards, experts or how the book was made. Both pass.
 - Also fixed: page 47's sources line in v2 printed "science.nasa.gov", which breaks the no-web-addresses rule. Now "NASA (its science website and its Planetary Fact Sheet)".
 - Used in: manuscript/manuscript-v3.md.
+
+### 2026-12-16, art starts (done by Claude Duet acting as lantern-discover-illustrator)
+- Hippo's art is finished, so an art slot opened (three books in art at once: Worry, Tam, Solar). P1 people model sheet sent in this book's own ChatGPT chat, word for word from art/prompts/chatgpt-image-prompts.md.
