@@ -19,3 +19,6 @@ Per `hq/policies/ai-and-rights.md`. One row per AI output kept, and what a perso
 
 ## Which ChatGPT words are in the book
 Kept word for word from the ChatGPT draft (compared by script on 16 Dec 2026): 87 of 100 instructions (13 changed: 10 difference counts, 2 finish-the-picture lines for trace and dots pages, 1 shadow animal), all 10 stop openers, all 10 Glim hints, and most of "How to use this book" (two lines changed). Not kept: the draft's "How we made this book" (rewritten by the Writer to be true). Added by Claude: copyright page, certificate, blank-back line, page labels.
+
+## 2026-12-16 Task 4, back-cover text (done by Claude Duet acting as lantern-play-writer)
+- Asked in Mr P's ChatGPT in a new chat used only for this book. Both versions saved word for word in drafts/back-cover-chatgpt.md. Checked myself: 75 and 72 words, UK spelling, no banned claims, every fact matches manuscript v2. Changed "4–8" to "4 to 8" and "answers included" to "answers at the back". Version 2 chosen for the cover wrap. Tasks 1 to 3 (page polish) skipped: manuscript v2 already has checked text on those pages and the interior is built and approved at G5.
