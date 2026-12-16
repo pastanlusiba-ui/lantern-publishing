@@ -41,3 +41,9 @@ No images made yet.
 - Kept: three horns, forward-pointing in the side views; bulging turret eyes with pupils; crest along the back; spiral tail; four views on one ground line; no text.
 - Note: in this version the eyes read rounder than v2's cones. Acceptable for this age band; the style frame keeps the turret cue.
 - PASS. Mr P reviews before page art. v1 and v2 are not for use.
+
+## 2026-12-16 MS-KINYO-2 v1, expressions (done by Claude Duet acting as lantern-comics-illustrator)
+- Tool: ChatGPT image, Kinyo chat. 1536 x 1024, six head-and-shoulders panels, no text.
+- Right: 1 calm, green; 3 embarrassed, flat pink, eyes lowered; 4 upset, green with bold dark stripes and an open mouth; 5 proud, flat gold, chin up; 6 still, eyes half-closed and both forward. Horns, crest and green match MS-KINYO-1 v3.
+- Wrong: panel 2 (worried) has both eyes looking the same way, so the chameleon's independent eyes, a fact the story uses, do not show.
+- FAIL on panel 2 only; fix sent.

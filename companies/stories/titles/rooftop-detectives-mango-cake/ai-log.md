@@ -53,7 +53,7 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Measured with check.py after the fixes: 2,191 words, 196 sentences, average 11.2, none over 25, 127 paragraphs, no dashes, no straight quotes, no brackets. PASS.
 - Saved as manuscript/ch5-v3-chatgpt.md.
 
-## 2026-12-16 Chapter 6 (Task 3, Stakeout) (done by Claude Duet acting as lantern-stories-editor)
+## 2026-12-16 Chapter 6 (Task 3, Stakeout) (done by Claude Duet acting as lantern-stories-writer and Editor)
 - Tool: ChatGPT (6.2 Sol Medium), Rooftop chat, Task 3 prompt from chatgpt-tasks.md (12,868 characters). Saved as manuscript/ch6-v3-chatgpt.md.
 - Beats checked against Task 3: behind the big pot plant on the fifth-floor landing in the shared corridor (never inside a home; Cucu told them to stay in the shared corridors); the loud snack packet; a resident waters the plant and Tom; move behind the red fire bucket; Tom reports the man with a mop and the girl with a skipping rope; one lift aside; Mr Odhiambo returns with a white bakery box in his bag, looks both ways and slips into 5C; Tom sure it is the cake; Zee writes THE SABOTAGE THEORY; Rule 6 verbatim; last line "Would you two like to see what is in the box?". All present.
 - Continuity checked against chapters 1 to 5: 6.03 and about 6.22 match the chapter 3 timeline; Mrs Wambui's "no answer at 5C" message matches chapter 3; "keep it somewhere cool" matches chapter 2; the roof key and the yellow smear on R match chapters 1 and 4. PASS.
@@ -61,7 +61,7 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Editor fix: joined 11 short narrative lines onto the paragraph before or after them, no words changed. Now 124 paragraphs. PASS.
 - Chapter 5 recheck: it was saved at 127 paragraphs, over the 125 target. Joined 2 short narrative lines ("Tom had not approved my decision." and "We left him to his work."), no words changed. Now 125. PASS.
 
-## 2026-12-16 Chapter 7 "The Box" (done by Claude Duet acting as lantern-stories-editor)
+## 2026-12-16 Chapter 7 "The Box" (done by Claude Duet acting as lantern-stories-writer and Editor)
 - Tool: ChatGPT (6.2 Sol Medium), Rooftop chat, Task 4. Saved word for word as manuscript/ch7-v3-chatgpt.md. No edits needed.
 - Checker run by me: 2,197 words, 200 sentences, average 11.0, 0 over 25, 84 paragraphs, 0 dashes, 0 straight quotes, 1 bracket.
 - Beats all present: the children stay on the landing and Mr Odhiambo brings the box out; Zee says they would phone Cucu before going into anyone's flat (child-safety rule kept); chocolate cake; "That’s not mango."; his own cake fell in; bakery receipt 6.12pm Friday; the homemade rule; Zee crosses out three pages; stairs at about ten to six, "a big round light, like a flat moon", white trainers with red laces, no face seen; "Kevin!"; "Lots of people own trainers"; the roof key sheet; Rule 7 verbatim; last line "K. Out 5.50. In 6.20."
