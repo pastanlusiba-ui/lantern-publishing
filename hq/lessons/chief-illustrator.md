@@ -29,3 +29,14 @@
 - Worked: ruling on HQ-4 and the shadow difference in writing, so the title could move on under Mr P's AI decision.
 - Returned / went wrong: none returned; two lane rules (texture library, hard shadow) were accepted as differences for this title.
 - Next time: write a lane note for AI-made art, so texture and shadow rules say what an image generator must show.
+
+## 2026-12-16 All-books run: lessons merged from the title folders (done by Claude Duet acting as lantern-group-head-of-operations)
+Books: Tam = Tam and the Big Red Bus; Rooftop = The Rooftop Detectives; Kinyo = Kinyo and Haraka: The Big Hide; Solar System = Our Solar System, Planet by Planet; Big Lantern = Big Lantern Activity Book; Worry = Worry Came Too; Hippo = Hippo Goes to Bed at Breakfast.
+- Print resolution: ChatGPT's largest image (1536 x 1024) is about a third of the width a 300 ppi 8.5 in spread needs; the group needs an approved, free upscale or vector-redraw route before G5 for every illustrated book (HQ-5 on Tam). Also in the A06 entry above (1254 px). (Tam, Solar System) Skill candidate: group-plan-print-resolution.
+- ChatGPT gives 3:2 images: prompts keep 6% top and bottom margins and make wide panoramas as two halves joined on plain ground (Tam Lane 7: 1.64:1 art window, 3.29:1 panoramas). (Tam)
+- Cross-book sameness by numbers: when two books share an animal (elephants in Big Love and Hippo), set numeric colour and composition differences in the character sheet; record each lane's reserved creature colour with CIELAB L and chroma so sameness is checked at G0 (Worry: Fizz vs Hippo settled by L, chroma and silhouette). With the two 13 Dec entries above, this passes three appearances. (Hippo, Worry) Skill candidate: group-check-cross-book-sameness.
+- Reference images under share-alike terms (ESA's CC BY-SA 3.0 IGO) or unknown terms are never uploaded to an image tool; add the line to the visual lanes. (Solar System)
+- Rulings asked: Discover's pictogram people have no faces, so "five expressions" becomes "five poses" (Solar System); does ChatGPT's own texture meet the one-texture-library rule (Worry, Big Love precedent); Stories lane 8 expects about 25 pictures, Rooftop has 13 chapter vignettes plus cover: amend the lane or add half-page moments, decide at G4 (Rooftop); close lane 8's monkey line as vervet per Rooftop's G1 brief section 3 (Rooftop). (Solar System, Worry, Rooftop)
+- Tam's visual-lane-change.md records Rulings 1 and 2, HQ-3 and the pre-approved K1-K3 fallback (not yet used). (Tam)
+- Code-drawn art counts as AI-generated in the ai-log. (Big Lantern)
+- Holding a G4 written plan, approved for HQ, until images exist matches reviewing images, not prompts. (Solar System)

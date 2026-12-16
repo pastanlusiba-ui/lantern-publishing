@@ -22,3 +22,10 @@
 - Worked: checking trim, bleed and spine against KDP's own Help pages with dates; a Poppler preflight saved in design/.
 - Returned / went wrong: Ghostscript and epubcheck were not available; KDP's cover Help page was down, so the barcode size is unverified.
 - Next time: keep a dated copy of the KDP cover template numbers in the format spec so one page being down does not leave a gap.
+
+## 2026-12-16 All-books run: lessons merged from the title folders (done by Claude Duet acting as lantern-group-head-of-operations)
+Books: Tam = Tam and the Big Red Bus; Rooftop = The Rooftop Detectives; Kinyo = Kinyo and Haraka: The Big Hide; Solar System = Our Solar System, Planet by Planet; Big Lantern = Big Lantern Activity Book; Worry = Worry Came Too; Hippo = Hippo Goes to Bed at Breakfast.
+- Andika is the recommended default in Tam's design spec v1.2; the decision is Mr P's (D-006), with the Chief Book Designer's agreement. (Tam)
+- The Play lockup is colour only; a one-colour black lockup is needed for black-ink interiors (tools/make_logo.py; Mr P approves brand items). (Big Lantern)
+- Plan colour-in pages by leaf (odd page plus its even back), not by page. (Big Lantern)
+- When setting a puzzle-layout condition, ask for a print check that fails on the old file; Big Lantern's G5 fixes came with one and closed in one round. (Big Lantern)

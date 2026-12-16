@@ -23,3 +23,11 @@
 - Worked: W1-W3 closed by tracing lines to v0 and writing the read-aloud checks where the reader will see them.
 - Returned / went wrong: an AI critique is not a read-aloud; the human read stays open.
 - Next time: ask that an AI critique always be filed with its point-by-point check beside it.
+
+## 2026-12-16 All-books run: lessons merged from the title folders (done by Claude Duet acting as lantern-group-head-of-operations)
+Books: Tam = Tam and the Big Red Bus; Rooftop = The Rooftop Detectives; Kinyo = Kinyo and Haraka: The Big Hide; Solar System = Our Solar System, Planet by Planet; Big Lantern = Big Lantern Activity Book; Worry = Worry Came Too; Hippo = Hippo Goes to Bed at Breakfast.
+- Ruling needed: does the voice-lanes section 1 kept-lines limit apply to ChatGPT's own v0 when ChatGPT drafts by Mr P's rule (Rooftop)? Proposed (Solar System): the Writer writes the beat sheet and locked fact lines; ChatGPT rewrites from the beat sheet only, with no v0 in the prompt; the kept-lines script against v0 still applies. "Fact-checked" in a handover does not mean "rewritten": ask at G1 where the text came from. With the 13 Dec beat-sheet entry above this is the third appearance, but it is a pending ruling, not yet a procedure. (Rooftop, Solar System)
+- Manuscript art notes describe what the picture shows (speaker shown by open mouth, no bubbles) from v1; fixing it later took a v3. (Tam)
+- Check every ChatGPT "How we made this book" or AI note against the creation policy; one draft claimed a team of people made and checked the book. (Big Lantern)
+- Raise sameness flags across companies (Fizz vs Hippo, the shared find-the-creature gag) at G0 concept, while a creature's colour and shape are cheap to change. (Worry) Skill candidate: group-check-cross-book-sameness.
+- Few-word closes, with kept v0 lines logged by v0 line number, closed W1-W5 without a rewrite. (Worry)

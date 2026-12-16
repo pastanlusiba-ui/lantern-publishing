@@ -12,3 +12,13 @@
 - Worked: re-running the arithmetic and taking the prudent (higher) print cost where KDP pages conflict.
 - Returned / went wrong: nothing returned.
 - Next time: require the G7 pricing-screen numbers to be pasted into the upload record.
+
+## 2026-12-16 All-books run: lessons merged from the title folders (done by Claude Duet acting as lantern-group-head-of-operations)
+Books: Tam = Tam and the Big Red Bus; Rooftop = The Rooftop Detectives; Kinyo = Kinyo and Haraka: The Big Hide; Solar System = Our Solar System, Planet by Planet; Big Lantern = Big Lantern Activity Book; Worry = Worry Came Too; Hippo = Hippo Goes to Bed at Breakfast.
+- Keep one dated HQ KDP reference (large-trim premium colour cost, 60%/50% paperback bands, ebook 70% band, 20%-below-print rule, delivery fees, VAT) so each company stops re-fetching the same pages. (Worry, Tam, Rooftop, Kinyo, Solar System, Hippo) Skill candidate: group-check-kdp-numbers.
+- Print cost: use KDP's printing-cost page, not the royalty page; 8.5 x 8.5 is large trim (premium colour $1.00 + $0.08 a page). (Tam)
+- The Kindle 70% band runs from $2.99 to $12.99 since 7 July 2026; budgets copied from older books may still cap at $9.99. (Rooftop, Worry)
+- KDP lists UK and EU paperback prices VAT-exclusive; its VAT page puts children's books in the UK standard rate (20%). Add one line to the house rate card. (Hippo)
+- Ebook file size: every illustrated or colour budget shows the Kindle file-size break-even (70% vs 35%), and the limit goes into the G2 conditions so it reaches the design spec. (Kinyo, Solar System)
+- Colour comics: show the royalty at the next $1 price step; a 48-page premium-colour comic leaves about $1.75 a US copy at $10.99. (Kinyo)
+- No new lesson from Big Lantern; its G2 conditions stand.

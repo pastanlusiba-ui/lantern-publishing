@@ -19,3 +19,9 @@
 - Worked: the softly note on 22-23 and the seated grown-up on 12-13 close the last bedtime and climbing risks.
 - Returned / went wrong: nothing returned.
 - Next time: carry hair and quilt conditions straight into the G4 model-sheet checklist.
+
+## 2026-12-16 All-books run: lessons merged from the title folders (done by Claude Duet acting as lantern-group-head-of-operations)
+Books: Tam = Tam and the Big Red Bus; Rooftop = The Rooftop Detectives; Kinyo = Kinyo and Haraka: The Big Hide; Solar System = Our Solar System, Planet by Planet; Big Lantern = Big Lantern Activity Book; Worry = Worry Came Too; Hippo = Hippo Goes to Bed at Breakfast.
+- Scripted G3 checks are fast and complete: match every number in the manuscript to the G1 brief (Solar System, 110 numbers); a scripted difficulty-limits check for activity books (Big Lantern, where ChatGPT drafts broke the limits on most counts); one list of quoted-speech pages and speakers made at G3 so "only the speaker's mouth open" is checkable at G4 and G5 (Tam). Make them standard on the G3 checklist. (Solar System, Big Lantern, Tam) Skill candidate: group-check-chatgpt-manuscript.
+- Feelings and health titles: the grown-ups page carries a safeguarding sentence and a "doctor or another health professional" referral line from the first draft; taking them from source wording avoided a rewrite. (Worry)
+- Open: confirm Rooftop's G0 condition "Sykes' behaviour sourced at G1" is closed: the species changed to vervet (Sykes' are not recorded in Kilimani; vervets are, in neighbouring Hurlingham). (Rooftop)
