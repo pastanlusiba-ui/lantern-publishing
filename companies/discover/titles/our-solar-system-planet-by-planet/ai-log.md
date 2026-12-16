@@ -139,3 +139,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 
 ## 16 Dec 2026, Spread 13 (dwarf planets) prompt note
 - Added true relative widths so the line-up is to scale, from NASA diameters: Moon 3,474 km, Pluto 2,377, Eris 2,326, Haumea about 2,100 by 1,070, Makemake about 1,430, Ceres 940 (Moon = 100).
+
+## 16 Dec 2026, Spread 13 (Pluto and the dwarf planets) v1 (done by Claude Duet acting as lantern-discover-illustrator)
+- Check: Pluto on the right, reddish-tan with the pale heart-shaped plain (Tombaugh Regio, as in NASA New Horizons images) and darker rough areas; halftone on the right. Line-up in the right order: Moon (grey, cratered), Pluto, Eris, Haumea (egg shape), Makemake, Ceres. Centre band empty; calm areas empty.
+- Measured line-up widths against the Moon (= 100): Pluto 77 (true 68), Eris 75 (67), Haumea 78 long (60), Makemake 48 (41), Ceres 32 (27). The small bodies are right relative to each other except Haumea, which is too long; the Moon is about 13% too small.
+- Verdict: KEEP the art, with a G5 fix: the line-up sits on flat background, so the book designer enlarges the Moon disc by 13% and shortens Haumea's long axis to 0.88 of Pluto's width before the caption says "to scale". Saved as solar-S13-v1.png.
