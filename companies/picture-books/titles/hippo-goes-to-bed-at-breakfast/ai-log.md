@@ -162,3 +162,11 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - S03, checked: water-level view, low horizon, big pale sky; Hippo's head side-on facing right with eyes shut; three hadadas landing on the bank, broad wings, curved bills up and open, green wing patches; calm sky beside Hippo and above the birds; no herons or straight bills. Pass.
   - Faults: the "shh" mouth is not clear, and the pale cheek stripes are faint. Minor; cheek stripe asked for again in later pictures.
 - Saved to Mr P's Mac: hippo-S02.png (1.7 MB), hippo-S03.png (1.5 MB).
+
+## 2026-12-16: images S04 and S05 (done by Claude Duet acting as lantern-picture-books-illustrator)
+
+- Same chat; both prompts in one message. Each 1774 x 887 px (2:1). ChatGPT kept the small monkey's pale tuft in S05 because the brief asks for it (right; my earlier note to it was wrong).
+- S04, checked: branches across the top with 11 roofed kidney nests, entrances at the bottom; gold males with black masks, one tying a grass strand in its bill, others chattering, olive females; calm cream band across the middle; navy river band; Hippo small at bottom right at the waterline, eyes shut with flat grumpy lids, a grass strand on her nose; no letter-like weave. Pass. The branch sits a little below the top edge instead of being cut by it. Minor.
+- S05, checked: sycamore fig trunk full height with pale peeling bark, green crown with heart-shaped edge leaves and coral fig clusters; five monkeys of different sizes and poses eating; the small monkey mid-height with its pale crown tuft and full cheeks; right half plain cream with two stacked waterline scenes, eyes shut both times, a fig landing beside her (top) and a fig on her head like a hat (bottom); no speed lines or shine. Pass.
+  - Fault: no calm sky gap at the top of the left half; the text can go on the cream right half instead. Noted for layout.
+- Saved to Mr P's Mac: hippo-S04.png (2.0 MB), hippo-S05.png (1.7 MB).
