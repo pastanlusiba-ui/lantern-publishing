@@ -31,3 +31,8 @@
 - Worked: making v3 by script from v2 and diffing the two showed only the intended changes; extracting story lines with a fixed command gave the same count every time (424 without spread 9).
 - Went wrong: the first count was 453 because a multi-line comment was counted as story text; record lines now start with ">" so the extraction drops them.
 - Next time: list every v0 sentence the rewrite may not reuse inside the ChatGPT prompt itself, with the word limit and the lines that must stay, so the reply can be checked by machine.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Titling books 1-3 and leaving later books as premises kept the list honest and quick.
+- Returned / went wrong: Several first titles clashed with existing books once searched.
+- Next time: Search each working title before it goes in the table, not after.

@@ -18,3 +18,8 @@
 ## 2026-12-16 Hippo Goes to Bed at Breakfast: G1 and G3 v3 reviews (done by Claude Duet acting as Subject Expert)
 - Worked: reviewing each back-page line against its two cited sources caught that "can't float" needed rewording to "too heavy for their size" to match the sources; reviewing art notes as well as text kept the fish status claim out of the book.
 - Next time: approve spread by spread when one spread is pending, and say exactly which spread needs a re-check, rather than holding the whole review.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.

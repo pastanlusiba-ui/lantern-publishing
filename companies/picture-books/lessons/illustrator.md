@@ -9,3 +9,8 @@
 - Worked: putting Hippo's hue and lightness next to Fizz's in numbers made "not lilac" checkable; giving the elephant family a warm grey, a strung-out line and different grandma marks makes them unlike Big Love's by design, not by hope. Putting style, palette, hard-edged shadow and largest size in the first prompt and starting every later prompt "Next," follows the Big Love lesson.
 - Went wrong: an earlier sheet named a rival franchise in a note; removed under lane rule 1.
 - Next time: write each spread prompt from the storyboard row and the design spec's text boxes side by side, and keep faces inside the middle three quarters of the height in case the tool returns 3:2 instead of 2:1.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Format codes per company made art load and series reuse easy to see.
+- Returned / went wrong: Art notes are short and generic for some rows.
+- Next time: Add one line per series on the reusable character style.
