@@ -9,3 +9,7 @@
 - Worked: checked every working and series title against the naming rules, not just the copy; found three uses of "Lantern" alone (Faith series, Learning series, Play title) and queued them for Mr P instead of deciding.
 - Returned / went wrong: nothing returned yet. Agent file edited in the two allowed sections only.
 - Next time: run a name check at G0, not G6, so companies do not build plans around a name that breaks brand rules.
+
+## 2026-12-16 Bookshop website review (done by Claude Duet acting as Communications & Brand Lead)
+- Count the approved AI line across the built pages with an exact text search, not by eye. 22 of 22 is a number Mr P can trust.
+- Series and book titles already printed on covers carry the "Lantern" alone question onto the website. Settle D-008 before more titles are added.

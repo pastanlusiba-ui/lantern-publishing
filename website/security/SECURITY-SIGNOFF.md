@@ -22,7 +22,7 @@ The preview on branch claude/bookshop-website meets our security rules. It is sa
 2. A real contact and security address in the site and in security.txt (D-021).
 3. Every Buy link points at our own Payhip store; Payhip download limit set to 3; KDP Select off for each e-book sold here (D-016).
 4. Turnstile secret set in Cloudflare's secret store by Mr P; the Worker's settings filled in; one rate-limiting rule on /api/quote.
-5. Test purchases in Payhip and Flutterwave test mode pass, including a failed and a cancelled payment.
+5. Checkout tests pass: Payhip has no test mode (help.payhip.com article 107, read 16 Dec 2026), so test with a 100% coupon first, then one small real payment by mobile money and one by card, then refund them. Also try a failed and a cancelled payment.
 6. After the first deploy to our own Cloudflare address: ZAP baseline, Mozilla Observatory and securityheaders.com on our address only, grade A or better; re-run the page scan.
 7. SPF, DKIM and DMARC set for the domain once mail is set up; DNSSEC and CAA on.
 8. Built with `python3 build.py --live`, which stops if any Buy link is missing and removes the preview banner. Never deploy an `--indexable` test build.

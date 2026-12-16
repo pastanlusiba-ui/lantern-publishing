@@ -34,6 +34,9 @@ BASE_URL = "https://acacialantern.com"
 # Set by Mr P once company email exists. Never a personal address.
 CONTACT_EMAIL = ""
 SECURITY_EMAIL = ""
+TURNSTILE_SITE_KEY = ""  # public site key from Cloudflare Turnstile (not a secret); set at go-live
+# Buy links may only go to these checkout hosts (a wrong host would send buyers somewhere else).
+CHECKOUT_HOSTS = ("payhip.com", "www.amazon.com", "www.amazon.co.uk", "www.amazon.de", "www.amazon.fr")
 # Indicative rates, exchange-rates.org 2026-12-16 05:15 UTC (D-017). The CFO sets final prices.
 UGX_PER_USD = 4329.26
 KES_PER_USD = 130.25
@@ -89,7 +92,7 @@ def price_from(b):
     prices = [ed["price_usd"] for ed in b["editions"] if ed.get("price_usd") is not None]
     if not prices:
         return "Coming to this shop soon"
-    return f"From {money_usd(min(prices))}"
+    return money_usd(prices[0]) if len(set(prices)) == 1 else f"From {money_usd(min(prices))}"
 
 
 def on_sale(b):
@@ -114,8 +117,13 @@ def company_of(b):
 
 
 def buy_href(b, ed):
-    if ed.get("checkout_url"):
-        return ed["checkout_url"]
+    url = ed.get("checkout_url")
+    if url:
+        from urllib.parse import urlparse
+        u = urlparse(url)
+        if u.scheme != "https" or u.hostname not in CHECKOUT_HOSTS:
+            sys.exit(f"Build stopped: checkout link for {b['slug']} {ed['format']} is not on an approved checkout site.")
+        return url
     if LIVE:
         sys.exit(f"Live build stopped: no checkout link for {b['slug']} {ed['format']}.")
     return f"/preview-checkout/?item={b['slug']}-{ed['format']}"
@@ -132,7 +140,7 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
         for href, label in NAV)
     canonical = BASE_URL + path
     og_img = BASE_URL + (og_image or "/assets/covers/big-love-og.jpg")
-    full_title = title if title.startswith("Acacia Lantern") else f"{title} | Acacia Lantern"
+    full_title = title if title.startswith("Acacia Lantern") else f"{title} | Acacia Lantern Publishing"
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     banner = "" if LIVE else (
         '<div class="preview-bar"><div class="wrap">Preview in test mode. Nothing on this site can be bought yet, '
@@ -362,7 +370,7 @@ def book_page(b):
           "description": " ".join(b["description"]), "inLanguage": "en",
           "numberOfPages": b["pages"], "typicalAgeRange": b["age"],
           "publisher": {"@type": "Organization", "name": c["imprint"]},
-          "brand": {"@type": "Brand", "name": "Acacia Lantern"}}
+          "brand": {"@type": "Brand", "name": "Acacia Lantern Publishing"}}
     if b.get("subtitle"):
         ld["alternativeHeadline"] = b["subtitle"]
     if offers:
@@ -387,7 +395,7 @@ def bulk():
     opts = "".join(
         f'<label class="check"><input type="checkbox" name="books" value="{b["slug"]}"> {e(b["title"])} ({e(b["age_label"])})</label>'
         for b in BOOKS)
-    turnstile = ('<div class="cf-turnstile" data-sitekey="[TURNSTILE_SITE_KEY]"></div>' if LIVE else
+    turnstile = (f'<div class="cf-turnstile" data-sitekey="{e(TURNSTILE_SITE_KEY)}"></div>' if LIVE else
                  '<p class="hint">[In the live site a short "are you human" check from Cloudflare appears here.]</p>')
     head = '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>' if LIVE else ""
     body = f"""<div class="wrap prose">
@@ -584,6 +592,8 @@ def extras():
 
 
 def main():
+    if LIVE and not (CONTACT_EMAIL and SECURITY_EMAIL and TURNSTILE_SITE_KEY):
+        sys.exit("Live build stopped: set CONTACT_EMAIL, SECURITY_EMAIL and TURNSTILE_SITE_KEY at the top of build.py first.")
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(SRC / "assets", DIST / "assets")

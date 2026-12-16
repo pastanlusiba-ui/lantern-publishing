@@ -16,6 +16,6 @@ All tests ran on our own preview at http://127.0.0.1:8080 on the build computer.
 
 Speed on the real web will be lower than 100 on slow phone networks. We test again on the real address before going live.
 
-## Test-mode purchases: not run yet
+## Test purchases: not run yet
 
-A test purchase needs a Payhip account in test mode and a Flutterwave test account. Opening either means accepting their terms, which only Mr P can do. The step-by-step test plan is in GO-LIVE.md (Phase 5). Until then every Buy button opens a preview page that says nothing can be bought.
+A test purchase needs Payhip and Flutterwave accounts. Opening either means accepting their terms, which only Mr P can do. Payhip has no test mode, so the tests are a 100% coupon order and one small real payment that is refunded. The step-by-step test plan is in GO-LIVE.md (Phase 5). Until then every Buy button opens a preview page that says nothing can be bought.

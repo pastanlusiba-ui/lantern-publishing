@@ -12,3 +12,6 @@
 - Worked: re-running the arithmetic and taking the prudent (higher) print cost where KDP pages conflict.
 - Returned / went wrong: nothing returned.
 - Next time: require the G7 pricing-screen numbers to be pasted into the upload record.
+
+## 2026-12-16 Bookshop website (done by Claude Duet acting as Chief Finance Officer)
+- Live KDP prices are not stored in the repo. Record each title's live price in its kdp-metadata.md on the day it is published, so the website and reports can use it.

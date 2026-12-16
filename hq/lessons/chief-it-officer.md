@@ -18,3 +18,8 @@
 ## 2026-12-16 Bookshop website, Phase 2 (done by Claude Duet acting as Chief IT Officer)
 - Domain lookups: the container has no DNS and the proxy blocks rdap.org, but Verisign's own RDAP works through WebFetch for .com. Always run a control lookup on a known domain so a "not found" means something.
 - Showing local-currency prices while the checkout charges USD can mislead; label them "about" and name the charged currency next to the Buy button until the processor confirms local-currency charging.
+
+## 2026-12-16 Bookshop website, Phases 3 to 5 (done by Claude Duet acting as Chief IT Officer)
+- Check what a hosting feature can bind before designing around it: Cloudflare Pages Functions cannot send email, so the form had to become a separate Worker.
+- Make the live build refuse to run while a launch value is missing (checkout links, emails, keys). It turns the go-live checklist into something the computer enforces.
+- Payhip has no test mode. Plan a 100% coupon test plus one small real payment that is refunded, and put its cost in the go-live list.

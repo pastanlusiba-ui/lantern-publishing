@@ -14,7 +14,7 @@ Everything below ran on our own files and our own local preview (127.0.0.1). No 
 | Dependency audit | The live site has no packages and no third-party code. The Worker imports only Cloudflare's own email module | Nothing to audit. Test tools (Lighthouse, axe, Playwright, Chromium, detect-secrets) are used only on the build computer and never shipped |
 | Subresource Integrity | build.py adds a sha384 hash to our stylesheet and script tags | Done. Cloudflare's person-check script is not hashed because Cloudflare changes it without notice; the policy allows that one host on the group-price page only |
 | Security headers | website/site/src/_headers, read and served by the preview | HSTS 1 year, strict CSP with no unsafe code, nosniff, Referrer-Policy, Permissions-Policy, COOP, CORP, no framing. Expected grade A or better on Mozilla Observatory and securityheaders.com |
-| Price tampering before checkout | Design review | The price that counts is set inside Payhip. Changing the page or the address cannot change what Payhip charges. To confirm in Payhip test mode once Mr P opens the account (GO-LIVE.md) |
+| Price tampering before checkout | Design review | The price that counts is set inside Payhip. Changing the page or the address cannot change what Payhip charges. To confirm during the checkout tests once Mr P opens the account (GO-LIVE.md step 7) |
 
 ## Not run yet, and why
 
@@ -22,7 +22,7 @@ Everything below ran on our own files and our own local preview (127.0.0.1). No 
 |---|---|---|
 | OWASP ZAP baseline scan | The build computer's network does not allow downloading ZAP. The passive scan above covers the same baseline rules that apply to a static site | Chief IT Officer runs ZAP baseline against the Cloudflare preview address (ours) before launch: GO-LIVE.md step 9 |
 | Mozilla Observatory and securityheaders.com | Both scan a public address; the site is not online | Right after the first deploy, on our own address only |
-| Test purchases and refunds, failed and cancelled payments | Need Payhip and Flutterwave accounts, which only Mr P can open | GO-LIVE.md step 7 |
+| Test purchases and refunds, failed and cancelled payments | Need Payhip and Flutterwave accounts, which only Mr P can open. Payhip has no test mode: it suggests a 100% coupon or a small real payment that is then refunded | GO-LIVE.md step 7 |
 | Rate-limit rule | Needs a Cloudflare account | GO-LIVE.md step 6 |
 
 ## OWASP Top 10 (2025) check

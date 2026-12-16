@@ -9,3 +9,7 @@
 - Worked: holding the paperback while approving the e-book kept the Christmas target without lowering the print standard.
 - Returned / went wrong: G2 to G7 were all recorded late and all reviews were written by one AI; the gate order was not followed this run.
 - Next time: for sprint titles, ask companies to open gate files before work starts and report any skipped gate the same day.
+
+## 2026-12-16 Bookshop website (done by Claude Duet acting as Head of Operations)
+- One review file with each role's verdict and open items is easier for Mr P to read than seven separate files.
+- Keep every question that blocks launch as a dashboard Decisions row from the start; by the end the go-live list is just the open rows plus the paid steps.
