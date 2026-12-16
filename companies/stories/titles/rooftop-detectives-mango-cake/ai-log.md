@@ -60,3 +60,9 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Checker as delivered: 2,211 words, 205 sentences, average 10.8, 0 over 25, 135 paragraphs (target at most 125), 0 dashes, 0 straight quotes, 1 bracket.
 - Editor fix: joined 11 short narrative lines onto the paragraph before or after them, no words changed. Now 124 paragraphs. PASS.
 - Chapter 5 recheck: it was saved at 127 paragraphs, over the 125 target. Joined 2 short narrative lines ("Tom had not approved my decision." and "We left him to his work."), no words changed. Now 125. PASS.
+
+## 2026-12-16 Chapter 7 "The Box" (done by Claude Duet acting as lantern-stories-editor)
+- Tool: ChatGPT (6.2 Sol Medium), Rooftop chat, Task 4. Saved word for word as manuscript/ch7-v3-chatgpt.md. No edits needed.
+- Checker run by me: 2,197 words, 200 sentences, average 11.0, 0 over 25, 84 paragraphs, 0 dashes, 0 straight quotes, 1 bracket.
+- Beats all present: the children stay on the landing and Mr Odhiambo brings the box out; Zee says they would phone Cucu before going into anyone's flat (child-safety rule kept); chocolate cake; "That’s not mango."; his own cake fell in; bakery receipt 6.12pm Friday; the homemade rule; Zee crosses out three pages; stairs at about ten to six, "a big round light, like a flat moon", white trainers with red laces, no face seen; "Kevin!"; "Lots of people own trainers"; the roof key sheet; Rule 7 verbatim; last line "K. Out 5.50. In 6.20."
+- Continuity checked against chapters 1 to 6: 6.03 and about 6.22 match ch3; Mrs Wambui's knock at about half past six matches ch3; Kevin's ring light, its battery and his white trainers with red laces match ch1; the roof key box and clipboard in the ground-floor lift lobby match ch1; Mr Kamau's visitor book matches ch1. Mr Odhiambo is not shamed and asks nobody to keep a secret. PASS.

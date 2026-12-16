@@ -52,3 +52,10 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - One fault: Neptune's right edge sits about 2% from the right edge, inside the 5% safe margin (it would survive the 0.125 in trim but sit on the cut line). This is a layout fix, not a redraw: the Book Designer scales the art to about 95% and extends the flat deep-space and cream fields to fill the page. PASS with that layout note.
 - Saved as solar-P3-front-cover.png (blob 1041510).
 - ChatGPT then said the account is out of image and message usage until 7.35 pm Kampala time; I am waiting rather than paying or switching to the Instant model.
+
+## 2026-12-16 Spread 1, the planet map (done by Claude Duet acting as lantern-discover-illustrator and Subject Expert)
+- Tool: ChatGPT image, Solar chat, prompt solar-S1. Image 1774 x 887 (2:1). Downloaded to Mr P's Downloads as solar-S1-v1.png.
+- Facts checked against NASA Solar System Exploration planet pages: eight planets in the right order (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune); Earth shows Africa and Europe; Mars has a polar cap; Jupiter has bands and the Great Red Spot; Saturn's rings pass in front of the planet at the bottom; Uranus's rings stand nearly upright (its tilt is about 98 degrees, NASA); a dotted Kuiper belt beyond Neptune. Uranus and Neptune are drawn in similar pale blues, which fits the 2024 University of Oxford finding that the two are closer in true colour than older images showed.
+- Layout: Sun arc cut off at the far left with no face; calm dark upper left for text; top and bottom eighths plain; the centre fold band is clear (Jupiter's left edge just reaches its outer edge, which is acceptable); child A's inset is in the left half standing on Earth; light from the left; no text.
+- Weak point: the asteroid belt is a small cluster of rocks after Mars rather than a band. Acceptable at this scale; the text names it.
+- PASS. Mr P reviews before layout. Spread 2 sent.

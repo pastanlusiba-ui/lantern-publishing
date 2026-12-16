@@ -28,3 +28,16 @@ No images made yet.
 - Checked against the brief and against what a Jackson's chameleon looks like (three horns: one on the snout and one in front of each eye, all pointing forward; cone-shaped turret eyes; toes fused into two opposed bundles per foot; Kenya highlands species).
 - Kept: four views at one size on a ground line, flat palette, sawtooth crest, spiral tail, no text, no blush.
 - Faults: (1) toes are drawn as separate round frog-like toes, not two opposed bundles gripping like tongs (ChatGPT said so too); (2) the two eye horns grow from the top of the head and point up like ears, instead of sitting in front of each eye and pointing forward; (3) the eyes are round cartoon eyes set on the head, not cone-shaped turrets. FAIL. Not downloaded (blob 2211317). Asked for a redraw fixing these three points.
+
+## 2026-12-16 MS-KINYO-1 v2 (done by Claude Duet acting as lantern-comics-illustrator and Subject Expert)
+- Tool: ChatGPT image (6.2 Sol Medium), Kinyo chat, redraw request after v1. Image 1536 x 1024, blob 1853445. Not downloaded.
+- Fixed: eyes are now cone turrets in green skin with a small pupil at the tip; in the side and three-quarter views the two side horns sit above the eyes and point forward with the long nose horn; three horns in every view where the head shows; crest and spiral tail kept.
+- Still wrong: every foot is a row of four or five round toe pads, not two opposed bundles (zygodactyl grip). Front-view side horns angle up and out, which reads as a cartoon convention and is acceptable.
+- FAIL on feet only. Second fix sent: feet as two smooth mitten shapes with a V gap, bigger mitten inside on front feet and outside on back feet, plus a small close-up inset of one foot gripping a twig. If the feet fail again, this goes to the Decisions list with a recommendation rather than a third round.
+
+## 2026-12-16 MS-KINYO-1 v3 (done by Claude Duet acting as lantern-comics-illustrator and Subject Expert)
+- Tool: ChatGPT image, same chat, foot fix. Image 1536 x 1024. Downloaded to Mr P's Downloads as kinyo-MS-KINYO-1-v3.png.
+- Feet: every foot is now two smooth opposed mitten bundles with a V gap, closing on the ground line; the inset top right shows one foot gripping a twig. Matches the zygodactyl grip of a real chameleon (checked against the earlier Subject Expert notes for Trioceros jacksonii).
+- Kept: three horns, forward-pointing in the side views; bulging turret eyes with pupils; crest along the back; spiral tail; four views on one ground line; no text.
+- Note: in this version the eyes read rounder than v2's cones. Acceptable for this age band; the style frame keeps the turret cue.
+- PASS. Mr P reviews before page art. v1 and v2 are not for use.

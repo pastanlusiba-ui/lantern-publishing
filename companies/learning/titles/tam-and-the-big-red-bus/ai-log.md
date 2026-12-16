@@ -69,3 +69,15 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - Layout: top 6% is bus frame only; nothing important in the left 7% (Nan's dress starts at about 9%); the bottom 12% is plain cream. PASS on layout.
 - Skin sampled (median of skin pixels in each face): Tam about #A75D32 (asked #7A4B30), Nan about #94512C (asked #5C3A26), Ken about #BB6F40 (asked #9A6844). All lighter and more orange than locked. FAIL on skin (policy: no lightened skin).
 - Fix sent: same picture, skin only, to the three locked hexes.
+
+## 2026-12-16 SF-45 style frame v2 (done by Claude Duet acting as lantern-learning-illustrator and Subject Expert)
+- Tool: ChatGPT image, same chat, skin-only fix request. Image 1536 x 1024, blob 1622571.
+- Composition, poses, faces, Peg, market, horn button and the calm cream bottom band are unchanged from v1 (compared side by side).
+- Skin sampled: Tam about #8F512D (asked #7A4B30), Nan about #6E3E23 (asked #5C3A26), Ken about #AD663C (asked #9A6844). Much closer than v1, darkest to lightest in the right order, Nan matching the approved line-up. Still a touch light and warm.
+- PASS with note: skins are flat fills, so the G5 colour pass replaces each with its locked hex before layout; Mr P looks at this frame before page art. Downloaded to Mr P's Downloads as tam-SF-45-v2.png. v1 is not for use.
+
+## 2026-12-16 COVER-FRONT v1 (done by Claude Duet acting as lantern-learning-illustrator and Art Director)
+- Tool: ChatGPT image, Tam chat, prompt tam-COVER-FRONT. Square 1254 x 1254. Not downloaded.
+- Right: upper third is calm flat Sun yellow with nothing in it; bus exactly side-on facing left, matatu-style pattern as the bus sheet (stars, green wave, rear stripes, corner flowers, no words or plate); Tam and Nan at the open front door in the left third, holding hands, mouths closed; Peg on Ken's green cap in the cab window; Ken square jaw, short beard; Nandi flame tree on a green hill behind the rear; no lettering.
+- Wrong: (1) skin drifted lighter than style frame SF-45 v2. Measured face medians: Tam #A76332 (asked #7A4B30), Nan #96562B (asked #5C3A26), Ken #BE743F (asked #9A6844). (2) No plain cream bottom-right area: the bus rear fills it and the cream road is a thin strip. (3) The bus nose and mirror sit about 2% from the left edge, inside the 5% safe margin.
+- FAIL. Fix sent for those three points only.
