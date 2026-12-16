@@ -25,4 +25,4 @@ Open for Mr P: keep the name "Glim" (recommended) or switch; Amazon title search
 
 ChatGPT tasks waiting: chatgpt-tasks.md (4 text tasks) and art/prompts/chatgpt-image-prompts.md (Glim model sheet, front cover, back cover).
 
-Next step: coordinator makes the cover art in ChatGPT (prompt 2), then the wrap cover with the spine taken from the live KDP cover calculator (expected 0.27024 in, wrap 17.52024 x 11.25 in, to be confirmed there), then G6 (Marketer).
+Next step (16 Dec, evening): cover front and back are kept (activity-COVER-FRONT-v2.png, activity-COVER-BACK-v1.png, in Mr P's Downloads). Once Mr P moves them into Drive 11 "Art from ChatGPT", the Book Designer builds the full-wrap cover with the spine from the live KDP cover calculator (expected 0.27024 in, wrap 17.52024 x 11.25 in). KDP draft after Sun 20 Dec 03:00 Kampala.

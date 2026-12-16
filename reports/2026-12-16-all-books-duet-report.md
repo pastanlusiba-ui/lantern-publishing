@@ -2,46 +2,53 @@
 
 (done by Claude Duet acting as lantern-group-head-of-operations)
 
-Status at 16 Dec 2026, about 13:00 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala).
+Status at 16 Dec 2026, about 20:45 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala). Pictures are made in each book's own ChatGPT chat in Mr P's Chrome, checked here, and downloaded to his Mac (his yes, 16 Dec). Builds wait until he moves them into Drive.
 
 ## Every book
 
 | # | Book | Company | Gate reached | KDP | Drive folder |
 |---|---|---|---|---|---|
-| 0a | The Birth of Jesus (A06) | Faith | G7 approved by HQ; awaiting Mr P | Ages 2-3 Kindle details saved as draft 15 Dec; Ages 4-6 waits for limit reset (another thread) | Faith A06 folder |
-| 0b | Big Love, Little One | Little Ones | G7: both drafts filled and saved | E-book and paperback drafts saved; awaiting Mr P's answers, then Publish (another thread) | 04 Little Ones - Big Love, Little One |
-| 1 | Hippo Goes to Bed at Breakfast | Picture Books | G3 APPROVED at HQ; G4 art in progress | Not started (limit) | [06](https://drive.google.com/drive/folders/1lOniS872m9gUJ1LIn41ac7Q-thpTrZJr) |
-| 2 | Worry Came Too | Heart | G3 APPROVED at HQ; G4 art next | Not started | [07](https://drive.google.com/drive/folders/10KjtUPsQXvOJUbqscCsEYAPBnagdhimy) |
-| 3 | Tam and the Big Red Bus | Learning | G3 APPROVED at HQ; G4 v2 on hold for art | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
-| 4 | Our Solar System, Planet by Planet | Discover | G2 APPROVED; G3 RETURNED (rewrite due) | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
-| 5 | Kinyo and Haraka: The Big Hide | Comics | G2 APPROVED; G3 expansion due | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
-| 6 | Big Lantern Activity Book | Play | G5 APPROVED (fixes closed); cover and G6 next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
-| 7 | Rooftop Detectives: The Mango Cake | Stories | G2 APPROVED; outline approved; chapters 4-13 due | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
+| 0a | The Birth of Jesus (A06) | Faith | G7 approved by HQ; awaiting Mr P's sign-off (another thread) | Ages 2-3 Kindle draft saved 15 Dec; Ages 4-6 after the limit reset | Faith A06 folder |
+| 0b | Big Love, Little One | Little Ones | G7: both drafts filled and saved (another thread) | E-book and paperback drafts saved; Mr P's answers, then Publish | 04 Little Ones - Big Love, Little One |
+| 1 | Hippo Goes to Bed at Breakfast | Picture Books | G4 v2 APPROVED at HQ with conditions; all art made | Not started (limit) | [06](https://drive.google.com/drive/folders/1lOniS872m9gUJ1LIn41ac7Q-thpTrZJr) |
+| 2 | Worry Came Too | Heart | G4 in progress; paused for Mr P (skin test, D-028) | Not started | [07](https://drive.google.com/drive/folders/10KjtUPsQXvOJUbqscCsEYAPBnagdhimy) |
+| 3 | Tam and the Big Red Bus | Learning | G4 v2: model sheets, style frame, covers made; HOLD for Mr P (D-036) | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
+| 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 art: spreads 1-7 kept, 8 drawing | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
+| 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: model sheets kept, side cast drawing | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
+| 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover front and back kept; wrap build next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
+| 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 art: Zee kept, Tom drawing | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
 
 Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 
 ## Gate verdicts (books 1-7, 16 Dec)
 
-- **Hippo:** G1 APPROVED (HQ Chief Researcher). G2 APPROVED (HQ CFO). G3 v3 APPROVED: Subject Expert, Head of Operations APPROVED FOR HQ, HQ Chief Writer, HQ Chief Subject Expert; 449 words, spread 9 from ChatGPT option A, checked. G4 written conditions closed; v2 needs images.
-- **Worry Came Too:** sensitivity check passed. G1, G2, G3 v3 APPROVED at HQ (story 741 words). G4 written conditions closed.
-- **Tam:** script review APPROVED; decodable check PASS on all 6 stories. G1, G2, G3 v3 APPROVED at HQ. G4 v2 written package approved by Subject Expert and Book Designer; Head of Operations HOLD until images exist.
-- **Our Solar System:** G1 APPROVED (149 fact lines checked). G2 APPROVED. G3 RETURNED by the Subject Expert (95 of 106 sentences still ChatGPT's first wording); fresh rewrite is ChatGPT task 4.
-- **Kinyo and Haraka:** G1 APPROVED. G2 APPROVED. G3 not yet submitted (expansion to about 1,600 words is ChatGPT task 1).
-- **Activity Book:** G1-G5 APPROVED. G5 fixes on 16 Dec (dot numbers 11.5 pt, closing line removed, key labels clear of lines): Head of Operations APPROVED FOR HQ; HQ Chief Book Designer APPROVED (its conditions 3-4 still open). All 100 puzzles checked to have one answer.
-- **Rooftop Detectives:** G1 APPROVED (monkeys are vervets). G2 APPROVED. Outline (30,150 words, fair-play table) approved. Chapters 1-3 checked: 27 fixes, sent as ChatGPT task 0.
+- **Hippo:** G1 APPROVED (HQ Chief Researcher). G2 APPROVED (HQ CFO). G3 v3 APPROVED at HQ (449 words). G4 v2 APPROVED at HQ with conditions (Subject Expert, Book Designer, Head of Operations APPROVED FOR HQ, HQ Chief Illustrator); all spreads, cover and back made and checked; S12 and BACK tiptoe pose provisional for Mr P.
+- **Worry Came Too:** G1, G2, G3 v3 APPROVED at HQ (741 words). G4 v2 written plan approved as draft; model sheets and the HEADS skin test made and checked; HEADS v2 approved by the Subject Expert, waits for Mr P.
+- **Tam:** G1, G2, G3 v3 APPROVED at HQ; decodable check PASS on all 6 stories. G4 v2 written package approved; model sheets, face and head-swap tests, SF-45 v2 and covers made; Head of Operations HOLD for Mr P's review and D-036.
+- **Our Solar System:** G1 APPROVED (149 fact lines). G2 APPROVED. G3 v2 APPROVED at HQ (rewrite checked line by line against G1). G4 written plan APPROVED FOR HQ; art: model sheets, style frame, cover, spreads 1-7 kept (spread 7 returned once: Mars sky fixed to butterscotch).
+- **Kinyo and Haraka:** G1, G2 APPROVED. G3 APPROVED at HQ (1,609 words). G4 art: MS-KINYO, MS-HARAKA, pincer-feet and size sheets kept.
+- **Activity Book:** G1-G5 APPROVED. G6 APPROVED (HQ Chief Marketing Officer, condition 1 done): title, subtitle, imprint Acacia Lantern Play, AI disclosure, prices $9.99 / £8.99 / €9.99, 166-word description, 7 keywords. Cover front v2 and back v1 kept.
+- **Rooftop Detectives:** G1, G2 APPROVED. G3 v1 APPROVED with conditions at HQ: 13 chapters plus clue page, 30,623 words, 0 sentences over 25 words, every clue placed before the clue page. G4 art: style set, MS-ZEE kept.
 
-## Pictures
+## Pictures made today (all in Mr P's Mac Downloads, waiting to go into Drive)
 
-Made and checked in Hippo's own ChatGPT chat: model sheets MS-HIPPO, MS-MONKEY, MS-WEAVER, MS-IBIS (1536 x 1024 px each). Downloaded to Mr P's Mac with his yes (16 Dec). MS-ELEPHANTS and the style frame were being drawn when Chrome on the Mac stopped answering (about 12:57 Kampala).
+- Hippo: every model sheet, style frame, cover, back and all spreads (hippo-*.png).
+- Worry: model sheets and worry-HEADS-v2.png.
+- Tam: model sheets, face and head-swap tests, SF-45 v2, cover front v3, back spot (tam-*.png).
+- Solar: model sheets, style frame, cover, spreads 1-7 (solar-*.png, spread 7 is solar-S7-v2.png).
+- Kinyo: MS-KINYO, MS-HARAKA, pincer feet, size sheet (kinyo-*.png).
+- Activity: activity-COVER-FRONT-v2.png, activity-COVER-BACK-v1.png.
+- Rooftop: rooftop-MS-ZEE-v1.png.
+
+Each check is in that title's ai-log.md.
 
 ## What was not done, and why
 
-- **No KDP drafts for books 1-7:** KDP's weekly new-title limit, until Sun 20 Dec 03:00 Kampala. Also no book has final art yet.
-- **ChatGPT work paused:** Chrome on Mr P's Mac could not be reached from about 12:57 Kampala. Waiting for him to wake the Mac, open Chrome and sign in the extension.
-- **No books built except the Activity Book interior:** each build needs the ChatGPT pictures in Drive, which passes through Mr P's Mac (D-022).
+- **No KDP drafts for books 1-7:** KDP's weekly new-title limit, until Sun 20 Dec 03:00 Kampala.
+- **No book builds (except the Activity interior):** the pictures are on Mr P's Mac, and only he can move them into Drive (D-022). Builds start as soon as they are there.
+- **Worry and Tam page art paused:** each waits on Mr P's look at the skin tones (D-028, D-036), so the art slots went to Solar, Kinyo and Rooftop (at most 3 books in art at once).
 - **Title searches incomplete:** Amazon and Google Books blocked searches from here (D-023).
-- **No person has read any of the seven texts aloud, and no human expert reads** (see list).
-- **Ghostscript and epubcheck were not installed on the Mac:** the build runs in Claude's own workspace, where they can be installed without touching the Mac.
+- **No person has read any of the seven texts aloud, and no human expert reads yet** (see list).
 
 ## Lessons
 
@@ -50,41 +57,39 @@ Made and checked in Hippo's own ChatGPT chat: model sheets MS-HIPPO, MS-MONKEY, 
 ## Mr P only (one list, by book)
 
 All seven new books
-1. Wake the Mac, open Chrome and check the Claude extension is signed in, so ChatGPT work can go on.
-2. Move each downloaded picture set from Downloads into that book's "Art from ChatGPT" folder (Hippo: 4 files so far).
-3. Amazon and Google Books title search for each title before Publish (D-023).
-4. Approve prices (D-024) and proof copies (D-025, about $25-45 each, you order).
-5. A person reads each final text aloud before Publish (D-026); review all art yourself.
-6. At G7: KDP account, tax and payment details, any new terms, Two-Step Verification, KDP Select, Territories, and pressing Publish.
+1. Move each book's pictures from Downloads into its Drive "Art from ChatGPT" folder (06-12), so the builds can start.
+2. Amazon and Google Books title search for each title before Publish (D-023).
+3. Approve prices (D-024) and decide on proof copies (D-025, about $25-45 each, you order).
+4. A person reads each final text aloud before Publish (D-026); review all art yourself.
+5. At G7: KDP account, tax and payment details, any new terms, Two-Step Verification, KDP Select, Territories, and pressing Publish.
 
 Hippo
-7. Nothing extra beyond the list above.
+6. Decide the tiptoe pose on S12 and the back cover.
 
 Worry Came Too
-8. Child-psychology read, free first, up to $150 (D-027).
-9. Compare the drawn Fizz with *The Whatifs* when the first model sheets exist (D-028).
+7. Approve the skin tones on worry-HEADS-v2.png and do the Whatifs check (D-028). Child-psychology read (D-027).
 
 Tam and the Big Red Bus
-10. Phonics or dyslexia read and a Kenyan cultural reader, volunteers first (D-029). Andika font (D-006).
+8. Decide the cover skin tones (D-036); review the model sheets and SF-45 v2 (cream-line features, 6 cornrows). Phonics and Kenyan readers (D-029).
 
 Our Solar System
-11. Emu in the Sky: permission, or the fallback page (D-030). Outside astronomer check, volunteer first (D-031).
+9. Spread 18 permission or fallback (D-030); outside astronomer check (D-031); D-DSC-01 to 04; review the spreads.
 
 Kinyo and Haraka
-12. Confirm Haraka is a tortoise (D-032). Swahili reader (D-033).
+10. Confirm Haraka is a tortoise (D-032); Swahili reader (D-033); review the model sheets.
 
 Activity Book
-13. Keep the name Glim; UK price (D-034). Confirm the spine from the KDP cover calculator at upload.
+11. Keep the name Glim and the UK price (D-034); check the spine in the KDP cover calculator (0.27024 in); review the PDF; approve the black lockup and the launch drafts.
 
 Rooftop Detectives
-14. Kenyan reader, child cold-read testers, book 2 working title (D-035).
+12. Kenyan reader (D-035), child cold-read, a person's read-aloud of chapters 1, 10 and 13; KDP Select choice.
 
 ## Next step for each book
 
-- Hippo: make MS-ELEPHANTS, style frame, cover and 14 spreads in its chat; Mr P moves them to Drive; build files; G4 v2 and G5.
-- Worry Came Too: new chat "Worry Came Too - Acacia Lantern"; SETUP, MS-SAMI, MS-FIZZ; then Mr P's Whatifs check.
-- Tam: new chat; style, model sheets, face test, head-swap test, SF-45; Mr P looks.
-- Our Solar System: new chat; task 4 rewrite, then tasks 1-2; G3 v2.
-- Kinyo: new chat; task 1 expansion; G3.
-- Activity Book: cover art in its own chat; wrap cover; G6.
-- Rooftop: new chat; tasks 0-11 (chapter fixes, chapters 4-13, clue page); G3.
+- Hippo: once its PNGs are in Drive, G5 (palette lock, upscale, layout, builds), then G6.
+- Worry Came Too: after Mr P's skin approval, style frame, cover and pages in its chat; G4 v3.
+- Tam: after Mr P's review and D-036, the 6 story spreads; G4 v2 to the HQ Chief Illustrator.
+- Our Solar System: spreads 8-20 and SP1-SP2 in its chat; G4 to the HQ Chief Illustrator.
+- Kinyo: side-cast sheet, style frame, cover, then page art.
+- Activity Book: full-wrap cover once the cover PNGs are in Drive; KDP draft after 20 Dec.
+- Rooftop: Tom, Cucu, adults, monkey, rooftop, cover, 13 chapter heads; G4 submission.
