@@ -21,6 +21,8 @@ DIST = ROOT / "dist"
 DATA = json.loads((ROOT / "data" / "books.json").read_text(encoding="utf-8"))
 
 LIVE = "--live" in sys.argv
+# --indexable: preview build without the noindex tag, for SEO testing only. Never deploy it.
+INDEXABLE = LIVE or "--indexable" in sys.argv
 # D-014 is not decided. acacialantern.com is the recommended domain; change here once Mr P buys one.
 BASE_URL = "https://acacialantern.com"
 # Set by Mr P once company email exists. Never a personal address.
@@ -80,8 +82,25 @@ def formats(b):
 def price_from(b):
     prices = [ed["price_usd"] for ed in b["editions"] if ed.get("price_usd") is not None]
     if not prices:
-        return "Price to be confirmed"
+        return "Coming to this shop soon"
     return f"From {money_usd(min(prices))}"
+
+
+def on_sale(b):
+    return any(ed.get("price_usd") is not None for ed in b["editions"])
+
+
+def title_groups():
+    """One entry per title; age editions of the same title sit together."""
+    groups = {}
+    for b in BOOKS:
+        groups.setdefault(b["title"], []).append(b)
+    return list(groups.values())
+
+
+def ages_text(group):
+    ages = [b["age"].replace("-", " to ") for b in group]
+    return "Ages " + " and ".join(ages)
 
 
 def company_of(b):
@@ -98,7 +117,7 @@ def buy_href(b, ed):
 
 # ---------- page shell ----------
 
-NAV = [("/shop/", "Shop"), ("/gifts/", "Gifts"), ("/bulk/", "Schools and churches"), ("/about/", "About")]
+NAV = [("/shop/", "Shop"), ("/bulk/", "Schools and churches"), ("/about/", "About"), ("/faq/", "FAQs")]
 
 
 def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
@@ -112,7 +131,7 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
     banner = "" if LIVE else (
         '<div class="preview-bar"><div class="wrap">Preview in test mode. Nothing on this site can be bought yet, '
         'and no details you type are sent anywhere.</div></div>')
-    robots = "" if LIVE else '<meta name="robots" content="noindex, nofollow">'
+    robots = "" if INDEXABLE else '<meta name="robots" content="noindex, nofollow">'
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -138,17 +157,18 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
 <a class="skip" href="#main">Skip to the main content</a>
 {banner}
 <header class="site-head"><div class="wrap">
-<a class="brand" href="/"><img class="full" src="/assets/brand/acacia-lantern-publishing-horizontal.svg" width="220" height="58" alt="Acacia Lantern Publishing, home"><img class="mark" src="/assets/brand/acacia-lantern-mark.svg" width="40" height="77" alt=""><span class="name">Acacia Lantern</span></a>
-<nav class="nav" aria-label="Main"><ul>{nav}</ul></nav>
+<a class="brand" href="/"><img class="full" src="/assets/brand/acacia-lantern-publishing-horizontal.svg" width="260" height="68" alt="Acacia Lantern Publishing, home"><img class="mark" src="/assets/brand/acacia-lantern-mark.svg" width="23" height="44" alt=""><span class="name">Acacia Lantern Publishing</span></a>
+<nav class="nav wide" aria-label="Main"><ul>{nav}</ul></nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Main"><ul>{nav}</ul></nav></details>
 </div></header>
 <main id="main">
 {body}
 </main>
 <footer class="site-foot"><div class="wrap cols">
 <div>
-<p><strong>Acacia Lantern Publishing</strong></p>
-<p class="ai">{e(AI_LINE)} <a href="/about/#how-we-make-books">How we make books</a></p>
+<p><strong>Acacia Lantern Publishing</strong><br>Books for children from birth to fourteen. Contact: {contact_line()}</p>
 <p>Prices are charged in US dollars. Amounts in other currencies are a guide only.</p>
+<p class="ai"><a href="/about/#how-we-make-books">How we make books</a>: {e(AI_LINE)}</p>
 </div>
 <div><p class="sc">Shop</p><ul>
 <li><a href="/shop/">All books</a></li>
@@ -159,7 +179,7 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
 </ul></div>
 <div><p class="sc">Help</p><ul>
 <li><a href="/delivery-returns/">Delivery and returns</a></li>
-<li><a href="/faq/">Questions</a></li>
+<li><a href="/faq/">FAQs</a></li>
 <li><a href="/contact/">Contact</a></li>
 <li><a href="/privacy/">Privacy</a></li>
 <li><a href="/cookies/">Cookies</a></li>
@@ -181,9 +201,10 @@ def write(path, content):
 
 
 def currency_switch():
-    links = " ".join(f'<a href="?cur={c}" data-cur="{c}" rel="nofollow">{c}</a>'
-                     for c in ["UGX", "KES", "USD", "GBP", "EUR"])
-    return f'<p class="cur">Show prices in: {links}</p>'
+    names = {"USD": "US dollars", "UGX": "Ugandan shillings", "KES": "Kenyan shillings", "GBP": "Pounds", "EUR": "Euros"}
+    opts = "".join(f'<option value="{c}">{n} ({c})</option>' for c, n in names.items())
+    return (f'<form class="cur" method="get" action=""><label for="cur">Show a guide price in</label> '
+            f'<select id="cur" name="cur">{opts}</select> <button class="btn quiet small" type="submit">Show</button></form>')
 
 
 def draft_note():
@@ -199,46 +220,47 @@ def contact_line():
 
 # ---------- pages ----------
 
-def shelf_item(b):
-    return (f'<li><a href="/books/{b["slug"]}/">{cover_img(b, "(min-width:1000px) 170px, (min-width:760px) 30vw, 44vw")}'
+def shelf_item(group):
+    b = group[0]
+    price = price_from(b) if on_sale(b) else "Coming to this shop soon"
+    return (f'<li><a href="/books/{b["slug"]}/">{cover_img(b, "(min-width:1000px) 220px, (min-width:760px) 30vw, 44vw")}'
             f'<span class="t">{e(b["title"])}</span>'
-            f'<span class="m">{e(b["age_label"])} · {e(price_from(b))}</span></a></li>')
+            f'<span class="m">{e(ages_text(group))}</span>'
+            f'<span class="m p">{e(price)}</span></a></li>')
 
 
 def home():
-    shelf = "".join(shelf_item(b) for b in BOOKS)
+    shelf = "".join(shelf_item(g) for g in title_groups()[1:])
+    feat = BOOKS[0]
+    fc = company_of(feat)
     body = f"""<div class="wrap">
 <section class="intro">
-<h1>Books for young children, to read together</h1>
-<p>Bible stories, bedtime books and read-alouds for children from birth to six. Read them on a phone, tablet or e-reader, or order a paperback.</p>
-<div class="actions"><a class="btn" href="/shop/">See all the books</a><a class="btn quiet" href="/bulk/">Ordering for a school or church?</a></div>
-</section>
-<h2 class="sc shelf-head">The books</h2>
-<ul class="shelf">{shelf}</ul>
-<div class="doors">
-<section>
-<h2>For families</h2>
-<p>Buy an e-book and the download link comes by email straight away. Paperbacks of <em>Big Love, Little One</em> are printed to order and sold through Amazon.</p>
-<p><a href="/shop/">Shop the books</a> · <a href="/delivery-returns/">How delivery works</a></p>
-</section>
-<section>
-<h2>For schools, churches and bookshops</h2>
-<p>Buying for a Sunday school, a nursery class or a shop? Tell us which books and roughly how many, and we will reply with a quote.</p>
-<p><a href="/bulk/">Ask for a quote</a></p>
-</section>
+<div class="intro-text">
+<h1>Books to read together</h1>
+<p>Bible stories, bedtime books and read-alouds for babies and young children.</p>
+<div class="actions"><a class="btn" href="/shop/">See all the books</a></div>
+<p class="aside-link">Buying for a school, church or shop? <a href="/bulk/">Ask for a group price</a>.</p>
 </div>
-<h2>Our companies</h2>
-<p class="prose">Acacia Lantern Publishing is a group of small companies, each with its own kind of book. Two have books out now:</p>
-<ul>
-<li><a href="/companies/faith/">Acacia Lantern Faith</a>: Bible stories and faith books, under the imprint Acacia Lantern Books.</li>
-<li><a href="/companies/little-ones/">Acacia Lantern Little Ones</a>: books for babies and toddlers.</li>
-</ul>
-<p class="prose">More are on the way, from comics to science. <a href="/coming-soon/">See what is coming</a>.</p>
+<a class="feature" href="/books/{feat['slug']}/">
+{cover_img(feat, "(min-width:860px) 380px, 90vw", eager=True)}
+<span class="feature-label">New from {e(fc['name'])}</span>
+<span class="t">{e(feat['title'])}</span>
+<span class="m">{e(feat['description'][0])}</span>
+</a>
+</section>
+<h2 class="shelf-head">More of our books</h2>
+<ul class="shelf">{shelf}</ul>
+<section class="groups">
+<h2>For schools, churches and bookshops</h2>
+<p>Tell us which books and roughly how many copies, and we will email you a price for printed copies or classroom use. <a href="/bulk/">Ask for a group price</a></p>
+</section>
+<h2>Who makes these books</h2>
+<p class="prose">Acacia Lantern Publishing is a group of small companies, and each one makes one kind of book. Two have books out now: <a href="/companies/faith/">Acacia Lantern Faith</a>, which publishes Bible stories as Acacia Lantern Books, and <a href="/companies/little-ones/">Acacia Lantern Little Ones</a>, for babies and toddlers. <a href="/coming-soon/">Books in the making</a></p>
 </div>"""
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Acacia Lantern Publishing",
           "url": BASE_URL, "logo": BASE_URL + "/assets/brand/acacia-lantern-publishing-horizontal.svg"}
     write("/", page("/", "Acacia Lantern: books for young children",
-                    body, "Bible stories, bedtime books and read-alouds for children from birth to six. E-books and paperbacks from Acacia Lantern Publishing.",
+                    body, "Bible stories, bedtime books and read-alouds for babies and young children. E-books and paperbacks from Acacia Lantern Publishing.",
                     jsonld=ld))
 
 
@@ -249,7 +271,7 @@ def shop():
         fm = ", ".join(ed["label"].lower() for ed in b["editions"])
         rows.append(f"""<li data-age="{b['age']}" data-company="{b['company']}" data-formats="{formats(b)}">
 <a href="/books/{b['slug']}/" tabindex="-1" aria-hidden="true">{cover_img(b, "140px")}</a>
-<div><h3><a href="/books/{b['slug']}/">{e(b['title'])}</a></h3>
+<div><h2 class="row-title"><a href="/books/{b['slug']}/">{e(b['title'])}</a></h2>
 <p class="m">{e(b['age_label'])} · {e(fm.capitalize())}</p>
 <p class="m">{e(c['imprint'])}</p>
 <p class="m"><strong>{e(price_from(b))}</strong></p></div></li>""")
@@ -272,51 +294,52 @@ def shop():
 
 def book_page(b):
     c = company_of(b)
+    siblings = [x for x in BOOKS if x["title"] == b["title"] and x["slug"] != b["slug"]]
     eds = []
     for ed in b["editions"]:
-        price = money_usd(ed["price_usd"]) if ed.get("price_usd") is not None else "Price to be confirmed"
         about = about_map(ed)
         about_attr = f' data-about="{e(json.dumps(about))}"' if about else ""
+        if ed.get("price_usd") is None:
+            eds.append(f"""<div class="ed"><p class="fmt">{e(ed['label'])}</p>
+<p class="soon-note">Not on sale in this shop yet. We will add the price here when it is.</p></div>""")
+            continue
+        price = money_usd(ed["price_usd"])
         if ed.get("sold_by") == "amazon":
-            btn = (f'<a class="btn quiet" href="{buy_href(b, ed)}">Buy on Amazon</a>' if (ed.get("checkout_url") or not LIVE)
-                   else "")
-            where = "Sold and delivered by Amazon. Price on Amazon may differ by country."
-        elif ed.get("price_usd") is None and not LIVE:
-            btn = '<span class="btn" aria-disabled="true">Price to be confirmed</span>'
-            where = "The download link comes by email after payment."
+            btn = f'<a class="btn quiet" href="{buy_href(b, ed)}">Buy the paperback on Amazon</a>'
+            where = "Printed and delivered by Amazon."
         else:
-            btn = f'<a class="btn" href="{buy_href(b, ed)}">Buy the {ed["label"].lower()}</a>'
-            where = "The download link comes by email after payment. You can download it up to 5 times."
-        eds.append(f"""<div class="ed"><div><span class="fmt">{e(ed['label'])}</span><br>
-<span class="price">{price}<span class="about"{about_attr} hidden></span></span></div>
-<div>{btn}</div>
-<p class="det">{e(ed['detail'])}. {e(where)}</p></div>""")
+            btn = f'<a class="btn" href="{buy_href(b, ed)}">Buy the {ed["label"].lower()}, {price}</a>'
+            where = "Download link by email after payment."
+        eds.append(f"""<div class="ed"><p class="fmt">{e(ed['label'])} <span class="price">{price}</span></p>
+<p class="about"{about_attr} hidden></p>
+{btn}
+<p class="det">{e(where)}</p></div>""")
     desc = "".join(f"<p>{e(p)}</p>" for p in b["description"])
     note = f'<p class="note">{e(b["title_note"])}</p>' if b.get("title_note") else ""
     sub = f'<p class="sub">{e(b["subtitle"])}</p>' if b.get("subtitle") else ""
+    sib = "".join(f'<p class="sibling">Also for {e(x["age_label"].lower())}: <a href="/books/{x["slug"]}/">{e(x["title"])}, {e(x["age_label"])}</a></p>' for x in siblings)
     series = f"<tr><th>Series</th><td>{e(b['series'])}</td></tr>" if b.get("series") else ""
     bible = f"<tr><th>Bible passage</th><td>{e(b['bible'])}</td></tr>" if b.get("bible") else ""
+    fmt_rows = "".join(f"<tr><th>{e(ed['label'])}</th><td>{e(ed['detail'])}</td></tr>" for ed in b["editions"])
     body = f"""<div class="wrap">
 <p class="crumbs"><a href="/shop/">All books</a> › <a href="/companies/{b['company']}/">{e(c['name'])}</a></p>
 <article class="book">
 <div>{cover_img(b, eager=True)}</div>
 <div>
-<p class="imprint sc">{e(c['imprint'])}{(' · ' + e(b['series'])) if b.get('series') else ''}</p>
+<p class="imprint">{e(c['imprint'])}</p>
 <h1>{e(b['title'])}</h1>
 {sub}{note}
-<ul class="facts"><li><strong>{e(b['age_label'])}</strong></li><li>{b['pages']} pages</li><li>{e(b['language'])}</li></ul>
-{currency_switch()}
+<p class="facts"><strong>{e(b['age_label'])}</strong>, {b['pages']} pages, in {e(b['language'])}</p>
+{sib}
+{currency_switch() if on_sale(b) else ""}
 <div class="buy">{''.join(eds)}</div>
-<p>Buying 20 or more for a school, church or shop? <a href="/bulk/?book={b['slug']}">Ask for a quote</a>.</p>
 <h2>About this book</h2>
 {desc}
+<p class="group-link">Buying 20 or more for a school, church or shop? <a href="/bulk/?book={b['slug']}">Ask for a group price</a>.</p>
 <h2>Details</h2>
 <table class="details">
-<tr><th>Ages</th><td>{e(b['age_label'])}</td></tr>
 <tr><th>Published by</th><td>{e(c['imprint'])}</td></tr>
-{series}{bible}
-<tr><th>Pages</th><td>{b['pages']}</td></tr>
-<tr><th>Formats</th><td>{e(', '.join(ed['label'] for ed in b['editions']))}</td></tr>
+{series}{bible}{fmt_rows}
 <tr><th>How it was made</th><td>{e(b['how_made'])} <a href="/about/#how-we-make-books">How we make books</a></td></tr>
 </table>
 </div>
@@ -349,26 +372,9 @@ def company_page(slug, c):
 <div class="co-logo"><img src="/assets/brand/{c['logo']}" width="320" height="84" alt=""></div>
 <h1 class="co-title">{e(c['name'])}</h1>
 <p class="prose">{e(c['blurb'])}</p>
-<ul class="shelf">{''.join(shelf_item(b) for b in books)}</ul>
+<ul class="shelf">{''.join(shelf_item(g) for g in title_groups() if g[0]['company'] == slug)}</ul>
 </div>"""
     write(f"/companies/{slug}/", page(f"/companies/{slug}/", c["name"], body, c["blurb"]))
-
-
-def gifts():
-    pairs = [b for b in BOOKS if b["slug"].startswith("jesus-welcomes") or b["slug"].startswith("from-nazareth")]
-    body = f"""<div class="wrap prose">
-<h1>Gifts</h1>
-<p>Two of our Bible stories come in two editions: one with short lines for ages 2 to 3, and a fuller one for ages 4 to 6. They share the same pictures, so brothers and sisters can follow along together.</p>
-<p>We do not sell bundles yet. Buy each edition on its own page, and if you are buying several copies for a group, <a href="/bulk/">ask us for a quote</a>.</p>
-</div>
-<div class="wrap"><ul class="shelf">{''.join(shelf_item(b) for b in pairs)}</ul></div>
-<div class="wrap prose">
-<h2>For a new baby</h2>
-<p><a href="/books/big-love-little-one/">Big Love, Little One</a> is a read-together book for babies and toddlers, with a paperback for gift-giving.</p>
-<h2>Sending an e-book to someone else</h2>
-<p>At the moment the download link goes to the email address used at checkout. To give an e-book, buy it with your own email and forward the email to the person you are giving it to. [To check with the checkout provider before the shop opens.]</p>
-</div>"""
-    write("/gifts/", page("/gifts/", "Gifts", body, "Bible stories in two age editions and read-together books for babies, as gifts."))
 
 
 def bulk():
@@ -406,7 +412,7 @@ def bulk():
 def about():
     body = f"""<div class="wrap prose">
 <h1>About Acacia Lantern</h1>
-<p>Acacia Lantern Publishing makes books for children, from board-book age to early teens. The group is made up of small companies, each focused on one kind of book: faith, books for babies and toddlers, picture books, social and emotional learning, comics, activity books, non-fiction, learning to read and fiction for older children.</p>
+<p>Acacia Lantern Publishing makes books for children, from board-book age to early teens. The group is made up of small companies, and each one makes one kind of book: faith, books for babies and toddlers, picture books, social and emotional learning, comics, activity books, non-fiction, learning to read and fiction for older children.</p>
 <p>Every story is meant to be read together. We write for the grown-up holding the book as much as for the child listening, and we want children from many backgrounds, including African children, to see themselves in our pages.</p>
 <h2 id="how-we-make-books">How we make books</h2>
 <p>{e(AI_LINE)}</p>
@@ -556,12 +562,12 @@ def preview_checkout():
 
 
 def extras():
-    paths = ["/", "/shop/", "/gifts/", "/bulk/", "/about/", "/faq/", "/delivery-returns/", "/contact/",
+    paths = ["/", "/shop/", "/bulk/", "/about/", "/faq/", "/delivery-returns/", "/contact/",
              "/privacy/", "/cookies/", "/terms/", "/coming-soon/"]
     paths += [f"/books/{b['slug']}/" for b in BOOKS] + [f"/companies/{k}/" for k in COMPANIES]
     sm = "".join(f"<url><loc>{BASE_URL}{p}</loc></url>" for p in paths)
     write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
-    robots = (f"User-agent: *\nDisallow:\n\nSitemap: {BASE_URL}/sitemap.xml\n" if LIVE
+    robots = (f"User-agent: *\nDisallow:\n\nSitemap: {BASE_URL}/sitemap.xml\n" if INDEXABLE
               else "User-agent: *\nDisallow: /\n")
     write("/robots.txt", robots)
     sec_contact = f"mailto:{SECURITY_EMAIL}" if SECURITY_EMAIL else "mailto:[security address to be set up]"
@@ -575,7 +581,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(SRC / "assets", DIST / "assets")
-    home(); shop(); gifts(); bulk(); about(); faq(); delivery_returns(); contact()
+    home(); shop(); bulk(); about(); faq(); delivery_returns(); contact()
     privacy(); cookies(); terms(); coming_soon(); not_found(); preview_checkout()
     for b in BOOKS:
         book_page(b)

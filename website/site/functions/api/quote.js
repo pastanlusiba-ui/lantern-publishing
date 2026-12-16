@@ -10,6 +10,7 @@
 import { EmailMessage } from "cloudflare:email";
 
 const FIELDS = { name: 100, organisation: 150, country: 80, email: 200, quantity: 20, message: 2000 };
+const LABELS = { name: "your name", organisation: "your school, church or shop", country: "your country", email: "your email address", quantity: "how many copies", message: "your message" };
 const REQUIRED = ["name", "organisation", "country", "email", "quantity"];
 const EMAIL_RE = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[A-Za-z]{2,24}$/;
 
@@ -18,11 +19,17 @@ function clean(v) {
   return String(v || "").replace(/[\u0000-\u0009\u000B-\u001F\u007F]/g, "").trim();
 }
 
+function problem(status, msg) {
+  // msg is always our own fixed text, never what the visitor typed.
+  const page = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Please check the form - Acacia Lantern Publishing</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/css/site.css"></head><body><main class="wrap" id="main"><h1>Please check the form</h1><p>${msg}</p><p><a href="/bulk/">Go back to the form</a></p></main></body></html>`;
+  return new Response(page, { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
+}
+
 export async function onRequestPost({ request, env }) {
   const len = Number(request.headers.get("content-length") || 0);
-  if (len > 10000) return new Response("Too large", { status: 413 });
+  if (len > 10000) return problem(413, "The form was too long to send.");
   const ct = request.headers.get("content-type") || "";
-  if (!ct.startsWith("application/x-www-form-urlencoded")) return new Response("Bad request", { status: 400 });
+  if (!ct.startsWith("application/x-www-form-urlencoded")) return problem(400, "The form could not be read. Please try again.");
   const form = await request.formData();
 
   if (clean(form.get("website"))) return Response.redirect(new URL("/bulk/sent/", request.url), 303); // honeypot
@@ -33,16 +40,16 @@ export async function onRequestPost({ request, env }) {
     method: "POST",
     body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: String(token || ""), remoteip: ip }),
   }).then(r => r.json()).catch(() => ({ success: false }));
-  if (!check.success) return new Response("Please go back and complete the check.", { status: 400 });
+  if (!check.success) return problem(400, "Please go back and complete the check that you are a person.");
 
   const data = {};
   for (const [f, max] of Object.entries(FIELDS)) {
     const v = clean(form.get(f));
-    if (REQUIRED.includes(f) && !v) return new Response(`Please fill in ${f}.`, { status: 400 });
-    if (v.length > max) return new Response(`${f} is too long.`, { status: 400 });
+    if (REQUIRED.includes(f) && !v) return problem(400, `Please fill in ${LABELS[f]}.`);
+    if (v.length > max) return problem(400, `${LABELS[f]} is too long.`);
     data[f] = f === "message" ? v : v.replace(/\n/g, " ");
   }
-  if (!EMAIL_RE.test(data.email)) return new Response("Please check the email address.", { status: 400 });
+  if (!EMAIL_RE.test(data.email)) return problem(400, "Please check the email address.");
   const books = form.getAll("books").map(clean).filter(b => /^[a-z0-9-]{1,80}$/.test(b)).slice(0, 20);
 
   const body = [

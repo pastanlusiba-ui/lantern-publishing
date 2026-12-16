@@ -22,3 +22,9 @@
 - Worked: checking trim, bleed and spine against KDP's own Help pages with dates; a Poppler preflight saved in design/.
 - Returned / went wrong: Ghostscript and epubcheck were not available; KDP's cover Help page was down, so the barcode size is unverified.
 - Next time: keep a dated copy of the KDP cover template numbers in the format spec so one page being down does not leave a gap.
+
+## 2026-12-16 Bookshop website, Phase 3 (done by Claude Duet acting as Chief Book Designer)
+
+- A blind check by another AI scored our first website layout 6.5 out of 10 for "looks AI-made". The biggest tells were layout habits, not colours: a centred-looking intro with empty space, a primary and secondary button pair, the same border on every cover, a row of near-identical covers, and "price to be confirmed" placeholders. Grouping the age editions of one story and showing one real new book fixed most of it.
+- Keep brand rules when a reviewer suggests breaking them (sans-serif for buttons, rewording the approved AI line). Record the decision and the reason instead.
+- Four covers print "Lantern Bible Stories" or "Lantern Just Right". Our naming rule says never "Lantern" alone in public. Check this on the next cover update.

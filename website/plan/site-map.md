@@ -12,7 +12,7 @@ The site is built around the two front doors found in the teardown (research/02-
 | 2 | Shop | `/shop/` | Every edition we sell, with filters | Filters: age band, company, format (e-book, paperback), language. Filters work without JavaScript (one static page per filter set, plus a small script for instant filtering). |
 | 3 | Book page | `/books/<slug>/` | One title, all its editions | Order from research/04-ecommerce-best-practice.md: cover and spreads, title/imprint/series, age, format, pages, trim, language, price per currency and delivery, buy buttons, description, quote link, details table. |
 | 4 | Company pages | `/companies/<slug>/` | One page per company that has books on sale | Launch: Faith and Little Ones only. Other companies appear on the About page as "coming", not as empty shop pages. |
-| 5 | Gifts and bundles | `/gifts/` | Ready-made pairs, such as the two age editions of one story | Only bundles we can actually sell. No invented discounts. |
+| 5 | ~~Gifts and bundles~~ | removed 16 Dec 2026 | Dropped after the blind design check: we have no gift products yet, so the page looked empty. Add it back only when a real bundle is on sale. | No invented discounts. |
 | 6 | For schools, churches and bookshops | `/bulk/` | Bulk and trade quote form | Second front door. Form: name, organisation, country, email, which books, rough quantity, message. Nothing else. Turnstile plus a honeypot. |
 | 7 | About | `/about/` | Who we are, the companies, how we make books | Carries the approved AI line word for word. |
 | 8 | FAQ | `/faq/` | Short answers: formats, devices, delivery, returns, AI, ages | |
@@ -30,7 +30,8 @@ The site is built around the two front doors found in the teardown (research/02-
 
 ## Header and footer
 
-- Header: group logo (horizontal, 200px or wider on desktop; mark at 32px or wider on small phones), Shop, Gifts, For schools and churches, About. A plain text link "Basket" only appears if we later turn on the Payhip cart.
+- Header (changed 16 Dec 2026 after the blind design check): group logo 260px wide on desktop; on phones the mark at 44px tall with the name "Acacia Lantern Publishing" in text, and a "Menu" button that opens Shop, Schools and churches, About, FAQs. No basket: each Buy button goes straight to the hosted checkout for that one book.
+- Home and shelves show one entry per story; the age editions of the same story are grouped (for example "Ages 2 to 3 and 4 to 6") and each book page links to its other age edition.
 - Footer: companies, Delivery and returns, FAQ, Contact, Privacy, Cookies, Terms, the AI line in short form linking to About, and the currency note.
 
 ## Currency

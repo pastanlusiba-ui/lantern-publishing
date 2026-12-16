@@ -68,18 +68,18 @@ class H(http.server.SimpleHTTPRequestHandler):
             return self.send_error(405)
         n = int(self.headers.get("Content-Length") or 0)
         if n > 10000:
-            return self._reply(413, "Too large")
+            return self._reply(413, "The form was too long to send.")
         form = urllib.parse.parse_qs(self.rfile.read(n).decode("utf-8", "replace"))
         if form.get("website", [""])[0]:
             return self._redirect()  # honeypot filled: pretend success, drop it
         for f, mx in FIELDS.items():
             v = form.get(f, [""])[0].strip()
             if f != "message" and not v:
-                return self._reply(400, f"Missing {f}")
+                return self._reply(400, f"Please fill in {f}.")
             if len(v) > mx:
-                return self._reply(400, f"{f} too long")
+                return self._reply(400, f"{f} is too long.")
         if "@" not in form["email"][0] or "\n" in form["email"][0]:
-            return self._reply(400, "Bad email")
+            return self._reply(400, "Please check the email address.")
         self.log_message("mock quote accepted (nothing stored, nothing sent)")
         self._redirect()
 
@@ -87,8 +87,11 @@ class H(http.server.SimpleHTTPRequestHandler):
         self.send_response(303); self.send_header("Location", "/bulk/sent/"); self.end_headers()
 
     def _reply(self, code, msg):
-        b = msg.encode(); self.send_response(code)
-        self.send_header("Content-Type", "text/plain; charset=utf-8"); self.send_header("Content-Length", str(len(b)))
+        page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+                '<title>Please check the form - Acacia Lantern Publishing</title><link rel="stylesheet" href="/assets/css/site.css"></head>'
+                f'<body><main class="wrap" id="main"><h1>Please check the form</h1><p>{msg}</p><p><a href="/bulk/">Go back to the form</a></p></main></body></html>')
+        b = page.encode(); self.send_response(code)
+        self.send_header("Content-Type", "text/html; charset=utf-8"); self.send_header("Content-Length", str(len(b)))
         self.end_headers(); self.wfile.write(b)
 
 

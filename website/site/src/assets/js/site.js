@@ -12,16 +12,20 @@
     document.querySelectorAll("[data-about]").forEach(function (el) {
       var map = JSON.parse(el.getAttribute("data-about"));
       if (c && c !== "USD" && map[c]) {
-        el.textContent = "About " + map[c] + " (charged in US dollars)";
+        el.textContent = "About " + map[c] + ". You pay in US dollars.";
         el.hidden = false;
       } else {
         el.textContent = "";
         el.hidden = true;
       }
     });
-    document.querySelectorAll(".cur a").forEach(function (a) {
-      a.setAttribute("aria-current", a.getAttribute("data-cur") === (c || "USD") ? "true" : "false");
-    });
+    var sel = document.getElementById("cur");
+    if (sel) {
+      sel.value = c || "USD";
+      sel.addEventListener("change", function () { sel.form.submit(); });
+      var b = sel.form.querySelector("button");
+      if (b) { b.hidden = true; }
+    }
     // keep the choice when moving between our own pages
     if (c) {
       document.querySelectorAll("a[href^='/']").forEach(function (a) {

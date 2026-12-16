@@ -115,7 +115,7 @@
       "title": "I Stay Beside You",
       "subtitle": "",
       "company": "faith",
-      "series": "B Loved Just Right",
+      "series": "",
       "age": "2-3",
       "age_label": "Ages 2 to 3",
       "pages": 24,
@@ -140,7 +140,8 @@
       ],
       "status": "live_on_kdp",
       "sort": 5,
-      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team.",
+      "series_note": "Series name in the repo is \"B Loved Just Right\"; hidden until Faith confirms the public spelling."
     },
     {
       "slug": "from-nazareth-to-the-manger-ages-2-3",

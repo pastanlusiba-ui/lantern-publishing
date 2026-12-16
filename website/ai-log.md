@@ -34,3 +34,43 @@ Every AI-assisted step on the website is recorded here, with how its output was 
 **Instructions inside pages or replies:** none found that tried to direct us. Nothing to report to the Chief Security Officer.
 
 **Personal data in prompts:** none. The prompt named the company, its city and its buyer groups only.
+
+## 2026-12-16 Phase 3 blind design check
+
+**Tool:** ChatGPT in Mr P's Chrome, a fresh chat so it had no history about us (the handover asks for a blind check). ChatGPT titled it "Evaluate Website Design"; it is a separate chat from "Bookshop website - Acacia Lantern" on purpose, so the earlier research could not colour the verdict.
+
+**Asked:** "You are a senior web designer. Score this bookshop from 1 (clearly made by people) to 10 (clearly made by AI or a template), then list what gives it away." Two screenshots of the local preview (desktop home, phone home). The prompt did not say who made the site.
+
+**Answer:** 6.5 out of 10, "likely AI-built or template-assisted", with about 60 points. It praised the paper colours, the lantern identity, the lack of gradients and cards, the honest copy, the shilling prices and the schools form.
+
+**What I did with each group of points:**
+
+| ChatGPT point | My check | Decision |
+|---|---|---|
+| Empty space beside the intro; generic headline; talk about devices in the intro | Looked at the screenshot | **Accepted.** Two-column intro with one new book beside it; shorter headline "Books to read together"; device talk removed |
+| Primary plus secondary button pair is a template habit | Compared with research/03 checklist | **Accepted.** One button, one plain text link |
+| Row of six near-identical covers looks like a database | Two stories have two age editions each | **Accepted.** Editions grouped into one entry per story; book pages link to the other age |
+| Every cover has the same border and shadow | Checked CSS | **Accepted.** Border removed |
+| No look-inside or interior spreads | We have no exported spreads in the repo | **Accepted, blocked.** Needs page exports from Mr P's book files; listed as a question |
+| "Price to be confirmed" looks unfinished; dashed placeholder button | Two titles have no approved price | **Accepted.** Now "Coming to this shop soon" with no fake button |
+| Use a sans-serif for buttons and labels | hq/policies/brand.md fixes Alegreya for all text | **Declined.** Brand rule |
+| Small capitals overused; too many rules | Counted on the page | **Accepted.** Small caps kept for the footer headings only; most rules removed |
+| Logo small on desktop, different on phone | Measured: 220px desktop, mark only on phone | **Accepted.** 260px desktop; mark plus written name on phone |
+| Gifts page without gift products | No bundles exist | **Accepted.** Page removed |
+| No basket | Our plan uses hosted checkout per book (D-013) | **Declined.** A basket needs a cart script and a larger attack surface |
+| Phone: tall header, books appear late, side-scrolling shelf cuts off the third book | Phone screenshot | **Accepted.** Menu button, 64px header, two-column grid |
+| Book page: imprint in small caps; series name "B Loved Just Right" looks like a typo; currency links busy; details table repeats itself | Read the page | **Accepted.** Plain imprint; series name hidden until Faith confirms spelling; currency now one drop-down; table trimmed |
+| Footer starts with the AI line and sounds defensive | Approved line in hq/policies/voice-and-messaging.md must stay word for word | **Half accepted.** Who we are now comes first; the AI line is unchanged |
+| "Questions" should be "FAQs"; contact email in footer | Site has no email yet | **Accepted.** "FAQs"; footer shows a placeholder until Mr P gives the address |
+
+**After the changes (local, 16 Dec 2026):** 22 pages, 0 accessibility errors (axe, WCAG 2.2 AA rules, phone width), Lighthouse mobile 100 for speed, accessibility and best practice on the 6 main pages, SEO 100 in the indexable test build (69 in the preview only because the preview tells search engines to stay away).
+
+**Instructions inside the reply:** none. **Personal data in the prompt:** none.
+
+## 2026-12-16 Phase 3 separate Claude review
+
+Done by Claude Duet acting as Chief Book Designer, against research/03-made-by-people-checklist.md, after the redesign.
+
+- Passes: no gradients, glass, blobs, glowing buttons, emoji or icon cards; one font family from the brand; real covers; copy written from the books.
+- Gaps left: no interior spreads yet; the covers of four titles print "Lantern Bible Stories" or "Lantern Just Right", which uses "Lantern" alone (a brand-rule question for the Chief Book Designer, not a website fix); payment failed or cancelled screens belong to Payhip and must be checked in test mode once Mr P opens the account; the quote form's errors come back as plain text from the function and should become a proper page before going live.
+- The research checklist's example "made in Kampala" is not used: we have not confirmed it.
