@@ -136,3 +136,21 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - MS-IBIS, checked against the brief: long down-curved bill with a coral ridge, short pale cheek stripe, flat green wing patch, dark legs; side, three-quarter, front, flying with broad wings, calling with head up, probing, asleep on a branch with the bill laid back. Never a straight bill. Pass. The brief asked for three slightly different sizes; sizes differ only a little. Minor.
 - Verdict: both accepted.
 - Saved: Mr P said "Download them" (16 Dec, 12:40 Kampala). hippo-MS-HIPPO.png (2.1 MB), hippo-MS-MONKEY.png (1.5 MB), hippo-MS-WEAVER.png (2.1 MB) and hippo-MS-IBIS.png (2.0 MB) downloaded to his Mac's Downloads folder.
+
+## 2026-12-16: images MS-ELEPHANTS and STYLE-FRAME (done by Claude Duet acting as lantern-picture-books-illustrator)
+
+- Same chat; both prompts in one message. MS-ELEPHANTS 2172 x 724 px; STYLE-FRAME 1774 x 887 px (2:1).
+- MS-ELEPHANTS, checked: family of five in a line drinking, dipped backs, very large ears, grandmother tallest with the longest tusks, calf with no tusks and a head tuft spraying flat drop shapes; not a huddle, no trunk on the calf. Pass. Missing: the three-quarter views and the adult asleep standing. Minor; no spread needs those poses except spread 13, which is checked on its own.
+- STYLE-FRAME, checked: horizon about half height; flat sky with a calm patch upper right; calf's spray arcs onto Hippo; fig floating away; underwater cut-away with flat brown-gold bands, Hippo's legs on the riverbed, one small fish with olive back, cream belly and orange-tipped fins; no glow, rays or bubbles. Pass on style, colours and composition.
+  - Faults: more of Hippo's head shows above the water than "only ears, eyes and nostrils", and her ears stand up instead of folded flat. The spread 6 prompt says both again; spread 6 is checked on its own.
+- Verdict: both accepted as references (style frame with the two notes above).
+- Saved to Mr P's Mac: hippo-MS-ELEPHANTS.png (1.9 MB), hippo-STYLE-FRAME-v1.png (1.9 MB).
+
+## 2026-12-16: images COVER and S01 (done by Claude Duet acting as lantern-picture-books-illustrator)
+
+- Same chat; both prompts in one message, with a reminder that at the waterline only ears, eye bumps and nostrils show. ChatGPT made the cover once and S01 twice; it said to use the second S01.
+- COVER (1254 x 1254 px, square), checked against the brief: top third plain cream sky with nothing in it; flat coral dawn bands; banded river; Hippo's head about half the width, low and a little left, only ears, eye bumps and nostrils above water; one eye open with a flat lid, one shut; grey-mauve, not lilac; one hadada landing on a mud bank at right, wings broad, curved bill open, green wing patch; no sun disc, glow, trees or letters. Pass.
+- S01 first version: moon drawn on the brown bank, not in the sky. Rejected.
+- S01 second version (1774 x 887 px, 2:1), checked: flat indigo night sky, flat cream moon upper left with no halo, two small flat-topped acacias far off; sycamore fig with green clumps and pale peeling bark; three ibises asleep, monkeys curled asleep, three hanging weaver nests; Hippo lower right on the bank with grass ends at both corners of her mouth, lids half down; indigo river band with cream ripples; calm sky upper left for text; no elephants, stars, glow or people. Pass.
+  - Faults: the ibises sleep with bills showing, not tucked; the middle monkey has a small tuft on its head that vervets don't have; Hippo faces the reader more than three-quarter right. Minor; noted for the G4 art review. Both points sent to ChatGPT for later pictures.
+- Saved to Mr P's Mac: hippo-COVER.png (1.6 MB), hippo-S01.png (1.9 MB).
