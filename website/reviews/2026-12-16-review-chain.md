@@ -21,7 +21,7 @@ Verdict: passed, one open question (series spelling).
 - Public copy went through the humanizer checklist in Phase 3.
 - Finding: "Lantern" alone appears in the series name "Lantern Bible Stories" (four Faith pages) and in the coming-soon title "The Big Lantern Activity Book". Both are names already on the books, so the site shows them as they are. This is decision D-008, still open with Mr P. If he says no, the series line is one field in books.json.
 
-Verdict: passed, subject to D-008.
+Verdict: passed. Update 16 Dec: Mr P chose to keep both names (D-008), so nothing changes.
 
 ## 3. Chief Book Designer (done by Claude Duet acting as Chief Book Designer)
 

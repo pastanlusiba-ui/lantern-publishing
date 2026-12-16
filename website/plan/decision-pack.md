@@ -89,4 +89,4 @@ Mr P chose "Go with all your picks" in the project chat on 16 Dec 2026, after th
 | D-018 | Draft shilling table approved | Live KDP prices of the 3 live e-books, so they can show a price. |
 | D-020 | Two inside spreads per book | The final interior files are not in the repo; Mr P exports 2 spreads per book, or puts the final files where the team can export them. |
 | D-021 | One company address on the new domain | The address itself, once created at go-live step 2. |
-| D-008 | Not settled: the recommendation was "Your call", so there was no pick | Allow "Lantern Bible Stories" and "The Big Lantern Activity Book" as they are, or rename. |
+| D-008 | Keep both names as they are (Mr P, 16 Dec, "Keep them") | Nothing. "Lantern Bible Stories" and "The Big Lantern Activity Book" stay on the site unchanged. |
