@@ -6,3 +6,8 @@
 ## 2026-12-16 Big Lantern Activity Book: G2 budget (done by Claude Duet acting as lantern-play-finance-expert)
 - Worked: Taking the print cost formula from the live KDP Help page and showing the sum (US $1.00 + $0.017 x 120 = $3.04) let the CFO re-run it in one step.
 - Next time: Mark VAT-dependent EU royalty as an upper bound in the table itself, not only in the notes.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: KDP Help gave checked royalty rules; price bands are consistent across companies.
+- Returned / went wrong: Black-ink 24-108 pp and graphic-novel print costs are estimates.
+- Next time: Confirm each [TO VERIFY] print cost before G0.

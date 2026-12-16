@@ -8,3 +8,8 @@
 ## 2026-12-16 Big Lantern Activity Book: puzzle check and G3 (done by Claude Duet acting as lantern-play-subject-expert)
 - Worked: Checking the ChatGPT draft by script (counts, limits, word banks, hints) found every numeric problem in minutes; ChatGPT's own self-critique had flagged major revision too.
 - Next time: Check front and back matter against the creation policy first: the draft's 'a team of people made this book' would have been a false AI disclosure.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.

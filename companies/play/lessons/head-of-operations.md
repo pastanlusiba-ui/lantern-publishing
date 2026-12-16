@@ -12,3 +12,8 @@
 ## 2026-12-16 Big Lantern Activity Book: G5 fixes review (done by Claude Duet acting as lantern-play-head-of-operations)
 - Worked: Re-running the checkers myself and comparing before/after renders at 300 dpi made the sign-off quick and certain.
 - Next time: Ask the producer for "before" renders of each fixed fault beside the "after" ones in the submission.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.

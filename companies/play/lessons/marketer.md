@@ -2,3 +2,8 @@
 - Worked: reading the Comms Lead flags and the G0 open issues first stopped two bad claims ("Lantern" alone in the title, "hand-drawn") before drafting.
 - Returned / went wrong: autocomplete could not be re-run, so keywords, comps and prices are all [TO VERIFY]; BISAC codes written from memory.
 - Next time: check the current BISAC list and the Finance Expert's price draft before writing; offer a title option that avoids any open brand question; keep every claim in the blurb traceable to the concept's checking process (the blurb says "checked by computer", not "by hand", because only some puzzles are hand-solved).
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Web-searching the top 10 found 24 clashes before anyone fell in love with a title.
+- Returned / went wrong: Amazon would not open in the browser, so no title has an Amazon check.
+- Next time: Have Mr P or a session with Amazon access check every Priority A title.
