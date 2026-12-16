@@ -129,7 +129,10 @@ def center_text(im,p):
     d=ImageDraw.Draw(im)
     for (t,s),y,w in zip(lines,ys,ws): draw_line(d,cx-w/2,y,t,s)
 def title_page(im):
-    x0,y0,x1,y1=trim_box(1); d=ImageDraw.Draw(im); f=F(800,54); cx=(x0+x1)/2
+    x0,y0,x1,y1=trim_box(1); d=ImageDraw.Draw(im); cx=(x0+x1)/2
+    s=54
+    while F(800,s).getlength(T.TITLE)>TW-IN(1.5): s-=2
+    f=F(800,s)
     d.text((cx,y0+IN(1.9)),T.TITLE,font=f,fill=INK,anchor="ms")
     d.text((cx,y0+IN(2.45)),T.SUB,font=F(500,20),fill=INK,anchor="ms")
     a=art("P01"); a=cover_crop(a,IN(3.2),IN(3.2)); im.paste(a,(int(cx-IN(1.6)),int(y0+IN(2.9))))

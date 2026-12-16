@@ -1,10 +1,10 @@
-# Big Love, Little One: build all delivery files (done by Claude Duet acting as Book Designer)
+# Who Loves You, Little One? (was Big Love, Little One): build all delivery files (done by Claude Duet acting as Book Designer)
 import sys,os,io,zipfile,uuid,datetime,html
 sys.path.insert(0,os.path.dirname(__file__))
 import bl_render as R, bl_texts as T
 from PIL import Image, ImageDraw
-FIN="/home/claude/blbuild/final"; os.makedirs(FIN,exist_ok=True)
-N="Big-Love-Little-One"; IN=R.IN; PT=R.PT; F=R.F; INK=R.INK; CHALK=R.CHALK; MID=R.MID
+FIN="/home/claude/wlyo/final"; os.makedirs(FIN,exist_ok=True)
+N="Who-Loves-You-Little-One"; IN=R.IN; PT=R.PT; F=R.F; INK=R.INK; CHALK=R.CHALK; MID=R.MID
 LOCK_H="/home/claude/lantern-publishing/hq/brand/companies/little-ones/acacia-lantern-little-ones-horizontal.png"
 LOCK_S="/home/claude/lantern-publishing/hq/brand/companies/little-ones/acacia-lantern-little-ones-stacked.png"
 os.environ["BL_LOCKUP"]=LOCK_S
@@ -17,9 +17,9 @@ def front(w,h,bleed_out,bt):
     im=R.cover_crop(Image.open(os.path.join(R.ART,"BLLO-COVER.png")).convert("RGB"),w,h,anchor=0.5)
     tx0=0; tx1=w-bleed_out; ty0=bt; ty1=h-bt; cx=(tx0+tx1)/2
     f=F(800,72); d=ImageDraw.Draw(im)
-    l1,l2="Big Love,","Little One"; ww=max(f.getlength(l1),f.getlength(l2))
+    l1,l2="Who Loves You,","Little One?"; ww=max(f.getlength(l1),f.getlength(l2))
     y1=ty0+IN(0.375)+IN(0.25)+PT(72); y2=y1+PT(80); y3=y2+PT(40)
-    sub="Animal Parents Around the World"; fs=F(500,22)
+    sub=T.SUB; fs=F(500,22)
     box=(int(cx-ww/2-IN(0.4)),int(y1-PT(84)-IN(0.2)),int(cx+ww/2+IN(0.4)),int(y3+IN(0.3)))
     R.paper_piece(im,box,seed=101); d=ImageDraw.Draw(im)
     for t,y in ((l1,y1),(l2,y2)): d.text((cx,y),t,font=f,fill=INK,anchor="ms")
@@ -68,9 +68,9 @@ out["a4"]=save_pdf(a4,f"{FIN}/{N}_Print-at-Home_A4.pdf",200,q=78)
 # ---------- EPUBs ----------
 E=html.escape
 def page_alt(i):
-    if i==0: return "Cover: Big Love, Little One. A polar bear mother curled around her cub outside a snowy den at night."
+    if i==0: return "Cover: Who Loves You, Little One? A polar bear mother curled around her cub outside a snowy den at night."
     p=i; txt=" ".join(t for t,_ in T.STORY.get(p,[]))
-    if p==1: txt=f"{T.TITLE}. {T.SUB}. {T.PUB}."
+    if p==1: txt=f"{T.TITLE}{'' if T.TITLE[-1] in '?!.' else '.'} {T.SUB}. {T.PUB}."
     if p==2: txt=T.PARENT_NOTE+" "+" ".join(T.COPY)
     alt=T.ALT.get(p) or T.ALT.get(p-1,"")
     return (txt+" "+alt).strip()
@@ -78,7 +78,7 @@ def epub(path,px,q,kindle):
     imgs=[]
     for s in sq:
         b=io.BytesIO(); s.resize((px,px),Image.LANCZOS).save(b,"JPEG",quality=q,optimize=True); imgs.append(b.getvalue())
-    uid="urn:uuid:"+str(uuid.uuid5(uuid.NAMESPACE_URL,"acacialantern/big-love-little-one"+("-kindle" if kindle else "")))
+    uid="urn:uuid:"+str(uuid.uuid5(uuid.NAMESPACE_URL,"acacialantern/who-loves-you-little-one"+("-kindle" if kindle else "")))
     now=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     z=zipfile.ZipFile(path,"w"); z.writestr("mimetype","application/epub+zip",compress_type=zipfile.ZIP_STORED)
     Z=lambda n,d: z.writestr(n,d,compress_type=zipfile.ZIP_DEFLATED)

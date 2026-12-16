@@ -2,7 +2,7 @@
 
 - Done by Claude Duet acting as Marketer (lantern-little-ones-marketer), prices from the Finance Expert's G2 budget. 2026-12-15.
 - First draft by ChatGPT (Mr P's ChatGPT Plus, temporary chat in his Chrome, 15 Dec). Every field below was checked and edited before use; the check is in section 9.
-- Status: for the G7 KDP drafts. Nothing has been entered or published. **Title depends on D-009** (Mr P's pick); both options are filled in.
+- Status: for the G7 KDP drafts. Nothing has been entered or published. **D-009 decided 16 Dec: rename.** Use the rename title and subtitle below; field changes in kdp-rename-changes.md.
 
 ## 1. Both formats (paperback and Kindle e-book)
 

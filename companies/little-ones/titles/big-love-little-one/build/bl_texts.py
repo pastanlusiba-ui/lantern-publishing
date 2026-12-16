@@ -1,10 +1,10 @@
-# Big Love, Little One: page texts (manuscript v3, story text identical to v2) and alt text.
-TITLE = "Big Love, Little One"
-SUB = "Animal Parents Around the World"
+# Who Loves You, Little One? (was Big Love, Little One; renamed 16 Dec 2026, D-009): page texts (manuscript v3, story text identical to v2) and alt text.
+TITLE = "Who Loves You, Little One?"
+SUB = "Big Love from Animal Parents Around the World"
 PUB = "Acacia Lantern Little Ones"
 PARENT_NOTE = "Do the actions on the floor. At bedtime, do them sitting down."
 COPY = [
-    "Big Love, Little One",
+    "Who Loves You, Little One?",
     "Text and pictures created with AI tools (ChatGPT and Claude) and reviewed by a person.",
     "Copyright © 2026 Acacia Lantern Publishing. All rights reserved.",
     "Published by Acacia Lantern Little Ones. For reading together. Ages 0 to 3.",

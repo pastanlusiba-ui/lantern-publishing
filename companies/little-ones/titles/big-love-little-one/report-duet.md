@@ -37,7 +37,7 @@ Drive: https://drive.google.com/drive/folders/1j8uQVS2GvtotQuQ_HJdgsj5qDSaVy_L7
 ## Only you can do these
 1. Check the paperback prices and Territories (both left at worldwide rights) on both drafts.
 2. Download the interior PDF from the task and put it in Drive > Final package (and upload it to KDP; it's too big for me to upload).
-3. Pick the title (D-009): keep "Big Love, Little One" or rename to "Who Loves You, Little One?".
+3. Title: you picked "Who Loves You, Little One?" (16 Dec). I rebuilt the cover, title page and e-book; change the title and upload the new files in KDP (kdp-rename-changes.md).
 4. Choose your KDP author name (the drafts say "Acacia Lantern Little Ones" for now), and answer KDP's AI-content questions on the e-book.
 5. On the e-book draft: choose DRM, answer the accessibility questions and tick the accuracy box (Content), check Territories (Pricing), and complete KDP's tax and payment information.
 6. Decide on KDP Select for the e-book.
