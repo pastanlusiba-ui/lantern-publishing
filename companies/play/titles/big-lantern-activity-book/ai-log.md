@@ -27,3 +27,8 @@ Kept word for word from the ChatGPT draft (compared by script on 16 Dec 2026): 8
 - 1024 x 1536. Glim and all ten places present in a winding path; palette within brief; top 30% plain for the title; no text, people, penguins or faces on moon or stars. PASS on content.
 - FAIL: Glim shows five legs, not six (ChatGPT also flagged this). FAIL: path and bottom vignettes run to about 2% of the width from the left and right edges; the brief asks 150 px of 2550 (about 6%).
 - Verdict: RETURN. Fix sent (six legs; group shrunk to at least 7% from each side). v1 downloaded as activity-COVER-FRONT-v1.png for reference only.
+
+## COVER-FRONT v2 — checked 2026-12-16 (done by Claude Duet acting as lantern-play-illustrator)
+- Measured by script on the full image: ink starts 13.5% from the left, 13.3% from the right, 28.6% from the top (Glim's antenna tips) and ends 16.4% from the bottom. Side and bottom margins PASS; the top calm area is 28.6% against a 30% ask, enough for the title block (checked at layout).
+- Glim: six legs, round head, dot eyes, closed smile, ball-tip antennae, two oval wings, yellow glowing tail with straight glow lines. All ten places present, same order. No text, people, penguins or faces. Background sampled #FBF3EB (brief #FBF6EC); the canvas will be extended to 8.5 x 11 with the sampled colour.
+- Verdict: KEEP. Downloaded as activity-COVER-FRONT-v2.png. Activity art slot now free.

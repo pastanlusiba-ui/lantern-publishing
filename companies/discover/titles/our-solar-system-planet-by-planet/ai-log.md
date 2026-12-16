@@ -79,3 +79,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Whole disc on the right half, left edge at about 56% of the width (fold band clear); top and bottom at about 24% and 70% of the height (inside the safe three-quarters). Pale cream-yellow cloud bands, no surface, lit from the left, halftone on the right. Matches NASA's description of Venus's thick, pale yellowish cloud cover hiding the surface. Calm areas plain. No text or faces. PASS.
 - Note: cloud bands are softly streaked rather than strictly flat; within the tolerance already accepted for S2 and S3.
 - Verdict: KEEP. Downloaded as solar-S4-v1.png. Spread 5 (Earth and Moon) sent.
+
+## S5 Earth and Moon v1 — checked 2026-12-16 (done by Claude Duet acting as lantern-discover-illustrator)
+- Earth whole disc on the left, right edge at about 44% of the width (fold band clear); 20% to 77% of the height. Africa, Europe, Arabia, Red Sea, Mediterranean, Horn of Africa, Gulf of Guinea bend and Madagascar all in the right shapes and places (checked against a standard world map). Ice-blue oceans, cream cloud swirls, lit from the left.
+- Moon about 29% of Earth's width (real ratio about 27%, NASA); lit from the left. Calm areas plain. No text. PASS.
+- Verdict: KEEP. Downloaded as solar-S5-v1.png. Spread 6 (Moon and phases) sent with the phase order spelled out (northern-hemisphere convention).

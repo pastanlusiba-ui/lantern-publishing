@@ -67,3 +67,7 @@ No images made yet.
 ## MS-HARAKA-2 v2 — checked 2026-12-16 (done by Claude Duet acting as lantern-comics-illustrator)
 - Pose 2 now points with a whole stumpy foreleg, no digits; pose 3 has all four feet down, head tilted, eyes up. Poses 1, 4, 5, shell and star unchanged. PASS.
 - Verdict: KEEP. Downloaded as kinyo-MS-HARAKA-2-v2.png. MS-SIZE (size comparison) sent.
+
+## MS-SIZE v1 — checked 2026-12-16 (done by Claude Duet acting as lantern-comics-illustrator)
+- Haraka correct in both scenes. FAIL: Kinyo sits upright like a squirrel in both scenes (chameleons stand on all four legs, body horizontal, and grip with zygodactyl toe bundles); left-scene ratio about 2.9:1 shell to body (brief 2:1); right-scene branch floats at ground level, not at Haraka's eye level.
+- Verdict: RETURN. Fix sent: all-fours side view, 2:1 ratio, bush branch at eye level.
