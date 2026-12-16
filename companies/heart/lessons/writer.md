@@ -18,3 +18,8 @@ Changes required (details in `titles/worry-came-too/reviews/G3-subject-expert-v1
 - Worked: every v3 change was a few words or reviewer/source wording, so it was made by script with a change-log table and counted by script (741 story words, 263 grown-ups words); no ChatGPT task needed. Grepping v0 for the kept lines gave exact line numbers for the AI log.
 - Returned / went wrong: the first build failed because a line appeared both in the story and in the old change log; replacing text by exact match must exclude the log.
 - Next time: cut or move the old change log before scripted replacements; check that a word-count change in back matter is passed to the design spec (it said 227 when the page was 263).
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Titling books 1-3 and leaving later books as premises kept the list honest and quick.
+- Returned / went wrong: Several first titles clashed with existing books once searched.
+- Next time: Search each working title before it goes in the table, not after.

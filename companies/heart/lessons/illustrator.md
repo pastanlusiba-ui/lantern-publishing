@@ -18,3 +18,8 @@
 - Worked: closed the HQ and housekeeping conditions in the brief, storyboard and character sheets, then wrote prompts in Big Love's "Next, ..." form with a SETUP message carrying the process words and palette once. Every spread prompt names its calm text areas in plain positions (halves, quarters, corners) and keeps the middle strip clear for the fold. Solved the Hippo sameness flag with measured lightness and chroma, not by eye, and with rules on Fizz's side.
 - Returned / went wrong: not yet reviewed. The Whatifs comparison still needs a person; skin colours still need life references.
 - Next time: put a stop point in the prompt order wherever a person must check before more images are made (here after MS-FIZZ and HEADS); describe sides as "her left (our right)" to avoid mirrored marks.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Format codes per company made art load and series reuse easy to see.
+- Returned / went wrong: Art notes are short and generic for some rows.
+- Next time: Add one line per series on the reusable character style.

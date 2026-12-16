@@ -12,3 +12,8 @@
 - Worked: re-estimated the grown-ups page for 263 words (about 300 words a page at 13 pt) with a stated fallback (12.5/19 pt, never below 12 pt), and checked the prompts' calm areas against storyboard section 2.
 - Returned / went wrong: my first estimate said 8-9 words a line; corrected to 12-13. The estimate stays a guess until set in DesignCraft.
 - Next time: measure capacity from a set sample paragraph in the real font, not from memory; give ChatGPT crop headroom (3:2 to 2:1 loses about an eighth top and bottom).
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Trim and page counts tied to KDP limits avoided impossible formats (no board books, no hardcover under 75 pp).
+- Returned / went wrong: Several print costs still need the KDP calculator.
+- Next time: Run the KDP calculator for each format code once and store the numbers in the generator.
