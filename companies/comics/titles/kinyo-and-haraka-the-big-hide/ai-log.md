@@ -47,3 +47,8 @@ No images made yet.
 - Right: 1 calm, green; 3 embarrassed, flat pink, eyes lowered; 4 upset, green with bold dark stripes and an open mouth; 5 proud, flat gold, chin up; 6 still, eyes half-closed and both forward. Horns, crest and green match MS-KINYO-1 v3.
 - Wrong: panel 2 (worried) has both eyes looking the same way, so the chameleon's independent eyes, a fact the story uses, do not show.
 - FAIL on panel 2 only; fix sent.
+
+## MS-KINYO-2 v2 expressions — checked 2026-12-16 (done by Claude Duet acting as lantern-comics-illustrator)
+- 1536x1024, six heads. Panel 2 (worried): near eye now looks up and back, far eye down and forward, head leans back. PASS. Other five panels unchanged from v1 (calm, startled-pink, open-mouth with stress stripes, proud-yellow, sleepy) and match the model sheet: two forward horns visible in profile, casque, mitten-free heads. PASS.
+- Chameleon colour change is shown as mood and display, which matches reliable sources (colour change in chameleons is mainly signalling and temperature, not matching the background). PASS.
+- Verdict: KEEP. Downloaded as kinyo-MS-KINYO-2-v2.png to Mr P's Downloads.

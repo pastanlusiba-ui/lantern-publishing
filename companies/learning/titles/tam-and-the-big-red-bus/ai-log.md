@@ -81,3 +81,8 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - Right: upper third is calm flat Sun yellow with nothing in it; bus exactly side-on facing left, matatu-style pattern as the bus sheet (stars, green wave, rear stripes, corner flowers, no words or plate); Tam and Nan at the open front door in the left third, holding hands, mouths closed; Peg on Ken's green cap in the cab window; Ken square jaw, short beard; Nandi flame tree on a green hill behind the rear; no lettering.
 - Wrong: (1) skin drifted lighter than style frame SF-45 v2. Measured face medians: Tam #A76332 (asked #7A4B30), Nan #96562B (asked #5C3A26), Ken #BE743F (asked #9A6844). (2) No plain cream bottom-right area: the bus rear fills it and the cream road is a thin strip. (3) The bus nose and mirror sit about 2% from the left edge, inside the 5% safe margin.
 - FAIL. Fix sent for those three points only.
+
+## COVER-FRONT v2 — checked 2026-12-16 (done by Claude Duet acting as lantern-learning-illustrator)
+- 1254x1254. Measured skin (median of face pixels, run by Claude): Tam #774222 (asked #7A4B30) PASS; Nan #754121 (asked #5C3A26) FAIL, same as Tam, should be the darkest; Ken #B46D3A (asked #9A6844) FAIL, too light.
+- Cream road now fills the whole bottom quarter PASS. Bus nose about 9% from the left edge PASS. Layout, Peg on Ken's cap, bearded Ken, Nandi flame tree, mouths closed, no lettering PASS.
+- Verdict: RETURN (skin only). Fix sent: keep everything, darken Nan to about #5C3A26, Ken to about #9A6844. If v3 still misses, keep the best version and raise a Decisions row for Mr P.

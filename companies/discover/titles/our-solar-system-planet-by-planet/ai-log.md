@@ -59,3 +59,9 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Layout: Sun arc cut off at the far left with no face; calm dark upper left for text; top and bottom eighths plain; the centre fold band is clear (Jupiter's left edge just reaches its outer edge, which is acceptable); child A's inset is in the left half standing on Earth; light from the left; no text.
 - Weak point: the asteroid belt is a small cluster of rocks after Mars rather than a band. Acceptable at this scale; the text names it.
 - PASS. Mr P reviews before layout. Spread 2 sent.
+
+## Spread 2 The Sun v1 — checked 2026-12-16 (done by Claude Duet acting as lantern-discover-illustrator)
+- 1536x1024 (to be cropped to 2:1 by removing the top and bottom eighths). Sun disc cut by the left edge, flat ochre and cream with halftone limb darkening and a few sunspots; no face, rays or glow PASS. Sunspots as dark umbra with lighter penumbra matches NASA imagery PASS. Limb darkening (darker edge) matches real solar images PASS.
+- Inset lower right: plant pictogram, sun lines and child's arm; measured arm skin #A46234 (asked #A86C42) PASS. Centre band clear PASS. Top-right calm area clear PASS.
+- Note: the Sun's lower-left edge is cut flat at about 84% of the height. Layout rule: the bottom-left text panel must sit over that cut so it is never seen. PASS WITH NOTE.
+- Verdict: KEEP. Downloaded as solar-S2-v1.png to Mr P's Downloads.
