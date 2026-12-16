@@ -1,6 +1,6 @@
 # The Rooftop Detectives: The Case of the Missing Mango Cake: status
 
-Updated 2026-12-16 by Claude Duet acting as lantern-stories-head-of-operations.
+Updated 2026-12-16 (late) by Claude Duet acting as lantern-stories-head-of-operations, after G3.
 
 | Gate | Verdict | File | Date |
 |---|---|---|---|
@@ -8,7 +8,7 @@ Updated 2026-12-16 by Claude Duet acting as lantern-stories-head-of-operations.
 | G1 Research | APPROVED (HQ Chief Researcher) | G1-submission-v1.md, research/g1-brief-v1.md | 2026-12-16 |
 | G2 Budget | APPROVED (HQ CFO): $0; paperback $9.99 / £7.99 / €9.99, Kindle $3.99 / £2.99 / €3.99 | G2-submission-v1.md, budget-v1.md | 2026-12-16 |
 | Outline | APPROVED (Subject Expert), 30,150 words planned, fair-play table passes | outline/outline-v1.md, reviews/outline-subject-expert-review.md | 2026-12-16 |
-| G3 Manuscript | WAITING: full draft not written. ChatGPT Tasks 0-11 ready | chatgpt-tasks.md | |
+| G3 Manuscript | APPROVED WITH CONDITIONS (HQ Chief Writer, Chief Subject Expert): 30,623 words; conditions: person's read-aloud, child cold-read, Kenyan reader (D-035), G5 line edit of ch1 and ch11 | G3-submission-v1.md, manuscript/manuscript-v1.md | 2026-12-16 |
 | G4 Characters and art | PREP ONLY: model sheet, cover and 13 chapter-head prompts ready; nothing generated | art/prompts/chatgpt-image-prompts.md, design/spec.md | |
 | G5-G7 | Not started. KDP weekly new-title limit until Sun 20 Dec 2026 03:00 Kampala time; nothing uploaded | | |
 
@@ -20,4 +20,4 @@ Open, with owner:
 - Researcher: remaining [TO VERIFY] items in the G1 brief (chapati/pilau/samosa source, 5.5 x 8.5 page-range row, reflowable image guidance, "sasa", Odhiambo meaning, UK ebook VAT).
 - HQ: ChatGPT not vetted by CSO/CIO (security.md rule 5): open, does not block.
 Open for Mr P: Kenyan reader (cultural read of text and art); child cold-read testers; proof copy; KDP Select; Amazon title search; book 2 working title; human read-aloud before G3 approval (may carry to G7).
-Next step: coordinator pastes ChatGPT Task 0 with the text of `drafts/v0-chatgpt.md`.
+Next step: G4 art in ChatGPT (model sheet first, then cover and chapter heads) from art/prompts/chatgpt-image-prompts.md; at most 3 books in art at once, so it starts when a slot frees.
