@@ -84,3 +84,9 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Earth whole disc on the left, right edge at about 44% of the width (fold band clear); 20% to 77% of the height. Africa, Europe, Arabia, Red Sea, Mediterranean, Horn of Africa, Gulf of Guinea bend and Madagascar all in the right shapes and places (checked against a standard world map). Ice-blue oceans, cream cloud swirls, lit from the left.
 - Moon about 29% of Earth's width (real ratio about 27%, NASA); lit from the left. Calm areas plain. No text. PASS.
 - Verdict: KEEP. Downloaded as solar-S5-v1.png. Spread 6 (Moon and phases) sent with the phase order spelled out (northern-hemisphere convention).
+
+## 2026-12-16 Spread 6 The Moon v1 check (done by Claude Duet acting as lantern-discover-illustrator)
+- Phase strip, left to right: new; waxing crescent lit on the right; first quarter right half lit; waxing gibbous dark sliver on the left; full; waning gibbous dark sliver on the right; last quarter left half lit; waning crescent lit on the left. Correct order and lighting as seen from the northern hemisphere (NASA Moon phases page). Layout note for G5: the caption should say the phases look mirrored from the southern hemisphere and tilted near the equator, since many readers are in East Africa.
+- Moon disc: dark maria upper left and upper right of centre, rayed crater at lower centre where Tycho sits, rayed crater at left centre where Copernicus sits. Plausible near side. Disc and strip sit right of the fold band (strip starts at about 54% of the width); strip right edge about 4% from the edge, inside the safe area.
+- Bootprint pictogram bottom left; calm areas plain. No text, faces or glow.
+- Verdict: KEEP. Downloaded to Mr P's Downloads as solar-S6-v1.png. Spread 7 Mars sent.

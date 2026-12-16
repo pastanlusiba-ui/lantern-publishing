@@ -105,3 +105,10 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Key return now clear: all go down together, Kevin puts the key in the box, Cucu writes the In time beside her own line. Beats unchanged. PASS.
 - Paragraphs 130 against 125 and sentences 207 against 205: within the 5% tolerance; noted for the G3 line edit.
 - Verdict: KEEP.
+
+## 2026-12-16 ch12 "Operation Crater Cake" (Task 10) check (done by Claude Duet acting as lantern-stories-writer and Editor)
+- Source: ChatGPT chat "The Rooftop Detectives: The Case of the Missing Mango Cake - Acacia Lantern"; saved word for word as manuscript/ch12-v3-chatgpt.md (11,537 characters, exact match with the page).
+- Checker: 2,017 words (target about 2,100), 166 sentences (limit 190), average 12.2, 0 over 25 words, 114 paragraphs (limit 115), 0 dashes, 0 straight quotes, 1 bracketed aside (same as ch10; fine for Zawadi's voice).
+- Beats: neighbours answer the chat (Mr Patel tin, Beatrice's three market mangoes), two ovens 3A and 6B, Mr Odhiambo brings sugar, eggs and tins without mentioning the bakery box, Kevin helps and asks before filming with his mum present, Tom's mango-volcano idea, the cooling delay, Rule 12 "Allow extra time for things that need to cool.", hook line ‘What,’ said Mrs Achieng’, ‘does that flag say?’ PASS.
+- Facts and continuity: August is out of season for mangoes in Kenya, matching the ch11 check; February pulp tubs match ch11; flat 6B matches. Safety: an adult (Cucu, with oven gloves) handles every hot tin; children kept from the icing until told. PASS.
+- Verdict: KEEP. Next: Task 11 (ch13 The Party).

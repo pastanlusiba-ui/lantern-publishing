@@ -71,3 +71,9 @@ No images made yet.
 ## MS-SIZE v1 — checked 2026-12-16 (done by Claude Duet acting as lantern-comics-illustrator)
 - Haraka correct in both scenes. FAIL: Kinyo sits upright like a squirrel in both scenes (chameleons stand on all four legs, body horizontal, and grip with zygodactyl toe bundles); left-scene ratio about 2.9:1 shell to body (brief 2:1); right-scene branch floats at ground level, not at Haraka's eye level.
 - Verdict: RETURN. Fix sent: all-fours side view, 2:1 ratio, bush branch at eye level.
+
+## 2026-12-16 MS-SIZE v2 check (done by Claude Duet acting as lantern-comics-illustrator)
+- Kinyo now on all four feet in side view facing right; Haraka's shell is about 1.8 times Kinyo's body without the tail (brief 2:1, close enough for a size guide). Right scene: Kinyo on a branch of a rooted leafy bush, eye level with Haraka's eye. Fixed.
+- Kinyo's horns sit about a quarter of the way up the shell, not halfway. Kept: a Jackson's chameleon body is roughly 10 to 15 cm against a tortoise shell of about 30 to 40 cm, so a quarter is the truer height.
+- Feet are rounded toes, not the pincer feet; ChatGPT flagged this itself. Page art must follow the pincer-feet sheet (told ChatGPT in the next prompt).
+- Verdict: KEEP as a size guide only. Downloaded as kinyo-MS-SIZE-v2.png. Side-cast sheet sent.
