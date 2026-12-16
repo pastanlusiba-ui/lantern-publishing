@@ -154,3 +154,11 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - S01 second version (1774 x 887 px, 2:1), checked: flat indigo night sky, flat cream moon upper left with no halo, two small flat-topped acacias far off; sycamore fig with green clumps and pale peeling bark; three ibises asleep, monkeys curled asleep, three hanging weaver nests; Hippo lower right on the bank with grass ends at both corners of her mouth, lids half down; indigo river band with cream ripples; calm sky upper left for text; no elephants, stars, glow or people. Pass.
   - Faults: the ibises sleep with bills showing, not tucked; the middle monkey has a small tuft on its head that vervets don't have; Hippo faces the reader more than three-quarter right. Minor; noted for the G4 art review. Both points sent to ChatGPT for later pictures.
 - Saved to Mr P's Mac: hippo-COVER.png (1.6 MB), hippo-S01.png (1.9 MB).
+
+## 2026-12-16: images S02 and S03 (done by Claude Duet acting as lantern-picture-books-illustrator)
+
+- Same chat; both prompts in one message, with notes on vervets (no head tuft) and sleeping ibises (bills tucked). Each 1774 x 887 px (2:1).
+- S02, checked: left half a close crop of the yawn, head running off the bottom, coral mouth, blunt cream teeth, eyes squeezed shut, empty top third; right half a still river with the horizon about half way, only ears, eye bumps and nostrils above water, drowsy half-open eyes, ripple rings; no sun disc or glare. Pass. The two halves' coral bands don't line up at the middle; fine for a two-view spread.
+- S03, checked: water-level view, low horizon, big pale sky; Hippo's head side-on facing right with eyes shut; three hadadas landing on the bank, broad wings, curved bills up and open, green wing patches; calm sky beside Hippo and above the birds; no herons or straight bills. Pass.
+  - Faults: the "shh" mouth is not clear, and the pale cheek stripes are faint. Minor; cheek stripe asked for again in later pictures.
+- Saved to Mr P's Mac: hippo-S02.png (1.7 MB), hippo-S03.png (1.5 MB).
