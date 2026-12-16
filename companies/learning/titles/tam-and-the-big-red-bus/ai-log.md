@@ -62,3 +62,10 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - Sampled 6x6 blocks on the saved image: Tam #835031 to #865332 (asked #7A4B30), Dad #5D3723 (asked #4A2E1F), Nan #6F442B (asked #5C3A26). All three are much closer than v1 and in the same order (Dad deepest, then Nan, then Tam); still a little light, so the G5 colour pass sets them to the locked hex as before. Ken and the passengers each have their own deep or mid-brown skin (one passenger #C58A62, a lighter brown, which is a real skin tone and not a lightened lead).
 - Every face now has its own eyes, nose and mouth (moustache, beard, glasses, closed smiles, one neutral mouth); only Tam laughs with an open mouth. Cream monoline inner features throughout. Hair and clothes stay distinct. No text. PASS with the same colour note as MS-FACES v2.
 - Saved as tam-MS-HEADSWAP-v2.png (blob 1167891). The v1 image stays marked not for use.
+
+## 2026-12-16 SF-45 style frame v1 (done by Claude Duet acting as lantern-learning-illustrator and Subject Expert)
+- Tool: ChatGPT image (6.2 Sol Medium), Tam chat, prompt SF-45 with the approved head line-up prefix. Image 1536 x 1024, blob 1637434. Not downloaded.
+- Checked against the brief: Peg stands on the dashboard pecking the round red horn button; Ken in the driver's seat on the right (right-hand drive, as in Kenya), smiling with his mouth closed, hand lifted; Nan and Tam at the open door on the left, Nan holding Tam's hand; Tam points at Peg with her mouth wide open, and hers is the only open mouth; market through the windscreen with yellow mangoes, green avocados, red tomatoes and folded cloth; no signs, letters or price tags.
+- Layout: top 6% is bus frame only; nothing important in the left 7% (Nan's dress starts at about 9%); the bottom 12% is plain cream. PASS on layout.
+- Skin sampled (median of skin pixels in each face): Tam about #A75D32 (asked #7A4B30), Nan about #94512C (asked #5C3A26), Ken about #BB6F40 (asked #9A6844). All lighter and more orange than locked. FAIL on skin (policy: no lightened skin).
+- Fix sent: same picture, skin only, to the three locked hexes.

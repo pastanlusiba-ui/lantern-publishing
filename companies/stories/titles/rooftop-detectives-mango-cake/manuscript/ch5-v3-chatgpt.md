@@ -30,9 +30,7 @@ I put my pencil behind my ear, and Tom collected Dennis.
 
 ‘He’s coming to help,’ Tom said.
 
-I had still not approved Dennis as a member of the detective agency.
-
-Tom had not approved my decision.
+I had still not approved Dennis as a member of the detective agency. Tom had not approved my decision.
 
 We took the stairs because residents were carrying things up and down in the lift. In the courtyard, somebody had begun arranging the chairs, and several people were comparing the tablecloths they had brought. The sky was cloudy, and the old jacaranda stood above everything with its thick green leaves.
 
@@ -96,9 +94,7 @@ Mr Kamau looked at him very gravely.
 
 Tom examined the columns as though he had expected to find a space for the number of monkeys entering in each group.
 
-I thanked Mr Kamau for his time and shut my notebook. He had answered the questions I could reasonably ask him. His gatehouse faced the gate, and he could not see the lift lobby of our building from his desk.
-
-We left him to his work.
+I thanked Mr Kamau for his time and shut my notebook. He had answered the questions I could reasonably ask him. His gatehouse faced the gate, and he could not see the lift lobby of our building from his desk. We left him to his work.
 
 Beside the path, I went through the times again. The three entries were accounted for, and nobody else had come in unexpectedly.
 
