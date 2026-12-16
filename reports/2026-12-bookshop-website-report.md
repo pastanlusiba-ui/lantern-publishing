@@ -36,7 +36,7 @@ US$0 so far. To go live: the domain is about US$10 to US$11 a year at Cloudflare
 
 ## What Mr P does to go live
 
-After you answer the decisions above, ten steps in website/GO-LIVE.md: open the Cloudflare account and buy the domain; set up the order and security email addresses; open Payhip and add each e-book; connect Flutterwave; deploy to a pages.dev test address; set up the group-price form; test the checkout with a coupon and one small refunded payment; turn on email protection and run the last checks on the test address; then attach the domain, which is the moment the shop becomes public. Each step says what it costs and what to click.
+After Mr P answers the decisions above, ten steps in website/GO-LIVE.md: open the Cloudflare account and buy the domain; set up the order and security email addresses; open Payhip and add each e-book; connect Flutterwave; deploy to a pages.dev test address; set up the group-price form; test the checkout with a coupon and one small refunded payment; turn on email protection and run the last checks on the test address; then attach the domain, which is the moment the shop becomes public. Each step says what it costs and what to click.
 
 ## Files
 
@@ -53,3 +53,5 @@ After you answer the decisions above, ten steps in website/GO-LIVE.md: open the 
 ## Next step
 
 Mr P reads this report and the screenshot tour, answers the decisions, then follows GO-LIVE.md step 1.
+
+All files are on GitHub, branch claude/bookshop-website: https://github.com/pastanlusiba-ui/lantern-publishing/tree/claude/bookshop-website
