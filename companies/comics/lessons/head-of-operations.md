@@ -9,3 +9,8 @@
 - Worked: quoted Mr P's 16 Dec rule where it closed the Swahili-reader condition, so G1 could pass with the item on Mr P's list; re-ran the G2 arithmetic myself before APPROVED FOR HQ; saved drafts/v0-chatgpt.md at the lane path before G3 needs it.
 - Returned / went wrong: G3 could not be submitted (script v2 is ChatGPT's job and waits for the coordinator); the "hare" in the brief had to be logged as a slip.
 - Next time: start status.md at G0 so each gate updates it; put the G3 file checklist (voice-lanes section 5A) into the revision plan so the Writer prepares every file before the draft returns.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.

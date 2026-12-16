@@ -9,3 +9,8 @@
 - Worked: checked the brief against each G0 condition by number; updated concept.md the same day the facts changed; turned the cultural research into one concrete rule for the Writer (Kinyo is never a slow or late messenger).
 - Returned / went wrong: nothing returned. The mango problem was accepted, not solved; it rests on the Swahili reader.
 - Next time: when a cultural story type is sourced, write the "never do" line for the script at G1, not G3; ask for setting plants to be range-checked at G0.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.
