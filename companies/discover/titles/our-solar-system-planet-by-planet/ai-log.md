@@ -95,3 +95,9 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Mars disc whole, right of the fold band (about 55% to 89% of the width); polar cap at top; Valles Marineris canyon and dark patches drawn; lit from the left with halftone on the right. Bicycle pictogram bottom left. Calm areas plain.
 - Fact fault: the Olympus Mons inset has a blue sky. The Martian daytime sky is dusty butterscotch (NASA Mars pages); blue shows only near sunset. A children's science book must not teach a blue Mars sky.
 - Verdict: RETURN (1 change: make the inset sky pale ochre, keep everything else). Fix sent.
+
+## 16 Dec 2026, Spread 7 (Mars) v2 (done by Claude Duet acting as lantern-discover-illustrator)
+- Asked ChatGPT (Solar chat) to fix only the Olympus Mons inset sky.
+- Check: inset sky is now pale butterscotch/ochre, matching NASA's description of the Martian daytime sky (dusty, butterscotch). Disc, polar cap, Valles Marineris, light from the left, bicycle scale icon and the clear centre band are unchanged.
+- Verdict: KEEP. Downloaded to Mr P's Mac as solar-S7-v2.png.
+- Sent Spread 8 (asteroid belt and Ceres) with the short prompt.

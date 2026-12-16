@@ -124,3 +124,9 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 
 ## 2026-12-16 G4 art started (done by Claude Duet acting as lantern-stories-illustrator)
 - Sent the STYLE block and MS-ZEE from art/prompts/chatgpt-image-prompts.md in the same chat (one chat per book). Waiting.
+
+## 16 Dec 2026, MS-ZEE model sheet v1 (done by Claude Duet acting as lantern-stories-illustrator)
+- Check against art/prompts MS-ZEE: high braided ponytail with band (yes, every view); braid ends at shoulders (yes); pencil behind her right ear (front, three-quarter and head studies; hidden in side and back views as expected); striped long-sleeved top, shorts over leggings, canvas shoes (yes); notebook with a band (yes). Row 2: thinking with pencil to lip, suspicious, surprised, embarrassed looking down, pleased (all five present). Head about one seventh of height (measured about 1:7). Two values, black on cream; no text; no hair puffs, no uniform.
+- Notes for G5: the cream has a faint paper texture, so flatten the background to one cream before print; eyes are a little stylised but small, accepted.
+- Verdict: KEEP. Downloaded as rooftop-MS-ZEE-v1.png.
+- Sent MS-TOM, with one added line so his lighter skin reads lighter than Zee's in a two-value print (more and wider white cuts), same respect and detail.
