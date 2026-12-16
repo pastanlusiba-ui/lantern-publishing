@@ -106,3 +106,9 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Check: asteroids lumpy, of several sizes and widely spaced, which fits NASA's point that the belt is mostly empty space; Ceres round (dwarf planet), grey, larger than the asteroids, with two bright spots in one crater (Occator, as in Dawn images); light from the left, halftone on the right. Centre band, bottom eighth and lower-left calm area are empty; top-right asteroid sits just inside the top crop line (check at G5).
 - Verdict: KEEP. Downloaded as solar-S8-v1.png.
 - Sent Spread 9 (Jupiter), with a note that Jupiter runs off the right and bottom on purpose but stays clear of the centre band and keeps the Great Red Spot above the bottom crop.
+
+## 16 Dec 2026, Spread 9 (Jupiter) v1 (done by Claude Duet acting as lantern-discover-illustrator)
+- Check: cream, ochre and rust belts and zones; Great Red Spot an orange-red oval in the southern (lower) half, wholly above the bottom crop line (bottom edge at about 80% of the height); no rings drawn (Jupiter's faint rings are not visible in ordinary views, so leaving them out is right for this age); one small moon (Ganymede) to the upper left, whole; light from the left, halftone on the right.
+- Measured: Jupiter's left limb reaches 54.3% of the width, so it touches the centre band (45-55%) by 0.7% at mid-height. Outline only, no detail. Fix at G5: shift the art about 15 px right (Jupiter already runs off the right edge, the left side is empty sky).
+- Verdict: KEEP with that G5 note. Downloaded as solar-S9-v1.png.
+- Sent Spread 10 (Saturn and the edge-on inset).

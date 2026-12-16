@@ -77,3 +77,6 @@ No images made yet.
 - Kinyo's horns sit about a quarter of the way up the shell, not halfway. Kept: a Jackson's chameleon body is roughly 10 to 15 cm against a tortoise shell of about 30 to 40 cm, so a quarter is the truer height.
 - Feet are rounded toes, not the pincer feet; ChatGPT flagged this itself. Page art must follow the pincer-feet sheet (told ChatGPT in the next prompt).
 - Verdict: KEEP as a size guide only. Downloaded as kinyo-MS-SIZE-v2.png. Side-cast sheet sent.
+
+## 16 Dec 2026, MS-SIDECAST (done by Claude Duet acting as lantern-comics-illustrator)
+- The first try stalled at 99% after a dropped connection; a reload showed it stuck on "Thinking". Stopped it and asked ChatGPT to make the same image again (no change to the brief). Waiting for the image.

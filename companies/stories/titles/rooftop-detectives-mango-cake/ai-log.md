@@ -135,3 +135,9 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Check: half a head taller than the Zee outline (yes); short tight curls, freckles as cream cuts, cheerful face; stegosaurus toy with back plates in his pocket; jeans, trainers; five head studies (hungry, curious, horrified, laughing, whispering) all present; no cap, logo or football shirt.
 - Faults: (1) his skin is left as cream paper, so he reads as a white child, not a light-brown mixed Kenyan and English boy; (2) his jacket has bold stripes that copy Zee's striped top, so the two lose their separate silhouettes.
 - Verdict: RETURN with these two fixes (half-black close gouge lines for his skin; plain black quilted puffy jacket). Nothing downloaded.
+
+## 16 Dec 2026, MS-TOM model sheet v2 (done by Claude Duet acting as lantern-stories-illustrator)
+- Check of the two fixes: skin is now carved as close parallel gouge lines, about half black, so he reads as a light-brown boy, between Zee's solid black and the paper; freckles kept as cream cuts. Jacket is plain black with curved quilting cuts, no stripes. Height (half a head over the Zee outline), curls, stegosaurus toy, jeans, trainers and all five expressions are unchanged.
+- Note for chapter heads: at 2 inches the skin lines will merge into a mid tone, which is the intent.
+- Verdict: KEEP. Downloaded as rooftop-MS-TOM-v2.png.
+- Sent MS-CUCU (added "dark brown skin" and "no stripes like Zee's top" to the prompt).
