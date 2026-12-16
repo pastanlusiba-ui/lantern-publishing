@@ -7,3 +7,8 @@
 ## 2026-12-16 G2 budget, Our Solar System (done by Claude Duet acting as lantern-discover-finance-expert)
 - Worked: Taking print costs and royalty bands from live KDP Help and working the 60% threshold and ebook file-size break-even (about 20 MB) gave clear price choices.
 - Next time: Put the ebook file-size limit into the design spec at G4 so the Book Designer plans for it; state every estimate as an estimate with no rate card read.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: KDP Help gave checked royalty rules; price bands are consistent across companies.
+- Returned / went wrong: Black-ink 24-108 pp and graphic-novel print costs are estimates.
+- Next time: Confirm each [TO VERIFY] print cost before G0.

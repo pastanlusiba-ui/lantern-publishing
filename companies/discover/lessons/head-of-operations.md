@@ -13,3 +13,8 @@
 ## 2026-12-16 G1-G4 sign-offs, Our Solar System (done by Claude Duet acting as lantern-discover-head-of-operations)
 - Worked: Holding back the APPROVED FOR HQ line after the Subject Expert's G3 return kept the HQ chiefs from reading a text that had to be rewritten. Re-running the KDP sums myself before signing G2 and G4 was quick.
 - Next time: At G0 or G1, check where a ChatGPT text came from and whether it was ever rewritten; 'fact-checked' does not mean 'rewritten'. Approve a G4 written plan as a draft and send it to HQ only with images.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.
