@@ -59,3 +59,5 @@ All parts (text, art, layout, cover) are AI-created; Mr P reviews everything. KD
 ### 2026-12-16, MS-FIZZ image 1 (done by Claude Duet acting as lantern-heart-illustrator)
 - Passes: no outline, one soft lilac wash, only lilac thing on the page; two graphite dot eyes, no arms, brows, teeth or glow; no mouth at rest; 3 to 5 bumps, flat bottom, stub feet; top row front, three-quarter, side loaf, back; bottom row peeking, asking O, squashed, listening, yawning; Sami's head in pencil with the mole under her left eye; no letters.
 - Fails: size reference. Each Fizz is about as wide as Sami's head; the brief says about one third. Sent the fix: same image, Sami's head about three times as wide as each Fizz.
+- MS-FIZZ image 2: Sami's head now about three times as wide as each Fizz; every other check still passes. PASS. Saved as worry-MS-FIZZ.png (1254x1254, blob 1839823).
+- Stop point in the prompt order: Mr P compares the Fizz sheet with The Whatifs before Fizz is approved (G4 HQ-4). Carried to Mr P's list; drawing the other model sheets goes on, because that check can only change Fizz. MS-GRANDPA sent.

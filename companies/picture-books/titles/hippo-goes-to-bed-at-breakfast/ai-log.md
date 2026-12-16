@@ -201,3 +201,4 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - P03 fish: olive back, cream belly, orange-tipped fins, side view, plain sun cream. PASS. Saved as hippo-P03.png (1254x1254).
 - P32 riverbed walk: Hippo on the riverbed in a short brown-gold water band, eyes shut, short flat tail. PASS. Saved as hippo-P32.png (1254x1254).
 - BACK v1: Hippo walking flat-footed, not tiptoeing, with a long raised curly tail that is wrong for a hippo. FAIL. Sent back with two numbered changes (short flat tail hanging down; heels raised, toe tips only, one front foot lifted).
+- BACK v2: short flat tail now right; still walking with flat feet, not tiptoeing. FAIL (second). Third and last try sent with a plainer pose description (heels high, toe tips only, legs straight).

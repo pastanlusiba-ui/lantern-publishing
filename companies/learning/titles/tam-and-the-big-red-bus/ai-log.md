@@ -39,3 +39,7 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - Checks: two legs on every view; yellow beak and feet; red comb with four to five points; two red wattles; black tail and neck ring on white; front, three-quarter, side and back; asleep, alert with raised-feather lines, settled on the cap, pecking, neck stretched, in the bun cup. No chick shape, no big eyes, no yellow comb, no extra legs.
 - Notes: feet show three forward toes and a small back toe only on some views; the bun cup reads more like an eggshell than a floury bun cup (ChatGPT also said the cup hides her feet). Fix in the page prompts at G5 (P-pages with the bun cup). PASS for the model sheet. Saved as tam-MS-PEG.png (1536x1024, blob 1420477).
 - MS-DAD-NAN sent.
+
+### 2026-12-16, MS-DAD-NAN (done by Claude Duet acting as lantern-learning-illustrator)
+- Dad: tallest, lean, long face, pointed chin, neat moustache, close loops of hair, Hill green shirt with rolled sleeves, charcoal trousers; red cap with no logo on one head; big grin, dozing, cross-eyed looking up. Nan: shorter and rounded, smile lines, grey at the temples, slight stoop; green headwrap knotted front-top with yellow circles and red leaves, no writing; wrap dress with a wave border; half-smile, laughing, firm with a wooden spoon. No writing anywhere.
+- Note: Nan's dress is a full red rather than a light red tint; told ChatGPT to use a lighter tint in pages. PASS. Saved as tam-MS-DAD-NAN.png (1536x1024, blob 1712685). MS-KEN-PASSENGERS sent.
