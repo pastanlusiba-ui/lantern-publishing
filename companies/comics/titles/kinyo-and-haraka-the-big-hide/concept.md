@@ -1,7 +1,7 @@
 # Concept: Kinyo and Haraka: The Big Hide
 
 prepared by: lantern-comics-subject-expert, from candidate 2 in `companies/comics/research/2026-12-13-first-book-demand.md`
-date: 2026-12-13 · status: G0 draft, not approved
+date: 2026-12-13 · status: G0 draft, not approved; facts updated to G1 brief v1 on 2026-12-16 by Claude Duet acting as lantern-comics-subject-expert
 
 ## Why this one, not Savanna Squad
 - Savanna Squad is fact-led non-fiction, which is Discover's ground, and the group already has several African-animal #1 picks. A story-led comic avoids that overlap and broadens the mix. (Discover's folder now says Solar System, so the direct clash may be gone, but the mix point stands.)
@@ -23,7 +23,7 @@ Kids want to laugh and to finish a whole book on their own. Parents want "real r
 - **pp 1-4:** title page, copyright and AI notice, "Meet the garden" cast page.
 - **pp 5-16, Ch 1 "Green Is Not a Plan":** Sunbird announces the Great Garden Hide-and-Seek. Everyone expects Kinyo to win ("You're a chameleon!"). In secret Kinyo tries to turn green, then brown, then leaf-patterned, and nothing happens. Then he turns bright pink with embarrassment just as Haraka walks in. Haraka declares himself coach: "Haraka's Hurry-Up Hiding Academy. Starts NOW."
 - **pp 17-28, Ch 2 "Training Day":** A montage of Haraka's plans going wrong: a mango-juice "paint job", hiding behind a too-thin stick, practising "being a rock" (Haraka is great at it, because he IS rock-shaped). Kinyo's nerves flash stripes, and he snaps at Haraka: "You're not helping!" Quiet page: they sit apart, then Haraka apologises first. Kinyo admits colours come with feelings, not orders.
-- **pp 29-42, Ch 3 "The Big Seek":** Hornbill counts. Haraka rushes to the "best spot" and is found first, loudly. Kinyo's flower bed is the wrong colour, but he remembers what chameleons really do: stay still and sway like a leaf in the wind. The seekers walk past him three times. He wins, then turns gold with pride and is spotted at once (gag). Haraka proudly wears his "First Found" ribbon. Last panel: "Haraka haraka haina baraka" ("Hurry, hurry has no blessing"), with a small translation.
+- **pp 29-42, Ch 3 "The Big Seek":** Hornbill counts. Haraka rushes to the "best spot" and is found first, loudly. Kinyo's flower bed is the wrong colour, but he remembers what chameleons really do: keep still and rock gently (scientists think it may look like a leaf in the breeze, unproven: G1 2.3). The seekers walk past him three times. He wins, then turns gold with pride and is spotted at once (gag). Haraka proudly wears his "First Found" ribbon. Last panel: "Haraka, haraka, haina baraka" ("Hurry, hurry has no blessing"), with a small translation (G1 section 4).
 - **pp 43-46, back matter:** "Real or Joke?" page (chameleon colour, tortoise facts, sourced at G1); "Draw Kinyo's feeling colours"; "Draw Haraka in 4 steps".
 - **pp 47-48:** next-book teaser, about Acacia Lantern Comics.
 
@@ -31,16 +31,16 @@ Kids want to laugh and to finish a whole book on their own. Parents want "real r
 - **Kinyo:** a young Jackson's chameleon (three horns, small). Careful, a worrier, quietly clever. Swahili *kinyonga* = chameleon.
 - **Haraka:** a leopard tortoise. Big-hearted, over-confident, always in a rush, which is the joke. Swahili *haraka* = hurry.
 - **Side cast:** Sunbird (announcer), Hornbill (seeker), three gossiping ants (a running gag). No predators in danger roles.
-- **Setting:** a big shared garden behind a block of flats in an East African city (Nairobi-like but not named): mango tree, bougainvillea, sukuma wiki beds, a dusty football corner. Any child with a backyard will recognise it. Jackson's chameleons live wild in Nairobi gardens [TO VERIFY ranges at G1].
+- **Setting:** a big shared garden behind a block of flats in an East African city (Nairobi-like but not named): mango tree, bougainvillea, sukuma wiki beds, a dusty football corner. Any child with a backyard will recognise it. Jackson's chameleons live wild around Nairobi, including gardens (G1 2.9). Mango fruits poorly above about 1,800 m (G1 section 6): reader to check.
 
 ## Humour approach
 Character comedy: a chameleon whose skin gives away every feeling, and a tortoise in a hurry. Running gags (the ants, Haraka's rock skills), page-turn reveals, sound effects; kindness as the warmth. No toilet humour, insults or mockery.
-**The learning hook:** chameleons change colour mostly to show mood and signal to each other, and to control temperature, not mainly to hide (iridophore nanocrystals, Teyssier et al., *Nature Communications* 2015) [TO VERIFY at G1]. The story works because of this fact, and the back matter explains it.
+**The learning hook:** chameleon colours are often signals to other chameleons and change with excitement or fear; no chameleon can copy every colour or pattern; tiny skin crystals make the change (G1 section 1; never write "mostly to control temperature"). The story works because of this fact, and the back matter explains it.
 
 ## Cultural accuracy notes
 - Have a Swahili speaker check the names, the proverb and its translation, and the pronunciation guide [TO VERIFY].
 - Tortoise and trickster tales are told across Africa (Anansi, Ijapa). We echo the flavour but retell no folktale.
-- Some East African and Southern African traditions treat chameleons as a bad omen (for example the "late messenger" myth) [TO VERIFY]. Keep Kinyo plainly lovable, and never mock or depict the beliefs.
+- In many Kenyan cultures the chameleon is the slow messenger in a story about why people die (G1 section 7); modern bad-luck beliefs [TO VERIFY], not used. Keep Kinyo plainly lovable, and never mock or depict the beliefs.
 - Ordinary modern setting: no safari clichés or poverty images. Species drawn accurately.
 
 ## Child-safety notes

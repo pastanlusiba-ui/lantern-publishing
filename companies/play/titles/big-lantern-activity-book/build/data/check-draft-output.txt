@@ -1,0 +1,93 @@
+Parsed 10 stops, 100 activity rows.
+  Stop 1 Home and garden: 10 rows
+  Stop 2 Farm: 10 rows
+  Stop 3 Seaside: 10 rows
+  Stop 4 Rainforest: 10 rows
+  Stop 5 Savanna: 10 rows
+  Stop 6 Mountains: 10 rows
+  Stop 7 City: 10 rows
+  Stop 8 Desert: 10 rows
+  Stop 9 Polar ice: 10 rows
+  Stop 10 Night sky: 10 rows
+
+Totals vs required:
+  maze     draft  22 required  22 OK
+  dots     draft  16 required  16 OK
+  spot     draft  10 required  10 OK
+  words    draft  12 required  12 OK
+  sudoku   draft   8 required   8 OK
+  pattern  draft   8 required   8 OK
+  count    draft   8 required   8 OK
+  shadow   draft   6 required   6 OK
+  finish   draft   6 required   6 OK
+  calm     draft   4 required   4 OK
+
+Instruction pattern and length (max 12 words):
+  100 of 100 instructions follow the table and are 12 words or fewer.
+
+Glim hints (max 12 words, first person, no answer given):
+  Stop 1: 'I start with the things I know.' = 7 words OK
+  Stop 2: 'I look at each part before choosing.' = 7 words OK
+  Stop 3: 'I look from one side to the other.' = 8 words OK
+  Stop 4: 'I check small spaces as well as big ones.' = 9 words OK
+  Stop 5: 'I look twice before making my choice.' = 7 words OK
+  Stop 6: 'I try a different path when one stops.' = 8 words OK
+  Stop 7: 'I check all my choices before choosing a path.' = 9 words OK
+  Stop 8: 'I look carefully where shapes seem alike.' = 7 words OK
+  Stop 9: 'I check every space before deciding I am finished.' = 9 words OK
+  Stop 10: 'I check my work before trying something new.' = 8 words OK
+
+Word banks:
+  Stop 1: 'Word-search bank: None. Word searches begin at Stop 2.' (no word search)
+  Stop 2 p8 L2 grid 8: 6 words (need 6); longest 5 fits; inside-another none; blocklist {'SHEEP': ['PEE']}; US/UK split none
+  Stop 3 p8 L2 grid 9: 6 words (need 6); longest 8 fits; inside-another [('FISH', 'STARFISH')]; blocklist {'SHELL': ['HELL']}; US/UK split none
+  Stop 4 p8 L2 grid 10: 6 words (need 6); longest 6 fits; inside-another none; blocklist none; US/UK split none
+  Stop 5 p8 L3 grid 12: 10 words (need 10); longest 8 fits; inside-another none; blocklist {'CHEETAH': ['HATE'], 'ACACIA': ['CACA']}; US/UK split none
+  Stop 6 p8 L3 grid 12: 10 words (need 10); longest 6 fits; inside-another none; blocklist none; US/UK split none
+  Stop 7 p5 L3 grid 12: 10 words (need 10); longest 6 fits; inside-another none; blocklist none; US/UK split none
+  Stop 7 p8 L3 grid 13: 10 words (need 10); longest 8 fits; inside-another none; blocklist none; US/UK split none
+  Stop 8 p8 L3 grid 13: 10 words (need 10); longest 8 fits; inside-another none; blocklist none; US/UK split none
+  Stop 8 p10 L3 grid 14: 10 words (need 10); longest 10 fits; inside-another none; blocklist {'COMPASS': ['ASS']}; US/UK split none
+  Stop 9 p8 L3 grid 14: 10 words (need 10); longest 7 fits; inside-another none; blocklist none; US/UK split none
+  Stop 10 p5 L3 grid 15: 10 words (need 10); longest 8 fits; inside-another none; blocklist none; US/UK split none
+  Stop 10 p8 L3 grid 15: 10 words (need 10); longest 9 fits; inside-another none; blocklist none; US/UK split none
+
+Pattern answers (computed from the unit; blank after the stated item):
+  Stop 1 p4: unit ['leaf', 'flower'] -> answer 'flower'; draft says Page 4: Flower.
+  Stop 2 p4: unit ['egg', 'egg', 'leaf'] -> answer 'leaf'; draft says Page 4: Leaf.
+  Stop 4 p4: unit ['leaf', 'frog', 'flower'] -> answer 'flower'; draft says Page 4: Flower.
+  Stop 5 p4: unit ['zebra', 'zebra', 'elephant', 'giraffe'] -> answer 'giraffe'; draft says Page 4: Giraffe.
+  Stop 6 p4: unit ['cone', 'leaf', 'leaf', 'cone', 'cone'] -> answer 'cone'; draft says Page 4: Cone.
+  Stop 7 p4: unit ['bus', 'bicycle', 'lamp', 'bicycle'] -> answer 'bicycle'; draft says Page 4: Bicycle.
+  Stop 8 p4: unit ['beetle', 'rock', 'lizard', 'rock', 'beetle'] -> answer 'beetle'; draft says Page 4: Beetle.
+  Stop 10 p4: unit ['crescent Moon symbol', 'star', 'star', 'ringed planet', 'crescent Moon symbol'] -> answer 'crescent Moon symbol'; draft says Page 4: Crescent Moon symbol.
+
+Find-and-count targets vs concept caps (L1<=5, L2<=10, L3<=20):
+  Stop 1 p5 L1: 6 -> OVER CAP 5
+  Stop 2 p5 L1: 8 -> OVER CAP 5
+  Stop 3 p4 L2: 10 -> OK
+  Stop 4 p5 L2: 12 -> OVER CAP 10
+  Stop 5 p5 L2: 14 -> OVER CAP 10
+  Stop 6 p5 L2: 16 -> OVER CAP 10
+  Stop 8 p5 L3: 18 -> OK
+  Stop 9 p4 L3: 24 -> OVER CAP 20
+
+Spot-the-difference counts vs concept (L1 3, L2 5, L3 7-8):
+  Stop 1 L1: 4 -> OUTSIDE (3, 3)
+  Stop 2 L1: 5 -> OUTSIDE (3, 3)
+  Stop 3 L2: 6 -> OUTSIDE (5, 5)
+  Stop 4 L2: 7 -> OUTSIDE (5, 5)
+  Stop 5 L2: 8 -> OUTSIDE (5, 5)
+  Stop 6 L3: 9 -> OUTSIDE (7, 8)
+  Stop 7 L3: 9 -> OUTSIDE (7, 8)
+  Stop 8 L3: 10 -> OUTSIDE (7, 8)
+  Stop 9 L3: 11 -> OUTSIDE (7, 8)
+  Stop 10 L3: 12 -> OUTSIDE (7, 8)
+
+Shadow-match choices vs concept (L1 3, L2 4, L3 5):
+  Stop 3 L2: five choices -> concept says 4
+  Stop 5 L2: six choices -> concept says 4
+  Stop 7 L3: six choices -> concept says 5
+  Stop 8 L3: seven choices -> concept says 5
+  Stop 9 L3: seven choices -> concept says 5
+  Stop 10 L3: eight choices -> concept says 5

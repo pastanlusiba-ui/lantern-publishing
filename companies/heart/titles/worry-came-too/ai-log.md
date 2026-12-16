@@ -30,3 +30,23 @@ Per hq/policies/ai-and-rights.md. One row per AI output kept, and what a person 
 - **Kept lines from v0 (word for word or nearly), re-checked by script on v2:** 1. "Then Fizz comes too." (spread 8). 2. "What if Fizz comes tomorrow?" (spread 8; v0 had "Grandpa, what if Fizz comes tomorrow?"). This second one was already in v1 and I missed it in the v1 log; corrected here. Two kept lines in 12 spreads is inside the voice-lanes limit. Other script matches ("Good morning, world! I am the Sun!", "Tomorrow, the grown-ups come", "It's a worry.", "Your tummy looks busy.", "I'm not doing the play.", "What if you forget?", the refrain) come from `concept.md` or our prompt, which v0 also used.
 - **People:** still none. The draft disclosure line above is unchanged; it waits for Mr P's decision on human parts and for a person to edit the text.
 
+
+## 2026-12-16 session (done by Claude Duet acting in the Heart roles named in each row)
+
+| Date | Item | Tool / agent | What a person changed | Disclosure needed (KDP) |
+|---|---|---|---|---|
+| 2026-12-16 | `research/title-check-2026-12-16.md`, `reviews/subject-expert-sensitivity-check-2026-12-16.md`, `research/g1-brief-v1.md`, `budget-v1.md` | Claude Duet (Researcher, Subject Expert, Finance Expert roles), WebSearch/WebFetch. ChatGPT not used | None | No (research and planning) |
+| 2026-12-16 | `manuscript/manuscript-v3.md`: story 741 words; two small story edits (spreads 5, 11); For grown-ups 263 words (hedge restored, safeguarding paragraph, "or if you are concerned", "feeling unwell," cut) | Claude Duet acting as Writer. Story edits are the HQ Chief Writer's wording (W2, W3); back-matter wording is the HQ Chief Subject Expert's example sourced by the Researcher | None. No person has read it aloud (Mr P's list) | **Yes.** AI-generated text (Mr P's creation policy, 15 Dec 2026) |
+| 2026-12-16 | `art/prompts/chatgpt-image-prompts.md` (prompts only; **no image made**) | Claude Duet acting as Illustrator | None | No (prompts). Every image made from them is AI-generated: log one row per image when made |
+
+### Kept lines from ChatGPT v0: corrected list (HQ Chief Writer W1, checked 2026-12-16 by grep of `manuscript/v0-chatgpt.md`)
+Word for word or nearly, present in manuscript-v3:
+1. "Then Fizz comes too." (spread 8; v0 line 115)
+2. "What if Fizz comes tomorrow?" (spread 8; v0 line 114 "Grandpa, what if Fizz comes tomorrow?")
+3. "What if everyone looks?" (spread 4; v0 line 75)
+4. "Sami nodded." (spread 7; v0 line 104)
+5. "Does it have feet?" (Brave Steps; v0 line 185, inside "Is it round? Does it have feet? What color is it?")
+Five short lines across 12 spreads and the back matter: inside the voice-lanes limit (Chief Writer, G3 v2). v0 was ChatGPT output; it was checked line by line against v1/v2 by the Head of Operations and the Chief Writer on 13 Dec, and the five kept lines above were re-checked by grep today. No v0 claim is relied on: every back-matter claim is sourced in `research/g1-brief-v1.md`.
+
+### Disclosure (settled 15 Dec 2026 by Mr P)
+All parts (text, art, layout, cover) are AI-created; Mr P reviews everything. KDP AI disclosure: **AI-generated text: Yes; AI-generated images: Yes.** The draft line above ("reviewed and edited by NAME") is replaced by Mr P's wording at G7.

@@ -7,3 +7,8 @@
 - Worked: checked each of my five changes in storyboard, grid and briefs separately, and in the character sheets where the change touched them. All five made; APPROVED with conditions.
 - Returned / went wrong: my own spec 4a reserve for spread 4 (3.75 in) was smaller than the sum of the two stacked bubbles plus lines and gap. Caught on re-review, fixed in the spec as condition C. ASCII grids can show figures next to text blocks the prose keeps clear.
 - Next time: (1) add up every reserved space from its parts (inside sizes + line + gap) before putting a number in a brief. (2) Say which governs when a grid and its prose differ: the prose, checked again at roughs.
+
+## 2026-12-16 Worry Came Too: grown-ups page refit and G4 acknowledgement (done by Claude Duet acting as lantern-heart-book-designer)
+- Worked: re-estimated the grown-ups page for 263 words (about 300 words a page at 13 pt) with a stated fallback (12.5/19 pt, never below 12 pt), and checked the prompts' calm areas against storyboard section 2.
+- Returned / went wrong: my first estimate said 8-9 words a line; corrected to 12-13. The estimate stays a guess until set in DesignCraft.
+- Next time: measure capacity from a set sample paragraph in the real font, not from memory; give ChatGPT crop headroom (3:2 to 2:1 loses about an eighth top and bottom).

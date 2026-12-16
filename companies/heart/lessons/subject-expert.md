@@ -17,3 +17,8 @@
 - Worked: checked each of SE1-SE6 by grepping every art file for the prop or clothes word (sneaker, sock, pajama, soap, zipper, pocket), not by trusting the change log; then checked the result against the manuscript's own lines. Confirmed the side-view geometry for spread 11 (facing right shows her right side). Kept small image-stage notes apart from returns.
 - Returned / went wrong: nothing returned. Found one leftover wording mismatch (spread 8 "chin on" vs "chin near") that a v2 change did not reach; noted, not returned.
 - Next time: when a change moves an object (the soap dish), check every spread that mentions it for pose and geometry, not just location. Fifth review-checklist lesson; the storyboard pattern is now confirmed twice (v1 and v2), so draft `heart-review-storyboard-g4` after the next storyboard.
+
+## 2026-12-16 Worry Came Too: sensitivity check, G1 and G3 v3 reviews (done by Claude Duet acting as lantern-heart-subject-expert)
+- Worked: checked the text against the five tests one at a time with a source per finding, and found the bibliotherapy evidence honestly small (meta-analysis effect not significant for anxiety), which supports "never claim the book treats anxiety" in marketing. The safeguarding sentence came straight from NSPCC wording, so no new prose was needed. Turned the professional read into a costed Decisions item with a free route first.
+- Returned / went wrong: nothing returned. I could not find a Kenyan government page; Childline is written for children, so the NSPCC parents' page stood in.
+- Next time: for every sensitive title, add a safeguarding line to the grown-ups page from the first draft, not at G3; check the trusted-sources list for closed or child-facing sources before the Writer cites them.

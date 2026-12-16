@@ -78,7 +78,7 @@ Skin is never one flat fill. Lay a light first wash, then a second, drier layer 
 - Ears: visible below the puffs, small C-shapes.
 
 ### Hair (accuracy check)
-- **Two afro puffs**, made by a centre part and one hair tie on each side gathering the hair into a puff [R11]. Each puff is a slightly irregular sphere, not a perfect circle, about 0.7 H across.
+- **Two afro puffs**, made by a centre part and one hair tie on each side gathering the hair into a puff [R11], **loosely gathered**: soft hairline, no pulled-tight edges (G1 brief A2, British Association of Dermatologists). Each puff is a slightly irregular sphere, not a perfect circle, about 0.7 H across.
 - Drawn as **hair, not a helmet**: the puff edge is built from many small tight graphite loops and broken arcs (coily texture, type 4 [R12]), denser at the edge and the underside, lighter on top. Visible hairline and short edges at the forehead and temples. The centre part is a clean line of scalp.
 - Wash: HR1 near-black, laid in two layers with paper left showing on the top third of each puff so it reads as volume without a shine spot.
 - Hair ties: terracotta shade #A1614D, small bands. Same every spread.
@@ -167,7 +167,7 @@ Grandpa never looks worried, cross or rescuing (concept: calm, listens).
 - Tiredness from a late shift shown only by posture and an out-of-breath open mouth on spread 12, never by dark eye circles (no "struggling parent" cue, concept).
 
 ### Hair
-- **Box braids pulled back into a low ponytail**, each braid drawn as a narrow segmented rope (small repeated V or S marks along its length), parts visible as a grid on the back of the head [R12, R13]. HR1 near-black.
+- **Box braids pulled back into a loose, low ponytail** (no tension at the hairline, G1 brief A2), each braid drawn as a narrow segmented rope (small repeated V or S marks along its length), parts visible as a grid on the back of the head [R12, R13]. HR1 near-black.
 
 ### Clothes (continuity)
 - Work tunic in blue-grey #8FA9B8, short sleeves, a V-neck, one chest pocket. A lanyard with a **blank** card (no letters, no logo: B9). No hospital or brand marks; the job is not named.
@@ -246,6 +246,18 @@ Speech bubbles grow and shrink in step with Fizz: bubble height is about the sam
 
 ---
 
+### 4.5 Sameness check against Hippo (HQ Chief Writer W4; closed on Fizz's side, 16 Dec 2026)
+Picture Books' *Hippo Goes to Bed at Breakfast* launches in the same run. Both books have a round-ish purple-family creature. Measured in CIELAB (script, 16 Dec): Fizz lilac #B7A3D6 is L 70, chroma 29, hue 307; Hippo mauve #8C7A8F is L 54, chroma 14, hue 321. Fizz is much lighter and twice as saturated; the nearest Fizz value is its shade #9688AC (L 59).
+Rules that keep Fizz apart (all on Fizz's side):
+1. **Silhouette:** Fizz is never drawn as a smooth round blob or oval. At 0.3 H and above, the bumpy top edge (three to five irregular bumps) and the two stub feet are visible; on the cover the bumps show above the backpack. Hippo is a large animal with a box-on-barrel head, ears and legs.
+2. **Value:** Fizz's body is always the full lilac or a tint. The shade #9688AC is used only where Fizz touches something (under the feet, where squashed), never as a body fill, so Fizz never drops to Hippo's mid value.
+3. **Medium and size:** Fizz is a small outline-free watercolour wash on bare white paper; Hippo is opaque gouache filling painted scenes.
+4. **Cover:** Fizz on our cover is a 0.3 H peek from Sami's backpack, under 5% of the front; the cover reads as white paper plus Sami's terracotta. No purple field, no Fizz-led cover.
+5. **Why not recolour Fizz:** lilac is reserved for Fizz in the HQ visual-lanes standard (lane 3), and the standard's overlap check already separates "lilac" (Heart) from "grey-mauve" (Picture Books). A hue change would need the Chief Illustrator to amend the standard, and the lightness and chroma gap above already separates the two at thumbnail size.
+6. **Marketing:** neither book is sold as "the little purple creature" book, and the two are not promoted side by side on their creatures (note to the Marketer for G6, with the shared "find the creature on every page" gag that Learning's Peg also uses).
+
+---
+
 ## 5. Supporting characters and props
 
 ### Mr. Lim (teacher, spread 1)
@@ -254,7 +266,7 @@ Speech bubbles grow and shrink in step with Fizz: bubble height is about the sam
 ### Classmates (spread 1, reappear as audience blur-free marks in 11)
 Each child gets a different head construction and hair (B4). Proposed cast (the text fixes the first two):
 1. **Cloud in a wheelchair.** Manual paediatric wheelchair, accurate: two large rear wheels with push rims, two small front casters, footplate, low back [R16]. Child's feet on the footplate. Cloud costume: **warm-paper cotton-wool lumps with blue-grey shading and a graphite line**. It must not read as Fizz (no lilac, has an outline, worn as a costume with straps). Head: square-ish, short twists, SK1.
-2. **Tree with a hearing aid.** Behind-the-ear aid: a curved body behind the ear, a clear tube over the top of the ear to an earmould in the ear canal [R17]. Coloured blue-grey (children's aids come in colours). Draw on the visible side, ear not hidden by the costume. Tree costume: brown-graphite tunic with card leaves in terracotta tint and mustard tint (no green: green is not in the palette, so the leaves are autumn colours). Head: round with straight bob, SK6.
+2. **Tree with a hearing aid.** Behind-the-ear aid: a curved body behind the ear, a clear tube over the top of the ear to an earmould in the ear canal [R17]. Coloured blue-grey (an art choice inside the palette; the claim that children's aids come in colours was not found in the sources read and is removed, G1 brief A5). Draw on the visible side, ear not hidden by the costume. Tree costume: brown-graphite tunic with card leaves in terracotta tint and mustard tint (no green: green is not in the palette, so the leaves are autumn colours). Head: round with straight bob, SK6.
 3. **Moon**: crescent card in warm paper with a graphite line held up on a stick. Head: long oval, short locs, SK3-SK4 range.
 4. **Bird 1**: paper beak in mustard, wing cape in blue-grey. Head: pear-shaped, wavy hair in a ponytail, SK7, glasses.
 5. **Bird 2**: paper beak in terracotta tint. Head: wide, close-cropped hair, SK5.
@@ -305,7 +317,7 @@ Classmates: five different head shapes and hairstyles as listed. If two heads co
 | Teddy's ear | Left present, right missing | 9, 10 |
 | Fizz size | Per size chart | all |
 | Fizz location | Backpack 1-2; peeking out of the sneaker's opening, cracker bowl, behind TV 3; under table 4; mirror foam 5-6a; soap dish 6b-8; arm of the big chair 9 (optional, watching); pillow 10; pocket 11-12 | all |
-| Soap dish | **One place: a low shelf beside the sink**, at Sami's eye level when she stands at the sink, low enough to see from the rug (SE3, BD ruling D5). Same dish shape and shelf in all three | 6, 7, 8 |
+| Soap dish | **One place: a low shelf beside the sink**, at Sami's eye level when she stands at the sink, low enough to see from the rug (SE3, BD ruling D5). Same dish shape and shelf in all three. **Geometry (SE G4 v2 note 2):** the shelf sits next to and a little below the mirror, so Fizz can slide down onto it on 6, and just above the sink rim, so the dish is level with Sami's eyes when her chin is near the sink on 8 | 6, 7, 8 |
 | Pancake sign | Identical shape and bracket | 2, 12 |
 | Mama's bag | Terracotta shade, left shoulder | 11, 12 |
 | Hall light and door | Door ajar, mustard light wedge across quilt, nightlight on (safety requirement) | 10 |

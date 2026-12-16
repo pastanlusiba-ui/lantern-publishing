@@ -9,3 +9,7 @@
 - Worked: reading the demand file next to the concept showed the real weakness (we took the researcher's #2, with no rank or review data). Approving with dated, owned conditions kept the sprint moving without hiding the gap. Writing plan.md first made the review conditions easy to point to.
 - Returned / went wrong: step 3 (budget, marketing outline) did not run, so the plan had to carry them as next tasks. The G0 gate table makes the Subject Expert both producer and first approver, so the HoO review is the only independent company check. Proof copies are a hidden cost in a "$0" KDP plan; I nearly missed them.
 - Next time: at G0, check that the Market Researcher has signed off when the chosen idea is not their #1. Always list proof copies, ISBNs and expert checks as costs for Mr P. Plan holiday slack around 24 Dec-1 Jan.
+
+## 2026-12-16 G1-G4 sign-offs, Our Solar System (done by Claude Duet acting as lantern-discover-head-of-operations)
+- Worked: Holding back the APPROVED FOR HQ line after the Subject Expert's G3 return kept the HQ chiefs from reading a text that had to be rewritten. Re-running the KDP sums myself before signing G2 and G4 was quick.
+- Next time: At G0 or G1, check where a ChatGPT text came from and whether it was ever rewritten; 'fact-checked' does not mean 'rewritten'. Approve a G4 written plan as a draft and send it to HQ only with images.

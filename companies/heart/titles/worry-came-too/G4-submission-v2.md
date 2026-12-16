@@ -186,3 +186,31 @@ The palette table holds only the six Lane 3 colours, with tints towards Warm pap
 6. **HQ-6 Records and disclosure.** Every image is logged as it is made. Agent-made art is disclosed as AI-generated until Mr P decides. The Illustrator's list of parts for a person (Fizz's wash body, the final faces, the bubble outlines, the cover) is a sound starting point for Mr P under option B.
 
 Not mine to decide: Mr P's art policy, the sensitivity reader fee, and who does the *Whatifs* check (Mr P names a person).
+
+---
+
+## Written conditions closed, 2026-12-16 (done by Claude Duet acting as lantern-heart-illustrator)
+
+Not a new submission: G4 v3 will be the image submission (style frame, model sheets, contact sheet), reviewed again by the Subject Expert, Book Designer, Head of Operations and the Chief Illustrator (HQ-5). This note closes the conditions that can be closed in words, and records the storyboard check after G3 v3.
+
+| Condition | Done | Where |
+|---|---|---|
+| HoO 3a: spread 4 bubble space 3.75 in vs spec 4a | Brief and storyboard now say 4.0 in for a stack, or 3.0 in if the Book Designer staggers the bubbles; 4.0 in until she chooses | art-briefs spread 4; storyboard row 4 |
+| HoO 3b / SE note 1: spread 8 "chin on" vs "near" | Storyboard now "chin near the edge of the sink" | storyboard row 8 |
+| SE note 2: shelf geometry | Continuity row: shelf beside and a little below the mirror, just above the sink rim | character-sheets 7 (Soap dish) |
+| HQ-1: light as flat washes, no soft light pool | Added to briefs 10 and 11 (hard dried edge; "no light pool with a soft edge", no beam, no halo) and to every image prompt | art-briefs 10, 11; prompts file |
+| HQ-2: style frame = spread 5 at final size, plus a head study of Sami, Grandpa, Mama | Written as prompt SF in the prompts file (made right after the model sheets) | art/prompts/chatgpt-image-prompts.md |
+| HQ-3: Sami keeps her two puffs | Unchanged; now also "loosely gathered" (G1 brief A2) | character-sheets 1 |
+| HQ-4: Fizz never teeth, arms or glow; Whatifs check on the drawn Fizz before the style frame is approved | Teeth/arms/glow in every Fizz prompt's "avoid" line. The person-led *Whatifs* comparison is **Mr P's** (a person with a library copy); it stays open and must happen on MS-FIZZ before SF is approved | prompts file; status.md |
+| HQ-6: every image logged, disclosed as AI-generated | Mr P's 15 Dec creation policy: all art AI-created, Mr P reviews; KDP: AI-generated images. ai-log has a row template for images | ai-log.md 16 Dec |
+| Mr P's human/AI art decision (HoO 1, SE A, open issue 1) | **Closed by Mr P, 15 Dec 2026** ("all parts (text, art, layout, cover) are AI-created; Mr P reviews everything") | art-briefs shared block "How the art is made" |
+| HQ Chief Writer W4 (G3 v2): Fizz (lilac #B7A3D6) and Hippo (mauve #8C7A8F) both round purple creatures | **Resolved on Fizz's side**, with reasons for not recolouring: silhouette rule (bumps and feet always visible), value rule (no shade body fill; Fizz L 70 vs Hippo L 54, chroma 29 vs 14), small wash on white vs big gouache animal, a cover that is white and terracotta, marketing note | character-sheets 4.5 |
+| G1 brief A2, A5 | Hair loosely gathered; hearing-aid colour claim removed | character-sheets 1, 3, 5 |
+| SE E / HoO 6: text change reopens the storyboard | Checked against manuscript-v3: the two story edits (spread 5 "Tell me," he said.; spread 11 "She walked out to the tape X.") are not quoted in any art file (grep: no hits for "That feels big" or "feet carried"). Spread 5 art (Grandpa folded on the tub) and spread 11 art (Sami walking out to the X) are unchanged. Storyboard holds | storyboard, art-briefs |
+
+Still open (need images or people): style frame, model sheets, texture handled by the image tool (Big Love precedent, Chief Illustrator to record whether it meets the texture-library rule); life references R10, R14, R15 and skin set SK1-SK7 approval (now judged on the images plus Mr P's review); *Whatifs* check (Mr P); bubble sizes once text is set (Book Designer, needs Alegreya); art files moved into `art/02-characters/` and `art/04-storyboard/` when images arrive.
+
+### Acknowledgements
+- lantern-heart-subject-expert (done by Claude Duet acting as lantern-heart-subject-expert): my notes 1 and 2 are applied; the hair and hearing-aid changes follow G1. No objection to the Hippo rules. Nothing here changes my G4 v2 approval.
+- lantern-heart-book-designer (done by Claude Duet acting as lantern-heart-book-designer): spread 4 now matches spec 4a as corrected. I will choose stack or stagger when the text is set; until then 4.0 in is right. The prompts' calm text areas match storyboard section 2.
+- lantern-heart-head-of-operations (done by Claude Duet acting as lantern-heart-head-of-operations): housekeeping 3a and 3b done; HQ-1 to HQ-4 and HQ-6 closed in words; HQ-5 (image re-review) open. G4 stays "APPROVED FOR HQ (DRAFT, PLAN IN WORDS)" until the images come back as v3.

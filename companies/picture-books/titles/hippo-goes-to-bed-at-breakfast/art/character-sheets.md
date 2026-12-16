@@ -1,9 +1,9 @@
 # Character sheets: Hippo Goes to Bed at Breakfast
 
-- Illustrator: lantern-picture-books-illustrator (AI agent). Date: 2026-12-13. Version: v1 (words and simple diagrams only).
+- Illustrator: lantern-picture-books-illustrator (AI agent). Date: 2026-12-13. Version: v2, 2026-12-16 (done by Claude Duet acting as lantern-picture-books-illustrator): G4 v1 written conditions closed, see section 10.
 - Lane: **Lane 2, opaque gouache with visible brush and dry-brush marks** (`hq/standards/2026-12-13-visual-lanes.md`). No lane change requested.
 - Made from: `manuscript/manuscript-v2.md`, `concept.md`, `research/fact-check-v1.md`, `reviews/G3-subject-expert-v1.md`, the lane standard, and the reference research in `references.md` (R-numbers below).
-- Status: DRAFT for G4. **No image has been made.** These sheets tell a person, or an image tool driven by an agent under the CSO's conditions, exactly what to draw. A drawn model sheet (VectorCraft 0.25.3, the pinned version) is still to come; see `G4-submission-v1.md` open issues.
+- Status: DRAFT for G4. **No image has been made.** Art method settled by Mr P, 15 Dec 2026: all parts are AI-created and Mr P reviews everything. Pictures are made by the coordinator in ChatGPT image generation from `prompts/chatgpt-image-prompts.md` (model sheets first). VectorCraft references below are superseded by that method; the hex swatches stay the reference for checking each picture.
 - Disclosure: this text is AI-agent work. Any art made from it by an agent counts as AI-generated (`hq/policies/ai-and-rights.md`).
 
 ---
@@ -26,6 +26,7 @@
 - Each character gets a **locked swatch set** below, with tint/shade steps named T0 (the pure palette colour), T1-T3 (25, 50, 75% SUN CREAM) and S1-S3 (25, 50, 75% NIGHT INDIGO). The hex values for each step are to be computed and pasted into the VectorCraft swatch library once, then never typed by hand again.
 - Skin set (lane rule 3): **N/A**. There are no people in this book.
 - HIPPO MAUVE is used on Hippo and nowhere else, so she always reads as herself. It is a grey-mauve, never lilac (lilac belongs to Heart, lane 3).
+- **Distinct from Fizz (HQ Chief Writer W3).** Fizz lilac #B7A3D6 is a light, cool blue-violet (hue about 264, value 84%, luma 175). HIPPO MAUVE #8C7A8F is a dull, darker red-violet grey (hue about 291, saturation 15%, luma 130): 45 grey levels darker and much greyer, close to the real hippo's "purple-gray or slate brown" (G1 section 2). Rules: Hippo is never lighter than T1 (#A69498) except on the light top edge; her shadow side is S1 with RIVER MUD dry-brush over it, never a clean violet; the words in every prompt are "dusky grey-mauve, like wet slate with a hint of plum; never lilac, lavender or bright purple". Check: next to Fizz in greyscale, Hippo must read clearly darker.
 
 ### 0.2 Line and marks
 - **No outlines.** Every edge is a brush edge. Small dark accents (eyes, nostrils, nest entrances, monkey fingers, ibis bill line) are a dry, broken stroke in NIGHT INDIGO S2-S3 or RIVER MUD S2.
@@ -58,9 +59,9 @@ Each model sheet carries a grid in **Hippo head-lengths (HL)**. One HL = Hippo's
 | Vervet monkey (adult) | head and body about 0.5 HL, tail longer than body |
 | Small marked vervet | about 0.35 HL head and body |
 | Village weaver | about 0.17 HL long (a small bird; never bigger than a fig leaf) |
-| Fish | about 0.4 HL long |
+| Fish (small, young) | about 0.2-0.25 HL long (G4 SE condition 4) |
 
-Real-world basis: female hippo 290-430 cm long (R10); hadada about 76 cm (R13); weaver 15-17 cm (R15); vervet head and body about 45-49 cm (R17); Labeo up to 41 cm (R20). Elephant cow height [TO VERIFY against R18 before final art].
+Real-world basis: female hippo 290-430 cm long (R10); hadada about 76 cm (R13); weaver 15-17 cm (R15); vervet head and body about 45-49 cm (R17); Labeo up to 41 cm (R20; FishBase); ours is a young one. Elephant cow height: not checked at G1, carried to the G5 art check (relative grid only).
 
 ---
 
@@ -73,7 +74,7 @@ Real-world basis: female hippo 290-430 cm long (R10); hadada about 76 cm (R13); 
 4. **Legs:** four short columns, about 0.6 HL tall, thick as a third of the leg length. Each foot ends in **four toes with rounded nail-hooves, splayed** (R10). Front view shows four toe bumps per foot; side view shows two or three. Count them every time (B10).
 5. **Tail:** short (about 0.3 HL), flattened like a small paddle, with a little dry-brush bristle tuft at the tip.
 6. **Mouth:** the jaw hinge sits far back, almost under the ear, which is why she can open so wide (R10: up to 150 degrees). In this book the widest gape we draw is **about 100 degrees** (spread 7): funny, not frightening.
-7. **Teeth:** two small, blunt lower tusks (canines) and two tiny peg incisors, in SUN CREAM T1, only visible when the mouth is fully open. Females' are shorter than males' (R10). Never sharp, never long, never glinting.
+7. **Teeth:** two small, blunt lower tusks (canines) and two tiny peg incisors, in SUN CREAM (T0; HQ-1), only visible when the mouth is fully open. Females' are shorter than males' (R10). Never sharp, never long, never glinting.
 
 **Head-to-body ratio:** head = 1/3 of body length (lane 2). Head-to-total-length = 1:4.
 
@@ -98,7 +99,7 @@ Proportion grid, side view (1 square = 0.5 HL)
 | Light top of back and head (daylight spreads) | HIPPO MAUVE T1 as a flat shape with a broken edge, never a highlight spot |
 | Around eyes, inner ears, lower jaw edge, skin creases on neck | DAWN CORAL T2 (real hippos are brownish-pink here, R10) |
 | Inside mouth | DAWN CORAL, tongue DAWN CORAL S1 |
-| Teeth | SUN CREAM T1 (flat) |
+| Teeth | SUN CREAM T0 (flat; HQ-1: a tint of Sun cream is Sun cream) |
 | Eyes, nostrils, toe-nail separations | NIGHT INDIGO S2, dry broken stroke |
 | Wet skin (spreads 6, 10, 12) | one value darker (HIPPO MAUVE S2) in flat patches plus drip shapes; no sheen |
 
@@ -109,14 +110,14 @@ Do not paint the red "blood sweat" secretion (R10): children would read it as bl
 - **Three-quarter (the main acting view):** barrel foreshortens; the head box shows two planes (side and front) with a clear corner; far eye bump just visible over the skull.
 - **Side:** the classic silhouette: box head, barrel, short legs, tiny tail. Eye bump and ear bump break the top line.
 - **Back:** a big rounded rump, tiny tail, two ears just visible. Used on spread 12 (tiptoe exit) as an option.
-- **Extra key view, WATERLINE:** only ears, eye bumps and nostril bumps above a flat water band, in three states: eyes shut (content), one eye open, both open. This is the most-used view in the book (spreads 2-6, cover).
+- **Extra key view, WATERLINE:** only ears, eye bumps and nostril bumps above a flat water band, in four states: drowsy half-open (spread 2-right), eyes shut content (spread 3), eyes shut grumpy with flat lids (spreads 4-6), one eye open (cover). This is the most-used view in the book (spreads 2-6, cover).
 - **Extra key view, TIPTOE:** side view, all four feet on the very tips of the toes, legs straight, barrel lifted, tail up, head held level. Balanced, not leaning (she must look plausible-heavy, not floaty).
 
 ### 1.4 Expressions (lane: eyelids and mouth only; no eyebrows, no blush circles)
 1. **Asleep / content:** eyelids closed in a heavy downward curve; mouth line soft and slightly up at the back corner.
 2. **One eye open:** one lid fully up (eye a small dark oval), other lid shut. Mouth flat. Used on spreads 7 and 10 as the echo.
-3. **Grumpy, dead-pan:** both lids half down, flat straight lid line (not angled; she is unbothered, not angry); mouth corner turned slightly down.
-4. **"SHHH":** mouth open as wide as the book allows (about 100 degrees), pink interior, small blunt tusks, eyes squeezed shut in effort. Comic, never fierce: no lowered head, no visible throat depth, no drool.
+3. **Grumpy, dead-pan, eyes shut (spreads 4-6):** both eyes **closed** with a flat, straight lid line (not the soft curve of 1; she is trying to sleep and is unbothered, not angry); mouth corner turned slightly down; ears flicked back. (G4 SE condition 1: the text has her eyes shut from spread 3 to spread 7.)
+4. **"SHHH":** mouth open as wide as the book allows (about 100 degrees), pink interior, small blunt tusks, **eyes open wide** with effort if they are in the crop (text: "Hippo opened one eye. Then the other."; HoO E2). Comic, never fierce: no lowered head, no visible throat depth, no drool.
 5. **Breath held (swelling):** cheeks and whole barrel puffed rounder, lips pressed shut, eyes wide (lids fully up), ears pricked.
 6. **Tender:** lids half down and soft (curved, not flat), head tilted down towards the monkey, mouth closing gently.
 7. **Whisper:** mouth a small "o" at the front of the muzzle; lids relaxed.
@@ -230,10 +231,11 @@ Roofed oval or kidney shape, hanging below a fork in a branch, **entrance at the
 | Belly, inner limbs, face ring | SUN CREAM |
 | Face, ears, hands, feet, tail tip | NIGHT INDIGO S2 (black-ish) |
 | Eyelids (pinkish, R17) | DAWN CORAL T2, a single small stroke above each eye |
+| Adult males | **no genital colouring** (bright blue and red in life): plain SUN CREAM belly like the others (G4 SE condition 5) |
 | Figs | DAWN CORAL T1 (ripe) and PAPYRUS T1 (unripe) |
 
 ### 4.3 The small marked monkey (spreads 5, 12, 13)
-- **Mark: a pale SUN CREAM tuft of fur sticking straight up on the crown** (like a cowlick), visible from front, side and back and still readable when the monkey is tiny. Chosen over an ear notch (reads as injury, and is only visible from one side).
+- **Mark: a pale SUN CREAM tuft of fur sticking straight up on the crown** (like a cowlick), visible from front, side and back and still readable when the monkey is tiny (about 1 in tall on spread 13). **Visible on spreads 5, 12 and 13 every time.** The monkey is **not shown at all on spread 11** (the reveal is after the turn), and no other monkey has a tuft. Chosen over an ear notch (reads as injury, and is only visible from one side).
 - In spread 5 it has its mouth full (cheeks bulging, fig in hand). In spreads 12 and 13 it is curled asleep holding **half a fig** in both hands, the cut face of the fig showing (DAWN CORAL T1 with SUN CREAM seed flecks). The half fig is the same size in 12 and 13.
 
 ### 4.4 Expressions
@@ -253,7 +255,7 @@ Roofed oval or kidney shape, hanging below a fork in a branch, **entrance at the
 - **Ears: large, roughly triangular, pointed at the lower tip**, covering the shoulder (R18).
 - Trunk: long, wrinkled in 6-8 broad bands only (B8), ending in **two finger-like tips** (R18).
 - **Tusks: both sexes have them; cows' are slim** (R18). Grandmother: longest, slightly worn; aunts and mother: short and slim; **calf: none visible**.
-- Feet: round pads; toenails shown as 3-4 pale bumps at the front of each foot [TO VERIFY nail count front and hind against a reference before final art].
+- Feet: round pads; toenails as small pale bumps, **4 on each front foot, 3 on each hind foot** (the common count; real elephants vary, G1 section 2).
 - Head-to-body: adult head about 1/3 of body length (without trunk). **Calf**: bigger head relative to body (about 2/5), shorter legs, ears smaller, a little tuft of hair on the head.
 - Individuals: grandmother tallest with a sagging skin fold at the knees; aunts different ear shapes (one ear with a ragged edge **not** used: injury); mother with the calf always touching her leg.
 
@@ -270,6 +272,17 @@ Roofed oval or kidney shape, hanging below a fork in a branch, **entrance at the
 
 ### 5.3 Expressions
 Calf: 1. delighted, trunk up spraying, mouth open; 2. curious, trunk reaching to water; 3. "But it's morning!", trunk curled, ears out. Adults: 4. calm drinking, trunk to mouth; 5. dozing standing up (spread 13, eyes shut, trunk hanging, one hind foot resting on its toe tip).
+
+### 5.3a Unlike the *Big Love, Little One* elephant family (HQ Chief Subject Expert condition 5)
+Both books launch together and both show a savanna elephant family. Ours must not look like theirs:
+| | *Big Love* (Lane 1, cut paper) | **Ours (Lane 2, gouache)** |
+|---|---|---|
+| Colour | cool blue-grey (#7F828F, hue about 229), pale herd behind | **warm dusty grey** NIGHT INDIGO T2 #918A87 (hue about 18) with RIVER MUD T1 dust on legs and back, wet patches after spraying |
+| Grouping | four close together as one mass, mother's trunk resting on the calf's back | **five strung out along the bank in a line, drinking**, trunks down to the water; the calf a little apart, spraying; nobody rests a trunk on the calf |
+| Grandmother's marks | torn ear notch, temple hollow, longer worn tusk | **sagging skin folds at the knees, longest tusk, head held high**; no ear notch, no temple hollow |
+| Calf | tuskless, back fuzz, trunk raised a little ("rumble") | tuskless, **tuft on the head**, trunk straight up mid-spray, delighted |
+| Mood | tender hug | **busy, splashy, comic** |
+Never pose ours as a tender huddle. Prompts carry "strung out along the bank" and "warm dusty grey".
 
 ### 5.4 Accuracy and blacklist
 - Multi-generation family led by a grandmother: fact-check #23. Calves learn trunk use: fact-check #22. Sleep standing: fact-check #24 [ONE SOURCE].
@@ -298,14 +311,15 @@ Calf: 1. delighted, trunk up spraying, mouth open; 2. curious, trunk reaching to
 Fish do not act. Only: curious approach (nose to Hippo, spread 8); just below the surface (spread 13). One fish in the book; the same fish both times.
 
 ### 6.4 Accuracy
-- Critically endangered in the wild (fact-check #26). Back matter may mention this only if the Subject Expert wants it; not an art issue.
+- **Correction (G1, 16 Dec):** FishBase lists *Labeo victorianus* as IUCN Least Concern (assessed 2023), not critically endangered as fact-check #26 said. No status claim anywhere in the book. Fins orange-tipped, back olive, belly cream (FishBase; G1 section 2).
 
 ---
 
 ## 7. SETTING (recurring "characters": fig tree, river, bank)
 
 - **Sycamore fig (*Ficus sycomorus*)** (fact-check #27, [TO VERIFY] species on the Mara banks; R21): dense, round spreading crown; **bark yellow-green to orange, peeling in papery strips**; leaves **heart-shaped with a rounded tip**, rough; figs **in thick clusters on branchlets** (R21). Paint leaves as clumps of PAPYRUS dry-brush with only edge leaves showing the heart shape. Bark: DAWN CORAL T3 and PAPYRUS T2 broken. The same tree, same position on the bank, in spreads 1, 5, 10, 11, 12, 13 (continuity anchor).
-- **Flat-topped acacias** (*Vachellia*): a flat dry-brush crown on a thin trunk, in the far distance only. **Never as black silhouettes against a sunset** (lane 2 must-not; B15 "generic Africa"). Painted in colour: PAPYRUS S2 crown, RIVER MUD S1 trunk.
+- **Flat-topped acacias** (*Vachellia*): a flat dry-brush crown on a thin trunk, in the far distance only. **Never as black silhouettes against a sunset** (lane 2 must-not; B15 "generic Africa"). Painted in colour: PAPYRUS S2 crown, RIVER MUD S1 trunk. Where: a line of several on spread 10 (text: "behind the acacias"), and two or three tiny distant ones in night colour on spread 1 (G4 SE condition 6). **Never on the cover**, and never the cover's silhouette (HQ Chief Subject Expert; the flat-topped acacia is also Tam's landmark in another book).
+- **No people, and no children anywhere near the river** (HQ Chief Subject Expert condition 5). The cast is animals only; nothing suggests the river is safe to swim in.
 - **River:** a horizontal band across most spreads. Water drawn as **patterned bands and ripples** in the Egyptian-tomb and woodblock traditions (R1-R4, R6): parallel wavy lines, zig-zag bands, small ripple rings around Hippo's features. **No reflections, no mirror images, no glare.** The Mara is silty: surface water is RIVER MUD T2-T3 with SUN CREAM ripple lines by day, NIGHT INDIGO with SUN CREAM T1 lines by night (fact-check #26 note; manuscript spread 8).
 - **Bank:** RIVER MUD with dry-brush scumble, short PAPYRUS grass strokes, hippo footprints (four-toed) where she has walked.
 - **Papyrus/reeds:** a few clumps only, painted in vertical PAPYRUS strokes with fan heads. Not every spread.
@@ -317,19 +331,19 @@ Fish do not act. Only: curious approach (nose to Hippo, spread 8); just below th
 | Spread | Hippo state | Props on Hippo | Who is awake | Light |
 |---|---|---|---|---|
 | 1 | on bank, munching | grass in mouth corners | Hippo only | night |
-| 2 | yawn (L), waterline eyes shut (R) | none | Hippo | dawn |
+| 2 | yawn (L, eyes squeezed shut in the yawn), waterline **eyes drowsy half-open** (R) | none | Hippo | dawn |
 | 3 | waterline, eyes shut, mouth just open | none | ibises (3) | early day |
-| 4 | waterline, grumpy | weaver grass strand on nose | weavers + ibises in background | day |
-| 5 | waterline, grumpy | grass strand gone; fig on top of head ("hat") | monkeys | day |
-| 6 | waterline, ears folded flat, dripping | fig gone (washed off; show it floating away) | elephants (5) | day |
-| 7 | mouth open (SHHH) | none | everyone, frozen | full day |
+| 4 | waterline, **eyes shut, flat grumpy lids** | weaver grass strand on nose | weavers + ibises in background | day |
+| 5 | waterline, **eyes shut, flat grumpy lids** | grass strand gone; fig on top of head ("hat") | monkeys (marked monkey's tuft visible) | day |
+| 6 | waterline, **eyes shut**, ears folded flat, dripping | fig gone (washed off; show it floating away) | elephants (5) | day |
+| 7 | mouth open (SHHH), **eyes open wide** if in crop | none | everyone, frozen | full day |
 | 8 | lying on riverbed, asleep | none | fish | underwater, day |
 | 9 | up-breathe-down x3, asleep | none | day animals small above | day to afternoon |
 | 10 | eye opens (L/R), walking up slope | none | animals settling | dusk |
-| 11 | in shallows, swelling | none | (monkey hidden) | dusk |
+| 11 | in shallows, swelling, eyes wide | none | **monkey not shown at all** | dusk |
 | 12 | mouth closing (L), tiptoe (R) | none | small monkey asleep (half fig) | dusk to night |
 | 13 | tiptoeing past each creature | none | all asleep | night |
-| 14 | small, munching | grass in mouth corners (echo of 1) | Hippo | night, moon |
+| 14 | small, munching | grass in mouth corners (echo of 1) | Hippo | night, round moon low and rising (spread 1: same moon low on the other side, setting) |
 
 Small monkey's tuft: spreads 5, 12, 13. Half fig: spreads 12, 13. Fig tree position: bank, right of the river bend, every time it appears.
 
@@ -366,3 +380,27 @@ The concept names no specific characters to avoid. Rule kept: Hippo must not res
 | NIGHT INDIGO | #2E3159 | #2E3159 | #2E3159 | #2E3159 | #605E70 | #918A87 | #C2B69E |
 | SUN CREAM | #605E70 | #918A87 | #C2B69E | #F4E3B5 | #F4E3B5 | #F4E3B5 | #F4E3B5 |
 3. Second sources marked [TO VERIFY] / [ONE SOURCE] above and in `references.md` section C.
+
+---
+
+## 10. G4 v1 written conditions closed (2026-12-16)
+
+(done by Claude Duet acting as lantern-picture-books-illustrator.) Word edits made in this file, `storyboard.md`, `art-briefs.md` and `../design/design-spec.md`. Drawn checks wait for the pictures (G4 v2).
+
+| Condition | Where closed |
+|---|---|
+| HQ CSE 5: no children in or near the river | 7 (setting); every prompt's "not" list; storyboard section 4 |
+| HQ CSE 5: elephants unlike *Big Love*'s family | 5.3a; prompts MS-ELEPHANTS and S06 |
+| HQ CW W3: Hippo distinct from Fizz lilac #B7A3D6 | 0.1 (numbers and prompt wording); every Hippo prompt |
+| HQ CSE: acacia not the cover silhouette | 7; cover brief; cover prompt |
+| SE 1 + HoO E2: eyes follow the text (2-R drowsy open; 3 shut; 4-6 shut, flat lids; 7 open wide; 9 shut) | 1.3 waterline states; 1.4 expressions 3-4; 8; storyboard rows 2-7; briefs S2, S4-S7 |
+| SE 2 + HQ D2 ruling + HoO E3: underwater brown-gold (RIVER MUD S1-S2 lead, T2 flat horizontal bands, PAPYRUS accent only, sparse silt flecks, text patches RIVER MUD S2-S3) | storyboard rows 8-10; briefs S8-S9; design spec row 8, item 13.1 |
+| SE 3: moon round and low, rising on 14, setting on 1 | 8; storyboard rows 1, 14; briefs S1, S14 |
+| SE 4: fish small (0.2-0.25 HL) | 0.4; storyboard row 8; prompts |
+| SE 5: no vervet genital colouring | 4.2 |
+| SE 6: spread 10 a line of acacias; spread 1 distant ones | 7; storyboard row 10 |
+| G3 dependency: monkey's mark visible on 5, 12, 13; monkey not on 11 | 4.3; 8; prompts S05, S11, S12, S13 |
+| HQ-1: teeth SUN CREAM T0 | 1.1 item 7; 1.2 |
+| HQ-2/HQ-3: style frame (spread 6 with underwater strip); one brush set and paper grain | Style frame prompt in `prompts/chatgpt-image-prompts.md`. Under Mr P's all-AI decision the texture comes from the image generator, as in *Big Love* G4 v2; the Chief Illustrator records whether that meets HQ-3. |
+| G1 accuracy: four hippo toes; elephant toenails 4 front / 3 hind; Labeo fins orange-tipped; fish status | 1.1, 5.1, 6.2, 6.4 |
+| Avoid list: Hippo must not resemble the real-zoo hippo character of a published bedtime series found in the title check (`../research/title-check-2026-12-16.md`), or any other published or animated hippo | 9.4 (rule kept; names stay out of prompts) |

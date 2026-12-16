@@ -1,0 +1,74 @@
+Pages: 120; page sizes (pt): {(612.0, 792.0)} = [(8.5, 11.0)] in
+Fonts:
+  AAAAAA+AlegreyaSans-Bold             TrueType          WinAnsi          yes yes yes    125  0
+  AAAAAA+Alegreya-Regular              TrueType          WinAnsi          yes yes yes    129  0
+  AAAAAA+AlegreyaSans-Medium           TrueType          WinAnsi          yes yes yes    133  0
+  AAAAAA+AlegreyaSC-Medium             TrueType          WinAnsi          yes yes yes    137  0
+  AAAAAA+AlegreyaSans-Regular          TrueType          WinAnsi          yes yes yes    141  0
+Raster images in the PDF: 0 (all art is vector)
+Colour operators used: ['0 G', '0 g', '1 g']; non-black/white colour found: 0 []
+Thinnest line width set anywhere: 0.75 pt (KDP minimum 0.75 pt)
+Maze p5: 6x6, walls read from print = same as data, passages 35 (tree needs 35), paths start-finish 1, path length 23, entrance/exit open True, outer wall closed True -> PASS
+Maze p11: 7x7, walls read from print = same as data, passages 48 (tree needs 48), paths start-finish 1, path length 19, entrance/exit open True, outer wall closed True -> PASS
+Maze p15: 7x7, walls read from print = same as data, passages 48 (tree needs 48), paths start-finish 1, path length 35, entrance/exit open True, outer wall closed True -> PASS
+Maze p16: 8x8, walls read from print = same as data, passages 63 (tree needs 63), paths start-finish 1, path length 27, entrance/exit open True, outer wall closed True -> PASS
+Maze p22: 10x10, walls read from print = same as data, passages 99 (tree needs 99), paths start-finish 1, path length 37, entrance/exit open True, outer wall closed True -> PASS
+Maze p25: 10x10, walls read from print = same as data, passages 99 (tree needs 99), paths start-finish 1, path length 67, entrance/exit open True, outer wall closed True -> PASS
+Maze p26: 11x11, walls read from print = same as data, passages 120 (tree needs 120), paths start-finish 1, path length 29, entrance/exit open True, outer wall closed True -> PASS
+Maze p32: 11x11, walls read from print = same as data, passages 120 (tree needs 120), paths start-finish 1, path length 73, entrance/exit open True, outer wall closed True -> PASS
+Maze p36: 12x12, walls read from print = same as data, passages 143 (tree needs 143), paths start-finish 1, path length 57, entrance/exit open True, outer wall closed True -> PASS
+Maze p42: 12x12, walls read from print = same as data, passages 143 (tree needs 143), paths start-finish 1, path length 77, entrance/exit open True, outer wall closed True -> PASS
+Maze p47: 13x13, walls read from print = same as data, passages 168 (tree needs 168), paths start-finish 1, path length 47, entrance/exit open True, outer wall closed True -> PASS
+Maze p53: 18x18, walls read from print = same as data, passages 323 (tree needs 323), paths start-finish 1, path length 145, entrance/exit open True, outer wall closed True -> PASS
+Maze p57: 14x14, walls read from print = same as data, passages 195 (tree needs 195), paths start-finish 1, path length 99, entrance/exit open True, outer wall closed True -> PASS
+Maze p63: 19x19, walls read from print = same as data, passages 360 (tree needs 360), paths start-finish 1, path length 69, entrance/exit open True, outer wall closed True -> PASS
+Maze p67: 20x20, walls read from print = same as data, passages 399 (tree needs 399), paths start-finish 1, path length 57, entrance/exit open True, outer wall closed True -> PASS
+Maze p73: 21x21, walls read from print = same as data, passages 440 (tree needs 440), paths start-finish 1, path length 161, entrance/exit open True, outer wall closed True -> PASS
+Maze p77: 22x22, walls read from print = same as data, passages 483 (tree needs 483), paths start-finish 1, path length 97, entrance/exit open True, outer wall closed True -> PASS
+Maze p83: 23x23, walls read from print = same as data, passages 528 (tree needs 528), paths start-finish 1, path length 161, entrance/exit open True, outer wall closed True -> PASS
+Maze p87: 24x24, walls read from print = same as data, passages 575 (tree needs 575), paths start-finish 1, path length 221, entrance/exit open True, outer wall closed True -> PASS
+Maze p93: 24x24, walls read from print = same as data, passages 575 (tree needs 575), paths start-finish 1, path length 219, entrance/exit open True, outer wall closed True -> PASS
+Maze p98: 25x25, walls read from print = same as data, passages 624 (tree needs 624), paths start-finish 1, path length 287, entrance/exit open True, outer wall closed True -> PASS
+Maze p104: 25x25, walls read from print = same as data, passages 624 (tree needs 624), paths start-finish 1, path length 305, entrance/exit open True, outer wall closed True -> PASS
+Spot p7: stated 3; changes in print at the 3 answer-key places, smallest 1082 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p18: stated 3; changes in print at the 3 answer-key places, smallest 2014 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p28: stated 5; changes in print at the 5 answer-key places, smallest 2668 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p38: stated 5; changes in print at the 5 answer-key places, smallest 3595 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p49: stated 5; changes in print at the 5 answer-key places, smallest 1770 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p59: stated 7; changes in print at the 7 answer-key places, smallest 1362 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p69: stated 7; changes in print at the 7 answer-key places, smallest 1111 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p79: stated 8; changes in print at the 8 answer-key places, smallest 1526 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p89: stated 8; changes in print at the 8 answer-key places, smallest 1552 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Spot p100: stated 8; changes in print at the 8 answer-key places, smallest 1133 px at 300 dpi; changed pixels anywhere else 0 -> PASS
+Dots p6: 10 dots, smallest gap on the page 11.8 mm -> PASS
+Dots p12: 15 dots, smallest gap on the page 14.7 mm -> PASS
+Dots p17: 15 dots, smallest gap on the page 19.3 mm -> PASS
+Dots p24: 20 dots, smallest gap on the page 10.7 mm -> PASS
+Dots p27: 25 dots, smallest gap on the page 6.2 mm -> PASS
+Dots p34: 30 dots, smallest gap on the page 6.7 mm -> PASS
+Dots p37: 30 dots, smallest gap on the page 6.5 mm -> PASS
+Dots p44: 35 dots, smallest gap on the page 7.3 mm -> PASS
+Dots p48: 35 dots, smallest gap on the page 7.4 mm -> PASS
+Dots p56: 40 dots, smallest gap on the page 6.5 mm -> PASS
+Dots p58: 40 dots, smallest gap on the page 6.3 mm -> PASS
+Dots p65: 45 dots, smallest gap on the page 6.6 mm -> PASS
+Dots p68: 45 dots, smallest gap on the page 6.2 mm -> PASS
+Dots p78: 50 dots, smallest gap on the page 6.1 mm -> PASS
+Dots p88: 55 dots, smallest gap on the page 6.0 mm -> PASS
+Dots p99: 60 dots, smallest gap on the page 6.0 mm -> PASS
+Word search p23: printed letters match the verified grid -> PASS
+Word search p33: printed letters match the verified grid -> PASS
+Word search p43: printed letters match the verified grid -> PASS
+Word search p54: printed letters match the verified grid -> PASS
+Word search p64: printed letters match the verified grid -> PASS
+Word search p71: printed letters match the verified grid -> PASS
+Word search p74: printed letters match the verified grid -> PASS
+Word search p84: printed letters match the verified grid -> PASS
+Word search p86: printed letters match the verified grid -> PASS
+Word search p94: printed letters match the verified grid -> PASS
+Word search p102: printed letters match the verified grid -> PASS
+Word search p105: printed letters match the verified grid -> PASS
+Text: 169 manuscript-v2 lines and labels looked for in the PDF text; missing: 0 []
+Margins (closest ink to each edge, any page, inches): inside 0.611, outside 0.486, top 0.500, bottom 0.514. KDP minimum for 120 pp, no bleed: inside 0.375, outside/top/bottom 0.25
+Contact sheet: out/contact-sheet.png (120 pages, 1940x2068 px)
+ALL AFTER-LAYOUT CHECKS PASSED

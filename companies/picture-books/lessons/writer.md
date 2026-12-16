@@ -26,3 +26,8 @@
 ## 2026-12-13 Note from the Head of Operations (G3 v2 final company review, not a return)
 - The kept-lines list in `ai-log.md` missed three word-for-word v0 sentences on spread 9 ("Down went Hippo.", "Still asleep." x2, plus "Up went Hippo"). Corrected in the log by the Head of Operations.
 - Next time: run the kept-lines check by machine (exact sentence match of every story sentence against v0, then remove concept lines), not by eye, and list any line that matches even if it feels like "the same beat".
+
+## 2026-12-16 Hippo Goes to Bed at Breakfast: manuscript v3 edits and ChatGPT task 1 (done by Claude Duet acting as Writer)
+- Worked: making v3 by script from v2 and diffing the two showed only the intended changes; extracting story lines with a fixed command gave the same count every time (424 without spread 9).
+- Went wrong: the first count was 453 because a multi-line comment was counted as story text; record lines now start with ">" so the extraction drops them.
+- Next time: list every v0 sentence the rewrite may not reuse inside the ChatGPT prompt itself, with the word limit and the lines that must stay, so the reply can be checked by machine.

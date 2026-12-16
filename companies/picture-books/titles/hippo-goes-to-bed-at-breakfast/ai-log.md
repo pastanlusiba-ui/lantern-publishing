@@ -82,3 +82,14 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - Judgement: about 5 short kept lines across 14 spreads, 3 of them on spread 9. Still within the voice-lanes limit (about one per spread), so the text is a genuine rewrite and needs no further rewriting. The Writer may rewrite spread 9's pair at the next text change if they want it fully their own; not required.
 - Prompt: the ChatGPT prompt was written by the orchestrating session in Mr P's Chrome, not by a Picture Books agent. Its full text is not stored in this repo; only the Writer's summary above. Open: save the prompt text here if it can be retrieved.
 - ChatGPT vetting: ChatGPT is **not listed** in `hq/security/tool-reviews.md`. No Chief Security Officer vetting is on record (G3 blocking condition B4 stays open).
+
+## 2026-12-16: title check, G1, G2, manuscript v3, G4 written conditions, image prompts (Claude Duet, AI agent, several roles)
+
+- Who: Claude Duet acting as Researcher, Subject Expert, Head of Operations, HQ Chief Researcher, Finance Expert, HQ CFO, Writer, Illustrator and Book Designer (one worker session). Each review was done in a different role from the work it reviewed; all are the same AI system, so none is independent of the others.
+- Tools: WebSearch and WebFetch (sources listed in `research/g1-brief-v1.md` and `budget-v1.md`), Python and shell for word counts, price maths and file edits. No image tool, no ChatGPT, no browser.
+- **Images made: none.** **Story text written: none new.** Manuscript v3 changes only: W2 spelling (Masai to Maasai), art notes, back-page facts re-sourced (4 lines changed), spread 9 removed and marked `[PENDING CHATGPT TASK 1]`.
+- ChatGPT prompts written (not sent): `chatgpt-tasks.md` task 1 (spread 9 rewrite, 26 words at most); `art/prompts/chatgpt-image-prompts.md` (5 model sheets, style frame, cover, 14 spreads, 4 spots). The coordinator sends them in Mr P's Chrome; replies and images go into this log when they come back.
+- Kept lines: removing v2 spread 9 removes three of the five kept v0 sentences listed above; the task 1 prompt allows at most one old sentence back.
+- Correction found: fact-check v1 said Labeo victorianus is critically endangered; IUCN 2023 lists it as Least Concern (FishBase). No story line used the claim; art note and character sheet now say nothing about status.
+- Person check: still none. Disclosure for KDP stays "AI-generated text and images" (Mr P, 15 Dec 2026).
+- ChatGPT vetting: still not in `hq/security/tool-reviews.md`; carried open, not blocking (Mr P's settled facts).

@@ -1,6 +1,7 @@
 # First-book plan: Kinyo and Haraka: The Big Hide
 
 owner: lantern-comics-head-of-operations · date: 2026-12-13 · status: draft plan, G0 approved for HQ (company level)
+update 2026-12-16 (Claude Duet acting as lantern-comics-head-of-operations): G0 greenlit by Mr P 16 Dec ("work on all the books at once"). G1 and G2 APPROVED at HQ. Trim 7 x 10 in confirmed as a KDP premium-colour paperback trim (budget-v1.md). Mr P's 15 Dec creation policy (all parts AI-created, Mr P reviews) closes Decisions 2 and 3 and the G4 "human-made art" dependency. Live status: status.md.
 book: 48 pp full-colour comic, ages 6-8, KDP print-on-demand paperback + Kindle comic. No hardback.
 
 ## Gates

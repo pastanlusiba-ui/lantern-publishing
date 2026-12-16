@@ -77,7 +77,7 @@ No other faces are used. Neither font is installed on the workstation: there is 
 | Fizz bubbles, by manuscript mark | tiny 14 pt · small 17 · bigger 20 · bigger still 23 · BIG 28 Bold · BIGGER 34 Bold · biggest yet 44 Bold (fills the mirror) · smaller 17 · tiny/sleepy 14 | Bubble size follows type size. Caps get +0.04em tracking. Ink on unprinted paper inside the bubble |
 | "I AM THE SUN!" (spread 11) | 36 pt Bold | The only display line in the story |
 | Brave Steps (pp 28-29) | Step names Alegreya SC 500, 20 pt; text 18 / 27 pt | Child-facing |
-| For grown-ups (pp 30-31, 227 words) | 13 / 19.5 pt, ragged right, two pages | Adult reader. The 227 words fit without the cut the Writer offered |
+| For grown-ups (pp 30-31, 263 words in manuscript v3) | 13 / 19.5 pt, ragged right, two pages | Adult reader. Note 16 Dec 2026 (done by Claude Duet acting as lantern-heart-book-designer): v3 adds the safeguarding paragraph; 263 words over two columns of about 6.9 x 7 in at 19.5 pt leading (about 25 lines of 12-13 words a page at 13 pt, roughly 300 words a page; estimate until set in DesignCraft) fit with room. If the set text runs long, drop to 12.5 / 19 pt, never below 12 pt |
 | Copyright page | 9 / 12 pt | Above KDP's 7 pt minimum |
 
 Dyslexia-friendly defaults: left aligned, no underlines, no running all-caps (only the short shouted lines the manuscript writes in caps), no text over busy art.
@@ -147,7 +147,7 @@ Lane 3 asks for pencil and loose wash, a lot of white paper, vignettes rather th
 | 3 | R | Dedication (text TBD; who writes it is Mr P's call), with Fizz peeking from behind the dedication line: a small spot. The first lilac in the book |
 | 4-27 | | Story, spreads 1-12 |
 | 28-29 | spread | Sami's Brave Steps (62 words): five steps in a loose path across the spread, not a grid. Spots of Sami and a small Fizz. A blank space framed by a hand-drawn pencil line for "Draw it", at least 3 x 3 in, on the right page away from the gutter |
-| 30-31 | spread | For grown-ups (227 words). Section label in Alegreya SC 500. One small pencil spot (Grandpa's hands, flower and candle). No links |
+| 30-31 | spread | For grown-ups (263 words, v3). Section label in Alegreya SC 500. One small pencil spot (Grandpa's hands, flower and candle). No links |
 | 32 | L | About Acacia Lantern Heart (Marketer's text, about 60-80 words), **stacked Heart lockup**, a "Sami and Her Feelings" series line only if the name clears at G6 |
 | Inside back cover | | Blank |
 
@@ -211,7 +211,7 @@ Words = story words per spread, Fizz bubble text included (script count of manus
 | 24-25 | spread | 11 Stage | 89 | **G (the only full bleed)** | Left: wings, curtain in a terracotta and mustard wash, 30% tint or paler under text (D2), Sami in **three-quarter side view** patting the tabard pocket so the hand and lilac bump are seen (Fizz 0.3 H, D4); Sami beside the text, never under it. Right: the stage from Sami's side, a friendly audience shown by overlap and value (no blur), a baby at the back, Mama mid-skid at the back door | Narration on calm curtain area left (contrast at least 7:1, or a reserved pale area); "I AM THE SUN!" 36 pt Bold on the calm back wall, right-page upper; "A pair of work shoes…" lower outside right on bare stage floor, no audience figures or Mama in that corner | Three-quarter side view in the wings, back to us on stage; second permitted centred moment not used |
 | 26-27 | spread | 12 Pancakes | 44 | A | Wide vignette by the classroom door, left of centre: Sami between Grandpa and Mama, the bent ray, the pocket lump. The same pancake-stack sign through the window, right | Right page upper; the last exchange at lower outside right, small sleep bubble 14 pt | Three-quarter, squeezed between adults |
 | 28-29 | spread | Sami's Brave Steps | 62 | B (path) | Five spots along a loose path, drawing frame right | Step labels Alegreya SC 500 | — |
-| 30-31 | spread | For grown-ups | 227 | text | One small pencil spot | 13/19.5 pt, two columns, one per page | — |
+| 30-31 | spread | For grown-ups | 263 | text | One small pencil spot | 13/19.5 pt, two columns, one per page | — |
 | 32 | L | About Acacia Lantern Heart | ~70 | — | None or the mark | Stacked lockup | — |
 
 Layout sequence 1-12: A D B C E C A D B F G A. Same-type spreads never sit next to each other.

@@ -1,0 +1,20 @@
+# AI log: The Big Lantern Activity Book
+
+Per `hq/policies/ai-and-rights.md`. One row per AI output kept, and what a person changed. Newest at the bottom.
+
+**Plain summary (16 Dec 2026): every word, puzzle and picture in this book so far was made by AI tools or by scripts that an AI agent wrote. No person has written, drawn, edited or checked any of it yet. Creation policy (Mr P, 15 Dec 2026): all parts AI-created and Mr P reviews everything. KDP disclosure: AI-generated text and images.**
+
+| Date | Part | Tool / who | What it produced | What a person changed |
+|---|---|---|---|---|
+| 2026-12-13 | `drafts/chatgpt-transcript.md`, `manuscript/manuscript-v1-chatgpt.md` | ChatGPT (OpenAI), Mr P's ChatGPT Plus, chat linked in the files | 100-activity plan, instructions, Glim hints, word lists, answers, front pages, self-critique | none |
+| 2026-12-16 | Check of the ChatGPT draft: `build/check_draft.py`, `build/data/check-draft-output.txt`, `reviews/puzzle-check-2026-12-16.md` Part A | Claude (Claude Duet acting as lantern-play-subject-expert; script by lantern-play-it-expert) | independent check by script: totals, instruction length, hints, pattern answers, count and difference limits, word banks, blocklist. Found 6 counts over limit, all 10 spot counts and 6 shadow counts off-concept, FISH inside STARFISH, and a false "How we made this book" | none |
+| 2026-12-16 | `research/g1-brief-v1.md` word list | Claude (lantern-play-subject-expert) | Seaside FISH replaced by ROCK | none |
+| 2026-12-16 | Scripts in `build/` (spec, icons, render, puzzles, blocklist, generate, layout, postcheck, test_all) | Claude (lantern-play-it-expert) | code that makes and checks every puzzle and the PDF | none |
+| 2026-12-16 | All interior art: about 96 line-art pictures and Glim, drawn as vector shapes in `build/icons.py` | Claude (lantern-play-illustrator), code-drawn | original simple line art; Glim is an original firefly, not based on any character | none. Counts as AI-generated art for disclosure |
+| 2026-12-16 | All 100 puzzles and the answer key (`build/data/puzzles.json`) | scripts above, seed 20261216 | mazes, word grids, sudoku, scenes, dots; each proved by its checker | none |
+| 2026-12-16 | `manuscript/manuscript-v2.md` | Claude (lantern-play-writer) | ChatGPT text kept almost word for word; 12 fixes listed at its end (instructions for trace and dots pages, How to use, honest How we made this book, copyright page, certificate) | none |
+| 2026-12-16 | `build/out/Big-Lantern-Activity-Book_Paperback-Interior_KDP.pdf` (120 pp) and `build/out/contact-sheet.png` | `build/layout.py` (Claude, lantern-play-book-designer) | interior layout with Alegreya fonts (SIL OFL, from github.com/google/fonts) | none |
+| 2026-12-16 | `chatgpt-tasks.md`, `art/prompts/chatgpt-image-prompts.md` | Claude (lantern-play-writer, lantern-play-illustrator) | prompts only; nothing sent to ChatGPT | none |
+
+## Which ChatGPT words are in the book
+Kept word for word from the ChatGPT draft (compared by script on 16 Dec 2026): 87 of 100 instructions (13 changed: 10 difference counts, 2 finish-the-picture lines for trace and dots pages, 1 shadow animal), all 10 stop openers, all 10 Glim hints, and most of "How to use this book" (two lines changed). Not kept: the draft's "How we made this book" (rewritten by the Writer to be true). Added by Claude: copyright page, certificate, blank-back line, page labels.

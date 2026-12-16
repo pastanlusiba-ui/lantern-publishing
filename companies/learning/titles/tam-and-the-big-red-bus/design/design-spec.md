@@ -1,8 +1,8 @@
 # Design spec: Tam and the Big Red Bus (Lantern First Readers, Stage 1)
 
-Owner: lantern-learning-book-designer (AI agent). Date: 2026-12-13. Status: draft for the Illustrator (canvas spec) and for G4 layout-fit review; not a gate submission. **v1.1, 2026-12-13:** flatplan and page rules updated after my G4 v1 review of the Illustrator's storyboard (see `G4-submission-v1.md`, Book Designer review).
+Owner: lantern-learning-book-designer (AI agent). Date: 2026-12-13. Status: draft for the Illustrator (canvas spec) and for G4 layout-fit review; not a gate submission. **v1.1, 2026-12-13:** flatplan and page rules updated after my G4 v1 review of the Illustrator's storyboard (see `G4-submission-v1.md`, Book Designer review). **v1.2, 2026-12-16 (done by Claude Duet acting as lantern-learning-book-designer):** Andika set as the recommended default (release 7.000), with the decision left to Mr P (dashboard D-006); explicit rule that decodable text never sits inside the art; acacia replaced by the Nandi flame tree; lion removed from the bus; overprint values corrected to HQ ruling 1; copyright credit wording added; manuscript reference now `manuscript-v3.md`.
 Lane: **Lane 7, Learning** (`hq/standards/2026-12-13-visual-lanes.md`): monoline pen line plus three overprinting spot inks on Paper.
-Sources read: `concept.md`, `plan.md`, `manuscript/manuscript-v2.md` and `story1-6.txt` (the checked text), `budget-draft.md`, `hq/policies/brand.md`, `hq/brand/companies/learning/`, the visual-lanes standard, the `group-design-books-with-designcraft-pdfcraft` skill, the CSO's ArtCraft review and `hq/security/tool-reviews.md`.
+Sources read: `concept.md`, `plan.md`, `manuscript/manuscript-v2.md` (now v3) and `story1-6.txt` (the checked text), `budget-draft.md`, `hq/policies/brand.md`, `hq/brand/companies/learning/`, the visual-lanes standard, the `group-design-books-with-designcraft-pdfcraft` skill, the CSO's ArtCraft review and `hq/security/tool-reviews.md`.
 No app has been opened. This file is the "spec first" step (skill step 1) and stands in for `design/spec.md`.
 
 Status marks: **[KDP checked]** = read on a kdp.amazon.com help page on 2026-12-13 (the fetch tool served stored copies dated 2026-10-26 to 2026-10-28; re-check the same pages at G5 and again at G7). **[TO VERIFY]** = not confirmed.
@@ -41,7 +41,7 @@ All measured from the trim edge. Mirror on left/right pages.
 
 ### The two zones of every story page
 - **Art window:** the top **5.125 in** of the trim, plus 0.125 in bleed at the top and the outside edge (and across the fold on the two planned panorama spreads, 12-13 and 34-35, section 5). Art lives only here.
-- **Text panel:** a band of Paper #FBF6EC across the bottom **3.375 in** of the trim, running into the bottom and outside bleed (and across the fold, so a spread reads as one continuous paper strip). **Same place and size on every story page**, as the lane and the concept require. Art never runs under it. The panel edge is a straight horizontal line; the art window's bottom edge is where art stops, with the lane's 0.2-0.4 mm registration offset allowed on the art side only.
+- **Text panel:** a band of Paper #FBF6EC across the bottom **3.375 in** of the trim, running into the bottom and outside bleed (and across the fold, so a spread reads as one continuous paper strip). **Same place and size on every story page**, as the lane and the concept require. Art never runs under it. The panel edge is a straight horizontal line; the art window's bottom edge is where art stops, with the book's fixed 0.3 mm registration offset allowed on the art side only.
 - Panel size is set by the longest pages: story 4 p6 and story 6 p6 have five lines. Five lines at 26/40 pt plus 0.3 in top padding and 0.45 in bottom margin = 3.33 in. Every other page has 1-4 lines and leaves calm Paper below; the first line always starts on the same baseline, so the child's eye knows where to go.
 
 ---
@@ -50,12 +50,12 @@ All measured from the trim edge. Mirror on left/right pages.
 
 | Use | Face | Licence |
 |---|---|---|
-| Child reading text (stories, word lists, sounds) | **Andika** (SIL), Regular; Bold for story titles only. Default single-storey a and g (do not switch on `ss01`, which gives double-storey forms) | OFL-1.1: https://github.com/silnrsi/font-andika/blob/master/OFL.txt (repo https://github.com/silnrsi/font-andika). Version: 6.2 per https://en.wikipedia.org/wiki/Andika_(typeface) [TO VERIFY current release in FONTLOG] |
+| Child reading text (stories, word lists, sounds) | **Andika** (SIL), Regular; Bold for story titles only. Default single-storey a and g (do not switch on `ss01`, which gives double-storey forms) | OFL-1.1: https://openfontlicense.org (licence text) and https://software.sil.org/andika/ (SIL product page, release **7.000**, 3 June 2025; checked 2026-12-16, see `research/g1-brief-v1.md` section 3). OFL conditions that bite: the font may be embedded in the PDF and ebook; it may not be sold on its own; any modified version may not use the name Andika (we do not modify it) |
 | Grown-up text (copyright, how to use, read-it-again prompts, back matter), cover title | **Alegreya** (Juan Pablo del Peral, HT Fonts), Regular and Bold | OFL-1.1: https://fontsource.org/fonts/alegreya/about; source https://github.com/huertatipografica/Alegreya and https://github.com/googlefonts/Alegreya |
 | Brand line: company and series names, labels | **Alegreya SC 500**, tracking 0.08em, Ink #2F2A25 (`hq/policies/brand.md`) | OFL-1.1: https://fontsource.org/fonts/alegreya-sc/about [TO VERIFY page wording] |
 | Company lockup | supplied files only, text already outlined: `hq/brand/companies/learning/acacia-lantern-learning-{horizontal,stacked}.svg` | brand guide |
 
-**Andika is pending.** It needs the Group Chief Book Designer's agreement (concept, plan, lanes open issue 4) and Mr P if it counts as a body-font change. My Head of Operations should raise it.
+**Andika is the recommended default, and the decision is Mr P's (dashboard D-006).** Everything in this spec is set for Andika. Why: single-storey a and g by default (the shapes children are taught to write), clear b/d/p/q and I/l/1 shapes, made by SIL for beginning readers, free under the OFL with embedding allowed. Until Mr P says yes, it stays a Decisions item, and the Group Chief Book Designer's agreement (lanes open issue 4) goes with it.
 
 **Fallback if Andika is refused: Alegreya Medium (500)**, the approved house body face, so no exception is needed.
 - Size **28 pt / 42 pt** leading (Alegreya's x-height is smaller than Andika's; 28 pt keeps the same apparent size [TO VERIFY with a printed proof]). Panel grows to **3.5 in** and the art window shrinks to 5.0 in; baseline grid 42 pt. Everything else stays.
@@ -111,7 +111,8 @@ The fixed panel is a reading aid, so all the variety goes into the art window, d
 3. **One lead ink per story**, so the six stories feel like six places, inside the fixed five-colour palette: S1 Sun yellow (a sunny room), S2 Hill green (Nan's plot), S3 Bus red (Dad's cap) on yellow sun, S4 Paper and white flour (the quietest, most open pages), S5 Hill green with the town small below, S6 Bus red.
 4. **Scale shifts at the page turn:** wide to close, close to wide; never two same-scale shots in a row inside a story (comics rule borrowed for rhythm).
 5. **Ground plane changes:** flat colour ground, Paper ground (vignette), horizon line, interior wall; at most three background elements per page (lane).
-6. **No letters, numbers or signs anywhere in the art**: newspaper as grey lines, no bus-stop sign at all (shelter roof and bench show the stop; ruled at G4), the bus decoration patterns, stars and a lion only, market stalls by fruit and cloth. G5 re-runs the decodable check on laid-out pages.
+6. **No letters, numbers or signs anywhere in the art**: newspaper as grey lines, no bus-stop sign at all (shelter roof and bench show the stop; ruled at G4), the bus decoration patterns only (stars, wave band, yellow and Paper stripes, rosettes; no lion or any animal), market stalls by fruit and cloth.
+6a. **Decodable text never sits inside the art.** Every word a child reads (story lines, titles, word lists, sounds) is live Andika type in the Paper text panel or on a Paper page, set from `story<n>.txt`. Nothing the child reads is painted, drawn, lettered or baked into a picture, in print or in the ebook. **The picture supports the words:** it shows exactly what that page's lines say, in line order where there are panels, and adds no extra plot, so a child who sounds out the words can check them against the picture. G5 re-runs the decodable check on laid-out pages.
 7. **Colour-blind safety:** Bus red and Hill green are nearly the same lightness (contrast 1.25:1), so a red bus on a green hill (S6 p5) can merge for red-green colour-blind readers. Always separate them with the line ink outline and a strip of Paper or Sun yellow (road, sky), and never use red against green as the only clue to anything.
 
 ---
@@ -129,10 +130,10 @@ Story pages run R-L-R-L-R-L for stories 1, 3, 5 and L-R-L-R-L-R for stories 2, 4
 | 3 | R | Contents; how to use this book | - | none | grown-up text |
 | 4 | L | Sound chart "Sounds in this book" | - | none | faces story 1 p1 |
 | 5 | R | S1 p1 "Tam naps." | 2 + title | W: sunny room, Tam on mat small left, Peg asleep on sill right | lead ink yellow |
-| 6 | L | S1 p2 "Dad taps a pan." | 2 | M: Dad right third, pan by Tam's ear; Peg's eyes pop | sound lines only, no letters |
+| 6 | L | S1 p2 "Dad taps a pan." | 2 | M: Dad right third, pan held a step away at the foot of the mat (never by Tam's ear); Peg's eyes pop | sound lines only, no letters |
 | 7 | R | S1 p3 "Tam is mad." | 2 | C: Tam upright, arms folded, cropped at waist, left third | speaker shown by pose and open mouth; only the speaker's mouth open (agreed at G4) |
 | 8 | L | S1 p4 "Dad sits." | 3 | S3: sits / sips / naps; Tam in doorway in panel 3 | one panel per line |
-| 9 | R | S1 p5 "Tam taps a pan." | 4 | M: Dad upright right; pan and plain tin on a side table by Dad's ear, Tam left tapping each with the wooden spoon (no words on tin) | mirror of p7 (G4: Subject Expert condition 3) |
+| 9 | R | S1 p5 "Tam taps a pan." | 4 | M: Dad upright right; pan and plain tin on a low side table beside the sofa (not by Dad's ear), Tam left tapping each with the wooden spoon (no words on tin) | mirror of p7 (G4: Subject Expert condition 3) |
 | 10 | L | S1 p6 "Nan taps a pan!" | 3 | J: sofa sleepers, Nan big in doorway with the biggest pan, Peg on her shoulder | after turn |
 | 11 | R | Read it again, story 1 | list | Peg spot | |
 | 12 | L | S2 p1 "Nan and Tam dig." | 2 + title | **P (12-13)**: Nan's plot across the spread, sukuma wiki rows; Nan left page, Tam right page | lead ink green; faces 0.5 in from spine |
@@ -150,16 +151,16 @@ Story pages run R-L-R-L-R-L for stories 1, 3, 5 and L-R-L-R-L-R for stories 2, 4
 | 24 | L | S3 p6 "Dad gets the cap." | 4 | J: Dad smug, Peg back on top, Tam laughing small | after turn |
 | 25 | R | Read it again, story 3 | list | Peg spot | |
 | 26 | L | S4 p1 "Nan gets a big bag." | 3 + title | W: Nan's kitchen, Peg on the fridge, plain flour bag | lead: Paper and flour white; no oven |
-| 27 | R | S4 p2 "Tam tips the bag." | 2 | C: flour cloud, Tam's face peeking through; Peg's tail at the table edge | cloud is Paper with line, not a gradient |
+| 27 | R | S4 p2 "Tam tips the bag." | 2 | C: flour cloud, Tam's eyes and cornrows peeking through; Peg's tail at the table edge | cloud is Paper with line, not a gradient |
 | 28 | L | S4 p3 "Peg the hen hops up." | 3 | M: Peg on table pecking; Nan's hand from the edge | |
-| 29 | R | S4 p4 "Peg is a mess." | 3 | S3: Peg / Tam / Nan, each whiter | one portrait per line |
+| 29 | R | S4 p4 "Peg is a mess." | 3 | S3: Peg / Tam / Nan, flour patches building, eyes, brows, nose and mouth always visible (no white mask) | one portrait per line |
 | 30 | L | S4 p5 "Nan and Tam pat the buns." | 3 | V: hands, dough, bun tin on Paper; no hot surface | |
 | 31 | R | S4 p6 "A bun." x3, "A bun?", "No! A hen!" | 5 | J: the bun tin, four cups left to right, three buns then floury Peg as the fourth "bun"; Tam's finger from the right | panel lines 1-4 match cups 1-4 in order; line 5 "No! A hen!" answers the whole row. Writer's fallback "A bun, a bun, a bun." not needed (panel holds 5) |
 | 32 | L | Read it again, story 4 | list | Peg spot | faces S5 p1 |
-| 33 | R | S5 p1 "A big hill!" | 3 + title | W: hill, path, flat-topped acacia at the top; Peg already on Dad's back | lead ink green |
+| 33 | R | S5 p1 "A big hill!" | 3 + title | W: hill, path, Nandi flame tree at the top; Peg already on Dad's back | lead ink green |
 | 34 | L | S5 p2 "Up, up, up." | 4 | **P (34-35)**: the path climbs left to right across the spread; Tam ahead, Dad behind | |
 | 35 | R | S5 p3 "Dad sits on a rock." | 3 | P continued: Dad on rock, right of spine, Peg behind his head | Dad clear of the fold |
-| 36 | L | S5 p4 "Tam tugs Dad up." | 2 | M: Tam leaning back pulling, Dad rising | |
+| 36 | L | S5 p4 "Tam tugs Dad up." | 2 | M: Tam leaning back pulling (speaking), Dad rising, mouth closed | |
 | 37 | R | S5 p5 "Tam gets to the top." | 4 | H: summit from above and behind, town small below (roof blocks, no signs), Tam arms up, Dad bent over, Peg half hidden | question on last line before the turn; relabelled W to H at G4 |
 | 38 | L | S5 p6 "Peg sits on Dad!" | 1 | J: Dad straight, turned away, Peg on his back, Tam pointing | the only one-line page: big Paper area is intended |
 | 39 | R | Read it again, story 5 | list | Peg spot | |
@@ -167,8 +168,8 @@ Story pages run R-L-R-L-R-L for stories 1, 3, 5 and L-R-L-R-L-R for stories 2, 4
 | 41 | R | S6 p2 "Nan gets on." | 3 | C: close on the open front door from the kerb: Nan's foot on the step, Tam holding her hand, Peg hopping up behind; Ken waving through the door; two seated passengers | door and faces 0.5 in from the spine (left edge of this page) |
 | 42 | L | S6 p3 "No, Peg! Get off the bus!" | 3 | M: inside, Peg hopping seat back to Ken, bus parked, doors open | |
 | 43 | R | S6 p4 "Ken runs the bus." | 3 | C: Ken turned round, laughing, Peg on his cap, hands off wheel | |
-| 44 | L | S6 p5 "Ken pops Peg into his cap." | 3 | S3 (2 panels): cap-nest on front seat / bus going up the hill, same acacia | red bus on green hill: keep a Paper road and line between them |
-| 45 | R | S6 p6 "Ken taps." ... "Peg runs the bus!" | 5 | J: market (fruit, cloth, no signs), Peg pecking the horn, Tam and Nan at the door | |
+| 44 | L | S6 p5 "Ken pops Peg into his cap." | 3 | S3 (2 panels): cap-nest on front seat / bus going up the hill, same Nandi flame tree | red bus on green hill: keep a Paper road and line between them |
+| 45 | R | S6 p6 "Ken taps." ... "Peg runs the bus!" | 5 | J: market (fruit, cloth, no signs), Peg pecking the horn, Ken's hand just lifted off it, Tam and Nan standing at the door, Nan holding Tam's hand; only Tam's mouth open | |
 | 46 | L | Read it again, story 6 | list | Peg spot | |
 | 47 | R | "Where is Peg?" answer key (grown-ups) and "Next: Stage 2" | - | small wordless thumbnails | grown-up text |
 | 48 | L | About Acacia Lantern Learning; stacked lockup; final picture: Peg asleep in Ken's cap | - | V | logo on Paper |
@@ -180,8 +181,8 @@ Read-it-again Peg spots: about 1.5 in, in the outside bottom corner of the Paper
 
 ## 6. Colour and print notes
 - **Premium colour, CMYK.** KDP prints four-colour; the "spot inks" are a look, not real spot plates. Each lane ink gets one fixed CMYK recipe, set once in the swatch file and used everywhere [recipes TO VERIFY by soft proof once a checked ICC profile comes through condition-4 intake].
-- **Overprints are drawn, not set as PDF overprint.** Red over yellow (orange) and green over yellow (light green) are made in the art as multiplied colour and flattened. Do not rely on PDF overprint attributes: KDP asks for flattened transparency, and overprint settings can vanish or print differently.
-- **Line ink #262626:** build as black only (about 90% K, no CMY) so a 1.2 pt line cannot mis-register into colour fringes. The lane's 0.2-0.4 mm offset is between line and colour fills, made on purpose in the art.
+- **Overprints are drawn, not set as PDF overprint.** Only two exist (HQ ruling 1 at G4 v1): red over yellow = **#B8290B** and green over yellow = **#49680F**, locked as swatches and made in the art as flat fills, flattened. Red never overprints green; every other colour meeting is a knockout. Do not rely on PDF overprint attributes: KDP asks for flattened transparency, and overprint settings can vanish or print differently.
+- **Line ink #262626:** build as black only (about 90% K, no CMY) so a 1.2 pt line cannot mis-register into colour fringes. The lane's offset is set once for this book at **0.3 mm down and right**, between line and colour fills, made on purpose in the art.
 - **Reading text:** brand Ink #2F2A25 is a four-colour mix. Small type in four colours risks fuzzy edges if plates shift. Proposal: print reading text in a black-dominant Ink build (K plus at most one light tint), or 100% K. Either is a brand-colour question for the Chief Book Designer (open issue 2). Ebook text uses true #2F2A25.
 - **No rich black** on text or lines. Rich black, if ever needed for a large dark area, stays under the 240% working limit.
 - **Paper panel #FBF6EC** prints as a very light tint on white KDP paper (the concept notes the paper is white). Very light tints can band or nearly disappear on digital presses [TO VERIFY with a proof copy, which is cost request 2 in `plan.md`]. If it bands, the fallback is to deepen the panel tint slightly; that needs the Chief Book Designer because Paper is a brand colour.
@@ -194,7 +195,7 @@ Read-it-again Peg spots: about 1.5 in, in the outside bottom corner of the Paper
 | Page | Content |
 |---|---|
 | 1 Title | *Tam and the Big Red Bus* (Alegreya Bold 40 pt), *Six Stories to Sound Out* (Alegreya 18 pt), "Lantern First Readers · Stage 1" (Alegreya SC 500, 0.08em, Ink), stacked Learning lockup at least 25 mm wide with clear space = cap-A height, small vignette of Peg |
-| 2 Copyright | Title, © line and year, Acacia Lantern Learning, an Acacia Lantern Publishing company; ISBN (KDP-assigned or own: [TO VERIFY], Mr P decides); AI disclosure text exactly as Mr P approves it from `ai-log.md`; font credits ("Set in Andika and Alegreya, SIL Open Font License"); phonics source credit if the Expert Researcher confirms the *Letters and Sounds* licence; edition-neutral English note. No QR codes or links |
+| 2 Copyright | Title, © line and year, Acacia Lantern Learning, an Acacia Lantern Publishing company; ISBN (KDP-assigned or own: [TO VERIFY], Mr P decides); AI disclosure text exactly as Mr P approves it from `ai-log.md`; font credits ("Set in Andika and Alegreya, SIL Open Font License"); phonics source credit, confirmed at G1 (Open Government Licence v3.0), optional, wording exactly: "Sound order follows Letters and Sounds Phase Two (DfES, 2007), Crown copyright, Open Government Licence v3.0." Never "validated", "approved" or "matched to" any programme; edition-neutral English note. No QR codes or links |
 | 3 Contents and how to use | Six story titles (Andika) with new sounds per story and page numbers; the "How to use this book" grown-up note from the manuscript |
 | 4 Sound chart | The manuscript's chart; tricky words in dashed boxes |
 | 11, 18, 25, 32, 39, 46 | Read it again pages |
@@ -214,7 +215,7 @@ Built later from the KDP cover calculator template for 48 pp premium colour, whi
 | Barcode area | Back cover, lower right, **2 x 1.2 in** (50.8 x 30.5 mm), white, at least 0.25 in from spine and trim; keep a Paper/white box with no art | [KDP checked] G5HDYGP4BXLX4RUW; lower-right position [TO VERIFY on the template] |
 | Images | 300 ppi, CMYK, at 100% | [KDP checked] |
 
-- **Front:** the big red bus, **pure side-on, facing left** (door side; a three-quarter view would show a number plate, B9; agreed at G4), parked at the stop on a Paper road, filling the lower two-thirds (decoration patterns, stars and a lion: no words, numbers or plates). Tam and Nan at the open front door in the front (left) third; Peg on Ken's cap seen through the cab side window. Nothing on the roof (G3 cliché ruling). Title on a calm Paper or Sun yellow sky area at the top, Alegreya Bold, never on the bus. Series line "Lantern First Readers · Stage 1" in Alegreya SC 500, Ink, 0.08em. **Horizontal Learning lockup** at least 35 mm wide on a Paper area, bottom outside corner, clear space respected. "Ages 4-6" small, near the series line.
+- **Front:** the big red bus, **pure side-on, facing left** (door side; a three-quarter view would show a number plate, B9; agreed at G4), parked at the stop on a Paper road, filling the lower two-thirds (decoration patterns only, stars, wave band, stripes and rosettes, no animals: no words, numbers or plates). Tam and Nan at the open front door in the front (left) third; Peg on Ken's cap seen through the cab side window. Nothing on the roof (G3 cliché ruling). Title on a calm Paper or Sun yellow sky area at the top, Alegreya Bold, never on the bus. Series line "Lantern First Readers · Stage 1" in Alegreya SC 500, Ink, 0.08em. **Horizontal Learning lockup** at least 35 mm wide on a Paper area, bottom outside corner, clear space respected. "Ages 4-6" small, near the series line.
 - **Back:** blurb space (about 60 words, grown-up text, Alegreya 12/17 pt) in the upper half on Paper; a strip "Sounds in this book: s a t p i n m d g o c k ck e u r h b f ff l ll ss" in Andika lowercase (the concept: name the sounds, not a programme); a small wordless picture of Peg; barcode box bottom right; horizontal or mark-alone lantern only if space allows minimum sizes.
 - **Colour:** Bus red leads the front, Sun yellow sky, Hill green ground with a Paper road between red and green (colour-blind rule).
 
@@ -248,7 +249,7 @@ Built later from the KDP cover calculator template for 48 pp premium colour, whi
 - Finance: confirm large-trim premium colour print cost at 48 pp (`budget-draft.md` was from memory).
 
 ## 12. Open issues (for my Head of Operations)
-1. **Andika** needs the Group Chief Book Designer's agreement (and Mr P if treated as a body-font change). Fallback specified: Alegreya Medium 28/42 pt, panel 3.5 in.
+1. **Andika** is the recommended default; the decision is Mr P's (dashboard D-006), with the Group Chief Book Designer's agreement. Fallback specified: Alegreya Medium 28/42 pt, panel 3.5 in.
 2. **Reading-text black:** print in 100% K or a black-dominant Ink build instead of four-colour #2F2A25? Brand-colour question for the Chief Book Designer.
 3. ~~Speech bubbles~~ **Closed at G4 v1:** no bubbles; speech in the panel (section 11).
 4. **Paper panel tint** may band on white paper; only a proof copy (cost request 2, Mr P) settles it.

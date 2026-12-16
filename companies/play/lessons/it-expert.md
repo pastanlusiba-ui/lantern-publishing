@@ -1,0 +1,3 @@
+## 2026-12-16 Big Lantern Activity Book: generators, solvers, after-layout checks (done by Claude Duet acting as lantern-play-it-expert)
+- Worked: Checking the printed PDF, not just the data, found a real fault (a tree added where a building was removed) that the data check had passed. Negative tests (break each puzzle on purpose) proved the checkers catch errors.
+- Next time: Write the script review and get CITO/CSO approval before the first run on real content, then freeze hashes; I ran first and had to re-run from frozen versions to repair the order. Compare panels by answer-key places, not by connected areas: pixel rounding split and merged areas.

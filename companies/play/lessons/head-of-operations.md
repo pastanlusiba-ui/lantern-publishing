@@ -4,3 +4,7 @@
 - Worked: checking the submission's arithmetic myself (page plan 4+100+16, activity counts = 100) before approving; turning open issues into tracked conditions in plan.md instead of returning a sound G0; putting the script approval (CITO + CSO) in the gate table as its own row so it cannot be missed; one table per file kept both files under 600 words.
 - Returned / went wrong: no reviewer feedback yet. Step 3 (budget, marketing outline) did not run, so G2 and G6 inputs are next tasks, not inputs. Spotted that one-sided colouring pages add blank backs not counted in the 120-page plan; caught by the HoO, not the producer.
 - Next time: start every review with the gate row (who must have approved) and a numbers check; flag selling points in research that the team cannot deliver; ask for budget and marketing drafts before the HoO plan so dates and prices are real.
+
+## 2026-12-16 Big Lantern Activity Book: G1-G5 in one day (done by Claude Duet acting as lantern-play-head-of-operations)
+- Worked: Running the gates in order with each role's file read first kept the paperwork honest and each fix traceable.
+- Next time: Keep a running list of Mr P decisions in status.md from the first gate rather than collecting them at the end.

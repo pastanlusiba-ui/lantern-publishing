@@ -6,5 +6,12 @@
 | 2026-12-13 | concept.md, sample script p 9 | lantern-comics-subject-expert (Claude, AI) | concept, outline, characters, sample panels | none yet: needs Mr P review |
 | 2026-12-13 | manuscript-v1-chatgpt.md (full script pp5-42, back matter pp43-48, self-critique); full text in drafts/chatgpt-transcript.md | ChatGPT (Mr P's ChatGPT Plus), chat https://chatgpt.com/c/6b1e44fd-4b84-83ea-96c3-de160e624b7d | complete comic script, back matter, ChatGPT's own checks | none yet: needs Mr P review; saved file matches transcript line for line |
 | 2026-12-13 | research/fact-check-v1.md; manuscript/manuscript-v1.md (5 minimal fact fixes) | lantern-comics-researcher (Claude, AI) | fact-check table, mechanical balloon count (no breaches), corrected copy | none yet |
+| 2026-12-16 | Independent check of ChatGPT text already in the folder (manuscript-v1-chatgpt.md, its back matter and its own "source" list) | lantern-comics-researcher (done by Claude Duet) | g1-brief-v1.md: every fact the script uses re-checked against primary sources; ChatGPT's sources treated as leads only; v1 word count re-run by line parser (943 story words, matches fact-check-v1) | n/a (no text changed) |
+| 2026-12-16 | drafts/v0-chatgpt.md | lantern-comics-head-of-operations (done by Claude Duet) | exact copy of manuscript/manuscript-v1-chatgpt.md at the path voice-lanes section 1 sets for new titles | none |
+| 2026-12-16 | concept.md fact wording (learning hook, Ch 3 beat, setting, beliefs, proverb punctuation) | lantern-comics-subject-expert (done by Claude Duet) | small fact fixes to match G1 | none yet: needs Mr P review |
+| 2026-12-16 | manuscript/revision-plan-v2.md; chatgpt-tasks.md task 1 (prompt for script v2, embeds v1 text) | lantern-comics-writer (done by Claude Duet) | plan and prompt only; no story text written by Claude | n/a |
+| 2026-12-16 | art/character-sheets.md; art/prompts/chatgpt-image-prompts.md (model sheets, style frame, cover) | lantern-comics-illustrator (done by Claude Duet) | written specs and prompts; no images made | n/a |
+
+AI disclosure for KDP (Mr P's 15 Dec creation policy): text AI-generated; images AI-generated, cover included.
 
 No images made yet.

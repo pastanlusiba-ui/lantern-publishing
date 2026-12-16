@@ -45,3 +45,11 @@ House agents and existing AI tools, KDP free ISBN, print on demand, no ads or pa
 4. **Unfair or obvious puzzle.** Mitigation: cold-read test before G3 approval.
 5. **Name collision** for "The Rooftop Detectives". Check before G6.
 6. **AI-made book complaints** from parents. Mitigation: human creative pass (decision 2) and honest disclosure.
+
+## Update 16 Dec 2026 (done by Claude Duet acting as lantern-stories-head-of-operations)
+- **G0:** greenlit by Mr P, 16 Dec 2026: "work on all the books at once". Creation policy (Mr P, 15 Dec 2026): all parts AI-created, Mr P reviews; KDP disclosure: AI-generated text and images. Spend: $0; any cost is a Decisions item.
+- **G1 APPROVED** (HQ Chief Researcher) and **G2 APPROVED** (HQ CFO), 16 Dec. See `status.md`.
+- **Concept facts superseded by the G1 brief:** the monkeys are vervets, not Sykes'; jacaranda is green in August (no purple); mangoes are out of season in August (frozen pulp); Zee lives on the 6th (top) floor; August is cool and cloudy.
+- **Outline:** `outline/outline-v1.md` approved by the Subject Expert; book 2 working title in `outline/book2-outline-v1.md` (closes risk "book 2 outline by G6" in draft; Mr P to accept the title).
+- **Conditions added:** (1) child cold-read testers, if Mr P approves them: children 8-12 from his family or friends, a parent present, no names, ages or photos stored in any file; (2) re-check KDP print costs and royalty bands on live pages at G7; (3) roof only with Cucu, in daylight, away from the edge, in text and art.
+- **Decisions added (see status.md):** Kenyan reader; cold-read testers; proof copy; KDP Select; Amazon title search; book 2 title.
