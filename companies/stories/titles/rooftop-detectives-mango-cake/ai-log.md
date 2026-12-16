@@ -121,3 +121,6 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - After edits: 2,068 words (target 2,200, within 10%), 177 sentences, average 11.7, 0 over 25, 119 paragraphs, 0 dashes, 0 brackets, last line ‘Tom unfolded it. ‘Zee? We’ve got another one.’’.
 - Beats: flag SORRY AND THANK YOU, FROM KEVIN (Tom's idea, Kevin's writing); exactly enough chairs from Zee's diagram; speeches; committee thanks Mr Kamau by name and all clap; Mr Odhiambo says his cake is bought, withdraws it, it goes first from the sharing table; judges Mr Patel and Mrs Wambui give Most Dramatic Cake; handshake then icing argument; Kevin asks before filming, checks with his mum, asks adults, thanks everyone by name, mum checks before posting; Tom makes himself Deputy Detective with no vote; Zee finishes the case record and leaves blank pages; FOR THE DETECTIVES note under the lift door; Rule 13 then the hook. All PASS. Mama Njeri is an existing resident (ch3).
 - Verdict: KEEP (edited). The full manuscript is now drafted: chapters 1 to 13 and the clue page.
+
+## 2026-12-16 G4 art started (done by Claude Duet acting as lantern-stories-illustrator)
+- Sent the STYLE block and MS-ZEE from art/prompts/chatgpt-image-prompts.md in the same chat (one chat per book). Waiting.

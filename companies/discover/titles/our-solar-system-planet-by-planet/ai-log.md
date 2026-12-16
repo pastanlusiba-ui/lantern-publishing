@@ -90,3 +90,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Moon disc: dark maria upper left and upper right of centre, rayed crater at lower centre where Tycho sits, rayed crater at left centre where Copernicus sits. Plausible near side. Disc and strip sit right of the fold band (strip starts at about 54% of the width); strip right edge about 4% from the edge, inside the safe area.
 - Bootprint pictogram bottom left; calm areas plain. No text, faces or glow.
 - Verdict: KEEP. Downloaded to Mr P's Downloads as solar-S6-v1.png. Spread 7 Mars sent.
+
+## 2026-12-16 Spread 7 Mars v1 check (done by Claude Duet acting as lantern-discover-illustrator)
+- Mars disc whole, right of the fold band (about 55% to 89% of the width); polar cap at top; Valles Marineris canyon and dark patches drawn; lit from the left with halftone on the right. Bicycle pictogram bottom left. Calm areas plain.
+- Fact fault: the Olympus Mons inset has a blue sky. The Martian daytime sky is dusty butterscotch (NASA Mars pages); blue shows only near sunset. A children's science book must not teach a blue Mars sky.
+- Verdict: RETURN (1 change: make the inset sky pale ochre, keep everything else). Fix sent.
