@@ -2,6 +2,8 @@
 
 **By:** Marketer, Acacia Lantern Play | **Date:** 2026-12-13 | **Status:** DRAFT for Head of Operations. Nothing sent or posted.
 
+> **Superseded 16 Dec 2026:** the title options and blurb below are replaced by kdp-metadata.md (G6). Do not copy them.
+
 ## Positioning
 A screen-free puzzle trip around the world for ages 4-8: every page shows its level, and every answer is proved correct.
 

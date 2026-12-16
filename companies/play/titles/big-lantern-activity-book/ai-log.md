@@ -38,3 +38,6 @@ Kept word for word from the ChatGPT draft (compared by script on 16 Dec 2026): 8
 - Ink bounds: left 55.7%, right margin 12.1%, top 11.5%, bottom 72% empty. Lower-right barcode area (14% x 27%) empty. Background #FCF5EB against the front's #FBF3EB: same within two levels, fine for the wrap.
 - Dotted trail runs left from Glim, as briefed.
 - Verdict: KEEP. Downloaded as activity-COVER-BACK-v1.png. Next: wrap cover build once the files are in Drive; spine width still needs the live KDP calculator.
+
+## 2026-12-16 KDP listing text check (done by Claude Duet acting as lantern-play-marketer)
+- ChatGPT drafted subtitles, description, 7 keywords, 2 browse paths, 4 social posts and a teachers' note. Checked against manuscript-v2 (all ten stops and every puzzle kind match) and budget-v1 (8.5 x 11, 120 pp, black ink). Two keywords changed (geography to habitat; travel to answer key) because they overclaimed. Result in kdp-metadata.md. KEEP with those changes.

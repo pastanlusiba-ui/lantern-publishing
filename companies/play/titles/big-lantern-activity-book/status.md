@@ -13,8 +13,8 @@ Updated 2026-12-16 by Claude Duet acting as lantern-play-head-of-operations (aft
 | G3 Manuscript | APPROVED (HQ Chief Writer, Chief Subject Expert) | G3-submission-v1.md, manuscript/manuscript-v2.md | 2026-12-16 |
 | G4 Characters and storyboard | APPROVED WITH CONDITIONS (HQ Chief Illustrator) | G4-submission-v1.md, design/flatplan.md | 2026-12-16 |
 | G5 Final art and layout (interior) | APPROVED WITH CONDITIONS (HQ Chief Illustrator, Chief Book Designer). G5 fixes 16 Dec: dot numbers 11.5 pt, closing line removed (last number shares dot 1), answer-key labels clear; HoO APPROVED FOR HQ, Chief Book Designer APPROVED (conditions 1-2 closed; 3 black lockup and 4 KDP previewer/proof still open) | G5-submission-v1.md (G5 fixes addendum), design/preflight-2026-12-16.md, design/g5-fix-renders/ | 2026-12-16 |
-| Cover | NOT STARTED: prompts and spine maths ready; coordinator makes art and wrap | art/prompts/chatgpt-image-prompts.md | |
-| G6 Launch plan and metadata | NOT STARTED (marketing-outline.md is the 13 Dec preview) | | |
+| Cover | Art KEPT (front v2, back v1, 16 Dec); wrap PDF waits on the PNGs in Drive and the live KDP spine check (0.27024 in expected) | ai-log.md, art/prompts/chatgpt-image-prompts.md | 2026-12-16 |
+| G6 Launch plan and metadata | APPROVED (HQ CMO, 2 conditions; condition 1 done) | G6-submission-v1.md, kdp-metadata.md | 2026-12-16 |
 | G7 KDP draft | NOT STARTED: KDP weekly new-title limit until Sun 20 Dec 2026 03:00 Kampala time; Mr P uploads | | |
 
 Final files: `build/out/Big-Lantern-Activity-Book_Paperback-Interior_KDP.pdf` (120 pp) and `build/out/contact-sheet.png`. Paperback only; no Kindle edition.
