@@ -14,3 +14,8 @@
 - Worked: the tradition list from G0 (no stable, kings, donkey, innkeeper as fact; Jewish setting) turned the art check into a yes or no for each picture.
 - Returned / went wrong: G3, G4 and G5 company reviews were all written after the fact, by the same AI that made the work.
 - Next time: review each batch of pages as it is made, not at the end.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.
