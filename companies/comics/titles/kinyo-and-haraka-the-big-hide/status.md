@@ -8,7 +8,7 @@ Updated 2026-12-16 (G3 approved) by Claude Duet acting as lantern-comics-head-of
 | G1 Research | APPROVED (HQ Chief Researcher); re-check captions against G1 section 8 at G3 and G5 | G1-submission-v1.md | 2026-12-16 |
 | G2 Budget | APPROVED (HQ CFO): 7 x 10 in, 48 pp premium colour; $10.99 / £8.99 / €10.99; Kindle $4.99 at 70% if file 12 MB or less; $0 cash; re-check on the KDP pricing screen at G7 | G2-submission-v1.md | 2026-12-16 |
 | G3 Script | APPROVED at HQ (Chief Writer, Chief Subject Expert): 1,609 words, checks in the submission | G3-submission-v1.md, manuscript/manuscript-v2.md | 2026-12-16 |
-| G4 Characters and storyboard | PREP ONLY: art/character-sheets.md; model sheet, style frame and cover prompts in art/prompts/chatgpt-image-prompts.md. Page prompts and storyboard wait for v2 | | |
+| G4 Characters and storyboard | IN PROGRESS (16 Dec): MS-KINYO-1 sent in the book's ChatGPT chat. Prep: art/character-sheets.md; model sheet, style frame and cover prompts in art/prompts/chatgpt-image-prompts.md. Page prompts and storyboard wait for v2 | | |
 | G5-G7 | not started | | |
 
 Waiting on the coordinator (ChatGPT, Mr P's Chrome):

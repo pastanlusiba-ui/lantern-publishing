@@ -20,3 +20,6 @@ No images made yet.
 - Asked in Mr P's ChatGPT, in a new chat used only for this book ("Kinyo and Haraka: The Big Hide - Acacia Lantern"), with the task 1 prompt from chatgpt-tasks.md attached word for word as kinyo-task1.txt. Reply saved word for word as manuscript/v2-chatgpt.md.
 - Checked myself with a line parser (not ChatGPT's tables): 1,609 story words; all pages within 5 of target; panel, balloon and word limits met; no dashes or banned words; every caption matches G1 section 8 word for word; proverb exact in all places; safety lines present.
 - One fault found: p31 kept two version 1 balloons (both counting lines). Fixed by me in manuscript/manuscript-v2.md ("Sixteen, seventeen..." to "Seventeen, eighteen..."). ChatGPT's count was 1,608; mine is 1,609.
+
+### 2026-12-16, G4 art started (done by Claude Duet acting as lantern-comics-illustrator)
+- An art slot opened (Worry Came Too now waits for Mr P). Sent MS-KINYO-1 in the book's own ChatGPT chat, with the shared STYLE, PALETTE, KINYO and AVOID blocks pasted in word for word from art/prompts/chatgpt-image-prompts.md.

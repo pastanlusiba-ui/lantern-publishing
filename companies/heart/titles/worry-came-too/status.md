@@ -10,7 +10,7 @@ Updated 2026-12-16 by Claude Duet acting as lantern-heart-head-of-operations.
 | G1 Research | APPROVED (HQ Chief Researcher) | G1-submission-v1.md, research/g1-brief-v1.md | 2026-12-16 |
 | G2 Budget | APPROVED (HQ CFO). Paperback $10.99 / £8.99 / €10.99 at 60%; ebook $4.99 / £3.99 / €4.99 at 70%; spend $0 | G2-submission-v1.md, budget-v1.md | 2026-12-16 |
 | G3 Manuscript | APPROVED v3 (HQ Chief Writer, Chief Subject Expert). 741 story words by script | G3-submission-v3.md, manuscript/manuscript-v3.md | 2026-12-16 |
-| G4 Characters and storyboard | APPROVED AS DRAFT v2 (plan in words). Written conditions closed 16 Dec; image prompts written; waits on images (HQ-5 re-review as v3) | G4-submission-v2.md, art/prompts/chatgpt-image-prompts.md | 2026-12-16 |
+| G4 Characters and storyboard | APPROVED AS DRAFT v2 (plan in words). Written conditions closed 16 Dec; image prompts written; model sheets MS-SAMI, MS-FIZZ, MS-GRANDPA, MS-MAMA, MS-SUPPORT, MS-CLASS and the HEADS skin test made and checked (ai-log.md); HEADS v2 approved by the Subject Expert, waits for Mr P; style frame, cover and pages not started | G4-submission-v2.md, art/prompts/chatgpt-image-prompts.md | 2026-12-16 |
 | G5 Final art and layout | Not started (needs images) | | |
 | G6 Launch plan and metadata | Not started | | |
 | G7 KDP drafts | Not started. KDP weekly new-title limit reached until Sun 20 Dec 2026 03:00 Kampala time | | |
@@ -26,4 +26,4 @@ Open for Mr P (decisions):
 
 Waiting on the coordinator in ChatGPT: images, in the order in art/prompts/chatgpt-image-prompts.md (SETUP, MS-SAMI, MS-FIZZ, stop for the Whatifs check, then the rest). No text task: chatgpt-tasks.md not needed.
 
-Next step: coordinator makes MS-SAMI and MS-FIZZ; Mr P does the Whatifs check; then the remaining model sheets, HEADS and SF; Subject Expert, Book Designer and Head of Operations review them as G4 v3, then the HQ Chief Illustrator.
+Next step (16 Dec, later): Mr P approves the skin on worry-HEADS-v2.png (in his Downloads; move to Drive 06 Art from ChatGPT) and does the Whatifs check; then SF (spread 5), cover and pages in the book's ChatGPT chat; Subject Expert, Book Designer and Head of Operations review them as G4 v3, then the HQ Chief Illustrator.
