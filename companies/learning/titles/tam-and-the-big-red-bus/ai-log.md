@@ -29,3 +29,7 @@ All parts (text, art, layout, cover) are AI-created and Mr P reviews everything 
 ## Draft KDP disclosure line (13 Dec, superseded)
 "Text: AI-generated (written by an AI writing agent and checked by a phonics script), then reviewed and edited by [person, role] before publication."
 As things stand no person has written or edited the text, so under KDP's rules the text must be disclosed as AI-generated. KDP says text stays AI-generated even if a person substantially edits it afterwards; only a text a person writes afresh (with AI as a helper) avoids disclosure. That is Mr P's call. Art disclosure is not yet decided (G0 open issue 5).
+
+### 2026-12-16, MS-TAM (done by Claude Duet acting as lantern-learning-illustrator)
+- New ChatGPT chat in Mr P's Chrome, used only for this book ("Tam and the Big Red Bus - Acacia Lantern"). Sent STYLE and MS-TAM word for word as one attached file (tam-task1.txt). Image 1 came back 3:2, 1536 x 1024 px (the largest ChatGPT gave).
+- My check: flat colour, one even charcoal outline, red top with one cream band, green knee shorts, black one-strap sandals, small eyes with no shine, five expressions as asked, no letters. FAIL: more than five cornrows in the back view and more than five braids and ten beads; the slight out-of-register colour offset is missing. Sent a fix for those two only.

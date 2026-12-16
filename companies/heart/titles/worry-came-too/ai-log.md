@@ -50,3 +50,7 @@ Five short lines across 12 spreads and the back matter: inside the voice-lanes l
 
 ### Disclosure (settled 15 Dec 2026 by Mr P)
 All parts (text, art, layout, cover) are AI-created; Mr P reviews everything. KDP AI disclosure: **AI-generated text: Yes; AI-generated images: Yes.** The draft line above ("reviewed and edited by NAME") is replaced by Mr P's wording at G7.
+
+### 2026-12-16, MS-SAMI (done by Claude Duet acting as lantern-heart-illustrator)
+- New ChatGPT chat in Mr P's Chrome, used only for this book ("Worry Came Too - Acacia Lantern"). Sent SETUP and MS-SAMI word for word as one attached file (worry-task1.txt). Image 1 came back square, 1254 x 1254 px.
+- My check: pencil-and-wash look, palette, terracotta top, blue-grey trousers, white sneakers with terracotta laces, two loosely gathered puffs with terracotta bands, about 5 head-heights with grid, mole under her left eye in the four standing views. FAIL on two heads in the bottom row: mole on the wrong cheek (head 2) and on the chin (head 3); head 1 reads cross, not confident. Sent the fix line for those only.
