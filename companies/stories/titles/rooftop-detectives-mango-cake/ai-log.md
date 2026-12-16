@@ -152,4 +152,4 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 ## 16 Dec 2026, MS-ADULTS v1 (done by Claude Duet acting as lantern-stories-illustrator)
 - Check: Mrs Achieng' round and strong, headscarf, short-sleeved dress, apron with white-cut chickens, proud smile; Mr Odhiambo tall and thin, jumper over collared shirt, small moustache, upright; Mr Kamau peaked cap, epaulettes, keys on belt, pen in pocket, calm and courteous, no weapon or baton; Kevin lanky, hoodie, ring light on a mini tripod, plus a nervous head study. All four have carved mid-to-dark skin; no caricature, logos or phone brands.
 - ChatGPT said Kevin's trainers came out dark; on my look they are mostly white with dark laces and soles. Fine.
-- Verdict: KEEP. Saved as rooftop-MS-ADULTS-v1.png. MS-MONKEY sent.
+- Verdict: KEEP. Saved as rooftop-MS-ADULTS-v1.png. MS-MONKEY typed into the chat but not sent: Chrome disconnected before the send.

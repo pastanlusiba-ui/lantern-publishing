@@ -13,10 +13,10 @@ Status at 16 Dec 2026, about 20:45 Kampala. **Nothing has been published. No mon
 | 1 | Hippo Goes to Bed at Breakfast | Picture Books | G4 v2 APPROVED at HQ with conditions; all art made | Not started (limit) | [06](https://drive.google.com/drive/folders/1lOniS872m9gUJ1LIn41ac7Q-thpTrZJr) |
 | 2 | Worry Came Too | Heart | G4 in progress; paused for Mr P (skin test, D-028) | Not started | [07](https://drive.google.com/drive/folders/10KjtUPsQXvOJUbqscCsEYAPBnagdhimy) |
 | 3 | Tam and the Big Red Bus | Learning | G4 v2: model sheets, style frame, covers made; HOLD for Mr P (D-036) | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
-| 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 art: spreads 1-7 kept, 8 drawing | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
-| 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: model sheets kept, side cast drawing | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
+| 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 art: spreads 1-13 kept, 14 waiting to send | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
+| 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: model sheets and side cast kept, style frame redrawing | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
 | 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover front and back kept; wrap build next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
-| 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 art: Zee kept, Tom drawing | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
+| 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 art: Zee, Tom, Cucu, adults kept; monkeys waiting to send | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
 
 Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 
@@ -25,20 +25,20 @@ Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 - **Hippo:** G1 APPROVED (HQ Chief Researcher). G2 APPROVED (HQ CFO). G3 v3 APPROVED at HQ (449 words). G4 v2 APPROVED at HQ with conditions (Subject Expert, Book Designer, Head of Operations APPROVED FOR HQ, HQ Chief Illustrator); all spreads, cover and back made and checked; S12 and BACK tiptoe pose provisional for Mr P.
 - **Worry Came Too:** G1, G2, G3 v3 APPROVED at HQ (741 words). G4 v2 written plan approved as draft; model sheets and the HEADS skin test made and checked; HEADS v2 approved by the Subject Expert, waits for Mr P.
 - **Tam:** G1, G2, G3 v3 APPROVED at HQ; decodable check PASS on all 6 stories. G4 v2 written package approved; model sheets, face and head-swap tests, SF-45 v2 and covers made; Head of Operations HOLD for Mr P's review and D-036.
-- **Our Solar System:** G1 APPROVED (149 fact lines). G2 APPROVED. G3 v2 APPROVED at HQ (rewrite checked line by line against G1). G4 written plan APPROVED FOR HQ; art: model sheets, style frame, cover, spreads 1-7 kept (spread 7 returned once: Mars sky fixed to butterscotch).
-- **Kinyo and Haraka:** G1, G2 APPROVED. G3 APPROVED at HQ (1,609 words). G4 art: MS-KINYO, MS-HARAKA, pincer-feet and size sheets kept.
+- **Our Solar System:** G1 APPROVED (149 fact lines). G2 APPROVED. G3 v2 APPROVED at HQ (rewrite checked line by line against G1). G4 written plan APPROVED FOR HQ; art: model sheets, style frame, cover, spreads 1-13 kept (7 and 10 returned once each; 13 needs a G5 disc-size fix for "to scale").
+- **Kinyo and Haraka:** G1, G2 APPROVED. G3 APPROVED at HQ (1,609 words). G4 art: MS-KINYO, MS-HARAKA, pincer-feet, size and side-cast sheets kept; style frame returned for feet and eyes.
 - **Activity Book:** G1-G5 APPROVED. G6 APPROVED (HQ Chief Marketing Officer, condition 1 done): title, subtitle, imprint Acacia Lantern Play, AI disclosure, prices $9.99 / £8.99 / €9.99, 166-word description, 7 keywords. Cover front v2 and back v1 kept.
-- **Rooftop Detectives:** G1, G2 APPROVED. G3 v1 APPROVED with conditions at HQ: 13 chapters plus clue page, 30,623 words, 0 sentences over 25 words, every clue placed before the clue page. G4 art: style set, MS-ZEE kept.
+- **Rooftop Detectives:** G1, G2 APPROVED. G3 v1 APPROVED with conditions at HQ: 13 chapters plus clue page, 30,623 words, 0 sentences over 25 words, every clue placed before the clue page. G4 art: style set; MS-ZEE, MS-TOM v2, MS-CUCU, MS-ADULTS kept.
 
 ## Pictures made today (all in Mr P's Mac Downloads, waiting to go into Drive)
 
 - Hippo: every model sheet, style frame, cover, back and all spreads (hippo-*.png).
 - Worry: model sheets and worry-HEADS-v2.png.
 - Tam: model sheets, face and head-swap tests, SF-45 v2, cover front v3, back spot (tam-*.png).
-- Solar: model sheets, style frame, cover, spreads 1-7 (solar-*.png, spread 7 is solar-S7-v2.png).
-- Kinyo: MS-KINYO, MS-HARAKA, pincer feet, size sheet (kinyo-*.png).
+- Solar: model sheets, style frame, cover, spreads 1-13 (solar-*.png; spreads 7 and 10 are the v2 files).
+- Kinyo: MS-KINYO, MS-HARAKA, pincer feet, size sheet, side cast (kinyo-*.png).
 - Activity: activity-COVER-FRONT-v2.png, activity-COVER-BACK-v1.png.
-- Rooftop: rooftop-MS-ZEE-v1.png.
+- Rooftop: rooftop-MS-ZEE-v1, MS-TOM-v2, MS-CUCU-v1, MS-ADULTS-v1.
 
 Each check is in that title's ai-log.md.
 
@@ -89,7 +89,7 @@ Rooftop Detectives
 - Hippo: once its PNGs are in Drive, G5 (palette lock, upscale, layout, builds), then G6.
 - Worry Came Too: after Mr P's skin approval, style frame, cover and pages in its chat; G4 v3.
 - Tam: after Mr P's review and D-036, the 6 story spreads; G4 v2 to the HQ Chief Illustrator.
-- Our Solar System: spreads 8-20 and SP1-SP2 in its chat; G4 to the HQ Chief Illustrator.
-- Kinyo: side-cast sheet, style frame, cover, then page art.
+- Our Solar System: send the spread 14 prompt already typed in its chat, then spreads 15-20 and SP1-SP2; G4 to the HQ Chief Illustrator.
+- Kinyo: check the style frame retry, then cover, then page art (ants no longer than Kinyo's eye).
 - Activity Book: full-wrap cover once the cover PNGs are in Drive; KDP draft after 20 Dec.
-- Rooftop: Tom, Cucu, adults, monkey, rooftop, cover, 13 chapter heads; G4 submission.
+- Rooftop: send the monkey prompt already typed in its chat, then rooftop location, cover, 13 chapter heads; G4 submission.
