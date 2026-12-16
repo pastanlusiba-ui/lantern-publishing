@@ -62,3 +62,7 @@ All parts (text, art, layout, cover) are AI-created; Mr P reviews everything. KD
 - MS-FIZZ image 2: Sami's head now about three times as wide as each Fizz; every other check still passes. PASS. Saved as worry-MS-FIZZ.png (1254x1254, blob 1839823).
 - Stop point in the prompt order: Mr P compares the Fizz sheet with The Whatifs before Fizz is approved (G4 HQ-4). Carried to Mr P's list; drawing the other model sheets goes on, because that check can only change Fizz. MS-GRANDPA sent.
 - MS-GRANDPA: deep brown skin, grey coily hair receding, grey beard and brows, round glasses low on the nose, mustard three-button cardigan over a white collared shirt, blue-grey trousers, grey slippers; front, three-quarter, side, back, sitting on a low edge with knees high; 7 head-height grid; microphone hand, over the glasses, listening, nod with glasses up, proud smile; never worried; watercolour and pencil; no lilac, no letters. PASS. Saved as worry-MS-GRANDPA.png (1254x1254, blob 2588764). MS-MAMA sent.
+
+## 2026-12-16 MS-MAMA (done by Claude Duet acting as lantern-heart-illustrator)
+- Checked: box braids drawn as segmented ropes in a loose low ponytail, grid parts at the back, blue-grey tunic with a chest pocket, blank lanyard card, terracotta bag on her left shoulder in all four views, five expressions (laugh, smile, startled "wait", sigh, self-hug), no dark circles, no lilac, no letters. The sigh puff is a small mark with no letters. PASS.
+- Saved as worry-MS-MAMA.png (blob 2525131) to Mr P's Downloads. Sent MS-SUPPORT next.

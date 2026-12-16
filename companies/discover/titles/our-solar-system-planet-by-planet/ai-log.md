@@ -29,3 +29,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 
 ### 2026-12-16, art starts (done by Claude Duet acting as lantern-discover-illustrator)
 - Hippo's art is finished, so an art slot opened (three books in art at once: Worry, Tam, Solar). P1 people model sheet sent in this book's own ChatGPT chat, word for word from art/prompts/chatgpt-image-prompts.md.
+
+## 2026-12-16 P1 people sheet (done by Claude Duet acting as lantern-discover-illustrator)
+- Checked: faceless round heads (Figure A shows only the round glasses, as asked), mitten hands, straight tapered limbs; Figure A child with deep brown skin, rounded afro, ochre top, ice-blue trousers, rust sneakers; Figure C child in a manual wheelchair with two large spoked wheels, small front wheels and footrest, wheels on the ground; Figure D adult with deepest brown skin, locs tied back, navy jacket with cream outline, ochre scarf. Row 1 four views each, row 2 five poses each. Halftone on the side away from the light, palette only, no text.
+- Fault: ChatGPT repeated row 2 as a third row, cut off at the bottom. Harmless for a reference sheet; only rows 1 and 2 are used. PASS with that note.
+- Saved as solar-P1.png (blob 1815687). Sent P2 (planet reference sheet) next.
