@@ -22,3 +22,8 @@
 - Worked: checking each picture against fact-check-v1 one animal at a time; checking every pictogram action is on a rug.
 - Returned / went wrong: small species details slip in generated art (kangaroo muzzle stripe, orangutan face colour, map placement).
 - Next time: put the two or three tell-tale species marks into each art prompt, and check the map last against the range list.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.

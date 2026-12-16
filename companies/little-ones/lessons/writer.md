@@ -25,3 +25,8 @@
 - Worked: asking ChatGPT for a critique only (no rewrite), then checking each point against the text by script; one claim was wrong (14-15 pattern), one already fixed, one useful (seated grown-up).
 - Returned / went wrong: the v2 ai-log missed 'I do.', a kept v0 line and a near-keep; tracing each line back to v0 line numbers found them.
 - Next time: when a reviewer suggests a line, grep v0 for it before crediting it, and keep v0 line numbers in the ai-log.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Titling books 1-3 and leaving later books as premises kept the list honest and quick.
+- Returned / went wrong: Several first titles clashed with existing books once searched.
+- Next time: Search each working title before it goes in the table, not after.

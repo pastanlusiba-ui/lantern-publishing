@@ -8,3 +8,8 @@
 - Worked: re-ran every royalty sum in Python; took the higher large-trim print cost where KDP Help pages conflicted; corrected the draft's regular-trim cost and old ebook ceiling.
 - Returned / went wrong: the live in-account calculator needs Mr P's sign-in, so numbers rest on Help pages; recheck at G7.
 - Next time: put the trim category (regular or large) next to every print cost in the budget table.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: KDP Help gave checked royalty rules; price bands are consistent across companies.
+- Returned / went wrong: Black-ink 24-108 pp and graphic-novel print costs are estimates.
+- Next time: Confirm each [TO VERIFY] print cost before G0.
