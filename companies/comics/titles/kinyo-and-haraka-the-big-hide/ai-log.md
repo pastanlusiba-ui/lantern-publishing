@@ -23,3 +23,8 @@ No images made yet.
 
 ### 2026-12-16, G4 art started (done by Claude Duet acting as lantern-comics-illustrator)
 - An art slot opened (Worry Came Too now waits for Mr P). Sent MS-KINYO-1 in the book's own ChatGPT chat, with the shared STYLE, PALETTE, KINYO and AVOID blocks pasted in word for word from art/prompts/chatgpt-image-prompts.md.
+
+## 2026-12-16 MS-KINYO-1 v1 (done by Claude Duet acting as lantern-comics-illustrator and Subject Expert)
+- Checked against the brief and against what a Jackson's chameleon looks like (three horns: one on the snout and one in front of each eye, all pointing forward; cone-shaped turret eyes; toes fused into two opposed bundles per foot; Kenya highlands species).
+- Kept: four views at one size on a ground line, flat palette, sawtooth crest, spiral tail, no text, no blush.
+- Faults: (1) toes are drawn as separate round frog-like toes, not two opposed bundles gripping like tongs (ChatGPT said so too); (2) the two eye horns grow from the top of the head and point up like ears, instead of sitting in front of each eye and pointing forward; (3) the eyes are round cartoon eyes set on the head, not cone-shaped turrets. FAIL. Not downloaded (blob 2211317). Asked for a redraw fixing these three points.

@@ -42,3 +42,7 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 ## 2026-12-16 P2 planet sheet v2 (done by Claude Duet acting as lantern-discover-illustrator and Subject Expert)
 - Checked the three fixes: Saturn's shadow now falls on the rings on the right, away from the light; Uranus's ring crosses in front of the disc, as a ring round a planet must; the Cassini Division is still faint but visible. Re-checked every other fact from v1 (no-face Sun, Earth's continents, Great Red Spot in the south, Mars polar cap, Pluto's heart, comet tails pointing right, Neptune not royal blue): all held. PASS.
 - Saved as solar-P2.png (blob 2242759). Sent P0 (style frame, spread 7 Mars) next, with the note to use the people and planet sheets as the model.
+
+## 2026-12-16 P0 style frame, spread 7 Mars (done by Claude Duet acting as lantern-discover-illustrator and Subject Expert)
+- Checked the image against the brief and the facts: Mars sits wholly in the right half, clear of the centre band; white polar cap at the top; lit from the left with halftone shading on the right; dark surface markings, no canals or faces. Olympus Mons inset in the left half, lower middle, shown as a very broad low shield on a flat plain (it is a shield volcano with gentle slopes, NASA), not a steep cone. Small rusty bicycle pictogram beside the inset. Upper left, both bottom corners and the top right are plain for text; top and bottom eighths plain. No letters, numbers or people. PASS.
+- Saved as solar-P0-style-frame.png (blob 1464346).
