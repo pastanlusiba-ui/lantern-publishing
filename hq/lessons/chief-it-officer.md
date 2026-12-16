@@ -14,3 +14,7 @@
 - Worked: checking each provider's own help pages (not blogs) settled Uganda eligibility quickly: Stripe, Paystack, Lemon Squeezy, Paddle out; Flutterwave, Pesapal, DPO Pay, Payhip-via-Flutterwave in.
 - Returned / went wrong: ChatGPT favoured WooCommerce; rejected on attack-surface grounds. Fee figures disagree across sources (Flutterwave 1.4% to 4.8%), so we budget the high end.
 - Next time: ask every gateway for fees in writing before the decision pack, not after.
+
+## 2026-12-16 Bookshop website, Phase 2 (done by Claude Duet acting as Chief IT Officer)
+- Domain lookups: the container has no DNS and the proxy blocks rdap.org, but Verisign's own RDAP works through WebFetch for .com. Always run a control lookup on a known domain so a "not found" means something.
+- Showing local-currency prices while the checkout charges USD can mislead; label them "about" and name the charged currency next to the Buy button until the processor confirms local-currency charging.
