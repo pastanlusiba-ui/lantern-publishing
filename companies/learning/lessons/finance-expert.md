@@ -7,3 +7,8 @@
 ## 2026-12-16 Tam and the Big Red Bus, G2 budget (done by Claude Duet acting as lantern-learning-finance-expert)
 - Worked: reading both KDP pages showed the large-trim premium colour rows (.00 + /bin/bash.08 a page) that the royalty page glosses over; pricing at or above the 60% threshold and showing the Expanded Distribution cut.
 - Next time: turn each requested cost into copies needed to cover it, as here, from the first draft.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: KDP Help gave checked royalty rules; price bands are consistent across companies.
+- Returned / went wrong: Black-ink 24-108 pp and graphic-novel print costs are estimates.
+- Next time: Confirm each [TO VERIFY] print cost before G0.

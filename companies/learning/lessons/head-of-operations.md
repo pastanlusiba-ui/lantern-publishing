@@ -13,3 +13,8 @@
 ## 2026-12-16 Tam and the Big Red Bus, gates G1-G4 in one day (done by Claude Duet acting as lantern-learning-head-of-operations)
 - Worked: holding G4 v2 at company level instead of sending words to HQ a second time, because HQ-6 asks for images; a status.md and plan.md updated at the end of the run.
 - Next time: start the art prompts file on day one alongside G1, since images are the longest wait.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.

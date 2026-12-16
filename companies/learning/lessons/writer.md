@@ -27,3 +27,8 @@ Changes required (full detail in titles/tam-and-the-big-red-bus/reviews/G3-subje
 ## 2026-12-16 Tam and the Big Red Bus, manuscript v3 art notes (done by Claude Duet acting as lantern-learning-writer)
 - Worked: story text stayed untouched (only art notes and grown-up notes changed), so every check stayed green; asserted replacements made the change log exact.
 - Next time: write art notes as 'what the picture shows', never as bubbles or speech, from v1.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Titling books 1-3 and leaving later books as premises kept the list honest and quick.
+- Returned / went wrong: Several first titles clashed with existing books once searched.
+- Next time: Search each working title before it goes in the table, not after.
