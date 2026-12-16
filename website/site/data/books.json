@@ -1,0 +1,254 @@
+{
+  "_note": "Book data for the website (done by Claude Duet acting as Chief IT Officer). Facts from each title's status.md, kdp-metadata.md and build files. 'to_confirm' prices are not recorded in the repo (D-017). checkout_url stays empty until Mr P creates the Payhip products; the preview links to a local test page instead.",
+  "rates_note": "Indicative, exchange-rates.org 2026-12-16 05:15 UTC: 1 USD = 4,329 UGX; 1 USD = 130.25 KES. Final table set by the CFO (D-017).",
+  "companies": {
+    "faith": {
+      "name": "Acacia Lantern Faith",
+      "imprint": "Acacia Lantern Books",
+      "logo": "acacia-lantern-faith-horizontal.svg",
+      "blurb": "Bible stories and faith books for families and churches, ages 0 to 14. Our books carry the imprint Acacia Lantern Books."
+    },
+    "little-ones": {
+      "name": "Acacia Lantern Little Ones",
+      "imprint": "Acacia Lantern Little Ones",
+      "logo": "acacia-lantern-little-ones-horizontal.svg",
+      "blurb": "Read-together books for babies and toddlers, ages 0 to 3."
+    }
+  },
+  "coming_soon": [
+    {
+      "title": "Tam and the Big Red Bus",
+      "company": "Acacia Lantern Learning"
+    },
+    {
+      "title": "Worry Came Too",
+      "company": "Acacia Lantern Heart"
+    },
+    {
+      "title": "Hippo Goes to Bed at Breakfast",
+      "company": "Acacia Lantern Picture Books"
+    },
+    {
+      "title": "Kinyo and Haraka: The Big Hide",
+      "company": "Acacia Lantern Comics"
+    },
+    {
+      "title": "Rooftop Detectives",
+      "company": "Acacia Lantern Stories"
+    },
+    {
+      "title": "Our Solar System, Planet by Planet",
+      "company": "Acacia Lantern Discover"
+    },
+    {
+      "title": "The Big Lantern Activity Book",
+      "company": "Acacia Lantern Play"
+    }
+  ],
+  "books": [
+    {
+      "slug": "jesus-welcomes-the-children-ages-2-3",
+      "title": "Jesus Welcomes the Children",
+      "subtitle": "A Bible Story for Little Ones",
+      "company": "faith",
+      "series": "Lantern Bible Stories",
+      "age": "2-3",
+      "age_label": "Ages 2 to 3",
+      "pages": 24,
+      "language": "English",
+      "cover": "jesus-welcomes-2-3",
+      "cover_alt": "Jesus sits smiling with small children close beside him.",
+      "description": [
+        "Families bring their little ones to see Jesus, and his friends try to send them away. Jesus says, \"Let the little children come to me,\" takes them in his arms and blesses them.",
+        "Told in one short line a page for two and three year olds, from Mark 10:13-16, checked against the public-domain World English Bible. A grown-ups page helps you talk about the story together. The same story for older children is in the Ages 4 to 6 edition."
+      ],
+      "bible": "Mark 10:13-16",
+      "editions": [
+        {
+          "format": "ebook",
+          "label": "E-book",
+          "detail": "Fixed-layout EPUB with text descriptions of every picture",
+          "price_usd": null,
+          "price_gbp": null,
+          "price_eur": null,
+          "checkout_url": ""
+        }
+      ],
+      "status": "live_on_kdp",
+      "sort": 3,
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+    },
+    {
+      "slug": "jesus-welcomes-the-children-ages-4-6",
+      "title": "Jesus Welcomes the Children",
+      "subtitle": "A Bible Story from Mark 10",
+      "company": "faith",
+      "series": "Lantern Bible Stories",
+      "age": "4-6",
+      "age_label": "Ages 4 to 6",
+      "pages": 24,
+      "language": "English",
+      "cover": "jesus-welcomes-4-6",
+      "cover_alt": "Jesus kneels with open arms as children run towards him.",
+      "description": [
+        "When Jesus' disciples try to turn the families away, Jesus is not pleased. \"Let the little children come to me,\" he says. \"God's kingdom belongs to people like these children.\"",
+        "A fuller retelling of Mark 10:13-16 for four to six year olds. Jesus' words are closely paraphrased and checked against the public-domain World English Bible, with Bible references and questions for grown-ups at the back."
+      ],
+      "bible": "Mark 10:13-16",
+      "editions": [
+        {
+          "format": "ebook",
+          "label": "E-book",
+          "detail": "Fixed-layout EPUB with text descriptions of every picture",
+          "price_usd": null,
+          "price_gbp": null,
+          "price_eur": null,
+          "checkout_url": ""
+        }
+      ],
+      "status": "live_on_kdp",
+      "sort": 4,
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+    },
+    {
+      "slug": "i-stay-beside-you",
+      "title": "I Stay Beside You",
+      "subtitle": "",
+      "company": "faith",
+      "series": "B Loved Just Right",
+      "age": "2-3",
+      "age_label": "Ages 2 to 3",
+      "pages": 24,
+      "language": "English",
+      "cover": "i-stay-beside-you",
+      "cover_alt": "A child and a grown-up sit side by side next to a block tower, sharing a small blanket.",
+      "description": [
+        "A gentle day of everyday love, from morning to bedtime. Shoes to lace, a puddle to splash in and a block tower that goes wobble, wobble, crash. When it falls, the grown-up stays close, and together they build it again.",
+        "A read-aloud for two and three year olds, with short lines, sounds to join in with and a quiet goodnight that ends: \"I love you. And God loves you too.\""
+      ],
+      "bible": "",
+      "editions": [
+        {
+          "format": "ebook",
+          "label": "E-book",
+          "detail": "Fixed-layout EPUB with text descriptions of every picture",
+          "price_usd": null,
+          "price_gbp": null,
+          "price_eur": null,
+          "checkout_url": ""
+        }
+      ],
+      "status": "live_on_kdp",
+      "sort": 5,
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+    },
+    {
+      "slug": "from-nazareth-to-the-manger-ages-2-3",
+      "title": "From Nazareth to the Manger",
+      "subtitle": "The Story of Jesus' Birth for Little Listeners",
+      "company": "faith",
+      "series": "Lantern Bible Stories",
+      "age": "2-3",
+      "age_label": "Ages 2 to 3",
+      "pages": 24,
+      "language": "English",
+      "cover": "nazareth-2-3",
+      "cover_alt": "Mary and Joseph kneel beside baby Jesus, who lies in a stone manger next to a small oil lamp.",
+      "description": [
+        "Begin with an angel's message. End beside a newborn baby. This book follows Mary and Joseph from Gabriel's visit to the birth of Jesus, stopping before the shepherds and wise men arrive.",
+        "One short line on each story page and the repeated words \"God with us\". Children can look for a little brown sparrow on the pages, a game in the pictures rather than a Bible detail. A source page and gentle questions help families read together. Retold from Luke and Matthew and checked against the public-domain World English Bible."
+      ],
+      "bible": "Luke 1-2; Matthew 1",
+      "editions": [
+        {
+          "format": "ebook",
+          "label": "E-book",
+          "detail": "Fixed-layout EPUB",
+          "price_usd": 2.99,
+          "price_gbp": 2.49,
+          "price_eur": 2.99,
+          "checkout_url": ""
+        }
+      ],
+      "status": "draft",
+      "sort": 1,
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+    },
+    {
+      "slug": "from-nazareth-to-the-manger-ages-4-6",
+      "title": "From Nazareth to the Manger",
+      "subtitle": "Mary, Joseph, and the Birth of Jesus",
+      "company": "faith",
+      "series": "Lantern Bible Stories",
+      "age": "4-6",
+      "age_label": "Ages 4 to 6",
+      "pages": 24,
+      "language": "English",
+      "cover": "nazareth-4-6",
+      "cover_alt": "Mary and Joseph kneel beside baby Jesus, who lies in a stone manger next to a small oil lamp.",
+      "description": [
+        "Follow the beginning of the Christmas story, from Gabriel's message in Nazareth to Jesus wrapped in cloth and laid in a feeding trough. Meet Mary, visit Elizabeth, hear about Joseph's dream and travel to Bethlehem.",
+        "A gentle retelling of selected passages from Luke and Matthew for four to six year olds, with Bible references, questions for grown-ups and a small map. The notes say what the Bible states and which details were chosen for the pictures."
+      ],
+      "bible": "Luke 1-2; Matthew 1",
+      "editions": [
+        {
+          "format": "ebook",
+          "label": "E-book",
+          "detail": "Fixed-layout EPUB",
+          "price_usd": 2.99,
+          "price_gbp": 2.49,
+          "price_eur": 2.99,
+          "checkout_url": ""
+        }
+      ],
+      "status": "draft",
+      "sort": 2,
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+    },
+    {
+      "slug": "big-love-little-one",
+      "title": "Big Love, Little One",
+      "subtitle": "Animal Parents Around the World",
+      "title_note": "Preview note: this book's title may change before it goes on sale.",
+      "company": "little-ones",
+      "series": "",
+      "age": "0-3",
+      "age_label": "Ages 0 to 3",
+      "pages": 24,
+      "language": "English",
+      "cover": "big-love",
+      "cover_alt": "A polar bear mother curls around her sleeping cub in the snow under a starry night sky.",
+      "description": [
+        "Who keeps a penguin chick warm? Who carries a kangaroo joey close? And who loves you?",
+        "Meet seven real animal families from around the world in this read-together book for babies and toddlers. Waddle like a penguin, hop like a kangaroo and flap like a swan, then say the refrain together: Big love, little one. The book ends with your own little one, a big hug and a quiet goodnight."
+      ],
+      "bible": "",
+      "editions": [
+        {
+          "format": "ebook",
+          "label": "E-book",
+          "detail": "Fixed-layout EPUB",
+          "price_usd": 4.99,
+          "price_gbp": 3.99,
+          "price_eur": 4.99,
+          "checkout_url": ""
+        },
+        {
+          "format": "paperback",
+          "label": "Paperback",
+          "detail": "8.5 x 8.5 in, premium colour, matte cover. Printed on demand by Amazon",
+          "price_usd": 10.99,
+          "price_gbp": 8.99,
+          "price_eur": 10.99,
+          "checkout_url": "",
+          "sold_by": "amazon"
+        }
+      ],
+      "status": "draft",
+      "sort": 0,
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+    }
+  ],
+  "_note_how_made": "All six titles have AI-generated text and art (status.md, ai-log.md, kdp-metadata.md). Wording to be confirmed by the Communications & Brand Lead."
+}

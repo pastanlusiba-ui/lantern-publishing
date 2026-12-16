@@ -1,0 +1,144 @@
+/* Acacia Lantern bookshop. Done by Claude Duet acting as Chief Book Designer.
+   Colours and fonts from hq/brand; see website/plan/design-system.md. */
+@font-face{font-family:"Alegreya";src:url("/assets/fonts/alegreya-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Alegreya";src:url("/assets/fonts/alegreya-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Alegreya";src:url("/assets/fonts/alegreya-latin-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Alegreya SC";src:url("/assets/fonts/alegreya-sc-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+
+:root{
+  --paper:#FBF6EC;--ink:#2F2A25;--stroke:#5B4636;--glass:#F6E9CC;--flame:#E2A13A;--flame-core:#F8D27A;
+  --wrap:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Alegreya",Georgia,serif;font-size:1.125rem;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink);text-decoration-color:var(--stroke);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--flame);text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--flame);outline-offset:2px}
+h1,h2,h3{font-weight:700;line-height:1.15;margin:0 0 .5em}
+h1{font-size:2.125rem;margin-top:32px}
+h2{font-size:1.625rem;margin-top:1.6em}
+h3{font-size:1.3125rem}
+p,ul,ol{margin:0 0 1em}
+.sc{font-family:"Alegreya SC",Georgia,serif;font-weight:500;letter-spacing:.08em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.prose{max-width:38em}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:10}
+.skip:focus{left:8px}
+
+/* header */
+.site-head{border-bottom:1px solid var(--stroke)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img.full{width:220px}
+.brand img.mark{display:none;width:40px}
+.brand .name{display:none}
+.nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 20px;margin:0;padding:0}
+.nav a{display:inline-block;padding:10px 0;text-decoration:none;font-size:1.0625rem}
+.nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--flame);text-decoration-thickness:2px}
+@media (max-width:420px){
+  .brand img.full{display:none}.brand img.mark{display:block}.brand .name{display:inline;font-size:1.0625rem}
+}
+
+/* buttons */
+.btn{display:inline-block;padding:12px 20px;min-height:48px;border:1px solid var(--ink);border-radius:2px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:1.0625rem;line-height:1.4;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--stroke);border-color:var(--stroke);color:var(--paper)}
+.btn.quiet{background:transparent;color:var(--ink)}
+.btn.quiet:hover{background:var(--glass);color:var(--ink)}
+.btn[aria-disabled="true"]{background:transparent;color:var(--stroke);border-style:dashed;cursor:not-allowed}
+
+/* home intro */
+.intro{padding:40px 0 24px}
+.intro h1{max-width:16em}
+.intro p{max-width:34em;font-size:1.1875rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+
+/* shelf: sideways on phones, grid on wide screens */
+.shelf{list-style:none;margin:0;padding:8px 0 16px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,44%);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory}
+.shelf li{scroll-snap-align:start}
+@media (min-width:760px){.shelf{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}}
+@media (min-width:1000px){.shelf{grid-template-columns:repeat(6,1fr)}}
+.cover{border:1px solid var(--stroke);box-shadow:3px 4px 0 var(--glass);background:var(--glass)}
+.shelf a{text-decoration:none}
+.shelf .t{display:block;font-weight:700;line-height:1.25;margin-top:10px}
+.shelf .m{display:block;font-size:.9375rem;color:var(--stroke)}
+
+/* two doors */
+.doors{display:grid;gap:0;border-top:1px solid var(--stroke);border-bottom:1px solid var(--stroke);margin:32px 0}
+.doors section{padding:28px 0}
+.doors section+section{border-top:1px solid var(--stroke)}
+@media (min-width:760px){.doors{grid-template-columns:1fr 1fr}.doors section+section{border-top:0;border-left:1px solid var(--stroke);padding-left:32px}.doors section:first-child{padding-right:32px}}
+.band{background:var(--glass);padding:32px 0;margin:32px 0}
+
+/* shop list */
+.filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin:16px 0 24px;padding:16px;background:var(--glass)}
+.filters label{display:block;font-size:.9375rem}
+.filters select{display:block;margin-top:4px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--stroke)}
+.rows li:first-child{border-top:1px solid var(--stroke)}
+.rows h3{margin:0 0 4px;font-size:1.25rem}
+.rows .m{margin:0;font-size:1rem}
+@media (min-width:760px){.rows li{grid-template-columns:140px 1fr}}
+
+/* book page */
+.crumbs{font-size:.9375rem;margin:20px 0}
+.book{display:grid;gap:28px;margin-bottom:32px}
+@media (min-width:860px){.book{grid-template-columns:minmax(300px,440px) 1fr;gap:48px}}
+.book .imprint{margin:0 0 4px;color:var(--stroke);font-size:1rem}
+.book h1{margin-top:0;margin-bottom:.15em}
+.intro h1{margin-top:0}
+.shelf-head{font-size:1.125rem}
+.co-logo{margin:32px 0 8px}.co-logo img{width:320px;max-width:100%}
+.co-title{font-size:1.625rem;margin-top:8px}
+.count{margin:0 0 10px}
+.after-list{margin-top:24px}
+.book .sub{font-style:italic;font-size:1.25rem;margin:0 0 16px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 20px;padding:0;list-style:none;font-size:1rem}
+.facts li{padding:2px 0}
+.buy{border-top:1px solid var(--stroke);border-bottom:1px solid var(--stroke);padding:8px 0;margin-bottom:20px}
+.ed{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center;padding:12px 0}
+.ed+.ed{border-top:1px dotted var(--stroke)}
+.ed .fmt{font-weight:700}
+.ed .det{font-size:.9375rem;grid-column:1/-1;margin:0}
+.price{font-size:1.25rem}
+.price .about{font-size:.9375rem;display:block}
+.note{font-size:.9375rem;background:var(--glass);padding:12px 16px;margin:0 0 16px;border-left:3px solid var(--flame)}
+.details{border-collapse:collapse;width:100%;max-width:38em;font-size:1rem}
+.details th,.details td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--stroke);vertical-align:top}
+.details th{font-weight:700;width:11em}
+
+/* currency */
+.cur{font-size:.9375rem;margin:0 0 16px}
+.cur a{display:inline-block;padding:6px 4px}
+.cur a[aria-current="true"]{font-weight:700;text-decoration-color:var(--flame);text-decoration-thickness:2px}
+
+/* forms */
+form .field{margin:0 0 18px}
+form label,form legend{display:block;font-weight:700;margin-bottom:4px}
+.hint{font-size:.9375rem;margin:0 0 6px}
+input[type=text],input[type=email],select,textarea{font:inherit;font-size:1.0625rem;color:var(--ink);background:#fff;border:1px solid var(--stroke);border-radius:2px;padding:10px 12px;min-height:48px;width:100%;max-width:32em}
+select{width:auto;min-width:12em}
+textarea{min-height:8em}
+fieldset{border:0;padding:0;margin:0 0 18px}
+.check{display:flex;gap:10px;align-items:flex-start;margin:6px 0;font-weight:400}
+.check input{width:22px;height:22px;margin-top:3px}
+.hp{position:absolute;left:-5000px}
+.err{color:#8a2b12;font-weight:700}
+
+/* coming soon */
+.soon{list-style:none;padding:0;margin:0;columns:2 14em}
+.soon li{break-inside:avoid;padding:6px 0}
+.soon span{display:block;font-size:.9375rem;color:var(--stroke)}
+
+/* footer */
+.site-foot{border-top:1px solid var(--stroke);margin-top:56px;padding:32px 0 48px;font-size:1rem}
+.site-foot .cols{display:grid;gap:24px}
+@media (min-width:760px){.site-foot .cols{grid-template-columns:2fr 1fr 1fr}}
+.site-foot ul{list-style:none;padding:0;margin:0}
+.site-foot li{padding:4px 0}
+.site-foot .ai{max-width:34em}
+.preview-bar{background:var(--ink);color:var(--paper);font-size:.9375rem;padding:8px 0;text-align:left}
+.preview-bar a{color:var(--paper)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
