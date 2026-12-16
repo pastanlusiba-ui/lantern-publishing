@@ -93,3 +93,28 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - Correction found: fact-check v1 said Labeo victorianus is critically endangered; IUCN 2023 lists it as Least Concern (FishBase). No story line used the claim; art note and character sheet now say nothing about status.
 - Person check: still none. Disclosure for KDP stays "AI-generated text and images" (Mr P, 15 Dec 2026).
 - ChatGPT vetting: still not in `hq/security/tool-reviews.md`; carried open, not blocking (Mr P's settled facts).
+
+## 2026-12-16: ChatGPT task 1, spread 9 rewrite (done by Claude Duet acting as lantern-picture-books-writer)
+
+- Tool: ChatGPT (OpenAI), model shown "6.2 Sol Medium", web chat in Mr P's Chrome, chat "Hippo Goes to Bed at Breakfast - Acacia Lantern" (https://chatgpt.com/c/6b225ad4-d0bc-83e9-95f7-bca83e07d2ff). One book per chat.
+- Prompt: `chatgpt-tasks.md` task 1, sent as an attached text file. Reply saved word for word: `drafts/chatgpt-task-1-reply.md` (options A, B, C).
+- Chosen: option A. Checks run by the Writer, not by ChatGPT:
+  - Story word count by the extraction script: 449 (limit 450).
+  - Banned-word grep (float, swim, bubble, snore, dream, peaceful, suddenly): 0 hits.
+  - v0 sentences: none of the three new sentences is in `drafts/v0-chatgpt.md`.
+  - Facts: she pushes off the riverbed, breathes and sinks while still asleep (G1 #9, #10); no floating; eyes shut; time passes. Hands over to spread 10's "The sun went orange".
+- Person check: none.
+
+## 2026-12-16: image MS-HIPPO, model sheet (done by Claude Duet acting as lantern-picture-books-illustrator)
+
+- Same chat. Prompt: `art/prompts/chatgpt-image-prompts.md` MS-HIPPO, sent as an attached text file. Output 1536 x 1024 px (ChatGPT's largest landscape size).
+- Checked against the brief by the Illustrator:
+  - Colour dusky grey-mauve with coral round eyes, ears and mouth; not lilac. Pass.
+  - Views: side, front, three-quarter, back present. Pass.
+  - Waterline row: drowsy, shut, one eye open. Pass.
+  - Six heads: asleep, grumpy, mouth wide with blunt teeth, puffed cheeks, whispering, munching grass. Pass.
+  - Toes: four splayed toes readable on the front and side views. Pass.
+  - Flat dark cast shadows; no letters; no gloss; brush edges, no ink outlines. Pass.
+  - Tiptoe pose: weak. The centre pose has straight legs and the tail up, but her feet read as flat, not on toe tips. Carried: the spread 12 prompt describes tiptoe in full, and the spread is checked on its own.
+- Verdict: accepted as the style and character reference for this chat.
+- File: still in ChatGPT only. Not yet saved to the title folder (see working notes: moving images needs Mr P's yes to download to his Mac).

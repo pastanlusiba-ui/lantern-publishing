@@ -1,9 +1,9 @@
-# Hippo Goes to Bed at Breakfast: manuscript v3 (spread 9 pending)
+# Hippo Goes to Bed at Breakfast: manuscript v3
 
 - Writer: lantern-picture-books-writer (done by Claude Duet acting as lantern-picture-books-writer). Date: 2026-12-16.
 - Lane: 4.2, the deadpan bedtime comedy (`hq/standards/2026-12-13-voice-lanes.md`). UK (Commonwealth) spelling.
 - Made from: `manuscript-v2.md` (copied, then edited), the approved G1 brief (`../research/g1-brief-v1.md`, `../G1-submission-v1.md`) and the HQ conditions on G3 v2 (W1-W3, Chief Subject Expert 1-5). Change log at the end.
-- Status: DRAFT for G3 (third submission). **Spread 9 is not written yet: it is ChatGPT task 1 (`../chatgpt-tasks.md`), HQ Chief Writer condition W1.** Every other spread is final text for G3. Facts: all sourced at G1 (approved 2026-12-16). No person has read this aloud (Mr P's list).
+- Status: DRAFT for G3 (third submission). Spread 9 is ChatGPT task 1 option A (HQ Chief Writer condition W1), checked by the Writer on 2026-12-16 (`../drafts/chatgpt-task-1-reply.md`, `../ai-log.md`). All 14 spreads are final text for G3. Facts: all sourced at G1 (approved 2026-12-16). No person has read this aloud (Mr P's list).
 - Layout keys: `> Art:` = note for the Illustrator, not printed. `L:` / `R:` = left-hand or right-hand page. `[TURN]` = a held-breath page-turn hook: the line before it ends the right-hand page and the reveal is on the next spread. (Every spread ends in a page turn; `[TURN]` marks the two that carry the story.) Noises are in italics as live text, never drawn into the art.
 - Refrain, identical every time: "Shh! It's my bedtime." / "But it's morning!" / "Exactly." Only the speech tag after line 2 changes (which animal says it).
 
@@ -150,7 +150,17 @@ Hippo was asleep.
 
 ## Spread 9 (pp. 20-21)
 
-[PENDING CHATGPT TASK 1]
+Hippo pushed off the riverbed, eyes shut.
+
+She breathed and sank without waking.
+
+Above her, morning slipped into afternoon.
+
+*Up... breathe... down.*
+
+*Up... breathe... down.*
+
+> Spread 9 text: ChatGPT task 1, option A, chosen and checked by the Writer 2026-12-16 (drafts/chatgpt-task-1-reply.md; ai-log.md).
 
 > v2 text (record only; replaced by task 1; not printed, not counted): "Up went Hippo, for a breath. Still asleep. / Down went Hippo. Still asleep. / Above her, morning turned into afternoon. / *Up... breathe... down.* / *Up... breathe... down.*"
 > Budget for the new spread 9: 26 words at most (the other 13 spreads count 424; story total 450 or fewer). Keep the two italic lines (6 words).
@@ -237,7 +247,7 @@ So you don't have to be.
 
 ## Word count
 
-Story text only (spreads 1-14, no headings, art notes, layout labels, comments or back matter), extracted with the v2 command (`../G3-submission-v2.md`) and `wc -w`: **424 words without spread 9.** Spread 9 in v2 was 25 words (v2 total 449). **Budget for the new spread 9: 26 words at most**, so the book stays at 450 or fewer. Re-count when task 1 lands. Reserve cut, if the person's read-aloud adds anything: spread 1's third "and the grass behind that" (4 words).
+Story text only (spreads 1-14, no headings, art notes, layout labels, comments or back matter), extracted with the v2 command (`../G3-submission-v2.md`) and `wc -w`: **449 words** (limit 450). Spread 9 is 25 words. Shape: 82 sentences, mean 5.5, stdev 4.3, longest 21; 0 em dashes; 18 exclamation marks, all in noises and refrain. Reserve cut, if the person's read-aloud adds anything: spread 1's third "and the grass behind that" (4 words).
 
 ---
 
@@ -275,11 +285,11 @@ Real hippos sleep in the day and eat at night, just like Hippo.
 
 | # | Condition | What I did |
 |---|---|---|
-| W1 | HQ Chief Writer: rewrite spread 9 in fresh words, at most one v0 sentence, total 450 or fewer | **Not done by me.** Under Mr P's drafting rule this is a rewrite, so it is ChatGPT task 1 in `../chatgpt-tasks.md`. Spread 9 is marked `[PENDING CHATGPT TASK 1]`; the v2 text sits in a comment as the record. When it lands, I check it (v0 match, count, lane, facts) and paste it in. |
+| W1 | HQ Chief Writer: rewrite spread 9 in fresh words, at most one v0 sentence, total 450 or fewer | **Done 2026-12-16.** ChatGPT task 1 returned three options; I chose A and checked it: 449 words in all, 2.6 grep 0 hits, no sentence matches v0, facts per G1 #9-10 (pushes off, breathes, sinks, still asleep; no floating). The v2 text stays in a comment as the record. |
 | W2 | Spread 4 art note "Masai Mara" to "Maasai Mara" | Done. Whole file grepped: no "Masai" left outside this row. |
 | W3 | Hippo vs Fizz sameness (G4) | Not a text change. Art: G4 written conditions (character sheets). |
 | CSE 2 | Float line reworded; Stay safe line sourced and kept | Done with the HQ wording: "Hippos can't float: their bodies are too heavy for their size." Stay safe now "Hippos are wild animals and can be dangerous. Only ever watch them from far away, with a grown-up." (G1 section D sources). |
 | G1 | Fact-driven edits | Back page: "and they are back in the water by dawn" added (premise, G1 #12); vervets back on the Mara line (G1 #25); ears and nostrils line kept, [ONE SOURCE] tag off (G1 #13); source tags point to G1 rows. Art notes: spread 1 fig and acacias, spread 4 weaver, spread 8 fish (no status claim), spread 13 elephants. **No story line changed because of G1.** |
 | CSE 5 | No children in or near the river; elephants unlike *Big Love*'s | Added to the spread 6 art note; full detail in `../art/character-sheets.md` and `../art/storyboard.md`. |
 | G4 D3 | Spread 11 "outlines" in the art note | Changed to two paler earlier shapes, flat tints, no outlines (lane 2 has no outline). |
-| Count | | 424 words without spread 9; spread 9 budget 26. |
+| Count | | 449 words (spread 9 is 25). |

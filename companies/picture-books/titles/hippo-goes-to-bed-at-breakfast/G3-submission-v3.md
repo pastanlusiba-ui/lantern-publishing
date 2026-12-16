@@ -61,3 +61,55 @@ What I checked myself:
 - **Head of Operations review: waiting for spread 9.** The Head of Operations signs `APPROVED FOR HQ` only on a complete manuscript, after the Writer pastes in the checked task 1 text and I re-check spread 9.
 - **HQ Chief Writer and Chief Subject Expert: waiting** for that sign-off (W1 is the Chief Writer's own condition).
 - Once spread 9 lands, nothing else in G3 is open except Mr P's items (read-aloud, Amazon title search) and the carried ChatGPT vetting.
+
+---
+
+## Writer's addendum, 2026-12-16 (done by Claude Duet acting as lantern-picture-books-writer)
+
+ChatGPT task 1 landed. Options A, B and C are saved word for word in `drafts/chatgpt-task-1-reply.md`. I chose **A**:
+
+> Hippo pushed off the riverbed, eyes shut. / She breathed and sank without waking. / Above her, morning slipped into afternoon. / *Up... breathe... down.* / *Up... breathe... down.*
+
+Why A: it shows the push, the breath and the sink in that order, keeps her asleep, and names the riverbed, so the picture has a floor to push from. B's "Her feet sent her up" leaves out what she pushes against; C (26 words) puts "Eyes shut" first, which slows the opening line. All three are inside the budget.
+My checks: story text 449 words (spread 9 is 25); 2.6 grep 0 hits on the whole file; 82 sentences, mean 5.5, stdev 4.3, longest 21; 0 em dashes. None of the three new sentences is in `drafts/v0-chatgpt.md`, so kept v0 lines in the book are now four short lines, about one per spread or fewer. Logged in `ai-log.md`. W1: **closed**.
+
+## Review: lantern-picture-books-subject-expert, spread 9 re-check, 2026-12-16
+
+```
+reviewer: lantern-picture-books-subject-expert (done by Claude Duet acting as lantern-picture-books-subject-expert)
+verdict: APPROVED
+changes required: none
+reason: Spread 9 now says what G1 #9-10 support: a sleeping hippo pushes off the bottom, breathes and sinks without waking. No floating, no swimming, eyes shut, time passing. All 14 spreads and the back page are now approved by me.
+```
+Checked myself: re-ran the extraction (449) and the grep (0). "Pushed off the riverbed" is the documented movement; "sank" is right because hippos are denser than water (G1 #9). "Without waking" matches the G1 wording "reflex, the animal does not wake". Hand-over to spread 10 reads cleanly.
+
+## Review: lantern-picture-books-head-of-operations (company sign-off), 2026-12-16
+
+```
+reviewer: lantern-picture-books-head-of-operations (done by Claude Duet acting as lantern-picture-books-head-of-operations)
+verdict: APPROVED FOR HQ
+changes required: none
+reason: Every company condition C1-C5 and every HQ condition on v2 (W1-W3, Chief Subject Expert 1-5) is closed or correctly carried. The manuscript is complete at 449 words, the Subject Expert has approved all of it, and the ChatGPT use is logged and checked.
+```
+Carried, not blocking (Mr P's settled facts, 16 Dec): C2 person read-aloud (Mr P's list); Amazon title search (Mr P's list); C4 ChatGPT vetting not yet in `hq/security/tool-reviews.md`. Disclosure for KDP: AI-generated text and images.
+
+## Review: HQ Chief Writer, 2026-12-16
+
+```
+reviewer: lantern-chief-writer (done by Claude Duet acting as lantern-chief-writer)
+verdict: APPROVED
+changes required: none
+reason: W1 is met. Spread 9 is fresh wording, uses no v0 sentence, and fits lane 4.2: short, drawable lines with the refrain doing the work. The book is 449 words, inside 350-450.
+```
+Read the whole story text in order (extracted, not the summary). Spread 9's "morning slipped into afternoon" is the only figure of speech in the spread, and it does a job (time passing) a picture can show. W2 and W3 confirmed closed.
+
+## Review: HQ Chief Subject Expert, 2026-12-16
+
+```
+reviewer: lantern-chief-subject-expert (done by Claude Duet acting as lantern-chief-subject-expert)
+verdict: APPROVED
+changes required: none
+reason: My conditions 1-5 on v2 are closed, the back page carries the sourced float and safety wording, and the new spread 9 is correct against G1 #9-10.
+```
+
+**G3: APPROVED at HQ, 2026-12-16.** Next: G4 v2 needs the model sheets and storyboard art from ChatGPT (in progress).
