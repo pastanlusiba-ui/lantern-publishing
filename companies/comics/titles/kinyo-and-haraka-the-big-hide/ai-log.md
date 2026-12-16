@@ -52,3 +52,9 @@ No images made yet.
 - 1536x1024, six heads. Panel 2 (worried): near eye now looks up and back, far eye down and forward, head leans back. PASS. Other five panels unchanged from v1 (calm, startled-pink, open-mouth with stress stripes, proud-yellow, sleepy) and match the model sheet: two forward horns visible in profile, casque, mitten-free heads. PASS.
 - Chameleon colour change is shown as mood and display, which matches reliable sources (colour change in chameleons is mainly signalling and temperature, not matching the background). PASS.
 - Verdict: KEEP. Downloaded as kinyo-MS-KINYO-2-v2.png to Mr P's Downloads.
+
+## MS-HARAKA-1 v1 model sheet — checked 2026-12-16 (done by Claude Duet acting as lantern-comics-illustrator)
+- 1536x1024. Five views at one size on an ink ground line: front, three-quarter, side facing right with head forward, back, and the withdrawn "rock" pose. Same shell plates and star blotch in every view. PASS.
+- Against the brief and reliable sources (leopard tortoise, Stigmochelys pardalis): high domed shell with steep sides PASS; column-like legs with blunt claw nubs PASS; short tail PASS; withdrawing head and limbs into the shell is true of tortoises PASS. The radiating streak pattern is stylised (real leopard tortoises have scattered dark blotches and speckles); it follows our own brief and reads as "spotted", so accepted for a comic.
+- Small eyes with one highlight, no teeth, no clothes, no blush PASS. Flat colour and ink line, no gradients PASS.
+- Verdict: KEEP. Downloaded as kinyo-MS-HARAKA-1-v1.png.

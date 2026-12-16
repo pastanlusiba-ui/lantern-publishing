@@ -74,3 +74,11 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Continuity against ch1-7: master key noticed on Friday morning (ch1 l.60, 100) PASS; Beatrice 4th floor PASS; 42 flats PASS; Kevin 7.08 "editing in his room" and 6.45 video PASS; 6.03/6.22 window PASS; Tom from Birmingham, Provisional Assistant Detective PASS.
 - Respect check: Zee's accusation of the Black Kenyan guard is shown as her mistake, repaired with a sincere apology and a rule; Mr Kamau stays dignified and competent. PASS.
 - Verdict: KEEP.
+
+## Chapter 9 "Golden Hour" (Task 6) — checked 2026-12-16 (done by Claude Duet acting as lantern-stories-writer and Editor)
+- Source: same ChatGPT chat, Task 6 reply (sent with a shortened story-so-far, since chapters 1 to 8 are in that chat), saved word for word as manuscript/ch9-v3-chatgpt.md.
+- Checker: 2,372 words, 205 sentences, average 11.6, 0 over 25, 125 paragraphs, 0 dashes, 0 straight quotes, 1 bracket aside. Words about 70 over target, within the 10% the prompt allowed; flagged for the G3 line edit.
+- Beats, in order: wall, treetop and tank behind the cake; the roof-door window memory from ch4; white icing flowers piped about six (ch2); "just after six" golden light; not "this morning", not "in my kitchen", not "editing in my room" (7.08); K, R smear (kept as a question mark), trainers, ring light; "BACK IN 5 MIN" readable by everyone; top landing, door kept shut; battery under the handrail, not touched (Rule 1); nothing posted; Cucu; Rule 9; hook word for word. PASS.
+- Safety: children stay on the landing, door shut; no accusation posted; Zee checks herself against Rule 8. PASS.
+- Continuity: 6.02 lift, 6.03 and about 6.22, Cucu's blue cardigan with brown on top, ch1 battery demonstration, Mr Odhiambo's "flat moon". PASS.
+- Verdict: KEEP.

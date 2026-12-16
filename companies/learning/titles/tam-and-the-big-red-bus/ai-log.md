@@ -86,3 +86,8 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - 1254x1254. Measured skin (median of face pixels, run by Claude): Tam #774222 (asked #7A4B30) PASS; Nan #754121 (asked #5C3A26) FAIL, same as Tam, should be the darkest; Ken #B46D3A (asked #9A6844) FAIL, too light.
 - Cream road now fills the whole bottom quarter PASS. Bus nose about 9% from the left edge PASS. Layout, Peg on Ken's cap, bearded Ken, Nandi flame tree, mouths closed, no lettering PASS.
 - Verdict: RETURN (skin only). Fix sent: keep everything, darken Nan to about #5C3A26, Ken to about #9A6844. If v3 still misses, keep the best version and raise a Decisions row for Mr P.
+
+## COVER-FRONT v3 — checked 2026-12-16 (done by Claude Duet acting as lantern-learning-illustrator)
+- Same layout as v2. Measured skin: Tam #AD6A39 (was #774222 in v2; now too light) FAIL; Nan #6D4022 (asked #5C3A26; darker than v2) PASS; Ken #AD6B3A (asked #9A6844) FAIL.
+- Second return on the cover, so escalated: Decisions row D-036. Recommendation: keep v2 and darken Nan and Ken with a masked colour shift at layout (G5), then Mr P checks.
+- Both v2 and v3 downloaded to Mr P's Downloads as tam-COVER-FRONT-v2.png and tam-COVER-FRONT-v3.png.
