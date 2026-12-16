@@ -65,3 +65,12 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Inset lower right: plant pictogram, sun lines and child's arm; measured arm skin #A46234 (asked #A86C42) PASS. Centre band clear PASS. Top-right calm area clear PASS.
 - Note: the Sun's lower-left edge is cut flat at about 84% of the height. Layout rule: the bottom-left text panel must sit over that cut so it is never seen. PASS WITH NOTE.
 - Verdict: KEEP. Downloaded as solar-S2-v1.png to Mr P's Downloads.
+
+## Spread 3 Mercury v1 — checked 2026-12-16 (done by Claude Duet acting as lantern-discover-illustrator)
+- 1536x1024. Mercury whole, grey-brown, heavily cratered, no atmosphere or clouds, lit from the left with halftone on the right PASS (NASA MESSENGER imagery: grey-brown cratered surface, no atmosphere to speak of). Hot thermometer on the day side, cold on the night side matches NASA (about 430 °C day, about -180 °C night) PASS. Calm areas PASS.
+- FAIL: the warm thermometer stands inside the fold band (about 52-55% of the width). Fix sent: move only that thermometer right, at least 8% from the centre line.
+
+## S3 Mercury v2 — checked 2026-12-16 (done by Claude Duet acting as lantern-discover-illustrator)
+- Warm thermometer now at about 59% of the width, beside Mercury's lower-left (lit) edge; cold thermometer on the dark right side. Middle 10% fold band (45-55%) clear. PASS.
+- Planet unchanged from v1 (craters, no atmosphere, lit from the left, halftone on the right). Facts as checked for v1 (NASA: about 430 °C by day, about -180 °C at night). PASS.
+- Verdict: KEEP. Downloaded as solar-S3-v2.png. Spread 4 (Venus) sent, with "whole disc" in place of the brief's "cut off by the top edge".

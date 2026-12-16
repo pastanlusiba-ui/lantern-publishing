@@ -58,3 +58,8 @@ No images made yet.
 - Against the brief and reliable sources (leopard tortoise, Stigmochelys pardalis): high domed shell with steep sides PASS; column-like legs with blunt claw nubs PASS; short tail PASS; withdrawing head and limbs into the shell is true of tortoises PASS. The radiating streak pattern is stylised (real leopard tortoises have scattered dark blotches and speckles); it follows our own brief and reads as "spotted", so accepted for a comic.
 - Small eyes with one highlight, no teeth, no clothes, no blush PASS. Flat colour and ink line, no gradients PASS.
 - Verdict: KEEP. Downloaded as kinyo-MS-HARAKA-1-v1.png.
+
+## MS-HARAKA-2 v1 (five expressions) — checked 2026-12-16 (done by Claude Duet acting as lantern-comics-illustrator)
+- Shell, star blotch and colours match MS-HARAKA-1. Poses 1 (content), 4 (hiding, head half in) and 5 (proud with rosette) PASS.
+- Poses 2 and 3 FAIL: human hands with fingers (pointing; hand on chin). Leopard tortoises have stumpy, scaled, elephant-like front legs with blunt claws and no digits (checked against zoo species pages used for MS-HARAKA-1).
+- Verdict: RETURN. Fix sent: pose 2 points with a whole lifted foreleg, foot flat; pose 3 thinks with head tilt and all four feet down.

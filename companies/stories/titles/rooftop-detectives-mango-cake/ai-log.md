@@ -82,3 +82,10 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Safety: children stay on the landing, door shut; no accusation posted; Zee checks herself against Rule 8. PASS.
 - Continuity: 6.02 lift, 6.03 and about 6.22, Cucu's blue cardigan with brown on top, ch1 battery demonstration, Mr Odhiambo's "flat moon". PASS.
 - Verdict: KEEP.
+
+## Chapter 10 "Up on the Roof" (Task 7) — checked 2026-12-16 (done by Claude Duet acting as lantern-stories-writer and Editor)
+- Saved word for word as manuscript/ch10-v3-chatgpt.md. Checker: 2,149 words, 172 sentences, average 12.5 (just over the 12 ceiling; flagged for the line edit), 0 over 25, 113 paragraphs, 0 dashes, 0 straight quotes, 1 bracket aside.
+- Beats in order: "Cucu, 6B, 10.40." on the sheet; roof rules (middle, nowhere near the wall); one-sentence traffic sound; filming spot found by lining up tank and treetop; upturned crate; dried yellow icing; crumbs to the shed; Cucu slides the bolt; stand, cover, cake on its side with a crater; Zee's mostly-right reconstruction (crater left as a question mark); Cucu's one line "Nobody should come up here alone."; Rule 10; Kevin out of breath asking for his battery; hook word for word. PASS.
+- Safety: children stay in the middle with Cucu in daylight; nobody touches or eats the cake; battery left in place. PASS. Kevin not humiliated (chapter ends on his plea). PASS.
+- Continuity: battery from ch9, R smear, fourth-floor lift stop, brown cardigan, chicken apron, white icing flowers. PASS.
+- Verdict: KEEP.

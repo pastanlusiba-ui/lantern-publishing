@@ -91,3 +91,7 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - Same layout as v2. Measured skin: Tam #AD6A39 (was #774222 in v2; now too light) FAIL; Nan #6D4022 (asked #5C3A26; darker than v2) PASS; Ken #AD6B3A (asked #9A6844) FAIL.
 - Second return on the cover, so escalated: Decisions row D-036. Recommendation: keep v2 and darken Nan and Ken with a masked colour shift at layout (G5), then Mr P checks.
 - Both v2 and v3 downloaded to Mr P's Downloads as tam-COVER-FRONT-v2.png and tam-COVER-FRONT-v3.png.
+
+## COVER-BACK-SPOT v1 (Peg pecking) — checked 2026-12-16 (done by Claude Duet acting as lantern-learning-illustrator)
+- Peg matches her model sheet: white body, red comb and wattle, black neck ring, brown tail, yellow legs; small grass patch; plain cream ground for clean cut-out. No text. PASS.
+- Verdict: KEEP. Downloaded as tam-COVER-BACK-SPOT-v1.png. Tam's page art now waits for Mr P's model-sheet reviews, so the art slot passes to the Activity Book cover.
