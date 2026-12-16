@@ -22,3 +22,8 @@ Kept word for word from the ChatGPT draft (compared by script on 16 Dec 2026): 8
 
 ## 2026-12-16 Task 4, back-cover text (done by Claude Duet acting as lantern-play-writer)
 - Asked in Mr P's ChatGPT in a new chat used only for this book. Both versions saved word for word in drafts/back-cover-chatgpt.md. Checked myself: 75 and 72 words, UK spelling, no banned claims, every fact matches manuscript v2. Changed "4–8" to "4 to 8" and "answers included" to "answers at the back". Version 2 chosen for the cover wrap. Tasks 1 to 3 (page polish) skipped: manuscript v2 already has checked text on those pages and the interior is built and approved at G5.
+
+## COVER-FRONT v1 — checked 2026-12-16 (done by Claude Duet acting as lantern-play-illustrator)
+- 1024 x 1536. Glim and all ten places present in a winding path; palette within brief; top 30% plain for the title; no text, people, penguins or faces on moon or stars. PASS on content.
+- FAIL: Glim shows five legs, not six (ChatGPT also flagged this). FAIL: path and bottom vignettes run to about 2% of the width from the left and right edges; the brief asks 150 px of 2550 (about 6%).
+- Verdict: RETURN. Fix sent (six legs; group shrunk to at least 7% from each side). v1 downloaded as activity-COVER-FRONT-v1.png for reference only.

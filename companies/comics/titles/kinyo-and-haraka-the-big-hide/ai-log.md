@@ -63,3 +63,7 @@ No images made yet.
 - Shell, star blotch and colours match MS-HARAKA-1. Poses 1 (content), 4 (hiding, head half in) and 5 (proud with rosette) PASS.
 - Poses 2 and 3 FAIL: human hands with fingers (pointing; hand on chin). Leopard tortoises have stumpy, scaled, elephant-like front legs with blunt claws and no digits (checked against zoo species pages used for MS-HARAKA-1).
 - Verdict: RETURN. Fix sent: pose 2 points with a whole lifted foreleg, foot flat; pose 3 thinks with head tilt and all four feet down.
+
+## MS-HARAKA-2 v2 — checked 2026-12-16 (done by Claude Duet acting as lantern-comics-illustrator)
+- Pose 2 now points with a whole stumpy foreleg, no digits; pose 3 has all four feet down, head tilted, eyes up. Poses 1, 4, 5, shell and star unchanged. PASS.
+- Verdict: KEEP. Downloaded as kinyo-MS-HARAKA-2-v2.png. MS-SIZE (size comparison) sent.
