@@ -131,3 +131,11 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Check: pale blue-green, almost featureless disc on the right half; halftone on the right, light from the left; dotted spin axis almost horizontal with a curved spin arrow; thin rings as a narrow upright ellipse at right angles to the axis, matching NASA's description of a planet spinning on its side.
 - Measured: nothing in the centre band (nearest detail at 56.8% of the width); calm areas on the lower left and both right corners are empty.
 - Verdict: KEEP. Saved as solar-S11-v1.png in Mr P's Downloads. Spread 12 (Neptune) sent.
+
+## 16 Dec 2026, Spread 12 (Neptune) v1 (done by Claude Duet acting as lantern-discover-illustrator)
+- Check: greenish-blue disc on the left half, close to Uranus's colour as asked (recent NASA/Oxford work shows the two are similar, not deep royal blue); thin cream cloud streaks and one small dark storm oval; halftone on the right; four flat wind arrows on the right half.
+- Measured: planet ends at about 40% of the width, arrows start at about 59%; the centre band is empty. Calm areas (upper right, bottom corners) are empty.
+- Verdict: KEEP. Saved as solar-S12-v1.png in Mr P's Downloads.
+
+## 16 Dec 2026, Spread 13 (dwarf planets) prompt note
+- Added true relative widths so the line-up is to scale, from NASA diameters: Moon 3,474 km, Pluto 2,377, Eris 2,326, Haumea about 2,100 by 1,070, Makemake about 1,430, Ceres 940 (Moon = 100).

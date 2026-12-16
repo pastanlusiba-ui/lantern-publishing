@@ -145,3 +145,6 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 ## 16 Dec 2026, MS-CUCU v1 (done by Claude Duet acting as lantern-stories-illustrator)
 - ChatGPT reported "Image generation failed"; no picture was made. Sent a one-line retry asking for the same sheet.
 - Retry 1: ChatGPT again replied "MS-CUCU is ready" with no picture (none in the page after a reload). Its words are not evidence; nothing to check. Retry 2 sent as a shorter prompt with the same details (no change to the brief).
+- Retry 2 (shorter prompt) produced MS-CUCU v1. Check: headwrap over short grey hair; reading glasses hanging at the chest; a long outer cardigan over a shorter buttoned one, both hems visible; long plain skirt; flat shoes; small and upright, no stick, no frailty; three heads (unimpressed, quietly amused, firm no); skin carved with close lines, about half black, so she reads as dark-skinned; no caricature, beads or costume.
+- Small point: the glasses cord is hard to see; the G5 designer can check it on the cover and chapter pages.
+- Verdict: KEEP. Saved as rooftop-MS-CUCU-v1.png in Mr P's Downloads. MS-ADULTS sent, with the same skin-carving line added for all four adults.

@@ -90,3 +90,4 @@ No images made yet.
 - Check against the prompt: four panels in Z order with cream gutters and ink borders; no text or balloons; calm cream sky in the top quarter of panels 1, 3 and 4; pink only in panel 4; Haraka with a high dome shell and a star-shaped top blotch; Kinyo with a sawtooth crest, spiral tail, nose horn and eye horns, no eyebrows: all right.
 - Faults: (1) Kinyo's feet are round mitten paws resting on the branch; a Jackson's chameleon's toes are fused into two opposite bundles that grip like tongs (prompt asked for this); (2) the eyes are big cream eyeballs instead of skin-covered cone turrets with a small pupil, which ChatGPT itself flagged.
 - Verdict: RETURN with those two fixes, everything else kept. Nothing downloaded.
+- STYLE-FRAME v2: ChatGPT said the fixes were made but reported "Image generation failed", with no picture. Sent a one-line retry.
