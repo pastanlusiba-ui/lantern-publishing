@@ -9,3 +9,8 @@
 - Worked: Built the responsibilities from tonight's real blockers (company scripts awaiting review, Mac-only A06 build, blocked autocomplete, agents unable to start agents) rather than generic duties.
 - Returned / went wrong: Company scripts were written before any IT/CSO review route existed in the IT Expert template; decodable_check.py is still unreviewed.
 - Next time: Keep an environment list (container vs Mr P's Mac vs blocked services) up to date, and review company scripts with the CSO as soon as their Head of Operations submits them.
+
+## 2026-12-16 Bookshop website, Phase 1 platforms and payments
+- Worked: checking each provider's own help pages (not blogs) settled Uganda eligibility quickly: Stripe, Paystack, Lemon Squeezy, Paddle out; Flutterwave, Pesapal, DPO Pay, Payhip-via-Flutterwave in.
+- Returned / went wrong: ChatGPT favoured WooCommerce; rejected on attack-surface grounds. Fee figures disagree across sources (Flutterwave 1.4% to 4.8%), so we budget the high end.
+- Next time: ask every gateway for fees in writing before the decision pack, not after.
