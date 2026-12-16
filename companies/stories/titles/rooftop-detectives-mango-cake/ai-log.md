@@ -141,3 +141,6 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Note for chapter heads: at 2 inches the skin lines will merge into a mid tone, which is the intent.
 - Verdict: KEEP. Downloaded as rooftop-MS-TOM-v2.png.
 - Sent MS-CUCU (added "dark brown skin" and "no stripes like Zee's top" to the prompt).
+
+## 16 Dec 2026, MS-CUCU v1 (done by Claude Duet acting as lantern-stories-illustrator)
+- ChatGPT reported "Image generation failed"; no picture was made. Sent a one-line retry asking for the same sheet.

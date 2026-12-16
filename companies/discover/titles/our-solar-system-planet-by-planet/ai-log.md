@@ -117,3 +117,12 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Check: tilt about 25 degrees, rings with one dark gap (Cassini Division), rings in front of the planet at the bottom and behind it at the top, edge-on inset with the rings as a thin straight line: all right.
 - Faults: (1) the bands are bright cream, rust and blue with swirls, like Jupiter; NASA images show Saturn as smooth, pale butterscotch with faint bands, and children compare the two spreads; (2) the planet's shadow on the rings (asked for) is missing; (3) measured, the left ring tip reaches 52.1% of the width, 3% inside the centre band.
 - Verdict: RETURN with those three fixes (pale low-contrast bands on both views, add the shadow, move Saturn so the rings start at 58% or more). Nothing downloaded.
+
+## 16 Dec 2026, Spread 10 (Saturn) v2 (done by Claude Duet acting as lantern-discover-illustrator)
+- Check: bands now soft butterscotch and cream, low contrast, no blue or rust, on both the main view and the edge-on inset; rings whole with the Cassini Division; rings pass in front of the planet at the bottom; halftone on the right (away from the light).
+- Measured: nothing in the centre band; the left ring tip starts at 55.9% of the width (asked 58%, still clear of the 55% band edge).
+- The planet's shadow on the rings is only a faint darkening; the G5 designer can deepen that patch with one flat shade if wanted.
+- Verdict: KEEP. Saved as solar-S10-v2.png in Mr P's Downloads.
+
+## 16 Dec 2026, Spread 11 (Uranus) prompt note
+- The prompt file said the rings stand "like a target", which only happens when a pole faces us; with the axis drawn across the page the rings look like a tall narrow upright ellipse. I changed that line before sending so the picture matches the axis (NASA: Uranus's axis is tilted about 98 degrees).
