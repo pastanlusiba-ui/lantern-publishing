@@ -8,3 +8,8 @@
 ## 2026-12-16 Chapters 1-3 check, G1 review and outline review (done by Claude Duet acting as lantern-stories-subject-expert)
 - Worked: re-solving the mystery clue by clue against a written timeline found real faults (a corridor scene that made Kevin's alibi impossible, an 8pm view through a window after dark, the culprit and Mrs Achieng' meeting on the stairs). Checking concept facts against the G1 brief caught three wrong ones (purple jacaranda in August, mangoes in season, the seventh floor of a six-storey block).
 - Next time: build the minute-by-minute timeline before reading the draft, then test every scene against it; check each scene for safety by asking 'would a child copy this?' (filming by a roof edge, entering a neighbour's flat).
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.

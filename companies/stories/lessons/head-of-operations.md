@@ -8,3 +8,8 @@
 ## 2026-12-16 G1 and G2 sign-off, status and plan update (done by Claude Duet acting as lantern-stories-head-of-operations)
 - Worked: re-running three royalty sums before signing caught nothing wrong but gave the HQ CFO a check to rely on.
 - Next time: when a review says a condition was 'copied to plan.md', make the plan.md edit in the same step; I wrote it in the review first and had to go back.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.
