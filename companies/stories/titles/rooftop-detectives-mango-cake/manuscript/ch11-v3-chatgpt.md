@@ -6,9 +6,7 @@ I looked down at my notebook, which contained nearly everything Kevin had asked 
 
 Cucu lowered the torch and looked at him. ‘Come and stand here with us.’
 
-Kevin came over to the middle of the roof, stopping a little distance away from the open shed. He put both hands into the pockets of his trousers.
-
-I took the rubber band off my notebook again.
+Kevin came over to the middle of the roof, stopping a little distance away from the open shed. He put both hands into the pockets of his trousers while I took the rubber band off my notebook again.
 
 Kevin looked towards the crate and then at the three of us. ‘So, basically, what happened was that I was doing this really special video for the Jacaranda Court anniversary.’
 
@@ -16,15 +14,13 @@ He spoke in exactly the voice he used at the beginning of his food videos.
 
 ‘The idea was to showcase this incredible cake and get some brilliant shots for everybody to enjoy.’
 
-Cucu looked directly at him.
-
-‘Again. In your own voice.’
+Cucu looked directly at him. ‘Again. In your own voice.’
 
 Kevin took his hands out of his pockets and stared at the concrete between his trainers. When he spoke again, his voice was much quieter.
 
 ‘I wanted to film the cake up here yesterday because the light would be really good. I asked Mrs Achieng’, but she said I couldn’t take it.’
 
-I opened my notebook at the page containing the roof key entry. Kevin looked at the page and nodded.
+I opened my notebook at the page containing the roof key entry, and Kevin looked at the page and nodded.
 
 ‘I took the key at ten to six and just wrote K on the sheet.’
 
@@ -32,7 +28,7 @@ He explained that he had carried his tripod and his ring light all the way upsta
 
 ‘Was that when Mr Odhiambo saw you?’ asked Tom.
 
-Kevin said he had not noticed Mr Odhiambo on the stairs. He had been concentrating on carrying his things.
+Kevin said he had not noticed Mr Odhiambo on the stairs because he had been concentrating on carrying his things.
 
 I remembered Mr Odhiambo describing the ring light as a big round light, like a flat moon. His description had been quite accurate.
 
@@ -70,11 +66,9 @@ Kevin had lifted the cake cover to check that everything was all right. While do
 
 ‘Then I pressed the roof button again, and I got some icing on it.’
 
-I found the photograph of the small yellow smear and showed it to him. He nodded when he saw it.
+I found the photograph of the small yellow smear and showed it to him, and he nodded when he saw it.
 
-Tom took out his phone to show Kevin the video, but I asked him to wait until Kevin had finished speaking.
-
-I wanted to write down what Kevin remembered without showing him all the things we had found.
+Tom took out his phone to show Kevin the video, but I asked him to wait until Kevin had finished speaking. I wanted to write down what Kevin remembered without showing him all the things we had found.
 
 ‘What time did you film the cake?’ I asked.
 
@@ -114,7 +108,7 @@ I looked towards the open shed, where we had found the stand, the cover and the 
 
 ‘Then I grabbed my things and went back down.’
 
-He had been carrying the tripod and light when the battery came off on the top landing. He had not noticed it dropping.
+He had been carrying the tripod and light when the battery came off on the top landing, but he had not noticed it dropping.
 
 Tom pointed towards the roof door. ‘It’s under the handrail down there.’
 
@@ -146,7 +140,7 @@ Kevin did not need to look at my notebook to remember it.
 
 He took a long breath before continuing. ‘That wasn’t true, and I knew it wasn’t true.’
 
-I finished writing and put my pencil behind my ear. Kevin stood quite still in front of us.
+I finished writing and put my pencil behind my ear, while Kevin stood quite still in front of us.
 
 For the first time since the beginning of the case, there were no missing events in my list of times. I knew how the cake had disappeared and where it had gone.
 
@@ -160,9 +154,7 @@ CASE SOLVED.
 
 I examined them for a moment and considered adding some information concerning the various stages of my investigation. There was quite enough information in my notebook for a very substantial announcement.
 
-I looked up at Kevin.
-
-He was standing with his shoulders drawn in, watching the phone in my hand. His mouth was pressed tightly shut.
+I looked up at Kevin. He was standing with his shoulders drawn in, watching the phone in my hand. His mouth was pressed tightly shut.
 
 I looked back at the two words on the screen.
 
@@ -182,15 +174,15 @@ Kevin closed the shed door and slid the bolt across before following us back tow
 
 We remained together until everyone was out on the stair landing. Cucu locked the roof door, and Kevin retrieved his little black battery from underneath the handrail.
 
-Cucu gave him the key to return downstairs while we waited with the cake. He brought her back to the lift and confirmed that the key was in its box.
+We all went down in the lift together, with Cucu holding the cake stand. In the lobby, Kevin put the roof key back in the box, and Cucu took the pen attached to the clipboard.
 
-We went down to the third floor together.
+She wrote the time in the In column beside her own entry.
+
+We returned to the lift and went up to the third floor.
 
 For once, the lift seemed to have no particular business of its own to attend to. It stopped exactly where we wanted it to stop.
 
-Kevin walked beside Cucu towards Flat 3A. I was carrying my notebook under my arm, and Tom was holding Dennis.
-
-We stopped at the front door and waited while Kevin knocked.
+Kevin walked beside Cucu towards Flat 3A. I was carrying my notebook under my arm, and Tom was holding Dennis. We stopped at the front door and waited while Kevin knocked.
 
 Mrs Achieng’ opened the door wearing her chicken apron. She looked at the four of us, then at the covered cake stand Cucu was carrying.
 
@@ -200,7 +192,7 @@ Mrs Achieng’ opened the door wearing her chicken apron. She looked at the four
 
 Mrs Achieng’ opened the door wider and invited us all inside. We followed Cucu into the kitchen, where she placed the cake stand carefully on the table.
 
-Mrs Achieng’ moved a few things aside to make more room. Kevin remained standing beside a chair.
+Mrs Achieng’ moved a few things aside to make more room, while Kevin remained standing beside a chair.
 
 ‘Mrs Achieng’, I’m sorry,’ he said.
 
@@ -220,9 +212,7 @@ I kept my notebook closed.
 
 Tom turned Dennis round in his hands, and Cucu stood quietly beside the table. Kevin waited where he was.
 
-Eventually, Mrs Achieng’ reached for the cover and lifted it away from the stand.
-
-She examined the cake, looking first at its three displaced layers and then at the deep crater. Her hand went towards one of the damaged white icing flowers, but she did not touch it.
+Eventually, Mrs Achieng’ reached for the cover and lifted it away from the stand. She examined the cake, looking first at its three displaced layers and then at the deep crater. Her hand went towards one of the damaged white icing flowers, but she did not touch it.
 
 ‘It fell right over,’ she said.
 
@@ -256,7 +246,7 @@ She closed the freezer and looked at the two tubs on the worktop. Fresh mangoes 
 
 Cucu came over to look at the tubs with her.
 
-I took my notebook from underneath my arm and opened it at the front. There was still a little room on the page below Rule 10.
+I took my notebook from underneath my arm and opened it at the front, where there was still room below Rule 10.
 
 I thought about the two words I had typed on the roof and the conversation we had just listened to in this kitchen.
 
@@ -264,7 +254,7 @@ I made room for one more Rule.
 
 Rule 11: Not everything you know has to go in the chat.
 
-Mrs Achieng’ put her hands on her hips and examined the two tubs again. Kevin stood beside the table, waiting to be told what to do.
+Mrs Achieng’ put her hands on her hips and examined the two tubs again, while Kevin stood beside the table, waiting for instructions.
 
 She reached behind her back, untied the strings of her chicken apron and tied them on again, rather more firmly this time.
 

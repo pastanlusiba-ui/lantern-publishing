@@ -99,3 +99,9 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Beats all present and in order; Kevin's account matches the solution exactly (5.50 key, 6.03 message, lift at four, yellow finger on R, crate, 6.10 filming, 6.15 fall, shed, battery, 6.20, 6.45 post without his mum's check, 7.08 lie). Nobody tastes the cake; Mrs Achieng' invites them in. Kevin treated with respect. PASS.
 - FAIL: sentence and paragraph counts over; one muddled line about returning the key ("He brought her back to the lift...").
 - Verdict: RETURN for a light trim and the key fix (sign-in by Cucu in the lobby).
+
+## Chapter 11 v2 — checked 2026-12-16 (done by Claude Duet acting as lantern-stories-writer and Editor)
+- Saved word for word (character count matches ChatGPT's reply exactly: 12,381). Checker: 2,301 words, 207 sentences, average 11.1, 0 over 25, 130 paragraphs, 0 dashes, 0 brackets, last line correct.
+- Key return now clear: all go down together, Kevin puts the key in the box, Cucu writes the In time beside her own line. Beats unchanged. PASS.
+- Paragraphs 130 against 125 and sentences 207 against 205: within the 5% tolerance; noted for the G3 line edit.
+- Verdict: KEEP.
