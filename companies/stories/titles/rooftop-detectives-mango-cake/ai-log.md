@@ -130,3 +130,8 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Notes for G5: the cream has a faint paper texture, so flatten the background to one cream before print; eyes are a little stylised but small, accepted.
 - Verdict: KEEP. Downloaded as rooftop-MS-ZEE-v1.png.
 - Sent MS-TOM, with one added line so his lighter skin reads lighter than Zee's in a two-value print (more and wider white cuts), same respect and detail.
+
+## 16 Dec 2026, MS-TOM model sheet v1 (done by Claude Duet acting as lantern-stories-illustrator)
+- Check: half a head taller than the Zee outline (yes); short tight curls, freckles as cream cuts, cheerful face; stegosaurus toy with back plates in his pocket; jeans, trainers; five head studies (hungry, curious, horrified, laughing, whispering) all present; no cap, logo or football shirt.
+- Faults: (1) his skin is left as cream paper, so he reads as a white child, not a light-brown mixed Kenyan and English boy; (2) his jacket has bold stripes that copy Zee's striped top, so the two lose their separate silhouettes.
+- Verdict: RETURN with these two fixes (half-black close gouge lines for his skin; plain black quilted puffy jacket). Nothing downloaded.

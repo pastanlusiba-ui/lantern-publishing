@@ -101,3 +101,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Check: inset sky is now pale butterscotch/ochre, matching NASA's description of the Martian daytime sky (dusty, butterscotch). Disc, polar cap, Valles Marineris, light from the left, bicycle scale icon and the clear centre band are unchanged.
 - Verdict: KEEP. Downloaded to Mr P's Mac as solar-S7-v2.png.
 - Sent Spread 8 (asteroid belt and Ceres) with the short prompt.
+
+## 16 Dec 2026, Spread 8 (asteroid belt and Ceres) v1 (done by Claude Duet acting as lantern-discover-illustrator)
+- Check: asteroids lumpy, of several sizes and widely spaced, which fits NASA's point that the belt is mostly empty space; Ceres round (dwarf planet), grey, larger than the asteroids, with two bright spots in one crater (Occator, as in Dawn images); light from the left, halftone on the right. Centre band, bottom eighth and lower-left calm area are empty; top-right asteroid sits just inside the top crop line (check at G5).
+- Verdict: KEEP. Downloaded as solar-S8-v1.png.
+- Sent Spread 9 (Jupiter), with a note that Jupiter runs off the right and bottom on purpose but stays clear of the centre band and keeps the Great Red Spot above the bottom crop.
