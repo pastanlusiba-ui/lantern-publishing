@@ -14,6 +14,7 @@ Per `hq/policies/ai-and-rights.md`. One row per AI output kept, and what a perso
 | 2026-12-16 | All 100 puzzles and the answer key (`build/data/puzzles.json`) | scripts above, seed 20261216 | mazes, word grids, sudoku, scenes, dots; each proved by its checker | none |
 | 2026-12-16 | `manuscript/manuscript-v2.md` | Claude (lantern-play-writer) | ChatGPT text kept almost word for word; 12 fixes listed at its end (instructions for trace and dots pages, How to use, honest How we made this book, copyright page, certificate) | none |
 | 2026-12-16 | `build/out/Big-Lantern-Activity-Book_Paperback-Interior_KDP.pdf` (120 pp) and `build/out/contact-sheet.png` | `build/layout.py` (Claude, lantern-play-book-designer) | interior layout with Alegreya fonts (SIL OFL, from github.com/google/fonts) | none |
+| 2026-12-16 | G5 fixes: rebuilt interior PDF, contact sheet, `design/g5-fix-renders/` | `build/puzzles.py`, `build/layout.py`, `build/test_all.py`, `build/postcheck.py` changed by Claude (lantern-play-book-designer) | dot numbers 11.5 pt, closing line removed (last number shares dot 1), answer-key labels clear; new checks | none |
 | 2026-12-16 | `chatgpt-tasks.md`, `art/prompts/chatgpt-image-prompts.md` | Claude (lantern-play-writer, lantern-play-illustrator) | prompts only; nothing sent to ChatGPT | none |
 
 ## Which ChatGPT words are in the book

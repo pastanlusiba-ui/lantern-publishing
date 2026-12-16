@@ -30,3 +30,6 @@ Workers may not edit hq/. These are for the HQ roles to copy in.
 
 ## hq-chief-finance-officer
 - No new lesson; G2 conditions stand.
+
+## hq-chief-book-designer
+- 2026-12-16 (done by Claude Duet acting as hq-chief-book-designer): When setting a condition on puzzle layout, ask for a print check that fails on the old file; the Big Lantern G5 fixes came with one and closed in one round.

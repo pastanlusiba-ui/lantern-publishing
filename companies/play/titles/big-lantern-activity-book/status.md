@@ -1,6 +1,6 @@
 # The Big Lantern Activity Book: status
 
-Updated 2026-12-16 by Claude Duet acting as lantern-play-head-of-operations.
+Updated 2026-12-16 by Claude Duet acting as lantern-play-head-of-operations (after the G5 fixes).
 
 | Gate | Verdict | File | Date |
 |---|---|---|---|
@@ -12,17 +12,17 @@ Updated 2026-12-16 by Claude Duet acting as lantern-play-head-of-operations.
 | Puzzle check | 100 of 100 checked; 90 with one answer proved before and after layout | reviews/puzzle-check-2026-12-16.md | 2026-12-16 |
 | G3 Manuscript | APPROVED (HQ Chief Writer, Chief Subject Expert) | G3-submission-v1.md, manuscript/manuscript-v2.md | 2026-12-16 |
 | G4 Characters and storyboard | APPROVED WITH CONDITIONS (HQ Chief Illustrator) | G4-submission-v1.md, design/flatplan.md | 2026-12-16 |
-| G5 Final art and layout (interior) | APPROVED WITH CONDITIONS (HQ Chief Illustrator, Chief Book Designer) | G5-submission-v1.md, design/preflight-2026-12-16.md | 2026-12-16 |
+| G5 Final art and layout (interior) | APPROVED WITH CONDITIONS (HQ Chief Illustrator, Chief Book Designer). G5 fixes 16 Dec: dot numbers 11.5 pt, closing line removed (last number shares dot 1), answer-key labels clear; HoO APPROVED FOR HQ, Chief Book Designer APPROVED (conditions 1-2 closed; 3 black lockup and 4 KDP previewer/proof still open) | G5-submission-v1.md (G5 fixes addendum), design/preflight-2026-12-16.md, design/g5-fix-renders/ | 2026-12-16 |
 | Cover | NOT STARTED: prompts and spine maths ready; coordinator makes art and wrap | art/prompts/chatgpt-image-prompts.md | |
 | G6 Launch plan and metadata | NOT STARTED (marketing-outline.md is the 13 Dec preview) | | |
 | G7 KDP draft | NOT STARTED: KDP weekly new-title limit until Sun 20 Dec 2026 03:00 Kampala time; Mr P uploads | | |
 
 Final files: `build/out/Big-Lantern-Activity-Book_Paperback-Interior_KDP.pdf` (120 pp) and `build/out/contact-sheet.png`. Paperback only; no Kindle edition.
 
-Open before upload (G5 conditions): dot-to-dot numbers to 11-12 pt and drop the pre-drawn closing line, re-verified; answer-key maze labels clear of the solution line; cover (art, wrap, live KDP cover calculator check of the 0.27024 in spine); G6.
+Open before upload: G5 conditions 1-2 done 16 Dec (all checks pass, 120 pp); CITO/CSO re-read of the changed script lines (puzzles.py, layout.py, test_all.py, postcheck.py; hashes updated in reviews/script-review-2026-12-16.md); cover (art, wrap, live KDP cover calculator check of the 0.27024 in spine); G6.
 
 Open for Mr P: keep the name "Glim" (recommended) or switch; Amazon title search (blocked here); KDP cover calculator confirmation; proof copy ($8-20, recommended); child test; person's read-aloud; human art review; UK price £8.99 or £7.99; ChatGPT vetting by CSO/CIO; black one-colour Play lockup for interiors; review the PDF so "reviewed by a person" is true; upload and Publish.
 
 ChatGPT tasks waiting: chatgpt-tasks.md (4 text tasks) and art/prompts/chatgpt-image-prompts.md (Glim model sheet, front cover, back cover).
 
-Next step: coordinator makes the cover from prompt 2 and the wrap at 17.52024 x 11.25 in after confirming the spine in KDP's calculator; Book Designer fixes the two G5 conditions; Marketer starts G6.
+Next step: coordinator makes the cover art in ChatGPT (prompt 2), then the wrap cover with the spine taken from the live KDP cover calculator (expected 0.27024 in, wrap 17.52024 x 11.25 in, to be confirmed there), then G6 (Marketer).

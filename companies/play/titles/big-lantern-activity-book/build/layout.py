@@ -19,6 +19,7 @@ for name, f in (('AL', 'Alegreya-VF.ttf'), ('ASR', 'AlegreyaSans-Regular.ttf'), 
     pdfmetrics.registerFont(TTFont(name, os.path.join(F, f)))
 
 MANIFEST = []
+ANS_LABELS = []   # answer-key labels (text boxes, pt) for the after-layout clearance check
 
 def frame(pno):
     """Live area for physical page pno (1-based; odd = right-hand page, gutter on the left)."""
@@ -73,7 +74,12 @@ def r_maze(c, d, R, ans=False, man=None):
     x0, y0, x1, y1 = R; m = d['data']; n = m['size']
     lw = (2.6 if n <= 8 else 2.0 if n <= 14 else 1.6) if not ans else 0.8
     ic = 0 if ans else min(56, max(36, (y1 - y0) * 0.09))
-    cell = min((x1 - x0) / n, (y1 - y0 - 2 * ic - 8) / n)
+    if ans:
+        # answer key: leave room for the solution's entry and exit stubs (0.6 cell + round cap) inside the box,
+        # so the line stays clear of the "Page N Maze" label above (G5 condition)
+        cell = min((x1 - x0) / n, (y1 - y0 - 4) / (n + 1.55))
+    else:
+        cell = min((x1 - x0) / n, (y1 - y0 - 2 * ic - 8) / n)
     gx = (x0 + x1) / 2 - cell * n / 2; gy = (y0 + y1) / 2 + cell * n / 2   # top-left (y up)
     op = {frozenset((tuple(a), tuple(b))) for a, b in m['passages']}
     c.setLineCap(2)
@@ -249,16 +255,18 @@ def r_dots(c, d, R, ans=False, man=None):
     det = [dict(p, pts=[T((x - offx) * s, (y - offy) * s) for x, y in p['pts']]) for p in det]
     render.draw_pdf(c, det, 1.0 if not ans else 0.8)
     if ans:
+        # joins 1..n only: the last number shares dot 1, so no extra closing segment is drawn (G5 condition)
         c.setLineWidth(1.0); p = c.beginPath(); p.moveTo(*T(*q[0]))
         for pt in q[1:]: p.lineTo(*T(*pt))
-        p.close(); c.drawPath(p, stroke=1, fill=0)
+        c.drawPath(p, stroke=1, fill=0)
         return
-    line(c, *T(*q[-1]), *T(*q[0]), 1.0)      # last line is printed so joining 1..n closes the picture
-    for i, (x, y) in enumerate(q):
+    # no pre-drawn closing line (G5 condition): the last number sits beside dot 1, which it shares
+    for x, y in q[:-1]:
         X, Y = T(x, y); c.circle(X, Y, 2.3, stroke=0, fill=1)
-        bx = dd['labels'][i]
+    fs = Z.DOT_FS * k
+    for i, bx in enumerate(dd['labels']):
         lx, ly = T((bx[0] + bx[2]) / 2, (bx[1] + bx[3]) / 2)
-        text(c, lx, ly - 3.2, str(i + 1), 'ASM', 9.5, 'c')
+        text(c, lx, ly - fs * 0.34, str(i + 1), 'ASM', fs, 'c')
     if man is not None:
         man.update(k=k, ox=ox, oy=oy)
 
@@ -342,11 +350,17 @@ def answer_page(c, pno, stop_i, items):
     for i, (page_no, d) in enumerate(items):
         rr, cc = divmod(i, cols)
         x0 = l + cc * cw; ytop = t - 30 - rr * ch
-        text(c, x0 + 4, ytop - 12, f"Page {page_no}  {spec.TYPE_NAMES[d['type']]}", 'ASM', 9)
-        cell = (x0 + 6, ytop - ch + 8, x0 + cw - 6, ytop - 18)
+        lab = f"Page {page_no}  {spec.TYPE_NAMES[d['type']]}"
+        text(c, x0 + 4, ytop - 12, lab, 'ASM', 9)
+        ANS_LABELS.append(dict(page=pno, type=d['type'], box=[x0 + 4, ytop - 12 + pdfmetrics.getDescent('ASM', 9),
+                                                              x0 + 4 + pdfmetrics.stringWidth(lab, 'ASM', 9), ytop - 12 + pdfmetrics.getAscent('ASM', 9)]))
+        # drawing box starts 6 pt below the label's descender (was 4 pt; G5 condition: labels clear of the drawings)
+        cell = (x0 + 6, ytop - ch + 8, x0 + cw - 6, ytop - 20)
         if d['type'] in ('finish',):
-            text(c, x0 + 4, ytop - 24, 'Example. Your drawing can look different.', 'ASR', 7.5)
-            cell = (x0 + 6, ytop - ch + 8, x0 + cw - 6, ytop - 30)
+            text(c, x0 + 4, ytop - 26, 'Example. Your drawing can look different.', 'ASR', 7.5)
+            cell = (x0 + 6, ytop - ch + 8, x0 + cw - 6, ytop - 32)
+        if d['type'] == 'words':   # the word grid's frame is drawn 4 pt outside its grid: keep it inside the box
+            cell = (cell[0] + 5, cell[1] + 5, cell[2] - 5, cell[3] - 5)
         R[d['type']](c, d, cell, True)
         if d['type'] == 'pattern':
             text(c, x0 + 4, ytop - ch + 10, 'Answer: ' + d['data']['answer'], 'ASR', 8)
@@ -481,7 +495,7 @@ def build():
         y = para(c, l, y, r, s, 'AL', 15)
     footer(c, pno); MANIFEST.append(dict(page=pno, type='how-made')); c.showPage()
     c.save()
-    json.dump(dict(pages=pno, manifest=MANIFEST), open(os.path.join(HERE, 'data', 'layout-manifest.json'), 'w'), indent=0)
+    json.dump(dict(pages=pno, manifest=MANIFEST, answer_labels=ANS_LABELS), open(os.path.join(HERE, 'data', 'layout-manifest.json'), 'w'), indent=0)
     print('pages', pno, '->', OUT_PDF)
 
 if __name__ == '__main__':

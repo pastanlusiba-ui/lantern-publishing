@@ -8,3 +8,7 @@
 ## 2026-12-16 Big Lantern Activity Book: G1-G5 in one day (done by Claude Duet acting as lantern-play-head-of-operations)
 - Worked: Running the gates in order with each role's file read first kept the paperwork honest and each fix traceable.
 - Next time: Keep a running list of Mr P decisions in status.md from the first gate rather than collecting them at the end.
+
+## 2026-12-16 Big Lantern Activity Book: G5 fixes review (done by Claude Duet acting as lantern-play-head-of-operations)
+- Worked: Re-running the checkers myself and comparing before/after renders at 300 dpi made the sign-off quick and certain.
+- Next time: Ask the producer for "before" renders of each fixed fault beside the "after" ones in the submission.

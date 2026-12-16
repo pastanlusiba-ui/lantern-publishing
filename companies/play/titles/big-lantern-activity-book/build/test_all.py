@@ -52,6 +52,16 @@ c['items'].append(dict(next(it for it in c['items'] if it['icon'] == c['target']
 must_fail(Z.verify_count, c, 'find-and-count with one more target than stated')
 dt = copy.deepcopy(next(p['data'] for p in pages if p['type'] == 'dots'))
 dt['pts'][1] = [dt['pts'][0][0] + 3, dt['pts'][0][1]]; must_fail(Z.verify_dots, dt, 'dot-to-dot with two dots 1 mm apart')
+dt = copy.deepcopy(next(p['data'] for p in pages if p['type'] == 'dots'))
+dt['pts'][-1] = [dt['pts'][-1][0] + 40, dt['pts'][-1][1]]; must_fail(Z.verify_dots, dt, 'dot-to-dot whose last number does not share dot 1 (needs a closing line)')
+dt = copy.deepcopy(next(p['data'] for p in pages if p['type'] == 'dots'))
+dt['labels'] = [[b[0], (b[1] + b[3]) / 2 - 9 * 0.375, b[2], (b[1] + b[3]) / 2 + 9 * 0.375] for b in dt['labels']]
+must_fail(Z.verify_dots, dt, 'dot-to-dot with 9 pt numbers (need 11-12 pt)')
+dt = copy.deepcopy(next(p['data'] for p in pages if p['type'] == 'dots'))
+mx, my = (dt['pts'][1][0] + dt['pts'][2][0]) / 2, (dt['pts'][1][1] + dt['pts'][2][1]) / 2
+dt['labels'][5] = [mx - 4, my - 4.3, mx + 4, my + 4.3]; must_fail(Z.verify_dots, dt, 'dot-to-dot with a number sitting on a joining line')
+dt = copy.deepcopy(next(p['data'] for p in pages if p['type'] == 'dots'))
+dt['labels'][2], dt['labels'][5] = dt['labels'][5], dt['labels'][2]; must_fail(Z.verify_dots, dt, 'dot-to-dot with two numbers swapped (each nearer the wrong dot)')
 sh = copy.deepcopy(next(p['data'] for p in pages if p['type'] == 'shadow'))
 sh['options'].append([]); must_fail(Z.verify_shadow, sh, 'shadow match with two right answers')
 pt = copy.deepcopy(next(p['data'] for p in pages if p['type'] == 'pattern'))

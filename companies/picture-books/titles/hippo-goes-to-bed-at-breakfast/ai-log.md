@@ -118,3 +118,21 @@ Still none. No person has written, edited or read any of the text. The disclosur
   - Tiptoe pose: weak. The centre pose has straight legs and the tail up, but her feet read as flat, not on toe tips. Carried: the spread 12 prompt describes tiptoe in full, and the spread is checked on its own.
 - Verdict: accepted as the style and character reference for this chat.
 - File: still in ChatGPT only. Not yet saved to the title folder (see working notes: moving images needs Mr P's yes to download to his Mac).
+
+## 2026-12-16: image MS-MONKEY, vervet model sheet (done by Claude Duet acting as lantern-picture-books-illustrator)
+
+- Same chat and method. Checked against the brief:
+  - Black face with a pale cream ring, small black ears, black hands and feet, tail longer than the body. Pass (vervets, G1 #25).
+  - Young monkey: rounder head, cream crown tuft visible in front, side, three-quarter and back views. Pass.
+  - Cheeks full of fig; asleep curled with half a fig, cut face coral with seeds. Pass.
+  - No blue or red colouring; no human gestures. Pass.
+  - Mid-throw: the fig has already left the hand and has small motion marks. Minor: the spread 12 prompt asks for the fig held, so the spread is checked on its own.
+- Verdict: accepted.
+
+## 2026-12-16: images MS-WEAVER and MS-IBIS, model sheets (done by Claude Duet acting as lantern-picture-books-illustrator)
+
+- Same chat; both prompts sent in one message as two attached files. Each 1536 x 1024 px.
+- MS-WEAVER, checked against the brief: male gold body with black mask, short cone bill, broken black wing strokes; side, front and back; hanging upside down at a nest; grass strand in the bill; chattering with wings half out; puffed round; paler olive-streaked female; three roofed kidney nests below a fork, entrance at the bottom with no long tube; no letter-like weave. Pass. Eye colour too small to judge at sheet size: checked on spreads.
+- MS-IBIS, checked against the brief: long down-curved bill with a coral ridge, short pale cheek stripe, flat green wing patch, dark legs; side, three-quarter, front, flying with broad wings, calling with head up, probing, asleep on a branch with the bill laid back. Never a straight bill. Pass. The brief asked for three slightly different sizes; sizes differ only a little. Minor.
+- Verdict: both accepted.
+- Saved: Mr P said "Download them" (16 Dec, 12:40 Kampala). hippo-MS-HIPPO.png (2.1 MB), hippo-MS-MONKEY.png (1.5 MB), hippo-MS-WEAVER.png (2.1 MB) and hippo-MS-IBIS.png (2.0 MB) downloaded to his Mac's Downloads folder.

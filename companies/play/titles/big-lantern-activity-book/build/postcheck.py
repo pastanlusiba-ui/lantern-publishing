@@ -4,7 +4,8 @@
 - line weights: every 'w' operator >= 0.75 pt
 - mazes: render the page, read every wall from the pixels, rebuild the maze, check it is a tree with one path
 - spot the difference: render the page, diff the two panels in pixels, count changed areas
-- dot-to-dot: smallest gap between any two dots on the page in mm
+- dot-to-dot: smallest gap between dots in mm, number size >= 11 pt, every number printed, no pre-drawn closing line
+- answer key: no ink in the 3 pt band under each label (maze solution lines clear of their labels)
 - word search: letters extracted from the PDF text layer match the verified grid
 - contact sheet PNG of all pages
 Run: python3 postcheck.py   (writes data/postcheck-report.txt and out/contact-sheet.png)
@@ -134,11 +135,42 @@ def main():
             f'{min(per_op)} px at 300 dpi; changed pixels anywhere else {stray} -> {"PASS" if ok else "FAIL"}')
         assert ok
     # ---- dot-to-dot ----
+    # gap between distinct dots; smallest type on the page (numbers must be 11-12 pt); every number printed;
+    # no pre-drawn closing line: the stretch from the last distinct dot back to dot 1 must be blank in print
+    # (the last number shares dot 1, so the child's own join closes the picture)
     for e in [x for x in man['manifest'] if x.get('type') == 'dots']:
-        d = data[(e['stop'], e['pos'])]['data']; q = d['pts']
+        d = data[(e['stop'], e['pos'])]['data']; pts = d['pts']; q = pts[:-1]; N = len(pts)
         g = min(math.hypot(q[i][0] - q[j][0], q[i][1] - q[j][1]) for i in range(len(q)) for j in range(i + 1, len(q))) * e['k']
-        log(f'Dots p{e["page"]}: {len(q)} dots, smallest gap on the page {g / 72 * 25.4:.1f} mm -> {"PASS" if g >= 17 - 1e-6 else "FAIL"}')
-        assert g >= 17 - 1e-6
+        s_ = rd.pages[e['page'] - 1].get_contents().get_data().decode('latin-1')
+        sizes_ = [float(m.group(1)) for m in re.finditer(r'/\S+\s+(\d*\.?\d+)\s+Tf\b', s_)]
+        txt = subprocess.run(['pdftotext', '-f', str(e['page']), '-l', str(e['page']), '-raw', PDF, '-'], capture_output=True, text=True).stdout
+        nums = set(re.findall(r'\b\d+\b', txt))
+        all_nums = all(str(i) in nums for i in range(1, N + 1))
+        img = page_png(e['page'], 300, tmp, aa=False); H = img.shape[0]
+        T = lambda x, y: to_px(e['ox'] + x * e['k'], e['oy'] - y * e['k'], 300, H)
+        a, b = q[-1], q[0]; dark_n = 0
+        for t in [0.2 + 0.6 * j / 40 for j in range(41)]:
+            px, py = T(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)
+            if img[int(py) - 1:int(py) + 2, int(px) - 1:int(px) + 2].min() < 128: dark_n += 1
+        ok = g >= 17 - 1e-6 and pts[-1] == pts[0] and min(sizes_) >= 11.0 and all_nums and dark_n <= 4
+        log(f'Dots p{e["page"]}: numbers 1-{N} on {len(q)} dots (number {N} shares dot 1), all numbers in the text layer {all_nums}, '
+            f'smallest gap {g / 72 * 25.4:.1f} mm, smallest type on the page {min(sizes_)} pt, '
+            f'closing stretch {N - 1}->1 dark at {dark_n}/41 samples (no pre-drawn line) -> {"PASS" if ok else "FAIL"}')
+        assert ok
+    # ---- answer key: labels clear of the drawings below them ----
+    # the 3 pt band under each "Page N <activity>" label (from its descender down) must be blank in print
+    cache, worst_lab = {}, []
+    for lb in man.get('answer_labels', []):
+        if lb['page'] not in cache: cache[lb['page']] = page_png(lb['page'], 300, tmp, aa=False)
+        img = cache[lb['page']]; H = img.shape[0]
+        x0_, y0_, x1_, y1_ = lb['box']
+        pa, pb = to_px(x0_ - 2, y0_ - 0.4, 300, H); pc, pd = to_px(x1_ + 2, y0_ - 3.4, 300, H)
+        band = img[int(pb):int(pd) + 1, int(pa):int(pc) + 1] < 128
+        if band.any(): worst_lab.append((lb['page'], lb['type'], int(band.sum())))
+    nm = sum(1 for lb in man.get('answer_labels', []) if lb['type'] == 'maze')
+    log(f'Answer key: {len(man.get("answer_labels", []))} labels ({nm} maze); labels with ink in the 3 pt band under them: '
+        f'{len(worst_lab)} {worst_lab[:5]} -> {"PASS" if not worst_lab else "FAIL"}')
+    assert man.get('answer_labels') and not worst_lab
     # ---- word search text layer ----
     for e in [x for x in man['manifest'] if x.get('type') == 'words']:
         d = data[(e['stop'], e['pos'])]['data']

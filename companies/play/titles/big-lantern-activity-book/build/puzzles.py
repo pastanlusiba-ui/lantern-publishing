@@ -437,7 +437,13 @@ def verify_spot(d, dpi=100):
     return dict(differences=len(regs), regions=regs)
 
 # ======================= DOT-TO-DOT =======================
-def gen_dots(fig, n, box=470.0, min_gap=17.0):
+SHARED_GAP = 8.0   # pt kept between "1" and the last number where they share dot 1 and sit side by side
+DOT_FS = 11.5   # printed size of the dot numbers in pt (HQ Chief Book Designer G5 condition: 11-12 pt); layout uses k = 1
+
+def gen_dots(fig, n_numbers, box=470.0, min_gap=17.0):
+    """n_numbers numbers on n_numbers - 1 distinct dots: the last number shares dot 1, so joining 1..n closes
+    the picture and no closing line is pre-drawn (G5 condition)."""
+    n = n_numbers - 1
     prims = icons.get(fig)
     mask, k, pad = render.unit_mask(prims, 420)
     cont = render.trace_outline(mask)
@@ -484,55 +490,97 @@ def gen_dots(fig, n, box=470.0, min_gap=17.0):
         q = [q[0]] + q[1:][::-1]
     W = max(p[0] for p in q); H = max(p[1] for p in q)
     labels = place_labels(q)
-    return dict(fig=fig, n=n, pts=[[round(x, 2), round(y, 2)] for x, y in q], labels=labels, scale=s,
+    q = q + [q[0]]
+    return dict(fig=fig, n=n_numbers, pts=[[round(x, 2), round(y, 2)] for x, y in q], labels=labels, scale=s,
                 offset=[min(xs), min(ys)], W=W, H=H)
 
-def place_labels(q, fs=9.0):
-    """Put each number outside the shape near its dot, avoiding dots, edges and other labels."""
+def seg_box(a, b, bx, pad=0.0):
+    """True if segment a-b passes through box bx (x0, y0, x1, y1) grown by pad (exact, Liang-Barsky)."""
+    x0, y0, x1, y1 = bx[0] - pad, bx[1] - pad, bx[2] + pad, bx[3] + pad
+    dx, dy = b[0] - a[0], b[1] - a[1]; t0, t1 = 0.0, 1.0
+    for p, q_ in ((-dx, a[0] - x0), (dx, x1 - a[0]), (-dy, a[1] - y0), (dy, y1 - a[1])):
+        if p == 0:
+            if q_ < 0: return False
+        else:
+            t = q_ / p
+            if p < 0: t0 = max(t0, t)
+            else: t1 = min(t1, t)
+            if t0 > t1: return False
+    return True
+
+def box_dist(bx, p):
+    """Distance from point p to box bx (0 if inside)."""
+    return math.hypot(max(bx[0] - p[0], 0, p[0] - bx[2]), max(bx[1] - p[1], 0, p[1] - bx[3]))
+
+def place_labels(q, fs=DOT_FS):
+    """Put each number outside the shape near its dot, avoiding dots, edges and other labels.
+    q is the ring of distinct dots; one more label (number len(q) + 1) is placed beside dot 1, which it shares."""
     n = len(q); placed = []
     cx = sum(p[0] for p in q) / n; cy = sum(p[1] for p in q) / n
     def wbox(i, x, y):
         w = fs * 0.55 * len(str(i + 1)); h = fs * 0.75
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
     def seg_hits(bx, a, b):
-        for t in [j / 12 for j in range(13)]:
-            x = a[0] + (b[0] - a[0]) * t; y = a[1] + (b[1] - a[1]) * t
-            if bx[0] - 1 <= x <= bx[2] + 1 and bx[1] - 1 <= y <= bx[3] + 1:
-                return True
-        return False
-    for i, (x, y) in enumerate(q):
-        a = q[i - 1]; b = q[(i + 1) % n]
+        return seg_box(a, b, bx, 1.0)
+    # candidates for each number, best first, that clear every dot and joining line and sit nearer their own dot
+    # (margin tiers 3, 1.5, 0.5 pt); then place the numbers with the fewest choices first, avoiding other numbers
+    cands = []
+    for i in range(n + 1):
+        x, y = q[i % n]
+        a = q[(i - 1) % n]; b = q[(i + 1) % n]
         tx, ty = b[0] - a[0], b[1] - a[1]
         L = math.hypot(tx, ty) or 1
         nx, ny = ty / L, -tx / L          # right-hand normal = outward for clockwise (y down)
-        best = None
-        for rad in (9, 12, 15, 19):
-            for ang in (0, 35, -35, 70, -70, 110, -110, 180):
-                ca, sa = math.cos(math.radians(ang)), math.sin(math.radians(ang))
-                dx, dy = nx * ca - ny * sa, nx * sa + ny * ca
-                bx = wbox(i, x + dx * rad, y + dy * rad)
-                clash = any(not (bx[2] < o[0] or bx[0] > o[2] or bx[3] < o[1] or bx[1] > o[3]) for o in placed)
-                clash = clash or any(bx[0] - 2.5 <= p[0] <= bx[2] + 2.5 and bx[1] - 2.5 <= p[1] <= bx[3] + 2.5 for p in q)
-                clash = clash or any(seg_hits(bx, q[j], q[(j + 1) % n]) for j in range(n))
-                if not clash:
-                    best = bx; break
-            if best: break
-        if best is None:
-            best = wbox(i, x + nx * 12, y + ny * 12)
-        placed.append(best)
+        cs = []
+        for margin in (3.0, 1.5, 0.5):
+            for rad in (8, 9, 10, 11, 12, 14, 16, 19, 22, 26, 30):
+                for ang in [0] + [s_ * a_ for a_ in range(15, 180, 15) for s_ in (1, -1)] + [180]:
+                    ca, sa = math.cos(math.radians(ang)), math.sin(math.radians(ang))
+                    dx, dy = nx * ca - ny * sa, nx * sa + ny * ca
+                    bx = wbox(i, x + dx * rad, y + dy * rad)
+                    if any(bx[0] - 2.5 <= p[0] <= bx[2] + 2.5 and bx[1] - 2.5 <= p[1] <= bx[3] + 2.5 for p in q): continue
+                    if any(seg_hits(bx, q[j], q[(j + 1) % n]) for j in range(n)): continue
+                    if any(box_dist(bx, p) < box_dist(bx, (x, y)) + margin for j, p in enumerate(q) if j != i % n): continue
+                    if bx not in cs: cs.append(bx)
+        cands.append(cs or [wbox(i, x + nx * 14, y + ny * 14)])
+    placed = [None] * (n + 1)
+    order = [t for t in sorted(range(n + 1), key=lambda t: len(cands[t])) if t != n]
+    order.insert(order.index(0) + 1, n)   # the shared last number goes right after number 1
+    for i in order:
+        free = [bx for bx in cands[i] if all(o is None or bx[2] < o[0] or bx[0] > o[2] or bx[3] < o[1] or bx[1] > o[3] for o in placed)]
+        if i == n:   # keep it well apart from "1" so the two never read as one number (e.g. "1 60" as 160)
+            o = placed[0]
+            apart = [bx for bx in free if bx[2] + SHARED_GAP < o[0] or bx[0] > o[2] + SHARED_GAP or bx[3] < o[1] or bx[1] > o[3]]
+            apart.sort(key=lambda bx: bx[3] < o[1] or bx[1] > o[3], reverse=True)   # prefer above or below "1"
+            free = apart or free
+        placed[i] = (free or cands[i])[0]
     return [[round(v, 2) for v in b] for b in placed]
 
 def verify_dots(d, min_gap=17.0):
-    q = d['pts']; n = len(q)
-    assert n == d['n'], f'{n} dots, {d["n"]} stated'
-    gaps = [math.hypot(q[i][0] - q[(i + 1) % n][0], q[i][1] - q[(i + 1) % n][1]) for i in range(n)]
+    pts = d['pts']; N = len(pts)
+    assert N == d['n'], f'{N} numbers, {d["n"]} stated'
+    assert pts[-1] == pts[0], 'the last number must share dot 1 (no pre-drawn closing line)'
+    q = pts[:-1]; n = len(q)
     gmin = min(math.hypot(a[0] - b[0], a[1] - b[1]) for a, b in itertools.combinations(q, 2))
     assert gmin >= min_gap - 0.01, f'two dots only {gmin:.1f} pt apart (need {min_gap} pt = 6 mm)'
     L = d['labels']
-    over = [(i, j) for i, j in itertools.combinations(range(n), 2)
+    assert len(L) == N, f'{len(L)} labels for {N} numbers'
+    over = [(i, j) for i, j in itertools.combinations(range(N), 2)
             if not (L[i][2] < L[j][0] or L[i][0] > L[j][2] or L[i][3] < L[j][1] or L[i][1] > L[j][3])]
     assert not over, f'labels overlap: {over[:3]}'
-    return dict(dots=n, min_gap_pt=round(gmin, 1), min_gap_mm=round(gmin / 72 * 25.4, 1))
+    on_dot = [i for i in range(N) if any(L[i][0] - 1.5 <= p[0] <= L[i][2] + 1.5 and L[i][1] - 1.5 <= p[1] <= L[i][3] + 1.5 for p in q)]
+    assert not on_dot, f'labels cover a dot: {on_dot[:3]}'
+    on_line = [i for i in range(N) if any(seg_box(pts[j], pts[j + 1], L[i]) for j in range(N - 1))]
+    assert not on_line, f'labels sit on a joining line: {on_line[:3]}'
+    unclear = [i for i in range(N) if any(box_dist(L[i], p) < box_dist(L[i], pts[i]) + 0.5 - 0.01 for j, p in enumerate(q) if j != i % n)]
+    assert not unclear, f'numbers nearer another dot than their own: {[u + 1 for u in unclear[:5]]}' 
+    assert not on_line, f'labels sit on a joining line: {on_line[:3]}'
+    A, B = L[0], L[-1]
+    assert B[3] < A[1] or B[1] > A[3] or B[2] + SHARED_GAP - 0.01 <= A[0] or B[0] >= A[2] + SHARED_GAP - 0.01, \
+        f'"1" and "{N}" share dot 1 and sit too close side by side (could read as one number)'
+    h = float(min(b[3] - b[1] for b in L))
+    assert h >= 11.0 * 0.75 - 0.01, f'label box sized for {h / 0.75:.1f} pt type (need 11-12 pt)'
+    return dict(numbers=N, dots=n, min_gap_pt=round(gmin, 1), min_gap_mm=round(gmin / 72 * 25.4, 1), label_pt=round(h / 0.75, 1))
 
 # ======================= CALM =======================
 CALM_SCENES = {
