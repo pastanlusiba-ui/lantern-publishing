@@ -144,3 +144,4 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 
 ## 16 Dec 2026, MS-CUCU v1 (done by Claude Duet acting as lantern-stories-illustrator)
 - ChatGPT reported "Image generation failed"; no picture was made. Sent a one-line retry asking for the same sheet.
+- Retry 1: ChatGPT again replied "MS-CUCU is ready" with no picture (none in the page after a reload). Its words are not evidence; nothing to check. Retry 2 sent as a shorter prompt with the same details (no change to the brief).

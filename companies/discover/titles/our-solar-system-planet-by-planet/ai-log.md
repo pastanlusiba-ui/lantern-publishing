@@ -126,3 +126,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 
 ## 16 Dec 2026, Spread 11 (Uranus) prompt note
 - The prompt file said the rings stand "like a target", which only happens when a pole faces us; with the axis drawn across the page the rings look like a tall narrow upright ellipse. I changed that line before sending so the picture matches the axis (NASA: Uranus's axis is tilted about 98 degrees).
+
+## 16 Dec 2026, Spread 11 (Uranus) v1 (done by Claude Duet acting as lantern-discover-illustrator)
+- Check: pale blue-green, almost featureless disc on the right half; halftone on the right, light from the left; dotted spin axis almost horizontal with a curved spin arrow; thin rings as a narrow upright ellipse at right angles to the axis, matching NASA's description of a planet spinning on its side.
+- Measured: nothing in the centre band (nearest detail at 56.8% of the width); calm areas on the lower left and both right corners are empty.
+- Verdict: KEEP. Saved as solar-S11-v1.png in Mr P's Downloads. Spread 12 (Neptune) sent.
