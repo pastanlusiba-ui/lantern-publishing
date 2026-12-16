@@ -76,3 +76,17 @@ Open dependency: Big Love's final title (D-009) and A06's paperback timing (D-01
 ## Shipping countries
 
 **Recommended:** e-books to every country Payhip and Flutterwave serve. Paperbacks: Amazon marketplaces for overseas; Uganda only for local pre-orders at launch; Kenya later once a courier quote exists.
+
+## Mr P's answers (16 December 2026)
+
+Mr P chose "Go with all your picks" in the project chat on 16 Dec 2026, after the final report. Recorded on the dashboard Decisions tab. A pick is not a yes to buy, sign up, change KDP or go live; those stay his steps on GO-LIVE.md.
+
+| ID | Answer | What is still open |
+|---|---|---|
+| D-009 | Rename Big Love to "Who Loves You, Little One?" | The site keeps the current title and cover until Little Ones makes the renamed cover; then books.json changes. |
+| D-015 | acacialantern.com at Cloudflare Registrar | Mr P buys it at go-live step 1. |
+| D-016 | KDP Select off for every e-book | Mr P switches it off in KDP Bookshelf for the 3 live e-books. |
+| D-018 | Draft shilling table approved | Live KDP prices of the 3 live e-books, so they can show a price. |
+| D-020 | Two inside spreads per book | The final interior files are not in the repo; Mr P exports 2 spreads per book, or puts the final files where the team can export them. |
+| D-021 | One company address on the new domain | The address itself, once created at go-live step 2. |
+| D-008 | Not settled: the recommendation was "Your call", so there was no pick | Allow "Lantern Bible Stories" and "The Big Lantern Activity Book" as they are, or rename. |
