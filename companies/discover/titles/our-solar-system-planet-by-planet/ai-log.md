@@ -74,3 +74,8 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Warm thermometer now at about 59% of the width, beside Mercury's lower-left (lit) edge; cold thermometer on the dark right side. Middle 10% fold band (45-55%) clear. PASS.
 - Planet unchanged from v1 (craters, no atmosphere, lit from the left, halftone on the right). Facts as checked for v1 (NASA: about 430 °C by day, about -180 °C at night). PASS.
 - Verdict: KEEP. Downloaded as solar-S3-v2.png. Spread 4 (Venus) sent, with "whole disc" in place of the brief's "cut off by the top edge".
+
+## S4 Venus v1 — checked 2026-12-16 (done by Claude Duet acting as lantern-discover-illustrator)
+- Whole disc on the right half, left edge at about 56% of the width (fold band clear); top and bottom at about 24% and 70% of the height (inside the safe three-quarters). Pale cream-yellow cloud bands, no surface, lit from the left, halftone on the right. Matches NASA's description of Venus's thick, pale yellowish cloud cover hiding the surface. Calm areas plain. No text or faces. PASS.
+- Note: cloud bands are softly streaked rather than strictly flat; within the tolerance already accepted for S2 and S3.
+- Verdict: KEEP. Downloaded as solar-S4-v1.png. Spread 5 (Earth and Moon) sent.

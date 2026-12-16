@@ -89,3 +89,7 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Safety: children stay in the middle with Cucu in daylight; nobody touches or eats the cake; battery left in place. PASS. Kevin not humiliated (chapter ends on his plea). PASS.
 - Continuity: battery from ch9, R smear, fourth-floor lift stop, brown cardigan, chicken apron, white icing flowers. PASS.
 - Verdict: KEEP.
+
+## Clue page "Can You Solve It Before Zee?" (Task 8) — checked 2026-12-16 (done by Claude Duet acting as lantern-stories-writer and Editor)
+- Saved word for word as manuscript/clue-page-v3-chatgpt.md. 12 numbered clues, all from the brief, in order; no conclusions; no name joined to a clue (Kevin not named; the 7.08 message is unattributed). Ends "Turn the page when you have decided." Words, dashes and longest sentence checked by script (see run). Every time and fact matches chapters 2 to 10 (6.03 post, 6.12 receipt, 5.50 sheet, Mr Kamau with Beatrice six to quarter past).
+- Verdict: KEEP.
