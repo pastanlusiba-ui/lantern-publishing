@@ -9,7 +9,7 @@ Every font, icon, image and piece of code on the site, with its licence. Checked
 | Logos (group mark, group horizontal, Faith, Little Ones) | Our own files in hq/brand/ | Ours | Yes | Used as supplied, not redrawn |
 | Book covers | Our own covers (Drive, Kindle 2560 px JPG), resized to WebP and JPG | Ours | Yes | Text and art made with AI tools and approved by Mr P (each title's ai-log.md); see "AI-made art" below |
 | Icons | None at launch | n/a | n/a | No icon font, no emoji |
-| Site code (build.py, preview.py, site.css, site.js, quote.js) | Written for us | Ours | Yes | No third-party libraries in the live site |
+| Site code (build.py, preview.py, site.css, site.js, workers/quote) | Written for us | Ours | Yes | No third-party libraries in the live site |
 | Cloudflare Turnstile script | challenges.cloudflare.com, quote page only (live site) | Cloudflare terms, accepted by Mr P with the Cloudflare account | Yes | Not loaded in the preview |
 
 ## Tools used only to build or test (not shipped)

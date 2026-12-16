@@ -36,7 +36,7 @@ Sent by a person, from the company address, after reading the request.
 
 ## 3. Notice the website sends us when a group-price form arrives
 
-Already built into the form code (site/functions/api/quote.js). It goes only to our own address, as plain text, and contains what the visitor typed. It is not sent to the visitor.
+Already built into the form code (site/workers/quote/src/handler.js). It goes only to our own address, as plain text, and contains what the visitor typed. It is not sent to the visitor.
 
 ## 4. Automatic reply to the visitor
 

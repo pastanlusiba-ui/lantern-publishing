@@ -55,6 +55,16 @@ class H(http.server.SimpleHTTPRequestHandler):
             self.send_header(k, v)
         super().end_headers()
 
+    def list_directory(self, path):
+        # Cloudflare Pages never lists folders; behave the same locally.
+        self.send_error(404)
+        return None
+
+    def do_GET(self):
+        if urllib.parse.urlparse(self.path).path in ("/_headers", "/_redirects"):
+            return self.send_error(404)  # Pages reads these files but does not serve them [TO VERIFY on staging]
+        return super().do_GET()
+
     def send_error(self, code, message=None, explain=None):
         if code == 404:
             body = (DIST / "404.html").read_bytes()

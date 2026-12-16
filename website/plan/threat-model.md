@@ -15,7 +15,7 @@ Phase 2. Method: STRIDE over the planned design (site-map.md, research/05-platfo
 - Static site: no server code, no database, no admin login on the site, no plugins.
 - Hosted checkout only (Payhip, with Flutterwave as processor). We never see card or mobile-money details, which keeps us at the lightest PCI level (SAQ A style).
 - Buy buttons are plain links. No third-party JavaScript on our pages, so a strict Content Security Policy is possible.
-- One small server function (bulk-quote form) with Turnstile, a honeypot, input length limits and rate limiting.
+- One small Cloudflare Worker for the bulk-quote form (Phase 4: a Worker, not a Pages Function, because Pages Functions cannot send email) with Turnstile, a honeypot, input length limits and rate limiting.
 - No cookies, no analytics at launch. If analytics is wanted later, Cloudflare Web Analytics (cookieless) after a CSO review.
 
 ## STRIDE
@@ -28,7 +28,7 @@ Phase 2. Method: STRIDE over the planned design (site-map.md, research/05-platfo
 | Tampering: price changed in the address or page before checkout | Checkout | Low | The price that counts is set in Payhip, not on our page; tested in Phase 4 | CIO |
 | Tampering: injected script through the form | Bulk form | Medium | Server-side validation, length limits, no HTML in emails (plain text), output escaped | CIO |
 | **R**epudiation: "I never got my e-book" | Orders | Low | Payhip order records and download logs; support reply template | Operations |
-| **I**nformation disclosure: e-book file shared openly | E-books | Medium | Expiring links, download limit 5, PDF stamping with buyer email where format allows; accept some sharing as a cost of selling e-books | CIO |
+| **I**nformation disclosure: e-book file shared openly | E-books | Medium | Download limit (Payhip default 5; we set 3). Payhip's help pages do not describe link expiry, so we do not promise it. PDF stamping does not apply to our EPUBs. We accept some sharing as a cost of selling e-books (updated Phase 4) | CIO |
 | Information disclosure: customer data leaked by us | Inbox, repo | Medium | No personal data in the repo; quote emails deleted after 12 months (draft retention, legal check); minimal fields | CSO |
 | Information disclosure: secrets in code | Repo | Medium | No keys in files; Turnstile secret and email settings in Cloudflare's secret store, set by Mr P; secret scan in Phase 4 | CIO |
 | **D**enial of service: site flooded | Hosting | Low | Cloudflare free plan absorbs it; static files cache | CIO |
@@ -42,3 +42,8 @@ The site is for adults buying for children. No child accounts, no forms aimed at
 ## Tests planned for Phase 4
 
 OWASP Top 10 and ASVS level 2 items that apply to a static site with one function; security headers (HSTS, CSP, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, frame-ancestors); ZAP baseline on our local preview only; npm audit (if any packages); secret scan; manual tamper tests on buy links, currency parameter and the form. No scans of any site that isn't ours.
+
+
+## Phase 4 update (16 Dec 2026)
+
+Tests and results are in website/security/SECURITY-TESTS.md. Two changes to the design: the quote form became a separate Worker (see above), and e-book protection is described as a download limit only. A new spoofing risk was added: someone could post a fake "group price" form elsewhere that sends to our Worker. The Worker now refuses posts whose Origin is not our own site and checks that the person-check token was issued for our host.

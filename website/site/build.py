@@ -24,6 +24,12 @@ LIVE = "--live" in sys.argv
 # --indexable: preview build without the noindex tag, for SEO testing only. Never deploy it.
 INDEXABLE = LIVE or "--indexable" in sys.argv
 # D-014 is not decided. acacialantern.com is the recommended domain; change here once Mr P buys one.
+import base64 as _b64, hashlib as _hl
+def _sri(rel):
+    """Subresource Integrity hash for our own CSS and JS, so a changed file is refused by the browser."""
+    data = (Path(__file__).parent / "src" / "assets" / rel).read_bytes()
+    return "sha384-" + _b64.b64encode(_hl.sha384(data).digest()).decode()
+
 BASE_URL = "https://acacialantern.com"
 # Set by Mr P once company email exists. Never a personal address.
 CONTACT_EMAIL = ""
@@ -142,10 +148,10 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
 {robots}
 <link rel="canonical" href="{canonical}">
 <link rel="preload" href="/assets/fonts/alegreya-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/site.css" integrity="{_sri("css/site.css")}">
 <link rel="icon" href="/assets/brand/acacia-lantern-mark.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Acacia Lantern">
+<meta property="og:site_name" content="Acacia Lantern Publishing">
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canonical}">
@@ -186,7 +192,7 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
 <li><a href="/terms/">Terms of sale</a></li>
 </ul></div>
 </div></footer>
-<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/site.js" integrity="{_sri("js/site.js")}" defer></script>
 </body>
 </html>
 """

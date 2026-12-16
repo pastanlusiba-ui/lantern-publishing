@@ -1,0 +1,17 @@
+# Template only (done by Claude Duet acting as Chief IT Officer). Mr P copies this to wrangler.toml
+# at go-live, or sets the same values in the Cloudflare dashboard. No secrets go in this file:
+# TURNSTILE_SECRET is added with "wrangler secret put TURNSTILE_SECRET" or in the dashboard.
+name = "acacia-lantern-quote"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+routes = [{ pattern = "acacialantern.com/api/quote", zone_name = "acacialantern.com" }]
+
+[vars]
+SITE_HOST = "acacialantern.com"
+QUOTE_TO = "[company inbox, verified in Cloudflare Email Routing]"
+QUOTE_FROM = "website@acacialantern.com"
+
+[[send_email]]
+name = "SEND_EMAIL"
+destination_address = "[same as QUOTE_TO]"
+allowed_sender_addresses = ["website@acacialantern.com"]
