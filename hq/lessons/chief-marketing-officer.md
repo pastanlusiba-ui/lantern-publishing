@@ -19,3 +19,8 @@
 - Worked: launch plan kept draft-only, with no paid reviews and no posting.
 - Returned / went wrong: approved ahead of final art; categories still need checking in the KDP picker.
 - Next time: require a categories screenshot from the KDP draft as G7 evidence.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Renaming clashing titles before G0 avoids a later rebrand.
+- Returned / went wrong: 11 renamed titles still need a search, and Amazon checks are missing.
+- Next time: Re-search renamed titles in the same pass.

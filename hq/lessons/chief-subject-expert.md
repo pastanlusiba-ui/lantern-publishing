@@ -25,3 +25,8 @@ Books: Tam = Tam and the Big Red Bus; Rooftop = The Rooftop Detectives; Kinyo = 
 - Scripted G3 checks are fast and complete: match every number in the manuscript to the G1 brief (Solar System, 110 numbers); a scripted difficulty-limits check for activity books (Big Lantern, where ChatGPT drafts broke the limits on most counts); one list of quoted-speech pages and speakers made at G3 so "only the speaker's mouth open" is checkable at G4 and G5 (Tam). Make them standard on the G3 checklist. (Solar System, Big Lantern, Tam) Skill candidate: group-check-chatgpt-manuscript.
 - Feelings and health titles: the grown-ups page carries a safeguarding sentence and a "doctor or another health professional" referral line from the first draft; taking them from source wording avoided a rewrite. (Worry)
 - Open: confirm Rooftop's G0 condition "Sykes' behaviour sourced at G1" is closed: the species changed to vervet (Sykes' are not recorded in Kilimani; vervets are, in neighbouring Hurlingham). (Rooftop)
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: A single overlap log stopped two companies owning the same book.
+- Returned / went wrong: Overlaps were caught after drafting.
+- Next time: Share a topic map across companies before drafting.
