@@ -56,7 +56,7 @@ Rules (Mr P, 17 Dec): girls and women in dresses or skirts with blouses, never t
 
 **Files in Downloads not for use (please don't move these to Drive):** rooftop-COVER-v2 and the first MS-ZEE; solar P1 v1 and the first S15; the old kinyo MS-KINYO, style frame, cover, kinyo-P05-v2, kinyo-P06-v1, kinyo-P07-v1 and kinyo-P08-v1 and kinyo-P13-v1; the first Worry MS-SAMI, MS-MAMA and MS-CLASS; the first tam-MS-TAM, HEADSWAP, tam-SF-45-v2, tam-COVER-FRONT-v2 and v3.
 
-**ChatGPT pause, now over:** the image limit hit at 09:50 on 17 Dec. ChatGPT was back by 14:20 Kampala, and Solar SP2, Rooftop chapter 10 and Kinyo page 8 were made and kept. Solar art is complete. Rooftop chapters 11-13 and Kinyo pages 10-11 followed, so Rooftop art is complete too.
+**ChatGPT pause, now over:** the image limit hit at 09:50 on 17 Dec. ChatGPT was back by 14:20 Kampala, and Solar SP2, Rooftop chapter 10 and Kinyo page 8 were made and kept. Solar art is complete. Rooftop chapters 11-13 and Kinyo pages 10-11 followed, so Rooftop art is complete too. A second image limit hit at about 16:50 on 17 Dec, after Kinyo page 25; ChatGPT says usage returns at 7:08 PM, and Kinyo pages 26-48 resume then. No upgrade or credits were bought.
 
 ## What was not done, and why
 
