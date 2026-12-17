@@ -131,3 +131,5 @@ Mr P's new rules (17 Dec) include "No devil horns on any character".
 - Page 8 redraw prompt waits in the composer until ChatGPT's image limit resets at 13:43 Kampala.
 
 - 2026-12-17 ~14:35 Kampala, page 8 v2 (horn fix). Check by Claude Duet acting as lantern-art-director: five panels in Z order, no text; Kinyo's horns are short straight blunt pale pegs pointing forward, matching page 9, no curve and no devil horns; Haraka on four legs in every panel; the hornbill's casque is its beak crest, not a horn; ants tiny; no clothing or piercings to check. KEEP, saved as kinyo-P08-v2.png. kinyo-P08-v1 is not for use. Page 10 prompt sent.
+
+- 2026-12-17 ~14:55 Kampala, page 10 v1. Check by Claude Duet acting as lantern-art-director: five panels in Z order, no text; Kinyo flat pink in panel 1, half pink with the green coming in from the tail in panel 2, green from panel 3 on; flower mound magenta; Haraka on four legs, lifting one front foot in panel 4 (allowed); horns short forward pegs as on page 9, no devil horns; Kinyo's feet are toe bundles; top quarters of panels 1-4 clear for balloons. KEEP, saved as kinyo-P10-v1.png. Page 11 prompt sent.
