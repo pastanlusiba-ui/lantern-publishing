@@ -105,7 +105,7 @@ Rooftop Detectives
 - Hippo: once its PNGs are in Drive, G5 (palette lock, upscale, layout, builds), then G6.
 - Worry Came Too: after Mr P's skin approval, style frame, cover and pages in its chat; G4 v3.
 - Tam: after Mr P's review and D-036, the 6 story spreads; G4 v2 to the HQ Chief Illustrator.
-- Our Solar System: G4 approved; G5 layout once the PNGs are in Drive (upscaling D-031, S13 and S15 size fixes).
+- Our Solar System: G4 approved; G5 layout once the PNGs are in Drive (upscaling, S13 and S15 size fixes).
 - Kinyo: page art 12-48 in its chat (ants no longer than Kinyo's eye, horns as forward pegs).
 - Activity Book: full-wrap cover once the cover PNGs are in Drive; KDP draft after 20 Dec.
 - Rooftop: G4 approved; G5 layout once the PNGs are in Drive (upscale and black-on-white conversion first).

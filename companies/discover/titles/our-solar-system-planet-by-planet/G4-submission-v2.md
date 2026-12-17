@@ -30,7 +30,7 @@ The files are in Mr P's Mac Downloads folder, not yet in Drive 09 "Art from Chat
 ## Open issues
 
 1. **Files are on Mr P's Mac.** Layout needs them in Drive 09. Moving them is Mr P's step.
-2. **Size (G5):** ChatGPT's images are far below 5,175 x 2,625 px per spread at 300 ppi. Upscale or redraw at G5; a paid tool would be a Decision for Mr P (D-031).
+2. **Size (G5):** ChatGPT's images are far below 5,175 x 2,625 px per spread at 300 ppi. Upscale or redraw at G5 with a free method; a paid tool would need a new Decisions row for Mr P.
 3. **Scale fixes at G5:** S13 (Moon disc +13%, Haumea's long axis to 0.88 of Pluto's width); S15 (Jupiter disc down to the ball's size). Both sit on flat ground, so the designer can do this without new art.
 4. **Picture-only facts still to add to G1 with sources (Researcher, before G5):** Haumea's shape and the dwarf-planet size order, Webb's hexagon mirror and SKA antenna shapes, Saturn's tilt.
 5. **Spread 18 consent (D-030 / D-DSC-04)** before G5; the fallback text is ready.
@@ -56,7 +56,7 @@ verdict: APPROVED WITH CONDITIONS
 changes required: none at G4
 reason: Text areas and the 45-55% fold band are clear on the spreads as storyboarded, and no image has letters in it.
 ```
-Notes: Conditions for G5: upscaling method (D-031), the S13 and S15 size fixes.
+Notes: Conditions for G5: a free upscaling method (a paid one needs a new Decisions row), the S13 and S15 size fixes.
 
 ## Review: lantern-discover-head-of-operations (done by Claude Duet acting as lantern-discover-head-of-operations), 2026-12-17
 
@@ -75,6 +75,6 @@ verdict: APPROVED WITH CONDITIONS
 changes required: none at G4
 reason: The style holds from the style frame through all 20 spreads and both spots, the people match the redrawn sheet, and every return is logged with its reason.
 ```
-Notes: Conditions carried to G5: (1) upscaling (D-031); (2) S13 and S15 size fixes; (3) spread 18 consent; (4) Mr P's human review of all art before G7.
+Notes: Conditions carried to G5: (1) upscaling, free method; (2) S13 and S15 size fixes; (3) spread 18 consent; (4) Mr P's human review of all art before G7.
 
 G4: APPROVED at HQ with conditions, 2026-12-17.

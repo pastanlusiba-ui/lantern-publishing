@@ -11,12 +11,12 @@ Updated 2026-12-16 (afternoon) by Claude Duet acting as lantern-discover-head-of
 | G1 Research | APPROVED (HQ Chief Researcher): 149 fact lines checked against NASA/ESA, 2 wrong fixed, moon counts dated | G1-submission-v1.md | 2026-12-16 |
 | G2 Budget | APPROVED (HQ CFO): $0 cash; paperback $12.99 / £10.99 / €12.99 / C$16.99 / A$19.99; ebook $5.99 | G2-submission-v1.md | 2026-12-16 |
 | G3 Manuscript | APPROVED at HQ (v2): new main text from ChatGPT task 4 plus one revision, checked line by line against G1; pages 47-48 written; spread 18 conditional on D-030 before G5 | G3-submission-v2.md, manuscript/manuscript-v3.md | 2026-12-16 |
-| G4 Characters and storyboard | APPROVED at HQ with conditions (17 Dec, v2 with all 29 images); P1 and spread 15 redrawn for Mr P's 17 Dec art rules; conditions go to G5 (upscaling D-031, S13 and S15 size fixes, spread 18 consent, Mr P's art review) | G4-submission-v2.md, ai-log.md | 2026-12-17 |
+| G4 Characters and storyboard | APPROVED at HQ with conditions (17 Dec, v2 with all 29 images); P1 and spread 15 redrawn for Mr P's 17 Dec art rules; conditions go to G5 (upscaling, S13 and S15 size fixes, spread 18 consent, Mr P's art review) | G4-submission-v2.md, ai-log.md | 2026-12-17 |
 | G5 Final art and layout | Not started | | |
 | G6 Launch plan and metadata | Not started (marketing-outline.md exists) | | |
 | G7 KDP drafts | Not started. KDP weekly new-title limit until Sun 20 Dec 2026 03:00 Kampala; nothing uploaded | | |
 
-Next step (17 Dec): G5 layout once Mr P moves the kept solar-*.png files into Drive 09 "Art from ChatGPT". Mr P decides D-030 (spread 18), D-031 (upscaling) and D-DSC-01..04. Researcher adds the picture-only facts to G1 first.
+Next step (17 Dec): G5 layout once Mr P moves the kept solar-*.png files into Drive 09 "Art from ChatGPT". Mr P decides D-030 (spread 18), D-031 (outside astronomer check) and D-DSC-01..04. Researcher adds the picture-only facts to G1 first.
 
 Open for Mr P (Decisions, each with the company's recommendation):
 - D-DSC-01 Title: keep "Our Solar System, Planet by Planet" with "Planet by Planet" large on the cover; run an Amazon and Google Books title search before G7 (both blocked from here).
