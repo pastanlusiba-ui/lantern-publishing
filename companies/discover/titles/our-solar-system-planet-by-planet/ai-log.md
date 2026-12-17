@@ -182,3 +182,5 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 ## 2026-12-17 S15 redo v2 and S19 (done by Claude Duet acting as lantern-discover-illustrator)
 - S15 v2: KEEP. C in a navy skirt in the wheelchair, fully left of the fold; 45-55% band clear. The ball is about 65% of Jupiter's width, so the designer scales the Jupiter disc down to the ball's size at G5 (Jupiter sits alone with clear space round it). The melon matches Saturn; the oranges are close to Uranus and Neptune. Saved as solar-S15-v2.png.
 - S19 sent with the house-rules line (D in a long grey skirt, C in her navy skirt).
+- S19 v1: KEEP. D (locs, navy jacket, cream blouse, long grey skirt), A (boy, glasses, trousers), C (girl, navy skirt, wheelchair) on a blanket, all on the left; crescent Moon lit on its left; right-hand sky calm; fold band holds only sky and grass; no road, car or telescope. Saved as solar-S19-v1.png.
+- S20 sent (eight icons, no people).

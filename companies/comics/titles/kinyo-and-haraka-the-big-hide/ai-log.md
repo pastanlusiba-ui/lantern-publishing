@@ -120,3 +120,5 @@ Mr P's new rules (17 Dec) include "No devil horns on any character".
 ## 2026-12-17 Page 9 horn fix (done by Claude Duet acting as lantern-comics-illustrator)
 - Page 9 v2: KEEP. Horns are short, pale, straight pegs pointing forward: the longest on the snout tip, one above the eye, the same in the pink panel. Nothing curves up, so no devil look. Saved as kinyo-P09-v1.png.
 - Cover redo sent with the new horns.
+- Cover v2: KEEP. Three short forward horns as on page 9; Kinyo green on a branch in the bougainvillea; Haraka on four legs behind the too-small football; top 35% calm cream; nothing in the outer 4%. The pose is simpler than v1 (on a branch, not clinging to a stem). Saved as kinyo-COVER-v2.png.
+- Page 5 redraw sent with the page 9 horns. Pages 6-8 follow.

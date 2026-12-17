@@ -103,3 +103,6 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - Fine: Dad, Ken, the man passenger (trousers fine), Nan's wrap dress, the hen spot, the bus sheet.
 - Prompt file updated: house-rules header; Tam in a Bus red blouse and Hill green knee-length skirt, no earrings.
 - Redo order: MS-TAM, then HEADSWAP, then the style frame, then the cover. MS-TAM redo sent.
+- MS-TAM v2: KEEP. Hill green knee-length skirt, red blouse with cream band, sandals, same cornrows and beaded braids, no earrings. Saved as tam-MS-TAM-v2.png.
+- HEADSWAP v2: KEEP. No earrings on anyone. Tam's beads are on the braid ends (they hang by her cheeks in front view; they are braid beads, not earrings). Dad's hair is a close cap of small curls, not twists. Saved as tam-HEADSWAP-v2.png.
+- Style frame redo sent (Tam in a skirt, no earrings). Cover redo next.

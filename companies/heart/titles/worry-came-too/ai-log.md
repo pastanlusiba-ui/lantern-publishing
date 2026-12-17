@@ -86,3 +86,6 @@ All parts (text, art, layout, cover) are AI-created; Mr P reviews everything. KD
 - Prompt file updated: house-rules line; Sami blouse and knee-length skirt; Mama nurse dress; class girls in skirts or dresses.
 - MS-SAMI v2: KEEP. Terracotta blouse, blue-grey knee-length skirt, white socks, sneakers, same puffs and face, no earrings. Saved as worry-MS-SAMI-v2.png.
 - MS-MAMA redo sent (nurse dress). MS-CLASS redo next.
+- MS-MAMA v2: KEEP. Blue-grey short-sleeved nurse's dress below the knee, chest pocket, flat shoes, same face and long braids, no earrings. The hug expression was dropped (eyes-closed face kept); fine for a model sheet. Saved as worry-MS-MAMA-v2.png.
+- MS-CLASS v2: KEEP. Wheelchair girl (twists) in a terracotta skirt under her cloud costume; girl in a brown leaf dress (hearing aid, not a piercing); girl with locs in a terracotta dress; girl with a cape over a mustard skirt; boy with a close crop in trousers; teacher (a man) in trousers. No earrings. Saved as worry-MS-CLASS-v2.png.
+- Worry's model sheets now all meet the house rules. Page art waits for a free art slot (3 books at most in art).

@@ -186,3 +186,5 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 ## 2026-12-17 CH05 (done by Claude Duet acting as lantern-stories-illustrator)
 - CH05 v1: KEEP. Gatehouse desk, visitor book with ruled lines only and no writing, pen, mug, barred window. No people. Saved as rooftop-CH05-v1.png.
 - CH06 sent (feet behind the plant; Zee's canvas shoes with knee socks, Tom's trainers).
+- CH06 v1: KEEP. Zee's feet in canvas shoes and knee socks below her pleated skirt; Tom's trainers and turned-up trousers; toy stegosaurus tail plates in the leaves. Saved as rooftop-CH06-v1.png.
+- CH07 sent (bakery box on a doormat).
