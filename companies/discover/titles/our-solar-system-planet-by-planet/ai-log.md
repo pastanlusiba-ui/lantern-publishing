@@ -187,3 +187,5 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 
 ## 2026-12-17 S20 v1 downloaded; SP1 sent (done by Claude Duet acting as lantern-discover-illustrator)
 - S20 (eight icons) saved as solar-S20-v1.png after the earlier check. SP1 (Saturn spot) sent.
+- SP1 v1 (Saturn spot): rings in front at the bottom and behind the planet at the top, Cassini Division shown, lit from the left with halftone dots on the right, planet shadow on the rings on the right, no face or text, lots of calm cream. KEEP. Saved as solar-SP1-v1.png. SP2 (row of eight planets) sent.
+- SP2 refused by ChatGPT: image limit reached at 09:50; resets 13:43 Kampala. SP2 is the last Solar picture.
