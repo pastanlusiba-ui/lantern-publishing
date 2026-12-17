@@ -2,7 +2,7 @@
 
 (done by Claude Duet acting as lantern-group-head-of-operations)
 
-Status at 16 Dec 2026, about 20:45 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala). Pictures are made in each book's own ChatGPT chat in Mr P's Chrome, checked here, and downloaded to his Mac (his yes, 16 Dec). Builds wait until he moves them into Drive.
+Status at 17 Dec 2026, about 10:00 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala). Pictures are made in each book's own ChatGPT chat in Mr P's Chrome, checked here, and downloaded to his Mac (his yes, 16 Dec). Builds wait until he moves them into Drive.
 
 ## Every book
 
@@ -41,6 +41,22 @@ Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 - Rooftop: rooftop-MS-ZEE-v1, MS-TOM-v2, MS-CUCU-v1, MS-ADULTS-v1.
 
 Each check is in that title's ai-log.md.
+
+## Pictures redone for Mr P's art rules (17 Dec)
+
+Rules (Mr P, 17 Dec): girls and women in dresses or skirts with blouses, never trousers; boys never with twisted hair; no piercings on anyone; no devil horns. Every picture made so far was checked against them, and every prompt now carries them.
+
+- **Hippo:** all 12 pictures checked. No people, no horns. Nothing redone.
+- **Activity Book:** all 3 pictures checked. Glim's feelers are antennae, not horns. Nothing redone.
+- **Worry Came Too:** Sami, Mama and the class sheet redrawn (skirts and dresses, no earrings). Kept as worry-MS-SAMI-v2, worry-MS-MAMA-v2, worry-MS-CLASS-v2.
+- **Tam:** Tam's sheet (shorts changed to a green skirt), the head line-up (earrings removed), the inside-the-bus style frame and the front cover redrawn. Kept as tam-MS-TAM-v2, tam-HEADSWAP-v2, tam-SF-45-v3, tam-COVER-FRONT-v5.
+- **Our Solar System:** the people sheet (P1) and spread 15 redrawn (the women in skirts). Kept as solar-P1-v2 and solar-S15-v2. Spreads 16-20 and SP1 were made under the new rules.
+- **Kinyo and Haraka:** Kinyo's horns changed to three short forward pegs (D-041). Redrawn: Kinyo's sheet, the page 9 style frame, the cover, pages 5, 6 and 7. Kept as kinyo-MS-KINYO-v2, kinyo-P09-v1, kinyo-COVER-v2, kinyo-P05-v3, kinyo-P06-v2, kinyo-P07-v2. Page 8 redraw is next.
+- **Rooftop Detectives:** Zee's sheet (skirt) and the cover redrawn. Kept as rooftop-MS-ZEE-v2 and rooftop-COVER-v3. Chapters 1-9 made under the new rules.
+
+**Files in Downloads not for use (please don't move these to Drive):** rooftop-COVER-v2 and the first MS-ZEE; solar P1 v1 and the first S15; the old kinyo MS-KINYO, style frame, cover, kinyo-P05-v2, kinyo-P06-v1 and kinyo-P07-v1; the first Worry MS-SAMI, MS-MAMA and MS-CLASS; the first tam-MS-TAM, HEADSWAP, tam-SF-45-v2, tam-COVER-FRONT-v2 and v3.
+
+**Paused:** ChatGPT's image limit was reached at 09:50 on 17 Dec and resets at 13:43 Kampala. Waiting to send then: Solar SP2 (the last Solar picture), Rooftop chapter 10, Kinyo page 8.
 
 ## What was not done, and why
 
