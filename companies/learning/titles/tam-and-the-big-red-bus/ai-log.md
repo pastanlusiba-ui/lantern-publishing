@@ -106,3 +106,5 @@ As things stand no person has written or edited the text, so under KDP's rules t
 - MS-TAM v2: KEEP. Hill green knee-length skirt, red blouse with cream band, sandals, same cornrows and beaded braids, no earrings. Saved as tam-MS-TAM-v2.png.
 - HEADSWAP v2: KEEP. No earrings on anyone. Tam's beads are on the braid ends (they hang by her cheeks in front view; they are braid beads, not earrings). Dad's hair is a close cap of small curls, not twists. Saved as tam-HEADSWAP-v2.png.
 - Style frame redo sent (Tam in a skirt, no earrings). Cover redo next.
+- Style frame v3 (inside the bus): KEEP. Tam in the Hill green skirt and red blouse, Nan in her wrap dress and head wrap, no earrings on anyone (checked close up), Ken bearded with short hair under his cap. Saved as tam-SF-45-v3.png. Earlier style frames are not for use.
+- Cover redo sent: same layout as cover v2, only Tam's clothes changed, skin order Nan darkest, no earrings.

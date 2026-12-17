@@ -41,3 +41,6 @@ Kept word for word from the ChatGPT draft (compared by script on 16 Dec 2026): 8
 
 ## 2026-12-16 KDP listing text check (done by Claude Duet acting as lantern-play-marketer)
 - ChatGPT drafted subtitles, description, 7 keywords, 2 browse paths, 4 social posts and a teachers' note. Checked against manuscript-v2 (all ten stops and every puzzle kind match) and budget-v1 (8.5 x 11, 120 pp, black ink). Two keywords changed (geography to habitat; travel to answer key) because they overclaimed. Result in kdp-metadata.md. KEEP with those changes.
+
+## 2026-12-17 House art rules audit (done by Claude Duet acting as lantern-stories-illustrator)
+- Checked all 3 images in the Activity chat: Glim the firefly (two antennae, not horns) and the map animals. No people, no piercings, no horns. PASS, nothing to redo.

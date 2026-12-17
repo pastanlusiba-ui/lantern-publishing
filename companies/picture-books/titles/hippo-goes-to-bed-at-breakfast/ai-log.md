@@ -204,3 +204,7 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - BACK v2: short flat tail now right; still walking with flat feet, not tiptoeing. FAIL (second). Third and last try sent with a plainer pose description (heels high, toe tips only, legs straight).
 - BACK v3: stilt legs with pointed tips, same fault as S12 v2. FAIL (third). Three failures, so I stopped on this prompt. Kept BACK v2 (right tail, walking pose, eyes open) as hippo-BACK.png (1254x1254, blob 1638896), PROVISIONAL. Open item for G5 and Mr P: the back cover shows Hippo walking, not tiptoeing; either accept it (the back-cover copy does not depend on the pose) or fix the feet with ChatGPT's Edit tool on S12 and reuse that crop.
 - All Hippo art is now made: model sheets, style frame, cover, S01-S14, P01, P03, P32, BACK. Open items: S12 and BACK tiptoe.
+
+## 2026-12-17 House art rules audit (done by Claude Duet acting as lantern-stories-illustrator)
+- Rules (Mr P, 17 Dec): females in dresses or skirts with blouses; boys no twisted hair; no piercings; no devil horns.
+- Checked all 12 images in the Hippo chat: monkeys, weavers, the hippo, elephants and the hamerkop. No people, no piercings, no horns. PASS, nothing to redo.

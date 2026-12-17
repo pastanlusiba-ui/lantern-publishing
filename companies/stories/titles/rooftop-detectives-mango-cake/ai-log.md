@@ -188,3 +188,7 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 - CH06 sent (feet behind the plant; Zee's canvas shoes with knee socks, Tom's trainers).
 - CH06 v1: KEEP. Zee's feet in canvas shoes and knee socks below her pleated skirt; Tom's trainers and turned-up trousers; toy stegosaurus tail plates in the leaves. Saved as rooftop-CH06-v1.png.
 - CH07 sent (bakery box on a doormat).
+
+## 2026-12-17 CH07 v1 (done by Claude Duet acting as lantern-stories-illustrator)
+- Bakery box on the doormat, tied with string, no lettering, two potted plants, no people. Matches the brief and the house rules. KEEP. Saved as rooftop-CH07-v1.png.
+- CH08 (key box and clipboard) sent with the house rules line.
