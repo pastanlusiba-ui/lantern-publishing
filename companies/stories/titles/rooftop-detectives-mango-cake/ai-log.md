@@ -192,3 +192,4 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 ## 2026-12-17 CH07 v1 (done by Claude Duet acting as lantern-stories-illustrator)
 - Bakery box on the doormat, tied with string, no lettering, two potted plants, no people. Matches the brief and the house rules. KEEP. Saved as rooftop-CH07-v1.png.
 - CH08 (key box and clipboard) sent with the house rules line.
+- CH08 v1: open wall key box with one empty hook, clipboard on a nail with ruled lines only, no letters, no people. KEEP. Saved as rooftop-CH08-v1.png. CH09 (tree top and water tank) sent.

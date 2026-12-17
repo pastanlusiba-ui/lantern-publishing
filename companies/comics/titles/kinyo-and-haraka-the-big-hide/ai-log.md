@@ -126,3 +126,4 @@ Mr P's new rules (17 Dec) include "No devil horns on any character".
 ## 2026-12-17 Page 5 redraw v3 (done by Claude Duet acting as lantern-comics-illustrator)
 - Five panels; Kinyo's horns are short, straight, blunt forward pegs on the snout tip and above the eye, none curving up (checked close up). Haraka stays on four legs. No people, no text. KEEP. Saved as kinyo-P05-v3.png; kinyo-P05-v2.png is not for use.
 - Prompt builder updated so every page asks for the page 9 horns. Page 6 redraw sent.
+- Page 6 redraw v2: five panels in order (sunbird turns the blank leaf, hornbill by the overturned pot, three ants on the pot, third ant at the pot, Haraka lifts one front foot to Kinyo). Kinyo's horns are forward pegs (checked close up); Haraka on four legs; ants tiny; no text. Note for the designer: in panel 4 the third ant sits on the rim rather than clearly looking in, so the caption carries that beat. KEEP. Saved as kinyo-P06-v2.png. Page 7 redraw sent.
