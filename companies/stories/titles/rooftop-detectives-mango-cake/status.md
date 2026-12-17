@@ -9,7 +9,7 @@ Updated 2026-12-16 (late) by Claude Duet acting as lantern-stories-head-of-opera
 | G2 Budget | APPROVED (HQ CFO): $0; paperback $9.99 / £7.99 / €9.99, Kindle $3.99 / £2.99 / €3.99 | G2-submission-v1.md, budget-v1.md | 2026-12-16 |
 | Outline | APPROVED (Subject Expert), 30,150 words planned, fair-play table passes | outline/outline-v1.md, reviews/outline-subject-expert-review.md | 2026-12-16 |
 | G3 Manuscript | APPROVED WITH CONDITIONS (HQ Chief Writer, Chief Subject Expert): 30,623 words; conditions: person's read-aloud, child cold-read, Kenyan reader (D-035), G5 line edit of ch1 and ch11 | G3-submission-v1.md, manuscript/manuscript-v1.md | 2026-12-16 |
-| G4 Characters and art | IN PROGRESS (16 Dec): STYLE set; MS-ZEE, MS-TOM (v2), MS-CUCU and MS-ADULTS made and checked (ai-log.md); MS-MONKEY typed, not sent (Chrome disconnected); then LOC-ROOF, COVER, CH01-CH13 | art/prompts/chatgpt-image-prompts.md, design/spec.md, ai-log.md | 2026-12-16 |
+| G4 Characters and art | Art COMPLETE (17 Dec): style; MS-ZEE v2 (skirt), MS-TOM v2, MS-CUCU, MS-ADULTS, monkeys and location sheets; COVER v3; CH01-CH13 all made and checked against Mr P's 17 Dec art rules (ai-log.md); G4 submission next | art/prompts/chatgpt-image-prompts.md, design/spec.md, ai-log.md | 2026-12-17 |
 | G5-G7 | Not started. KDP weekly new-title limit until Sun 20 Dec 2026 03:00 Kampala time; nothing uploaded | | |
 
 Checks done: title check (provisional, `research/title-check-2026-12-16.md`); chapters 1-3 check (`reviews/ch1-3-check-2026-12-16.md`, 27 findings, all carried into ChatGPT Task 0).
@@ -20,4 +20,4 @@ Open, with owner:
 - Researcher: remaining [TO VERIFY] items in the G1 brief (chapati/pilau/samosa source, 5.5 x 8.5 page-range row, reflowable image guidance, "sasa", Odhiambo meaning, UK ebook VAT).
 - HQ: ChatGPT not vetted by CSO/CIO (security.md rule 5): open, does not block.
 Open for Mr P: Kenyan reader (cultural read of text and art); child cold-read testers; proof copy; KDP Select; Amazon title search; book 2 working title; human read-aloud before G3 approval (may carry to G7).
-Next step (16 Dec, late): when Chrome is back, send the MS-MONKEY prompt waiting in the composer, then location, cover and 13 chapter heads in the book's ChatGPT chat, each checked; then G4 submission. Builds wait until the rooftop-*.png files are in Drive 12 "Art from ChatGPT".
+Next step (17 Dec): write G4-submission-v1.md for review (HoO, then HQ Chief Illustrator). Builds wait until the kept rooftop-*.png files are in Drive 12 "Art from ChatGPT".
