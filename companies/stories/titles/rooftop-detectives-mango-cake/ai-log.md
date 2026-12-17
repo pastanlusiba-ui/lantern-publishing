@@ -197,3 +197,5 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 - CH10 prompt (Cucu from behind at the roof door) now says "two cardigans over a long skirt". It waits in the composer: ChatGPT image use ran out at 09:50 and resets at 13:43 Kampala.
 
 - 2026-12-17 ~14:40 Kampala, CH10 vignette. Check by Claude Duet acting as lantern-art-director: Cucu seen from behind at the roof door, cardigan over a long skirt (rule PASS); two children's shadows on the six steps, the girl's shadow in a dress, the boy's hair short and curly (rules PASS); no earrings or horns; nobody near the roof edge; three water tanks and washing line as briefed. KEEP, saved as rooftop-CH10-v1.png. CH11 prompt sent (objects only, no people).
+
+- 2026-12-17 ~14:50 Kampala, CH11 vignette. Check by Claude Duet acting as lantern-art-director: switched-off ring light on a mini tripod (standing rather than leaning, acceptable), white trainers with dark laces, toes turned in; no face, phone screen or punishment; no people, so the house rules have nothing to check. KEEP, saved as rooftop-CH11-v1.png. CH12 prompt sent (objects only; the toy stegosaurus has back plates, no horns).
