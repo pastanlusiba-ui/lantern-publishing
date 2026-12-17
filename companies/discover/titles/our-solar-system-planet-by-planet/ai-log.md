@@ -169,3 +169,12 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 
 ## 17 Dec 2026, S18 Sky-watchers around the world
 - D-030 (Emu in the Sky consent) has no answer on the dashboard, so the fallback panel 4 was sent as G1 recommended: an older adult and a child on red earth pointing at a plain Milky Way, no emu, no name. The Elder's story is added only if permission comes.
+- v1 KEEP: four panels (canoe navigator under stars; scholar with a book of star shapes and an armillary sphere; two scholars with manuscripts in a mud-brick room; an older adult and a boy pointing at a plain Milky Way). No emu, no name, no writing. All figures male, short hair or head coverings, no earrings. The centre-band check flagged pixels at 45-55% but the gap between panels 2 and 3 sits on the fold. Saved solar-S18-v1.png.
+
+## 17 Dec 2026, house art rules check (done by Claude Duet acting as lantern-discover-illustrator)
+Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, never trousers; boys never with twisted hair; no piercings; no devil horns.
+- Contact sheet of all 29 pictures in the book's ChatGPT chat checked.
+- P1 people sheet BREAKS the rules: C (a girl with a bob) wore trousers; D (adult with locs) wore trousers. Redone as v2: A unchanged (boy, short afro, glasses, trousers); C a girl in a rust jumper with a blouse collar and navy knee-length skirt in her wheelchair; D a woman, locs tied back, navy jacket, cream blouse, long grey skirt. No earrings. KEEP. Saved solar-P1-v2.png. Prompt file updated.
+- S15 How big? BREAKS the rules: C in the wheelchair wore trousers. Redo sent with C as on the new sheet.
+- S16: only heads and shoulders in the car; fine. S17: adult in a head covering wears a skirt; fine. S18: fine. S1, S2, P3 cover: child A only (a boy) or an arm; fine. Planet spreads: no people.
+- S19 prompt updated: D as a woman in a long skirt, C in her skirt.

@@ -107,3 +107,12 @@ No images made yet.
 - v1 RETURN: Kinyo points with human fingers. Fix sent (whole front foot, two toe bundles together). Added the tong-feet line to every page prompt.
 - v2 KEEP: Kinyo points with the closed toe bundle; Haraka, sunbird (green head, magenta-red chest band, blue back), mango tree, goal, flats and bougainvillea unchanged; top quarter of each panel calm cream. Saved as kinyo-P05-v2.png. Sent page 6 (the sunbird's leaf sign asked blank).
 - Page 6 v1 KEEP: leaf sign blank; hornbill (black and cream, yellow casque) with eyes shut beside a clay pot on its side; three tiny ants on the pot; Haraka raises a foot towards Kinyo, who is plain green with tong feet; balloon space clear. Panel 4 shows the third ant at the pot's rim rather than looking in; reads well enough with the caption. Saved as kinyo-P06-v1.png. Sent page 7.
+- Page 7 v1 KEEP with a note: crowd of skink, sunbird, hornbill and ants; Haraka holds a brown leaf in his mouth. Haraka stood upright on two legs in panel 2, so every later prompt now says he stays on four legs. Saved kinyo-P07-v1.png.
+- Page 8 v1 made (five panels, Haraka on four legs). Held, not saved: it will be redrawn after the horn change below.
+
+## 17 Dec 2026, house art rules check (done by Claude Duet acting as lantern-comics-illustrator)
+Mr P's new rules (17 Dec) include "No devil horns on any character".
+- Kinyo's horns in the kept model sheet, style frame, cover and pages 5-8 sweep upward from the top of the head, which can read as devil horns. They are also less accurate: a male Jackson's chameleon has three straight horns pointing forward (G1 brief fact 2.5).
+- Fix: KINYO description now says three short, straight, blunt horns pointing forward like a tiny triceratops, never curving up. Model sheet redo sent. After it is kept: style frame, cover and pages 5-8 are redrawn.
+- D-041 asks Mr P whether forward horns are fine or he wants no horns at all (that would change the chameleon kind and pages 13 and 43-44).
+- No people in this book. Haraka (tortoise), sunbird, hornbill (casque is a bill, not a horn), ants and skink: no horns, no piercings.

@@ -170,3 +170,15 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 
 ## 17 Dec 2026, CH01 The Rules of Detecting
 - v1 KEEP: closed notebook with a thick band, pencil across it, closed lift doors behind; no writing, no phone, no brand. The doors stand square rather than "slightly out of line"; fine for a vignette. Saved as rooftop-CH01-v1.png. Sent CH02.
+
+## 17 Dec 2026, CH02 and CH03 (done by Claude Duet acting as lantern-stories-illustrator)
+- CH02 v1 KEEP: three-layer cake on a stand with a piped flower and a chicken apron hung beside it; no writing. Saved rooftop-CH02-v1.png.
+- CH03 v1 KEEP: empty counter with a clean circle where the cake stood, a few crumbs, door slightly open. Saved rooftop-CH03-v1.png.
+
+## 17 Dec 2026, house art rules check (done by Claude Duet acting as lantern-stories-illustrator)
+Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, never trousers; boys never with twisted hair; no piercings; no devil horns.
+- MS-ZEE BROKE the rules (knee-length shorts over leggings, as the old prompt asked). Redone as v2: striped blouse, knee-length pleated skirt, white knee socks, canvas shoes; braided ponytail kept (she is a girl); no earrings. KEEP. Saved rooftop-MS-ZEE-v2.png.
+- COVER v2 BREAKS the rules (Zee in shorts). Redo sent with Zee in her skirt and Cucu in a long skirt.
+- MS-TOM v2: the small Zee height outline is in shorts; reference only, never printed. Noted; no redo unless Tom's sheet is used again.
+- MS-CUCU (long skirt), MS-ADULTS (Mrs Achieng' in a dress and apron; men short hair), MS-MONKEY, LOC-ROOF, CH01-CH03: fine. Tom has short curly hair; fine.
+- Prompts file and the prompt builder now carry the house rules line.
