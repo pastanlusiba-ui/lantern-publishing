@@ -6,7 +6,7 @@ Lane: `hq/standards/2026-12-13-visual-lanes.md`, **Lane 4 Comics**, no lane chan
 ## 0. Rules for every image (lane 4, applied)
 1. Bold brush-and-ink line, thick-thin outer contour, thinner inner lines; foreground characters 2-3x the line weight of backgrounds. Solid Ink spotting for shadow. Flat fills, no gradients, at most one flat shadow tone per colour. One light paper-grain file over every page, the same file each time (texture library: Book Designer names it in ai-log.md).
 2. No letters in any generated image (B9). Signs, balloons and SFX are added later as live or vector text.
-3. Count every time: Kinyo has **three horns**, **four legs**, toes in **two bundles** per foot; Haraka has **four legs** with blunt claw nubs (the count is fixed on his model sheet and kept the same in every panel; real claw count [TO VERIFY] against a photo before G4), one short tail (B10).
+3. Count every time: Kinyo has **no horns** (Mr P, 17 Dec, D-041), **four legs**, toes in **two bundles** per foot; Haraka has **four legs** with blunt claw nubs (the count is fixed on his model sheet and kept the same in every panel; real claw count [TO VERIFY] against a photo before G4), one short tail (B10).
 4. Kinyo's mood colours (pink, gold, nervous stripes) appear **only on Kinyo** and only where the script says. Nothing else in a panel may use them (B12).
 5. Eyes: small. One catchlight at most, never a star (B3). Neither character may share a head shape with the other (B4).
 6. Never name an artist, studio or series in a prompt. Never "Pixar", "Disney", "Ghibli", "storybook style", "children's book illustration".
@@ -21,7 +21,7 @@ Lane: `hq/standards/2026-12-13-visual-lanes.md`, **Lane 4 Comics**, no lane chan
 | Garden green tint (T50) | #B1C08A | Kinyo's belly and lip line |
 | Earth ochre | #C8913E | football corner dust, walls, **Haraka's shell base** |
 | Earth ochre shade (S30) | #956E33 | Haraka's shadow tone |
-| Earth ochre tint (T50) | #DEBC84 | Haraka's head, legs, underside; Kinyo's horn tips |
+| Earth ochre tint (T50) | #DEBC84 | Haraka's head, legs, underside; (no longer used for Kinyo) |
 | Sky cream | #F3E7C9 | sky, panel backgrounds, quiet panels, eye rings |
 | Bougainvillea | #B8336A | flowers, sunbird breast band, accents (full strength only: its tints drift towards Kinyo's pink, so **no bougainvillea tints**) |
 | Shade blue | #4F6D8A | shadows on walls, the flats, night; sunbird back |
@@ -31,14 +31,14 @@ Lane: `hq/standards/2026-12-13-visual-lanes.md`, **Lane 4 Comics**, no lane chan
 | Nervous stripes | Ink #1E1B18 stripes on Garden green | p22-25 |
 Brand furniture (Paper #FBF6EC panels, Ink #2F2A25 text, lantern mark) sits outside the lane and is never recoloured.
 
-## 2. Kinyo (young male Jackson's chameleon)
+## 2. Kinyo (young chameleon, no horns)
 
 **Character anchor (paste word for word into every prompt that shows him):**
-> Kinyo: a small young male Jackson's chameleon. Flat Garden green #6F9A4B skin with a single flat darker green shadow tone #57743C, pale green belly and a thin pale lip line #B1C08A. Exactly three short pale horns: one on the nose (the longest, curving slightly up) and one above each eye. A low sawtooth crest of about nine small points along his back. Large cone-shaped turret eyes, each with a small round Ink pupil and a thin cream ring; the two eyes can point in different directions. Toes joined in two opposite bundles on each foot, gripping like tongs. A long tail that curls into a tight spiral of one and a half turns. Head about one third of his body length without the tail. No eyebrows, no teeth, no visible ears, no blush.
+> Kinyo: a small young chameleon. Flat Garden green #6F9A4B skin with a single flat darker green shadow tone #57743C, pale green belly and a thin pale lip line #B1C08A. No horns at all: a smooth rounded head with a low rounded casque at the back. A low sawtooth crest of about nine small points along his back. Large cone-shaped turret eyes, each with a small round Ink pupil and a thin cream ring; the two eyes can point in different directions. Toes joined in two opposite bundles on each foot, gripping like tongs. A long tail that curls into a tight spiral of one and a half turns. Head about one third of his body length without the tail. No eyebrows, no teeth, no visible ears, no blush.
 
 | Feature | Rule | Source |
 |---|---|---|
-| Horns | 3 always; short because he is young; rostral horn longest | G1 2.5 (ADW; Reptile Database) |
+| Horns | none (Mr P, 17 Dec, D-041) | Many chameleon kinds have none |
 | Feet | zygodactyl: two bundles per foot (2 + 3 toes, fused) | G1 2.6 (ADW) |
 | Tail | prehensile, curls into a spiral; grips branches | G1 2.6 |
 | Eyes | turret eyes, can look two ways (acting tool) | G1 2.4 |
@@ -48,7 +48,7 @@ Brand furniture (Paper #FBF6EC panels, Ink #2F2A25 text, lantern mark) sits outs
 **Turnaround:** front, three-quarter, side (main acting view), back. Side view shows the crest, the full tail spiral and both foot bundles.
 **Expressions (6):** 1 calm (eyes level, mouth line flat); 2 worried (eyes swivel apart, mouth tight, body leaning back); 3 embarrassed (whole body pink #F28AAE, head low, small); 4 upset (Ink stripes along his sides, mouth open); 5 proud (whole body gold #E8C547, chin up); 6 concentrating / keeping still (eyes half-lidded, both pointing forward, feet clamped).
 **Proportion grid:** body (snout to vent) = 4 units; head = 1.3 units; tail uncurled = 4 units; leg length = 1 unit.
-**Five-step drawing breakdown** (lane 4; doubles as back matter): 1 a lemon shape for the body; 2 a triangle head with a big round eye; 3 three little horns and the sawtooth back; 4 four bent legs with tong feet; 5 a tail curled like a snail shell.
+**Five-step drawing breakdown** (lane 4; doubles as back matter): 1 a lemon shape for the body; 2 a triangle head with a big round eye; 3 a rounded head bump and the sawtooth back; 4 four bent legs with tong feet; 5 a tail curled like a snail shell.
 
 ## 3. Haraka (young leopard tortoise)
 
@@ -69,7 +69,7 @@ Brand furniture (Paper #FBF6EC panels, Ink #2F2A25 text, lantern mark) sits outs
 
 ## 4. Size relationship (both on one sheet)
 - Haraka's shell length = about **2x** Kinyo's body length without tail (G1 section 5).
-- Standing side by side on the ground, the tip of Kinyo's nose horn reaches about **halfway up** Haraka's shell.
+- Standing side by side on the ground, the tip of Kinyo's snout reaches about **halfway up** Haraka's shell.
 - Kinyo on a low branch is at Haraka's eye level (most two-shots).
 - Head-swap test (B4): Kinyo's head is a pointed triangle with a cone eye; Haraka's is a short round snout. They must never look alike.
 

@@ -166,3 +166,10 @@ Mr P's new rules (17 Dec) include "No devil horns on any character".
 - 2026-12-17 page 25 v1 (done by Claude Duet acting as lantern-comics-illustrator). Five panels in Z order, no text; stripes faint in panels 1-2, plain green from panel 3; Kinyo studies his side, shakes his head; Haraka beside him on four legs; Kinyo looks up at a low leafy mango branch in panel 5; horns forward pegs, inside the borders; feet toe bundles; top quarters clear. G5 note: panel 1 sits near the tree rather than under it; Haraka is slightly cut by the right border in panel 4. KEEP, saved as kinyo-P25-v1.png.
 - 2026-12-17 page 26 prompt sent (Haraka watches from the ground on four feet).
 - 2026-12-17 page 26 not drawn: ChatGPT says 'out of usage until 7:08 PM'. No upgrade or credits (spending is not allowed). Resend the page 26 prompt (with the four-feet line for Haraka) after the reset.
+
+## 17 Dec 2026 ~20:05 Kampala: Mr P's horn decision (done by Claude Duet acting as lantern-comics-illustrator)
+- Mr P answered D-041 in the main chat: "Remove the horns". Kinyo has no horns from now on.
+- Page 26 v1 (drawn after the usage reset) still had horns: stopped, not downloaded, not for use.
+- Redraw plan: MS-KINYO v3 (hornless), size sheet, cover v3, then pages 5-25 in order (each a horn-only change on the kept page), then pages 26-48 new. The prompt builder now says Kinyo has no horns; redraws use scripts/kr.py.
+- Text: with no horns he can't be a male Jackson's chameleon, so he is just "a young chameleon". manuscript-v3.md changes three lines from v2: p20 P3 "Haraka nods at Kinyo's head above the stick"; p43 Q5 "A chameleon can look two ways at once."; p44 A5 "A chameleon can look in different directions with its eyes. Find a page where Kinyo does it." Fact check: G1 2.4 (eyes look two directions, TRUE with nuance), already used on page 34. No other line in v2 names horns or Jackson's. Words 4,608 to 4,615 (whole file). D-042 asks Mr P to accept; G3 change goes back to the HQ reviewers with the G4 submission.
+- MS-KINYO v3 prompt sent: same as v2, smooth rounded head, low rounded casque, no horn, peg, spike or bump from any angle.
