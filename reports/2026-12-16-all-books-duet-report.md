@@ -108,4 +108,4 @@ Rooftop Detectives
 - Our Solar System: art complete; G4 art review by the HQ Chief Illustrator, then G5 layout once the PNGs are in Drive.
 - Kinyo: page art 12-48 in its chat (ants no longer than Kinyo's eye, horns as forward pegs).
 - Activity Book: full-wrap cover once the cover PNGs are in Drive; KDP draft after 20 Dec.
-- Rooftop: art complete; G4 submission, then G5 layout once the PNGs are in Drive.
+- Rooftop: G4 approved; G5 layout once the PNGs are in Drive (upscale and black-on-white conversion first).
