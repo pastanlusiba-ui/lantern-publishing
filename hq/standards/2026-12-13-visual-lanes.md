@@ -561,3 +561,12 @@ These amendments override the lane text above where the two differ. Each title a
 5. **Lane 7, Peg.** Comb and wattles are Bus red. Beak and feet are Sun yellow.
 6. **Lane 7, faces on the deepest skin tones (pre-approved fallback).** If Line-ink features do not read in a test print, the inner facial features may be drawn in a Paper-coloured monoline at 1.2 pt. The skin is never lightened.
 7. **All lanes, group sameness of heroes (new head-swap rule across books).** No two books in the group may give their main child character the same hairstyle plus the same kind of signature item (for example two afro puffs tied with coloured bands). The head-swap test (B4) is now also run across books: line up every company's hero heads on one sheet at G4. Lane 3 keeps Sami's two puffs. The Little Ones toddler and Learning's Tam change.
+
+### 2026-12-17: Mr P's house art rules (owner's instruction, all lanes)
+Mr P, 17 Dec 2026, in his own words: "In all pictures, females put on dresses or skirts and blouses. No pants for females. Boys dont twist hair like women. No piercings on anyone. No devil horns on any character"
+These override every lane, model sheet and prompt above. Recorded by Claude Duet acting as hq-chief-illustrator.
+1. **Girls and women** wear dresses, or skirts with blouses, in every picture. Never trousers, shorts, jeans or leggings (leggings under a skirt are not allowed either).
+2. **Boys and men** never have twisted, braided or locked hair. Short hair, afros, curls or head coverings are fine.
+3. **No piercings or earrings** on anyone.
+4. **No devil horns** on any character. Real animal horns (for example a Jackson's chameleon's three horns) are drawn as the real animal has them, short and pointing forward, never curving up from the top of the head.
+5. Every image prompt carries a one-line HOUSE RULES reminder. Every G4 and G5 check adds these four points to the B1-B15 check. A picture that breaks one is RETURNED.
