@@ -162,3 +162,10 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 
 ## 17 Dec 2026, S16 How far? (done by Claude Duet acting as lantern-discover-illustrator)
 - v1 RETURN: Mars drawn larger than Earth and banded like Jupiter (Mars is 0.532 Earth's width, NASA fact sheet; rust with polar caps); the car with A and D sits across the fold (centre-band check 45.0-54.9%). Earth, Moon, tiny Pluto (heart-shaped plain, as New Horizons showed), spacecraft on dotted paths and the calm upper-left area are correct. Fix sent: Mars half Earth's width, plain rust with a white polar cap, car moved fully right of centre.
+- v2 KEEP: Mars now plain rust with a white polar cap, a little over half Earth's width (fine at picture-book scale; not labelled "to scale"); Moon smaller than Mars; car fully right of the fold (only the thin dotted paths cross 45-55%). Saved as solar-S16-v2.png. Sent S17.
+
+## 17 Dec 2026, S17 How do we know? (done by Claude Duet acting as lantern-discover-illustrator)
+- v1 KEEP: space telescope with 18 gold hexagon mirror segments over a layered sunshield (matches NASA's JWST), dish radio telescope, a field of tree-shaped low-frequency antennas (like SKA-Low), six-wheeled rover with a mast in a round inset, capsule under a striped parachute; grey-haired adult (light skin) and an adult in a head covering (brown skin), no logos or flags; fold band clear (only the sky/ground edge crosses it); upper right calm. Saved as solar-S17-v1.png.
+
+## 17 Dec 2026, S18 Sky-watchers around the world
+- D-030 (Emu in the Sky consent) has no answer on the dashboard, so the fallback panel 4 was sent as G1 recommended: an older adult and a child on red earth pointing at a plain Milky Way, no emu, no name. The Elder's story is added only if permission comes.

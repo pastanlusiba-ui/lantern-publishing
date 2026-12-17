@@ -106,3 +106,4 @@ No images made yet.
 ## 17 Dec 2026, page 5 (done by Claude Duet acting as lantern-comics-illustrator)
 - v1 RETURN: Kinyo points with human fingers. Fix sent (whole front foot, two toe bundles together). Added the tong-feet line to every page prompt.
 - v2 KEEP: Kinyo points with the closed toe bundle; Haraka, sunbird (green head, magenta-red chest band, blue back), mango tree, goal, flats and bougainvillea unchanged; top quarter of each panel calm cream. Saved as kinyo-P05-v2.png. Sent page 6 (the sunbird's leaf sign asked blank).
+- Page 6 v1 KEEP: leaf sign blank; hornbill (black and cream, yellow casque) with eyes shut beside a clay pot on its side; three tiny ants on the pot; Haraka raises a foot towards Kinyo, who is plain green with tong feet; balloon space clear. Panel 4 shows the third ant at the pot's rim rather than looking in; reads well enough with the caption. Saved as kinyo-P06-v1.png. Sent page 7.

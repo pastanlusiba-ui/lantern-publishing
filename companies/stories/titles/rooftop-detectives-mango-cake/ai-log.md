@@ -166,3 +166,7 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 
 ## 17 Dec 2026, COVER (done by Claude Duet acting as lantern-stories-illustrator)
 - v1 RETURN: composition right (purple sky with the top 30% calm, mango sun disc, Zee and Tom between two ridged tanks looking down, Cucu in the doorway, vervet on the far wall, no cake, no text). Not right: skin carved with dense cream speckle, so Zee, Tom and Cucu read pale (ChatGPT said the same); a round tower like a real landmark in the skyline (the prompt's AVOID list rules out landmarks); bottom band about 10% instead of 12% (designer can extend at G5). Fix sent: one deep brown block for all skin with few cream lines; skyline plain blocks of flats.
+- v2 KEEP: all three now deep brown skin with a few cream carved lines, matching the model sheets; skyline plain blocks of flats, no landmark; Zee's pencil behind her ear and Tom's toy dinosaur in his pocket show; Cucu in the doorway, vervet on the wall. G5 note: the bottom teal band is about 10.5%, so the designer extends it to 12% before the title goes on. Saved as rooftop-COVER-v2.png. Sent CH01.
+
+## 17 Dec 2026, CH01 The Rules of Detecting
+- v1 KEEP: closed notebook with a thick band, pencil across it, closed lift doors behind; no writing, no phone, no brand. The doors stand square rather than "slightly out of line"; fine for a vignette. Saved as rooftop-CH01-v1.png. Sent CH02.
