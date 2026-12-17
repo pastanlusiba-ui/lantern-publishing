@@ -102,3 +102,7 @@ No images made yet.
 - G5 note: the football sits about 4% from the bottom edge (ChatGPT says the same). The designer extends the flat ochre ground by 3% at the bottom before trim. Only one of Kinyo's eyes shows (profile); acceptable.
 - KEEP. Saved as kinyo-COVER-v1.png.
 - Page art: wrote art/prompts/page-prompts.md (38 pages, 5-42) by script from script v2 panel lines. Sent page 5.
+
+## 17 Dec 2026, page 5 (done by Claude Duet acting as lantern-comics-illustrator)
+- v1 RETURN: Kinyo points with human fingers. Fix sent (whole front foot, two toe bundles together). Added the tong-feet line to every page prompt.
+- v2 KEEP: Kinyo points with the closed toe bundle; Haraka, sunbird (green head, magenta-red chest band, blue back), mango tree, goal, flats and bougainvillea unchanged; top quarter of each panel calm cream. Saved as kinyo-P05-v2.png. Sent page 6 (the sunbird's leaf sign asked blank).
