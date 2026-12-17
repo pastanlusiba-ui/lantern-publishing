@@ -16,7 +16,7 @@ Status at 17 Dec 2026, about 14:45 Kampala. **Nothing has been published. No mon
 | 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 art complete (all spreads, SP1 and SP2 kept); next: G4 submission | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
 | 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: sheets, style frame, cover and pages 5-11 kept; pages 12-48 in progress | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
 | 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover front and back kept; wrap build next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
-| 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 art complete (sheets, cover, chapter heads 1-13 kept); next: G4 submission | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
+| 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 APPROVED at HQ with conditions (all art kept); G5 layout waits for the PNGs in Drive | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
 
 Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 
@@ -28,7 +28,7 @@ Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 - **Our Solar System:** G1 APPROVED (149 fact lines). G2 APPROVED. G3 v2 APPROVED at HQ (rewrite checked line by line against G1). G4 written plan APPROVED FOR HQ; art: model sheets, style frame, cover, spreads 1-13 kept (7 and 10 returned once each; 13 needs a G5 disc-size fix for "to scale").
 - **Kinyo and Haraka:** G1, G2 APPROVED. G3 APPROVED at HQ (1,609 words). G4 art: MS-KINYO, MS-HARAKA, pincer-feet, size and side-cast sheets kept; style frame (page 9), cover and pages 5-11 kept with the forward-peg horns (D-041); pages 12-48 in progress.
 - **Activity Book:** G1-G5 APPROVED. G6 APPROVED (HQ Chief Marketing Officer, condition 1 done): title, subtitle, imprint Acacia Lantern Play, AI disclosure, prices $9.99 / £8.99 / €9.99, 166-word description, 7 keywords. Cover front v2 and back v1 kept.
-- **Rooftop Detectives:** G1, G2 APPROVED. G3 v1 APPROVED with conditions at HQ: 13 chapters plus clue page, 30,623 words, 0 sentences over 25 words, every clue placed before the clue page. G4 art complete: all sheets, the cover and chapter heads 1-13 kept, every one checked against Mr P's 17 Dec art rules.
+- **Rooftop Detectives:** G1, G2 APPROVED. G3 v1 APPROVED with conditions at HQ: 13 chapters plus clue page, 30,623 words, 0 sentences over 25 words, every clue placed before the clue page. G4 APPROVED at HQ with conditions (17 Dec): all sheets, the cover and chapter heads 1-13 kept, every one checked against Mr P's 17 Dec art rules.
 
 ## Pictures made today (all in Mr P's Mac Downloads, waiting to go into Drive)
 
