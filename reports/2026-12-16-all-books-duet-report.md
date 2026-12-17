@@ -14,7 +14,7 @@ Status at 17 Dec 2026, about 14:45 Kampala. **Nothing has been published. No mon
 | 2 | Worry Came Too | Heart | G4 in progress; paused for Mr P (skin test, D-028) | Not started | [07](https://drive.google.com/drive/folders/10KjtUPsQXvOJUbqscCsEYAPBnagdhimy) |
 | 3 | Tam and the Big Red Bus | Learning | G4 v2: model sheets, style frame, covers made; HOLD for Mr P (D-036) | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
 | 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 APPROVED at HQ with conditions (all 29 pictures kept); G5 layout waits for the PNGs in Drive | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
-| 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: sheets, style frame, cover and pages 5-24 kept; pages 25-48 in progress | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
+| 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: sheets, style frame, cover and pages 5-25 kept; pages 26-48 in progress | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
 | 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover front and back kept; wrap build next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
 | 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 APPROVED at HQ with conditions (all art kept); G5 layout waits for the PNGs in Drive | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
 
@@ -26,7 +26,7 @@ Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 - **Worry Came Too:** G1, G2, G3 v3 APPROVED at HQ (741 words). G4 v2 written plan approved as draft; model sheets and the HEADS skin test made and checked; HEADS v2 approved by the Subject Expert, waits for Mr P.
 - **Tam:** G1, G2, G3 v3 APPROVED at HQ; decodable check PASS on all 6 stories. G4 v2 written package approved; model sheets, face and head-swap tests, SF-45 v2 and covers made; Head of Operations HOLD for Mr P's review and D-036.
 - **Our Solar System:** G1 APPROVED (149 fact lines). G2 APPROVED. G3 v2 APPROVED at HQ (rewrite checked line by line against G1). G4 written plan APPROVED FOR HQ; art: model sheets, style frame, cover, spreads 1-13 kept (7 and 10 returned once each; 13 needs a G5 disc-size fix for "to scale").
-- **Kinyo and Haraka:** G1, G2 APPROVED. G3 APPROVED at HQ (1,609 words). G4 art: MS-KINYO, MS-HARAKA, pincer-feet, size and side-cast sheets kept; style frame (page 9), cover and pages 5-24 kept with the forward-peg horns (D-041); pages 25-48 in progress.
+- **Kinyo and Haraka:** G1, G2 APPROVED. G3 APPROVED at HQ (1,609 words). G4 art: MS-KINYO, MS-HARAKA, pincer-feet, size and side-cast sheets kept; style frame (page 9), cover and pages 5-25 kept with the forward-peg horns (D-041); pages 26-48 in progress.
 - **Activity Book:** G1-G5 APPROVED. G6 APPROVED (HQ Chief Marketing Officer, condition 1 done): title, subtitle, imprint Acacia Lantern Play, AI disclosure, prices $9.99 / £8.99 / €9.99, 166-word description, 7 keywords. Cover front v2 and back v1 kept.
 - **Rooftop Detectives:** G1, G2 APPROVED. G3 v1 APPROVED with conditions at HQ: 13 chapters plus clue page, 30,623 words, 0 sentences over 25 words, every clue placed before the clue page. G4 APPROVED at HQ with conditions (17 Dec): all sheets, the cover and chapter heads 1-13 kept, every one checked against Mr P's 17 Dec art rules.
 
@@ -36,7 +36,7 @@ Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.
 - Worry: model sheets and worry-HEADS-v2.png.
 - Tam: model sheets, face and head-swap tests, SF-45 v2, cover front v3, back spot (tam-*.png).
 - Solar: model sheets, style frame, cover, spreads 1-20, SP1, SP2 (solar-*.png; spreads 7 and 10 are v2, P1 and spread 15 are v2).
-- Kinyo: MS-KINYO-v2, MS-HARAKA, pincer feet, size sheet, side cast, COVER-v2, P05-v3, P06-v2, P07-v2, P08-v2, P09-v1, P10-v1, P11-v1, P12-v1, P13-v2, P14-v1, P15-v1, P16-v1, P17-v1, P18-v1, P19-v1, P20-v1, P21-v1, P22-v1, P23-v1, P24-v1 (kinyo-*.png).
+- Kinyo: MS-KINYO-v2, MS-HARAKA, pincer feet, size sheet, side cast, COVER-v2, P05-v3, P06-v2, P07-v2, P08-v2, P09-v1, P10-v1, P11-v1, P12-v1, P13-v2, P14-v1, P15-v1, P16-v1, P17-v1, P18-v1, P19-v1, P20-v1, P21-v1, P22-v1, P23-v1, P24-v1, P25-v1 (kinyo-*.png).
 - Activity: activity-COVER-FRONT-v2.png, activity-COVER-BACK-v1.png.
 - Rooftop: rooftop-MS-ZEE-v2, MS-TOM-v2, MS-CUCU-v1, MS-ADULTS-v1, the monkeys and location sheets, COVER-v3, CH01-CH13 (rooftop-*.png).
 
@@ -106,6 +106,6 @@ Rooftop Detectives
 - Worry Came Too: after Mr P's skin approval, style frame, cover and pages in its chat; G4 v3.
 - Tam: after Mr P's review and D-036, the 6 story spreads; G4 v2 to the HQ Chief Illustrator.
 - Our Solar System: G4 approved; G5 layout once the PNGs are in Drive (upscaling, S13 and S15 size fixes).
-- Kinyo: page art 25-48 in its chat (ants no longer than Kinyo's eye, horns as forward pegs).
+- Kinyo: page art 26-48 (ChatGPT image limit until 7:08 PM on 17 Dec) in its chat (ants no longer than Kinyo's eye, horns as forward pegs).
 - Activity Book: full-wrap cover once the cover PNGs are in Drive; KDP draft after 20 Dec.
 - Rooftop: G4 approved; G5 layout once the PNGs are in Drive (upscale and black-on-white conversion first).

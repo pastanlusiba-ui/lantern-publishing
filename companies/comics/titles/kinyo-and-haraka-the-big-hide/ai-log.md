@@ -165,3 +165,4 @@ Mr P's new rules (17 Dec) include "No devil horns on any character".
 - 2026-12-17 page 25 prompt sent.
 - 2026-12-17 page 25 v1 (done by Claude Duet acting as lantern-comics-illustrator). Five panels in Z order, no text; stripes faint in panels 1-2, plain green from panel 3; Kinyo studies his side, shakes his head; Haraka beside him on four legs; Kinyo looks up at a low leafy mango branch in panel 5; horns forward pegs, inside the borders; feet toe bundles; top quarters clear. G5 note: panel 1 sits near the tree rather than under it; Haraka is slightly cut by the right border in panel 4. KEEP, saved as kinyo-P25-v1.png.
 - 2026-12-17 page 26 prompt sent (Haraka watches from the ground on four feet).
+- 2026-12-17 page 26 not drawn: ChatGPT says 'out of usage until 7:08 PM'. No upgrade or credits (spending is not allowed). Resend the page 26 prompt (with the four-feet line for Haraka) after the reset.
