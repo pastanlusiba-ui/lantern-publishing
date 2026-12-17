@@ -153,3 +153,13 @@ Status for KDP disclosure: all text so far is AI-generated (ChatGPT for chapter 
 - Check: Mrs Achieng' round and strong, headscarf, short-sleeved dress, apron with white-cut chickens, proud smile; Mr Odhiambo tall and thin, jumper over collared shirt, small moustache, upright; Mr Kamau peaked cap, epaulettes, keys on belt, pen in pocket, calm and courteous, no weapon or baton; Kevin lanky, hoodie, ring light on a mini tripod, plus a nervous head study. All four have carved mid-to-dark skin; no caricature, logos or phone brands.
 - ChatGPT said Kevin's trainers came out dark; on my look they are mostly white with dark laces and soles. Fine.
 - Verdict: KEEP. Saved as rooftop-MS-ADULTS-v1.png. MS-MONKEY typed into the chat but not sent: Chrome disconnected before the send.
+
+## 17 Dec 2026, MS-MONKEY v1 (done by Claude Duet acting as lantern-stories-illustrator)
+- Chrome back 08:41 Kampala. Prompt found still in the composer, unchanged (607 characters), and sent.
+- v1 check against vervet facts (Chlorocebus pygerythrus: black face edged with a white brow and cheek band, grizzled grey-olive coat, pale belly, black hands and feet, black tail tip): all present. Real proportions, no cartoon faces, no objects held, all four animals whole.
+- Note: the fourth pose is three-quarter front, not "from behind looking over the shoulder". Not needed for the planned chapter heads; G5 note only.
+- KEEP. Saved as rooftop-MS-MONKEY-v1.png (Downloads). Sent LOC-ROOF next.
+
+## 17 Dec 2026, LOC-ROOF (done by Claude Duet acting as lantern-stories-illustrator)
+- v1 RETURN: building about seven storeys (text: six storeys, ch1); jacaranda crown stops near the fifth floor, but the story needs its top at roof height (Kevin's video shows "the top of a jacaranda tree and the corner of a rooftop water tank", ch8/ch9). Roof inset (low wall, washing lines, three ridged tanks with white pipes, shed) and landing inset (six steps, door with small window) correct. Fix sent.
+- v2 KEEP: six storeys counting the ground floor; tree crown level with the roofline; rubbish store beside the cars; insets unchanged. Saved as rooftop-LOC-ROOF-v2.png. Sent COVER with a skin-carving line added (lesson from MS-ZEE).

@@ -91,3 +91,14 @@ No images made yet.
 - Faults: (1) Kinyo's feet are round mitten paws resting on the branch; a Jackson's chameleon's toes are fused into two opposite bundles that grip like tongs (prompt asked for this); (2) the eyes are big cream eyeballs instead of skin-covered cone turrets with a small pupil, which ChatGPT itself flagged.
 - Verdict: RETURN with those two fixes, everything else kept. Nothing downloaded.
 - STYLE-FRAME v2: ChatGPT said the fixes were made but reported "Image generation failed", with no picture. Sent a one-line retry.
+
+## 17 Dec 2026, STYLE-FRAME v3 (done by Claude Duet acting as lantern-comics-illustrator)
+- The overnight retry had failed again ("Image generation failed"); pressed Try again once.
+- v3 check: four panels, calm sky, pink only on Kinyo in panel 4; feet now wrap the branch in gripping bundles (tong grip, not mittens); eyes are skin-covered turrets with small pupils; panel 1 eyes closed. Side view shows the nose horn and one eye horn (the far horn is hidden, as expected in profile). Haraka's dome shell with blotches and star; head at the branch, body below. No letters.
+- KEEP. Saved as kinyo-STYLE-FRAME-v3.png (Downloads). Sent COVER next.
+
+## 17 Dec 2026, COVER v1 (done by Claude Duet acting as lantern-comics-illustrator)
+- Check: top 35% flat cream, empty; Kinyo plain green on a branch among magenta bougainvillea (white true flowers inside the bracts, correct), tong grip, spiral tail, horns visible in profile; Haraka grinning behind a too-small football, dome shell with blotches and star; no letters.
+- G5 note: the football sits about 4% from the bottom edge (ChatGPT says the same). The designer extends the flat ochre ground by 3% at the bottom before trim. Only one of Kinyo's eyes shows (profile); acceptable.
+- KEEP. Saved as kinyo-COVER-v1.png.
+- Page art: wrote art/prompts/page-prompts.md (38 pages, 5-42) by script from script v2 panel lines. Sent page 5.

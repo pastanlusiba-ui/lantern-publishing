@@ -145,3 +145,15 @@ Earlier note: all text is AI-generated (ChatGPT) with no human authoring yet. Pe
 - Measured line-up widths against the Moon (= 100): Pluto 77 (true 68), Eris 75 (67), Haumea 78 long (60), Makemake 48 (41), Ceres 32 (27). The small bodies are right relative to each other except Haumea, which is too long; the Moon is about 13% too small.
 - Verdict: KEEP the art, with a G5 fix: the line-up sits on flat background, so the book designer enlarges the Moon disc by 13% and shortens Haumea's long axis to 0.88 of Pluto's width before the caption says "to scale". Saved as solar-S13-v1.png.
 - Spread 14 (comets) prompt typed into the chat but NOT sent: Chrome disconnected before the send. Next session: check the composer, then send it.
+
+## 17 Dec 2026, Spread 14 (comets and the far edge) (done by Claude Duet acting as lantern-discover-illustrator)
+- Chrome back 08:41 Kampala. Prompt found still in the composer, unchanged (1,454 characters, same as js-S14), and sent.
+- Art chat is chatgpt.com/c/6b2273fa-f864-83ea-869b-4951be05c260 (the drafting chat 6b1e4353 is separate).
+- v1 check: comet nucleus dark and lumpy; curved pale dust tail and straight ice-blue gas tail, both pointing right, away from a Sun to the left (correct: the gas tail points straight away from the Sun, the dust tail curves; NASA comet facts). Diagram: Neptune's orbit circle, Kuiper Belt as a dotted ring beyond it, Oort Cloud as a faint dashed shell (diagrammatic, not to scale; text should say so). Centre band 45-55%: no pixels in band.
+- RETURN: Arrokoth drawn as two separate spheres with a gap. Arrokoth is a contact binary: two flattened lobes joined at a narrow neck (NASA New Horizons). One-line fix sent.
+- Spread 14 v2 KEEP: Arrokoth now one object, two unequal lobes joined at a neck, smaller. Centre band clear. Saved as solar-S14-v2.png.
+
+## 17 Dec 2026, Spread 15 (How big?) (done by Claude Duet acting as lantern-discover-illustrator)
+- Prompt change: the file said "keep every object whole", which clashes with the Sun arc meant to be too big for the door; made the Sun the one exception, and asked for a gap in the row at the fold.
+- Size facts used (NASA planetary fact sheet diameters, Earth = 1): Mercury 0.383, Venus 0.949, Mars 0.532, Jupiter 10.97, Saturn 9.14, Uranus 3.98, Neptune 3.86; Sun 109. With Earth = a 2 cm grape: Jupiter 22 cm (soccer ball), Saturn 18 cm (small melon), Uranus and Neptune about 8 cm (small orange), Mars 1 cm (blueberry), Mercury 8 mm (pea), Sun about 2.2 m (taller than a door). The object pairs are right.
+- v1 RETURN: Jupiter only about 5 times Earth's width (should be 11); objects not the same size as their planets; the child holds a grape, not Earth; Jupiter crosses the fold (50.6-54.9% of the width). Sent exact pixel widths (Earth 24 px ... Jupiter 263 px) and a layout that keeps x 690-846 empty.
