@@ -182,3 +182,7 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 - MS-TOM v2: the small Zee height outline is in shorts; reference only, never printed. Noted; no redo unless Tom's sheet is used again.
 - MS-CUCU (long skirt), MS-ADULTS (Mrs Achieng' in a dress and apron; men short hair), MS-MONKEY, LOC-ROOF, CH01-CH03: fine. Tom has short curly hair; fine.
 - Prompts file and the prompt builder now carry the house rules line.
+
+## 2026-12-17 CH05 (done by Claude Duet acting as lantern-stories-illustrator)
+- CH05 v1: KEEP. Gatehouse desk, visitor book with ruled lines only and no writing, pen, mug, barred window. No people. Saved as rooftop-CH05-v1.png.
+- CH06 sent (feet behind the plant; Zee's canvas shoes with knee socks, Tom's trainers).

@@ -19,6 +19,10 @@
 
 ---
 
+## House rules (Mr P, 17 Dec 2026, every picture)
+Add this line to every prompt: "House rules: girls and women wear dresses or skirts with blouses, never trousers, shorts or leggings; boys never have twisted or braided hair; no earrings or piercings on anyone; no horns."
+Tam wears a knee-length skirt (never shorts). Nan, the passengers and every woman: no earrings.
+
 ## STYLE
 
 ```text
@@ -39,7 +43,7 @@ Setting: a modern town in Kenya. Please reply "ready" and wait for the first ima
 _Storyboard: Tam on every story. Character sheets: Tam. Ratio: 3:2 sheet, plain cream background._
 
 ```text
-Next, landscape 3:2 model sheet on plain cream background, no text. Tam, a 6-year-old Kenyan girl, skin #7A4B30, five heads tall, round slightly wide head, round cheeks, small open-curve nose, short straight brows. Hair: five straight-back cornrows from the hairline to the nape, each drawn as a row of small linked loops, ending at the nape in five short braids, each braid with two Sun yellow beads. Bus red short-sleeve top with one cream band across the chest, Hill green knee shorts, black one-strap sandals. Top row: front, three-quarter, side, back views standing. Bottom row: five head-and-shoulders expressions: asleep with mouth open; cross with arms folded and mouth a flat line; cheeky grin with one brow up; surprised with mouth an O and beads swinging; shouting with mouth wide and one arm pointing. Avoid: puffs, hair ties, smooth helmet hair, big eyes, blush, any letters.
+Next, landscape 3:2 model sheet on plain cream background, no text. Tam, a 6-year-old Kenyan girl, skin #7A4B30, five heads tall, round slightly wide head, round cheeks, small open-curve nose, short straight brows. Hair: five straight-back cornrows from the hairline to the nape, each drawn as a row of small linked loops, ending at the nape in five short braids, each braid with two Sun yellow beads. Bus red short-sleeve blouse with one cream band across the chest, a plain Hill green knee-length skirt, black one-strap sandals. No earrings. Top row: front, three-quarter, side, back views standing. Bottom row: five head-and-shoulders expressions: asleep with mouth open; cross with arms folded and mouth a flat line; cheeky grin with one brow up; surprised with mouth an O and beads swinging; shouting with mouth wide and one arm pointing. Avoid: puffs, hair ties, smooth helmet hair, big eyes, blush, any letters.
 ```
 
 ### MS-PEG

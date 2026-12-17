@@ -95,3 +95,11 @@ As things stand no person has written or edited the text, so under KDP's rules t
 ## COVER-BACK-SPOT v1 (Peg pecking) — checked 2026-12-16 (done by Claude Duet acting as lantern-learning-illustrator)
 - Peg matches her model sheet: white body, red comb and wattle, black neck ring, brown tail, yellow legs; small grass patch; plain cream ground for clean cut-out. No text. PASS.
 - Verdict: KEEP. Downloaded as tam-COVER-BACK-SPOT-v1.png. Tam's page art now waits for Mr P's model-sheet reviews, so the art slot passes to the Activity Book cover.
+
+## 2026-12-17 House art rules audit (done by Claude Duet acting as lantern-stories-illustrator)
+- Rules (Mr P, 17 Dec): females in dresses or skirts with blouses; boys no twisted hair; no piercings; no devil horns.
+- The model sheet prompt gave Tam (a girl) knee shorts, so every Tam picture broke the rule: MS-TAM, the inside-the-bus style frame, the cover versions and the head line-up.
+- HEADSWAP line-up: Tam, Nan and two women passengers drawn with earrings. Breaks the rule.
+- Fine: Dad, Ken, the man passenger (trousers fine), Nan's wrap dress, the hen spot, the bus sheet.
+- Prompt file updated: house-rules header; Tam in a Bus red blouse and Hill green knee-length skirt, no earrings.
+- Redo order: MS-TAM, then HEADSWAP, then the style frame, then the cover. MS-TAM redo sent.

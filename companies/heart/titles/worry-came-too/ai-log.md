@@ -78,3 +78,11 @@ All parts (text, art, layout, cover) are AI-created; Mr P reviews everything. KD
 - Follow-up: sample the skin on MS-SAMI, MS-GRANDPA and MS-MAMA once they are in Drive; the same lightening may be on those sheets.
 - HEADS v2: sampled Sami about #965A3A (asked #8A5A3F), Grandpa about #74452E (asked #6E4632), Mama about #844D31 (asked #7A4E37). Each within a small step of its colour and in the right order: Grandpa darkest, Mama in the middle, Sami lightest. Shadow side has a second, darker warm-brown layer (neck and jaw), no grey or blue-grey, no blush, no shine. Hair, glasses, mole and lanyard as on the sheets. PASS. Saved as worry-HEADS-v2.png (blob 2395227).
 - Subject Expert check (done by Claude Duet acting as lantern-heart-subject-expert): skin reads as warm deep brown with clear differences between the three, not lightened, no colourism cues. Approved by the Subject Expert. Worry now waits for Mr P to approve the skin before the style frame (spread 5); no more Worry art until then.
+
+## 2026-12-17 House art rules audit (done by Claude Duet acting as lantern-stories-illustrator)
+- Rules (Mr P, 17 Dec): females in dresses or skirts with blouses; boys no twisted hair; no piercings; no devil horns.
+- Checked all 10 chat images. Fine: MS-FIZZ (x2, no horns), MS-GRANDPA, MS-SUPPORT, HEADS (x2, no earrings).
+- Broke the rules: MS-SAMI (jeans), MS-MAMA (scrub trousers), MS-CLASS (girls in trousers and overalls).
+- Prompt file updated: house-rules line; Sami blouse and knee-length skirt; Mama nurse dress; class girls in skirts or dresses.
+- MS-SAMI v2: KEEP. Terracotta blouse, blue-grey knee-length skirt, white socks, sneakers, same puffs and face, no earrings. Saved as worry-MS-SAMI-v2.png.
+- MS-MAMA redo sent (nurse dress). MS-CLASS redo next.

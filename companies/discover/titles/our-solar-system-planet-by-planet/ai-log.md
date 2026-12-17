@@ -178,3 +178,7 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 - S15 How big? BREAKS the rules: C in the wheelchair wore trousers. Redo sent with C as on the new sheet.
 - S16: only heads and shoulders in the car; fine. S17: adult in a head covering wears a skirt; fine. S18: fine. S1, S2, P3 cover: child A only (a boy) or an arm; fine. Planet spreads: no people.
 - S19 prompt updated: D as a woman in a long skirt, C in her skirt.
+
+## 2026-12-17 S15 redo v2 and S19 (done by Claude Duet acting as lantern-discover-illustrator)
+- S15 v2: KEEP. C in a navy skirt in the wheelchair, fully left of the fold; 45-55% band clear. The ball is about 65% of Jupiter's width, so the designer scales the Jupiter disc down to the ball's size at G5 (Jupiter sits alone with clear space round it). The melon matches Saturn; the oranges are close to Uranus and Neptune. Saved as solar-S15-v2.png.
+- S19 sent with the house-rules line (D in a long grey skirt, C in her navy skirt).

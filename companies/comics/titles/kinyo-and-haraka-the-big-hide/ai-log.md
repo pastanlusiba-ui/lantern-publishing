@@ -116,3 +116,7 @@ Mr P's new rules (17 Dec) include "No devil horns on any character".
 - Fix: KINYO description now says three short, straight, blunt horns pointing forward like a tiny triceratops, never curving up. Model sheet redo sent. After it is kept: style frame, cover and pages 5-8 are redrawn.
 - D-041 asks Mr P whether forward horns are fine or he wants no horns at all (that would change the chameleon kind and pages 13 and 43-44).
 - No people in this book. Haraka (tortoise), sunbird, hornbill (casque is a bill, not a horn), ants and skink: no horns, no piercings.
+
+## 2026-12-17 Page 9 horn fix (done by Claude Duet acting as lantern-comics-illustrator)
+- Page 9 v2: KEEP. Horns are short, pale, straight pegs pointing forward: the longest on the snout tip, one above the eye, the same in the pink panel. Nothing curves up, so no devil look. Saved as kinyo-P09-v1.png.
+- Cover redo sent with the new horns.
