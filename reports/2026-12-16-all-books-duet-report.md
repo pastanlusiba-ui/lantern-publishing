@@ -2,7 +2,7 @@
 
 (done by Claude Duet acting as lantern-group-head-of-operations)
 
-Status at 17 Dec 2026, about 10:00 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala). Pictures are made in each book's own ChatGPT chat in Mr P's Chrome, checked here, and downloaded to his Mac (his yes, 16 Dec). Builds wait until he moves them into Drive.
+Status at 17 Dec 2026, about 14:45 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala). Pictures are made in each book's own ChatGPT chat in Mr P's Chrome, checked here, and downloaded to his Mac (his yes, 16 Dec). Builds wait until he moves them into Drive.
 
 ## Every book
 
@@ -13,7 +13,7 @@ Status at 17 Dec 2026, about 10:00 Kampala. **Nothing has been published. No mon
 | 1 | Hippo Goes to Bed at Breakfast | Picture Books | G4 v2 APPROVED at HQ with conditions; all art made | Not started (limit) | [06](https://drive.google.com/drive/folders/1lOniS872m9gUJ1LIn41ac7Q-thpTrZJr) |
 | 2 | Worry Came Too | Heart | G4 in progress; paused for Mr P (skin test, D-028) | Not started | [07](https://drive.google.com/drive/folders/10KjtUPsQXvOJUbqscCsEYAPBnagdhimy) |
 | 3 | Tam and the Big Red Bus | Learning | G4 v2: model sheets, style frame, covers made; HOLD for Mr P (D-036) | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
-| 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 art: spreads 1-13 kept, 14 waiting to send | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
+| 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 art complete (all spreads, SP1 and SP2 kept); next: G4 submission | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
 | 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: model sheets and side cast kept, style frame redrawing | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
 | 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover front and back kept; wrap build next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
 | 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 art: Zee, Tom, Cucu, adults kept; monkeys waiting to send | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
@@ -50,13 +50,13 @@ Rules (Mr P, 17 Dec): girls and women in dresses or skirts with blouses, never t
 - **Activity Book:** all 3 pictures checked. Glim's feelers are antennae, not horns. Nothing redone.
 - **Worry Came Too:** Sami, Mama and the class sheet redrawn (skirts and dresses, no earrings). Kept as worry-MS-SAMI-v2, worry-MS-MAMA-v2, worry-MS-CLASS-v2.
 - **Tam:** Tam's sheet (shorts changed to a green skirt), the head line-up (earrings removed), the inside-the-bus style frame and the front cover redrawn. Kept as tam-MS-TAM-v2, tam-HEADSWAP-v2, tam-SF-45-v3, tam-COVER-FRONT-v5.
-- **Our Solar System:** the people sheet (P1) and spread 15 redrawn (the women in skirts). Kept as solar-P1-v2 and solar-S15-v2. Spreads 16-20 and SP1 were made under the new rules.
-- **Kinyo and Haraka:** Kinyo's horns changed to three short forward pegs (D-041). Redrawn: Kinyo's sheet, the page 9 style frame, the cover, pages 5, 6 and 7. Kept as kinyo-MS-KINYO-v2, kinyo-P09-v1, kinyo-COVER-v2, kinyo-P05-v3, kinyo-P06-v2, kinyo-P07-v2. Page 8 redraw is next.
+- **Our Solar System:** the people sheet (P1) and spread 15 redrawn (the women in skirts). Kept as solar-P1-v2 and solar-S15-v2. Spreads 16-20, SP1 and SP2 were made under the new rules.
+- **Kinyo and Haraka:** Kinyo's horns changed to three short forward pegs (D-041). Redrawn: Kinyo's sheet, the page 9 style frame, the cover, pages 5, 6, 7 and 8. Kept as kinyo-MS-KINYO-v2, kinyo-P09-v1, kinyo-COVER-v2, kinyo-P05-v3, kinyo-P06-v2, kinyo-P07-v2, kinyo-P08-v2. Every Kinyo picture made so far now meets the rules.
 - **Rooftop Detectives:** Zee's sheet (skirt) and the cover redrawn. Kept as rooftop-MS-ZEE-v2 and rooftop-COVER-v3. Chapters 1-9 made under the new rules.
 
-**Files in Downloads not for use (please don't move these to Drive):** rooftop-COVER-v2 and the first MS-ZEE; solar P1 v1 and the first S15; the old kinyo MS-KINYO, style frame, cover, kinyo-P05-v2, kinyo-P06-v1 and kinyo-P07-v1; the first Worry MS-SAMI, MS-MAMA and MS-CLASS; the first tam-MS-TAM, HEADSWAP, tam-SF-45-v2, tam-COVER-FRONT-v2 and v3.
+**Files in Downloads not for use (please don't move these to Drive):** rooftop-COVER-v2 and the first MS-ZEE; solar P1 v1 and the first S15; the old kinyo MS-KINYO, style frame, cover, kinyo-P05-v2, kinyo-P06-v1, kinyo-P07-v1 and kinyo-P08-v1; the first Worry MS-SAMI, MS-MAMA and MS-CLASS; the first tam-MS-TAM, HEADSWAP, tam-SF-45-v2, tam-COVER-FRONT-v2 and v3.
 
-**Paused:** ChatGPT's image limit was reached at 09:50 on 17 Dec and resets at 13:43 Kampala. Waiting to send then: Solar SP2 (the last Solar picture), Rooftop chapter 10, Kinyo page 8.
+**ChatGPT pause, now over:** the image limit hit at 09:50 on 17 Dec. ChatGPT was back by 14:20 Kampala, and Solar SP2, Rooftop chapter 10 and Kinyo page 8 were made and kept. Solar art is complete.
 
 ## What was not done, and why
 
