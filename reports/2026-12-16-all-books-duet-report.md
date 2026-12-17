@@ -13,7 +13,7 @@ Status at 17 Dec 2026, about 14:45 Kampala. **Nothing has been published. No mon
 | 1 | Hippo Goes to Bed at Breakfast | Picture Books | G4 v2 APPROVED at HQ with conditions; all art made | Not started (limit) | [06](https://drive.google.com/drive/folders/1lOniS872m9gUJ1LIn41ac7Q-thpTrZJr) |
 | 2 | Worry Came Too | Heart | G4 in progress; paused for Mr P (skin test, D-028) | Not started | [07](https://drive.google.com/drive/folders/10KjtUPsQXvOJUbqscCsEYAPBnagdhimy) |
 | 3 | Tam and the Big Red Bus | Learning | G4 v2: model sheets, style frame, covers made; HOLD for Mr P (D-036) | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
-| 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 art complete (all spreads, SP1 and SP2 kept); next: G4 submission | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
+| 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 APPROVED at HQ with conditions (all 29 pictures kept); G5 layout waits for the PNGs in Drive | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
 | 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: sheets, style frame, cover and pages 5-11 kept; pages 12-48 in progress | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
 | 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover front and back kept; wrap build next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
 | 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 APPROVED at HQ with conditions (all art kept); G5 layout waits for the PNGs in Drive | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
@@ -105,7 +105,7 @@ Rooftop Detectives
 - Hippo: once its PNGs are in Drive, G5 (palette lock, upscale, layout, builds), then G6.
 - Worry Came Too: after Mr P's skin approval, style frame, cover and pages in its chat; G4 v3.
 - Tam: after Mr P's review and D-036, the 6 story spreads; G4 v2 to the HQ Chief Illustrator.
-- Our Solar System: art complete; G4 art review by the HQ Chief Illustrator, then G5 layout once the PNGs are in Drive.
+- Our Solar System: G4 approved; G5 layout once the PNGs are in Drive (upscaling D-031, S13 and S15 size fixes).
 - Kinyo: page art 12-48 in its chat (ants no longer than Kinyo's eye, horns as forward pegs).
 - Activity Book: full-wrap cover once the cover PNGs are in Drive; KDP draft after 20 Dec.
 - Rooftop: G4 approved; G5 layout once the PNGs are in Drive (upscale and black-on-white conversion first).
