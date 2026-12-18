@@ -2,7 +2,7 @@
 
 (done by Claude Duet acting as lantern-group-head-of-operations)
 
-Status at 17 Dec 2026, about 14:45 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala). Pictures are made in each book's own ChatGPT chat in Mr P's Chrome, checked here, and downloaded to his Mac (his yes, 16 Dec). Builds wait until he moves them into Drive.
+Status at 18 Dec 2026, about 05:40 Kampala. **Nothing has been published. No money spent. No KDP title created for books 1-7** (KDP's weekly new-title limit resets Sun 20 Dec 2026 03:00 Kampala). Pictures are made in each book's own ChatGPT chat in Mr P's Chrome and checked here. The kept pictures were found in his Drive folder "New Images batch", and Hippo, Solar, Rooftop and the Activity cover were built from there. Mr P's Chrome has been out of reach since about 20:20 Kampala on 17 Dec, which pauses the Kinyo redraw.
 
 ## Every book
 
@@ -73,7 +73,7 @@ Rules (Mr P, 17 Dec): girls and women in dresses or skirts with blouses, never t
 ## Mr P only (one list, by book)
 
 All seven new books
-1. Move each book's pictures from Downloads into its Drive "Art from ChatGPT" folder (06-12), so the builds can start.
+1. Review the built files in each Final package folder (Hippo 06, Solar 09, Activity 11, Rooftop 12), so "reviewed by a person" in each listing is true.
 2. Amazon and Google Books title search for each title before Publish (D-023).
 3. Approve prices (D-024) and decide on proof copies (D-025, about $25-45 each, you order).
 4. A person reads each final text aloud before Publish (D-026); review all art yourself.
@@ -98,14 +98,17 @@ Activity Book
 11. Keep the name Glim and the UK price (D-034); check the spine in the KDP cover calculator (0.27024 in); review the PDF; approve the black lockup and the launch drafts.
 
 Rooftop Detectives
-12. Kenyan reader (D-035), child cold-read, a person's read-aloud of chapters 1, 10 and 13; KDP Select choice.
+12. Kenyan reader (D-035), child cold-read, a person's read-aloud of chapters 1, 10 and 13; KDP Select choice; review the 13 chapter pictures as printed (the fine fur on chapter 4 is the one to watch on a proof).
+
+Chrome
+13. Open Chrome on your computer with the Claude extension signed in, so the Kinyo hornless redraw and the ChatGPT checks of the three new listings can go on.
 
 ## Next step for each book
 
-- Hippo: once its PNGs are in Drive, G5 (palette lock, upscale, layout, builds), then G6.
+- Hippo: G5 and G6 approved; KDP draft after Sun 20 Dec 03:00.
 - Worry Came Too: after Mr P's skin approval, style frame, cover and pages in its chat; G4 v3.
 - Tam: after Mr P's review and D-036, the 6 story spreads; G4 v2 to the HQ Chief Illustrator.
-- Our Solar System: G4 approved; G5 layout once the PNGs are in Drive (upscaling, S13 and S15 size fixes).
+- Our Solar System: G5 (review build) and G6 approved; spread 18 after D-030 and its picture, then rebuild; KDP draft after Sun 20 Dec 03:00.
 - Kinyo: hornless redraw of the model sheet, size sheet, cover and pages 5-25, then new pages 26-48, in its chat (ants no longer than Kinyo's eye, no horns). Each ChatGPT image limit pauses it; no upgrade or credits.
 - Activity Book: cover wrap done (18 Dec); KDP draft after 20 Dec.
-- Rooftop: G5 approved; G6 metadata next, then G7 KDP draft after Sun 20 Dec 03:00.
+- Rooftop: G5 and G6 approved; KDP draft after Sun 20 Dec 03:00.
