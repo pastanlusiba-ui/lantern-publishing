@@ -10,7 +10,7 @@ Status at 17 Dec 2026, about 14:45 Kampala. **Nothing has been published. No mon
 |---|---|---|---|---|---|
 | 0a | The Birth of Jesus (A06) | Faith | G7 approved by HQ; awaiting Mr P's sign-off (another thread) | Ages 2-3 Kindle draft saved 15 Dec; Ages 4-6 after the limit reset | Faith A06 folder |
 | 0b | Big Love, Little One | Little Ones | G7: both drafts filled and saved (another thread) | E-book and paperback drafts saved; Mr P's answers, then Publish | 04 Little Ones - Big Love, Little One |
-| 1 | Hippo Goes to Bed at Breakfast | Picture Books | G4 v2 APPROVED at HQ with conditions; all art made | Not started (limit) | [06](https://drive.google.com/drive/folders/1lOniS872m9gUJ1LIn41ac7Q-thpTrZJr) |
+| 1 | Hippo Goes to Bed at Breakfast | Picture Books | G5 APPROVED at HQ with conditions (18 Dec): print interior, cover wrap, Kindle cover, two EPUBs, phone and A4 PDFs built | Not started (limit lifts Sun 20 Dec) | [06](https://drive.google.com/drive/folders/1lOniS872m9gUJ1LIn41ac7Q-thpTrZJr) |
 | 2 | Worry Came Too | Heart | G4 in progress; paused for Mr P (skin test, D-028) | Not started | [07](https://drive.google.com/drive/folders/10KjtUPsQXvOJUbqscCsEYAPBnagdhimy) |
 | 3 | Tam and the Big Red Bus | Learning | G4 v2: model sheets, style frame, covers made; HOLD for Mr P (D-036) | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
 | 4 | Our Solar System, Planet by Planet | Discover | G3 APPROVED at HQ; G4 APPROVED at HQ with conditions (all 29 pictures kept); G5 layout waits for the PNGs in Drive | Not started | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |

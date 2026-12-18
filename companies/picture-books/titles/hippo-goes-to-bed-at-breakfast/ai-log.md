@@ -208,3 +208,8 @@ Still none. No person has written, edited or read any of the text. The disclosur
 ## 2026-12-17 House art rules audit (done by Claude Duet acting as lantern-stories-illustrator)
 - Rules (Mr P, 17 Dec): females in dresses or skirts with blouses; boys no twisted hair; no piercings; no devil horns.
 - Checked all 12 images in the Hippo chat: monkeys, weavers, the hippo, elephants and the hamerkop. No people, no piercings, no horns. PASS, nothing to redo.
+
+## 2026-12-18 G5 layout and build (done by Claude Duet acting as lantern-picture-books-book-designer)
+- No ChatGPT output used at G5. All 19 pictures came from Drive "New Images batch" (put there by Mr P, 17 Dec); each matches the image kept and logged at G4.
+- Checks run myself: palette lock (max 2.4% off-palette, S04), dark-ink check (no pixel under grey 25), S06 greyscale (elephants and Hippo apart), contrast per text block (all at least 4.5:1), gutter and live-area check, reading-order match against manuscript v3 (four spreads fixed), epubcheck 5 on both EPUBs (0 errors, 0 warnings).
+- Alt text written from the final art; first draft had three description slips (S11 shapes called other hippos, S13 elephants and P32 hippo pose), fixed before the build.
