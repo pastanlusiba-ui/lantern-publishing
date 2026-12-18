@@ -15,7 +15,7 @@ Status at 17 Dec 2026, about 14:45 Kampala. **Nothing has been published. No mon
 | 3 | Tam and the Big Red Bus | Learning | G4 v2: model sheets, style frame, covers made; HOLD for Mr P (D-036) | Not started | [08](https://drive.google.com/drive/folders/1rRya4na7gyDfKOC6HYCezQCrTqVfvmAY) |
 | 4 | Our Solar System, Planet by Planet | Discover | G5 APPROVED at HQ with conditions (18 Dec): review build of all files; spread 18 on hold for D-030 and its picture | Not started (limit lifts Sun 20 Dec) | [09](https://drive.google.com/drive/folders/1oEviBC9PFHeLGobGjDx6HVUirsORqeDU) |
 | 5 | Kinyo and Haraka: The Big Hide | Comics | G3 APPROVED at HQ; G4 art: Mr P chose no horns (17 Dec); hornless redraw of Kinyo's sheet, cover and pages 5-25 under way, then pages 26-48 | Not started | [10](https://drive.google.com/drive/folders/1NfU_Vcq1vJ6U0oe3tpxGjtQ7ev-cq4jW) |
-| 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover front and back kept; wrap build next | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
+| 6 | Big Lantern Activity Book | Play | G6 APPROVED at HQ; cover wrap built and approved (18 Dec); interior and cover PDFs in Drive 11 Final package | Not started | [11](https://drive.google.com/drive/folders/1dOG-4_32II4X8xauzRHXIYmRD2iKHh9l) |
 | 7 | Rooftop Detectives: The Mango Cake | Stories | G3 APPROVED at HQ with conditions (30,623 words); G4 APPROVED at HQ with conditions (all art kept); G5 APPROVED at HQ with conditions (18 Dec): 119-page interior, cover wrap, two EPUBs and Kindle cover in Drive 12 Final package | Not started | [12](https://drive.google.com/drive/folders/1_EB2mEP4uwjls-GJ5iLKWLx_H4EAXqfm) |
 
 Each Drive folder 06-12 has "Final package" and "Art from ChatGPT" subfolders.

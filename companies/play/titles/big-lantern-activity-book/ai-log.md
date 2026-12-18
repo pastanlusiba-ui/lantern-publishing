@@ -44,3 +44,5 @@ Kept word for word from the ChatGPT draft (compared by script on 16 Dec 2026): 8
 
 ## 2026-12-17 House art rules audit (done by Claude Duet acting as lantern-stories-illustrator)
 - Checked all 3 images in the Activity chat: Glim the firefly (two antennae, not horns) and the map animals. No people, no piercings, no horns. PASS, nothing to redo.
+
+- 2026-12-18 cover wrap (done by Claude Duet acting as lantern-play-book-designer). No new ChatGPT output. Kept COVER-FRONT-v2 and COVER-BACK-v1 downloaded from Mr P's Drive folder "New Images batch" (unchanged) and checked again against Mr P's 17 Dec art rules: no people, no horns, PASS. Back text is the Writer's chosen version from drafts/back-cover-chatgpt.md, word for word.

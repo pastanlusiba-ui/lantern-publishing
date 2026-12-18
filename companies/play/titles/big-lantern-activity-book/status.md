@@ -13,7 +13,7 @@ Updated 2026-12-16 by Claude Duet acting as lantern-play-head-of-operations (aft
 | G3 Manuscript | APPROVED (HQ Chief Writer, Chief Subject Expert) | G3-submission-v1.md, manuscript/manuscript-v2.md | 2026-12-16 |
 | G4 Characters and storyboard | APPROVED WITH CONDITIONS (HQ Chief Illustrator) | G4-submission-v1.md, design/flatplan.md | 2026-12-16 |
 | G5 Final art and layout (interior) | APPROVED WITH CONDITIONS (HQ Chief Illustrator, Chief Book Designer). G5 fixes 16 Dec: dot numbers 11.5 pt, closing line removed (last number shares dot 1), answer-key labels clear; HoO APPROVED FOR HQ, Chief Book Designer APPROVED (conditions 1-2 closed; 3 black lockup and 4 KDP previewer/proof still open) | G5-submission-v1.md (G5 fixes addendum), design/preflight-2026-12-16.md, design/g5-fix-renders/ | 2026-12-16 |
-| Cover | Art KEPT (front v2, back v1, 16 Dec); wrap PDF waits on the PNGs in Drive and the live KDP spine check (0.27024 in expected) | ai-log.md, art/prompts/chatgpt-image-prompts.md | 2026-12-16 |
+| Cover | Wrap BUILT and APPROVED at HQ with conditions (18 Dec): 17.52 x 11.25 in, 0.27024 in spine; cover and interior PDFs in Drive 11 Final package. Conditions: live KDP cover calculator check at G7; Mr P's review | reviews/cover-wrap-2026-12-18.md, build/cover_wrap.py | 2026-12-18 |
 | G6 Launch plan and metadata | APPROVED (HQ CMO, 2 conditions; condition 1 done) | G6-submission-v1.md, kdp-metadata.md | 2026-12-16 |
 | G7 KDP draft | NOT STARTED: KDP weekly new-title limit until Sun 20 Dec 2026 03:00 Kampala time; Mr P uploads | | |
 
@@ -25,4 +25,6 @@ Open for Mr P: keep the name "Glim" (recommended) or switch; Amazon title search
 
 ChatGPT tasks waiting: chatgpt-tasks.md (4 text tasks) and art/prompts/chatgpt-image-prompts.md (Glim model sheet, front cover, back cover).
 
-Next step (16 Dec, evening): cover front and back are kept (activity-COVER-FRONT-v2.png, activity-COVER-BACK-v1.png, in Mr P's Downloads). Once Mr P moves them into Drive 11 "Art from ChatGPT", the Book Designer builds the full-wrap cover with the spine from the live KDP cover calculator (expected 0.27024 in, wrap 17.52024 x 11.25 in). KDP draft after Sun 20 Dec 03:00 Kampala.
+Done 18 Dec: the cover wrap is built from the kept art (found in Mr P's Drive folder "New Images batch"). Next step: G7 KDP draft after Sun 20 Dec 03:00 Kampala.
+
+Earlier note (16 Dec, evening): cover front and back are kept (activity-COVER-FRONT-v2.png, activity-COVER-BACK-v1.png, in Mr P's Downloads). Once Mr P moves them into Drive 11 "Art from ChatGPT", the Book Designer builds the full-wrap cover with the spine from the live KDP cover calculator (expected 0.27024 in, wrap 17.52024 x 11.25 in). KDP draft after Sun 20 Dec 03:00 Kampala.
