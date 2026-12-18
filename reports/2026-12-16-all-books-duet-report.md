@@ -61,7 +61,7 @@ Rules (Mr P, 17 Dec): girls and women in dresses or skirts with blouses, never t
 ## What was not done, and why
 
 - **No KDP drafts for books 1-7:** KDP's weekly new-title limit, until Sun 20 Dec 03:00 Kampala.
-- **No book builds (except the Activity interior):** the pictures are on Mr P's Mac, and only he can move them into Drive (D-022). Builds start as soon as they are there.
+- **Book builds:** the kept pictures turned up in Mr P's Drive folder "New Images batch", so Hippo, Solar, Rooftop and the Activity cover were built from there (18 Dec). Worry, Tam and Kinyo pages are not finished yet.
 - **Worry and Tam page art paused:** each waits on Mr P's look at the skin tones (D-028, D-036), so the art slots went to Solar, Kinyo and Rooftop (at most 3 books in art at once).
 - **Title searches incomplete:** Amazon and Google Books blocked searches from here (D-023).
 - **No person has read any of the seven texts aloud, and no human expert reads yet** (see list).
@@ -107,5 +107,5 @@ Rooftop Detectives
 - Tam: after Mr P's review and D-036, the 6 story spreads; G4 v2 to the HQ Chief Illustrator.
 - Our Solar System: G4 approved; G5 layout once the PNGs are in Drive (upscaling, S13 and S15 size fixes).
 - Kinyo: hornless redraw of the model sheet, size sheet, cover and pages 5-25, then new pages 26-48, in its chat (ants no longer than Kinyo's eye, no horns). Each ChatGPT image limit pauses it; no upgrade or credits.
-- Activity Book: full-wrap cover once the cover PNGs are in Drive; KDP draft after 20 Dec.
+- Activity Book: cover wrap done (18 Dec); KDP draft after 20 Dec.
 - Rooftop: G5 approved; G6 metadata next, then G7 KDP draft after Sun 20 Dec 03:00.
