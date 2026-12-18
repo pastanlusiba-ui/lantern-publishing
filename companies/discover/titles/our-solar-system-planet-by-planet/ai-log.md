@@ -191,3 +191,11 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 - SP2 refused by ChatGPT: image limit reached at 09:50; resets 13:43 Kampala. SP2 is the last Solar picture.
 
 - 2026-12-17 ~14:35 Kampala, SP2 (eight planets in a row), ChatGPT chat "Our Solar System, Planet by Planet - Acacia Lantern". Check by Claude Duet acting as lantern-discover-illustrator: eight planets in the right order (Mercury, Venus, Earth, Mars, Jupiter with its Great Red Spot, Saturn with rings, Uranus with its ring on its side, Neptune); light from the left on every planet; sizes illustrative, and the book says not to scale; no people, so the house rules have nothing to check. KEEP, saved as solar-SP2-v1.png. This finishes the Solar picture list.
+
+## 18 Dec 2026, G5 layout and build (done by Claude Duet acting as lantern-discover-book-designer)
+- No ChatGPT use at G5. Every picture used is a kept G4 picture; nothing new was generated.
+- Upscale: Lanczos plus unsharp mask (free). S13: Moon +13%, Haumea rescaled to 0.976 of Pluto's width (sources in G1 section 4, added today; G4's 0.88 had no source). S15: Jupiter disc down to the ball's size. S1 and S2: the Sun's flat-cut lower edge mirrored from its upper half.
+- Checks run by script: live area, gutter, overlaps, text over picture, contrast (lowest 10.5:1), sentence match with manuscript v3 (259 sentences; only the two held spread 18 lines missing), epubcheck (0 errors, 0 warnings, both EPUBs).
+- Recorded designer choices: S20 quiz reordered to reading order with answers to match; blurb "neighbours" set as US "neighbors"; the p47 editor's note about web addresses not printed.
+- Spread 18: hold page, marked "REVIEW BUILD: SPREAD 18 ON HOLD / Not for KDP". The named-Elder line and the Emu line are in no file (D-030).
+- Alt text for all 49 EPUB pages written from the final art; S15, S16, S17 and S19 descriptions corrected after checking the contact sheet (who holds what, which page shows what).
