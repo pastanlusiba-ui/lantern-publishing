@@ -213,3 +213,5 @@ Still none. No person has written, edited or read any of the text. The disclosur
 - No ChatGPT output used at G5. All 19 pictures came from Drive "New Images batch" (put there by Mr P, 17 Dec); each matches the image kept and logged at G4.
 - Checks run myself: palette lock (max 2.4% off-palette, S04), dark-ink check (no pixel under grey 25), S06 greyscale (elephants and Hippo apart), contrast per text block (all at least 4.5:1), gutter and live-area check, reading-order match against manuscript v3 (four spreads fixed), epubcheck 5 on both EPUBs (0 errors, 0 warnings).
 - Alt text written from the final art; first draft had three description slips (S11 shapes called other hippos, S13 elephants and P32 hippo pose), fixed before the build.
+
+- 2026-12-18 G6 listing (done by Claude Duet acting as the marketer). No ChatGPT output used: Mr P's Chrome was out of reach. kdp-metadata.md written from the outline and checked line by line against the manuscript and the G5 files. ChatGPT critique is G6 condition 1.

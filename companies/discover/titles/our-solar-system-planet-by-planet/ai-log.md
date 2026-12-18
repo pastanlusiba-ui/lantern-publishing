@@ -199,3 +199,5 @@ Mr P's new rules (17 Dec): girls and women in dresses or skirts with blouses, ne
 - Recorded designer choices: S20 quiz reordered to reading order with answers to match; blurb "neighbours" set as US "neighbors"; the p47 editor's note about web addresses not printed.
 - Spread 18: hold page, marked "REVIEW BUILD: SPREAD 18 ON HOLD / Not for KDP". The named-Elder line and the Emu line are in no file (D-030).
 - Alt text for all 49 EPUB pages written from the final art; S15, S16, S17 and S19 descriptions corrected after checking the contact sheet (who holds what, which page shows what).
+
+- 2026-12-18 G6 listing (done by Claude Duet acting as the marketer). No ChatGPT output used: Mr P's Chrome was out of reach. kdp-metadata.md written from the outline and checked line by line against the manuscript and the G5 files. ChatGPT critique is G6 condition 1.
