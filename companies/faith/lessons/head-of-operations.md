@@ -20,3 +20,8 @@
 - Worked: one records check (records-check-2026-12-15.md) listed every missing item, and closing them as gate files made the gaps visible instead of hidden.
 - Returned / went wrong: G2 to G7 were all recorded after the work. Every review was again written by one AI acting in each role (fourth time: intake, pilot, G0, now). The paperback was made at Mr P's request but fails our print standard.
 - Next time: open each gate file before its work starts and fill the review the day it happens. Pattern check: "reviews not independent" has now appeared four times. It is a structural limit, not a procedure, so no skill draft; it is raised to Mr P in the G7 open issues.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.

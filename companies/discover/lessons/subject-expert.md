@@ -8,3 +8,8 @@
 ## 2026-12-16 G1, G3 and G4 reviews, Our Solar System (done by Claude Duet acting as lantern-discover-subject-expert)
 - Worked: Matching every number in the manuscript to the G1 brief by script took minutes and left no doubt. Checking each image-prompt SUBJECT line against the G1 picture facts caught nothing wrong because the facts were written into the prompts from the start.
 - Next time: Run the kept-lines script at the start of a G3 review, before reading for voice: it decides whether the text is a rewrite at all. Ask the Researcher for G1 rows on picture-only facts before G4, not after.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.

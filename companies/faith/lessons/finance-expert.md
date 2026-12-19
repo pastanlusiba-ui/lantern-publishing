@@ -8,3 +8,8 @@
 - Worked: re-reading the KDP pages changed the e-book royalty from about USD 2.04 to about USD 1.41 a sale, because the files are 6.4 MB, not 5 MB.
 - Returned / went wrong: G2 was due 14 Dec and was filed on 15 Dec, after the work.
 - Next time: put the file-size target in the Book Designer's spec at G2, since it sets the royalty.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: KDP Help gave checked royalty rules; price bands are consistent across companies.
+- Returned / went wrong: Black-ink 24-108 pp and graphic-novel print costs are estimates.
+- Next time: Confirm each [TO VERIFY] print cost before G0.

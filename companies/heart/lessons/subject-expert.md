@@ -22,3 +22,8 @@
 - Worked: checked the text against the five tests one at a time with a source per finding, and found the bibliotherapy evidence honestly small (meta-analysis effect not significant for anxiety), which supports "never claim the book treats anxiety" in marketing. The safeguarding sentence came straight from NSPCC wording, so no new prose was needed. Turned the professional read into a costed Decisions item with a free route first.
 - Returned / went wrong: nothing returned. I could not find a Kenyan government page; Childline is written for children, so the NSPCC parents' page stood in.
 - Next time: for every sensitive title, add a safeguarding line to the grown-ups page from the first draft, not at G3; check the trusted-sources list for closed or child-facing sources before the Writer cites them.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.

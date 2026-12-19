@@ -16,3 +16,8 @@
 ## 2026-12-16 Tam and the Big Red Bus, G3 v3 and G4 v2 (done by Claude Duet acting as lantern-learning-subject-expert)
 - Worked: answering each earlier condition in a table and sweeping the art files with grep for leftover words (acacia, lion, by the ear) caught three stale lines the page-by-page read missed.
 - Next time: list every page with quoted speech and its speaker once, at G3, so the 'only the speaker's mouth open' rule is checked against one list at G4 and G5.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Checking each title against other companies' lists caught real overlaps (divorce, Eid, potty, Christmas).
+- Returned / went wrong: Overlaps were found late, after drafting; three titles had to move.
+- Next time: Read all nine company lists side by side before drafting, not after.

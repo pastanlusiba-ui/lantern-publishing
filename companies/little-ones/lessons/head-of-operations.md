@@ -27,3 +27,8 @@
 - Worked: once Mr P signed in, both drafts (e-book, then paperback via "+ Create paperback" on the same title, which copies the details) were saved in one sitting, in a tab of their own.
 - Returned / went wrong: KDP keeps the Content page shut until the Details page is complete, and Publishing Rights is a required Details answer. Because that answer is Mr P's, no file, previewer or price could be added.
 - Next time: ask Mr P to choose Publishing Rights on the Details page in the same sitting as his sign-in, so the content and pricing steps can follow straight away.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.

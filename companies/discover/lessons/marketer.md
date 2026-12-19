@@ -2,3 +2,8 @@
 - Worked: built positioning from the concept's reader need (accuracy, currency) so every element repeats one promise.
 - Returned / went wrong: none yet; keywords, BISAC codes, comps and price left [TO VERIFY] for lack of time and data.
 - Next time: ask the Market Researcher for autocomplete and BSR data before drafting keywords; check series-name clashes early.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Web-searching the top 10 found 24 clashes before anyone fell in love with a title.
+- Returned / went wrong: Amazon would not open in the browser, so no title has an Amazon check.
+- Next time: Have Mr P or a session with Amazon access check every Priority A title.

@@ -9,3 +9,8 @@
 - Worked: KDP descriptions written from the final text were OK'd by Mr P as written.
 - Returned / went wrong: the 13 Dec blurb mentioned shepherds, who are not in this book. It is now retired.
 - Next time: write blurbs only after reading the final manuscript, and check every event named against it.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Web-searching the top 10 found 24 clashes before anyone fell in love with a title.
+- Returned / went wrong: Amazon would not open in the browser, so no title has an Amazon check.
+- Next time: Have Mr P or a session with Amazon access check every Priority A title.

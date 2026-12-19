@@ -22,3 +22,8 @@ Books: Tam = Tam and the Big Red Bus; Rooftop = The Rooftop Detectives; Kinyo = 
 - Ebook file size: every illustrated or colour budget shows the Kindle file-size break-even (70% vs 35%), and the limit goes into the G2 conditions so it reaches the design spec. (Kinyo, Solar System)
 - Colour comics: show the royalty at the next $1 price step; a 48-page premium-colour comic leaves about $1.75 a US copy at $10.99. (Kinyo)
 - No new lesson from Big Lantern; its G2 conditions stand.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: No cash spent; every price sits in a KDP royalty band.
+- Returned / went wrong: Some print costs are [TO VERIFY].
+- Next time: Make a KDP calculator check part of G0 for every title.

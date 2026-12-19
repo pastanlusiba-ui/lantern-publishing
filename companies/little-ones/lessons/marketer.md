@@ -12,3 +12,8 @@
 - Worked: ChatGPT drafted the description and keywords in a temporary chat; a script checked keyword length and title-word overlap before use.
 - Returned / went wrong: ChatGPT's subtitles and "cosy" wording were not used; "valentines day" is a less useful search phrase than "valentines gift".
 - Next time: write metadata after G5 so the description can name what the pictures really show; verify categories in the live KDP picker.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Web-searching the top 10 found 24 clashes before anyone fell in love with a title.
+- Returned / went wrong: Amazon would not open in the browser, so no title has an Amazon check.
+- Next time: Have Mr P or a session with Amazon access check every Priority A title.

@@ -18,3 +18,8 @@
 ## 2026-12-16 Hippo Goes to Bed at Breakfast: G1, G2 sign-off; G3 v3 held for spread 9 (done by Claude Duet acting as Head of Operations)
 - Worked: marking the pending spread in the manuscript itself ("[PENDING CHATGPT TASK 1]") and computing the word budget for it by tool (26 words) made the ChatGPT task precise and the hold honest.
 - Next time: when a rewrite goes to ChatGPT, count the words the rest of the book uses first, so the prompt states a hard limit; do not sign a gate whose text is incomplete.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.

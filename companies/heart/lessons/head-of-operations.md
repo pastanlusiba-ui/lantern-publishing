@@ -17,3 +17,8 @@
 - Worked: a "conditions answered" table at the top of G3 v3 mapping every v2 condition (HoO, SE, CSE, CW) to where it was closed or to Mr P's list, so HQ could approve the same day. Kept people-only items (read-aloud, professional read, Whatifs check, Amazon search) on Mr P's list instead of letting them block gates.
 - Returned / went wrong: nothing returned. The design spec still carried the old grown-ups word count (227) after the text grew; found by grep.
 - Next time: after each text change, grep the design spec and art files for counts and quoted lines before signing APPROVED FOR HQ (fourth time a cross-file mismatch has come up; the skill draft heart-review-safety-and-consistency should include it).
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Ranking by demand evidence plus series reuse made the top 10 quick to defend.
+- Returned / went wrong: All role steps were done by one session, so the review was not independent.
+- Next time: Ask for a separate session to re-review the top 10 before G0.

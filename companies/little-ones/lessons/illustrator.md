@@ -10,3 +10,8 @@
 - Worked: one named ChatGPT chat for all 18 pictures kept the father, toddler and paper look the same from page to page; model sheets first, then spreads; checking each picture against its brief before downloading.
 - Returned / went wrong: S18 first version had wide-open mouths while walking and was redone; the page stalled once and a request was lost; the generator draws soft shadows, not the lane's hard 1-2 px offset; native size is about 1536 px across a spread, so print is upscaled.
 - Next time: ask for the hard offset shadow and the largest size in the first prompt; keep requests short so the chat does not stall; plan the text panel areas into each prompt so no face sits under text.
+
+## 2026-12-16 Title pipeline v1 (50+ titles)
+- Worked: Format codes per company made art load and series reuse easy to see.
+- Returned / went wrong: Art notes are short and generic for some rows.
+- Next time: Add one line per series on the reusable character style.
