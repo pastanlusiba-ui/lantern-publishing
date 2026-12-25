@@ -320,7 +320,7 @@ def home():
 <p>Tell us which books and roughly how many copies, and we will email you a price for printed copies or classroom use. <a href="/bulk/">Ask for a group price</a></p>
 </section>
 <h2>Who makes these books</h2>
-<p class="prose">Acacia Lantern Publishing is a group of small companies, and each one makes one kind of book. Two have books out now: <a href="/companies/faith/">Acacia Lantern Faith</a>, which publishes Bible stories as Acacia Lantern Books, and <a href="/companies/little-ones/">Acacia Lantern Little Ones</a>, for babies and toddlers. <a href="/coming-soon/">Books in the making</a></p>
+<p class="prose">Acacia Lantern Publishing is a group of small companies, and each one makes one kind of book. The first books come from two of them: <a href="/companies/faith/">Acacia Lantern Faith</a>, which publishes Bible stories as Acacia Lantern Books, and <a href="/companies/little-ones/">Acacia Lantern Little Ones</a>, for babies and toddlers. <a href="/coming-soon/">Books in the making</a></p>
 </div>"""
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Acacia Lantern Publishing",
           "url": BASE_URL, "logo": BASE_URL + "/assets/brand/acacia-lantern-publishing-horizontal.svg"}

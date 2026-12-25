@@ -177,15 +177,16 @@
           "price_gbp": null,
           "price_eur": null,
           "sold_by": "amazon",
-          "confirm": "Mr P to confirm this paperback is live and send its Amazon link",
+          "confirm": "Not confirmed on sale (26 Dec 2026)",
           "amazon_id": "",
           "stores": {}
         }
       ],
-      "status": "live_on_kdp",
+      "status": "unconfirmed",
       "sort": 5,
       "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team.",
-      "series_note": "Series name in the repo is \"B Loved Just Right\"; hidden until Faith confirms the public spelling."
+      "series_note": "Series name in the repo is \"B Loved Just Right\"; hidden until Faith confirms the public spelling.",
+      "status_note": "Not on the KDP Bookshelf seen on 26 Dec 2026; Mr P to say if it is in another Amazon account. Set live_on_kdp only when confirmed."
     },
     {
       "slug": "from-nazareth-to-the-manger-ages-2-3",
