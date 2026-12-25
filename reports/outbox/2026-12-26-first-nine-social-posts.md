@@ -1,6 +1,6 @@
-status: DRAFT – awaiting Mr P
+status: APPROVED by Mr P, 2026-12-26 (the nine captions below); the short X versions are DRAFT – awaiting Mr P
 recipient: public
-channel: social: Instagram, Facebook Page, Pinterest (accounts not created yet)
+channel: social: Instagram, Facebook Page, Pinterest, TikTok, LinkedIn Page, X (accounts not created yet)
 purpose: first nine posts, introducing the group and the three live books
 prepared by: Claude session acting as Chief Marketing Officer / checked by: same session against voice-and-messaging.md; no separate reviewer
 sources and AI disclosure: approved book texts (books_final_texts.py); AI line on every book post
@@ -135,3 +135,48 @@ Words and pictures made with AI tools, then read and checked by our team.
 
 #biblestoriesforkids #readaloud #sundayschool
 
+# Short versions for X (DRAFT – awaiting Mr P)
+
+1. Hello. We are Acacia Lantern Publishing, and we make children's books to read together. Our first three are gentle picture books for ages 2 to 6. Who do you read with?
+
+Made with AI tools, checked by our team.
+
+2. A tower goes up, block by block. Then it falls. Next time something topples, sit close first, and let your child say when to build again.
+
+I Stay Beside You, ages 2 to 3. On Amazon.
+
+Made with AI tools, checked by our team.
+
+3. The disciples tried to send the children away. Jesus called them closer.
+
+Read Mark 10:13–16 together this weekend.
+
+Jesus Welcomes the Children, ages 4 to 6. On Amazon.
+
+Made with AI tools, checked by our team.
+
+4. "Come and see!" A beetle. A sock. The same block tower, for the ninth time. What did your little one want to show you today? (Words only, please: no children's names or photos.)
+
+Made with AI tools, checked by our team.
+
+5. Jesus Welcomes the Children comes in two editions. Ages 2 to 3: one short line on a page. Ages 4 to 6: a fuller retelling, with questions to talk about. Both on Amazon.
+
+Made with AI tools, checked by our team.
+
+6. Splash! Splash! A read-aloud tip for two-year-olds: stop just before the sound word and wait. The second time you read the book, they'll say it for you.
+
+Made with AI tools, checked by our team.
+
+7. How we make our books: we use AI tools to create the words and the pictures. Our team then reads and checks each book. Bible stories are checked against the World English Bible. We say so in every book, too.
+
+8. The day grows quiet. For tonight: one page, a low voice, and one thing you loved about today.
+
+I Stay Beside You, ages 2 to 3. On Amazon.
+
+Made with AI tools, checked by our team.
+
+9. The last picture in our Bible story for ages 2 to 3 has no words. That's the child's page. Point and ask: who can you see? What is Jesus doing? Then listen.
+
+Jesus Welcomes the Children. On Amazon.
+
+Made with AI tools, checked by our team.

@@ -1,25 +1,136 @@
 {
- "status": "DRAFT - awaiting Mr P. Nothing here has been posted.",
+ "status": "Mr P approved the nine posts on 2026-12-26 and asked for TikTok, X and LinkedIn too. The short X versions (field x) are new text and await his yes. Nothing has been posted.",
  "ai_line": "Words and pictures made with AI tools, then read and checked by our team.",
  "times": "19:00 Kampala (16:00 London, 11:00 New York). A starting guess, to be changed once we have our own numbers.",
  "posts": [
-  {"n":1,"date":"2027-01-04","art":["S2_I-Stay-Beside-You/p00","S1_Ages2-3/p00","S1_Ages4-6/p00"],"layout":"trio","headline":"Hello from Acacia Lantern","pin_title":"Picture books to read together, ages 2 to 6",
-   "caption":"Hello. We are Acacia Lantern Publishing, and we make children's books to read together.\n\nOur first three are gentle picture books for ages 2 to 6: two tell the story of Jesus welcoming the children, and one follows a small child through an ordinary day of being loved.\n\nHere you will find pages from our books, read-aloud ideas and questions to ask at bedtime. Who do you read with?","ai":true,"tags":"#picturebooks #readaloud #christianparenting"},
-  {"n":2,"date":"2027-01-06","art":["S2_I-Stay-Beside-You/p14"],"layout":"page","headline":"When the tower falls, stay close first.","pin_title":"What to do when a toddler's tower falls",
-   "caption":"A tower goes up, block by block. Then it falls.\n\nIn I Stay Beside You, the grown-up doesn't rush to fix it. They sit close, and wait. When the little one says \"Again?\", they build it together.\n\nTry it next time something topples: sit close first, and let your child say when.\n\nI Stay Beside You, ages 2 to 3. On Amazon.","ai":true,"tags":"#toddlerlife #picturebooks #gentleparenting"},
-  {"n":3,"date":"2027-01-08","art":["S1_Ages4-6/p11"],"layout":"page","headline":"A Bible story to read together: Mark 10:13–16","pin_title":"Jesus Welcomes the Children: a Bible story for ages 4 to 6",
-   "caption":"The disciples tried to send the children away. Jesus called them closer.\n\nRead Mark 10:13–16 together this weekend, then ask: what did Jesus do when the children came to him?\n\nJesus Welcomes the Children, ages 4 to 6. On Amazon.","ai":true,"tags":"#biblestoriesforkids #sundayschool #christianfamily"},
-  {"n":4,"date":"2027-01-11","art":["S2_I-Stay-Beside-You/p06"],"layout":"page","headline":"What did your little one show you today?","pin_title":"\"Come and see!\" A question for parents of toddlers",
-   "caption":"\"Come and see!\"\n\nA beetle. A sock. The same block tower, for the ninth time. What did your little one want to show you today?\n\n(Tell us in words. Please keep children's names and photos out of the comments.)","ai":true,"tags":"#toddlermum #toddlerdad #everydaylove"},
-  {"n":5,"date":"2027-01-13","art":["S1_Ages2-3/p00","S1_Ages4-6/p00"],"layout":"duo","headline":"Same story, two ages. Which one fits?","pin_title":"Jesus Welcomes the Children: which edition for which age?",
-   "caption":"Jesus Welcomes the Children comes in two editions.\n\nAges 2 to 3: one short line on a page, for small laps and short sitting.\nAges 4 to 6: a fuller retelling, with more of what Jesus said and questions to talk about.\n\nReading to both at once? Start with the shorter one, and let the older child tell you what's missing.\n\nBoth on Amazon. Check the age on the cover before you buy.","ai":true,"tags":"#biblestoriesforkids #childrensbooks #christianbooks"},
-  {"n":6,"date":"2027-01-15","art":["S2_I-Stay-Beside-You/p11"],"layout":"page","headline":"Read it with the sounds.","pin_title":"Read-aloud tip for toddlers: do the sounds",
-   "caption":"Splash! Splash!\n\nA read-aloud tip for two-year-olds: stop just before the sound word and wait. The second time you read the book, they'll say it for you.\n\nWhich sound does your child always join in with?","ai":true,"tags":"#readaloud #toddleractivities #picturebooks"},
-  {"n":7,"date":"2027-01-18","art":["S2_I-Stay-Beside-You/p15"],"layout":"page","headline":"How we make our books","pin_title":"How Acacia Lantern makes its picture books",
-   "caption":"You may wonder how our books are made, so here it is.\n\nWe use AI tools to create the words and the pictures. Our team then reads and checks each book. Bible stories are checked against the World English Bible, and the verses are named inside the book.\n\nWe say so in every book, too. Any questions? Ask us below.","ai":false,"tags":"#childrensbooks #howitsmade #picturebooks"},
-  {"n":8,"date":"2027-01-20","art":["S2_I-Stay-Beside-You/p18"],"layout":"page","headline":"One quiet page before sleep.","pin_title":"A gentle bedtime book for ages 2 to 3",
-   "caption":"The day grows quiet.\n\nFor tonight: one page, a low voice, and one thing you loved about today. The book ends with \"I love you. And God loves you too.\" You can borrow that line even without the book.\n\nI Stay Beside You, ages 2 to 3. On Amazon.","ai":true,"tags":"#bedtimestories #toddlerbedtime #christianparenting"},
-  {"n":9,"date":"2027-01-22","art":["S1_Ages2-3/p20"],"layout":"page","headline":"No words on this page. Let them tell it.","pin_title":"Why the wordless page matters when you read with a toddler",
-   "caption":"The last picture in our Bible story for ages 2 to 3 has no words at all.\n\nThat's the child's page. Point and ask: who can you see? What is Jesus doing? Then listen.\n\nJesus Welcomes the Children, ages 2 to 3. On Amazon.","ai":true,"tags":"#biblestoriesforkids #readaloud #sundayschool"}
+  {
+   "n": 1,
+   "date": "2027-01-04",
+   "art": [
+    "S2_I-Stay-Beside-You/p00",
+    "S1_Ages2-3/p00",
+    "S1_Ages4-6/p00"
+   ],
+   "layout": "trio",
+   "headline": "Hello from Acacia Lantern",
+   "pin_title": "Picture books to read together, ages 2 to 6",
+   "caption": "Hello. We are Acacia Lantern Publishing, and we make children's books to read together.\n\nOur first three are gentle picture books for ages 2 to 6: two tell the story of Jesus welcoming the children, and one follows a small child through an ordinary day of being loved.\n\nHere you will find pages from our books, read-aloud ideas and questions to ask at bedtime. Who do you read with?",
+   "ai": true,
+   "tags": "#picturebooks #readaloud #christianparenting",
+   "x": "Hello. We are Acacia Lantern Publishing, and we make children's books to read together. Our first three are gentle picture books for ages 2 to 6. Who do you read with?\n\nMade with AI tools, checked by our team."
+  },
+  {
+   "n": 2,
+   "date": "2027-01-06",
+   "art": [
+    "S2_I-Stay-Beside-You/p14"
+   ],
+   "layout": "page",
+   "headline": "When the tower falls, stay close first.",
+   "pin_title": "What to do when a toddler's tower falls",
+   "caption": "A tower goes up, block by block. Then it falls.\n\nIn I Stay Beside You, the grown-up doesn't rush to fix it. They sit close, and wait. When the little one says \"Again?\", they build it together.\n\nTry it next time something topples: sit close first, and let your child say when.\n\nI Stay Beside You, ages 2 to 3. On Amazon.",
+   "ai": true,
+   "tags": "#toddlerlife #picturebooks #gentleparenting",
+   "x": "A tower goes up, block by block. Then it falls. Next time something topples, sit close first, and let your child say when to build again.\n\nI Stay Beside You, ages 2 to 3. On Amazon.\n\nMade with AI tools, checked by our team."
+  },
+  {
+   "n": 3,
+   "date": "2027-01-08",
+   "art": [
+    "S1_Ages4-6/p11"
+   ],
+   "layout": "page",
+   "headline": "A Bible story to read together: Mark 10:13–16",
+   "pin_title": "Jesus Welcomes the Children: a Bible story for ages 4 to 6",
+   "caption": "The disciples tried to send the children away. Jesus called them closer.\n\nRead Mark 10:13–16 together this weekend, then ask: what did Jesus do when the children came to him?\n\nJesus Welcomes the Children, ages 4 to 6. On Amazon.",
+   "ai": true,
+   "tags": "#biblestoriesforkids #sundayschool #christianfamily",
+   "x": "The disciples tried to send the children away. Jesus called them closer.\n\nRead Mark 10:13–16 together this weekend.\n\nJesus Welcomes the Children, ages 4 to 6. On Amazon.\n\nMade with AI tools, checked by our team."
+  },
+  {
+   "n": 4,
+   "date": "2027-01-11",
+   "art": [
+    "S2_I-Stay-Beside-You/p06"
+   ],
+   "layout": "page",
+   "headline": "What did your little one show you today?",
+   "pin_title": "\"Come and see!\" A question for parents of toddlers",
+   "caption": "\"Come and see!\"\n\nA beetle. A sock. The same block tower, for the ninth time. What did your little one want to show you today?\n\n(Tell us in words. Please keep children's names and photos out of the comments.)",
+   "ai": true,
+   "tags": "#toddlermum #toddlerdad #everydaylove",
+   "x": "\"Come and see!\" A beetle. A sock. The same block tower, for the ninth time. What did your little one want to show you today? (Words only, please: no children's names or photos.)\n\nMade with AI tools, checked by our team."
+  },
+  {
+   "n": 5,
+   "date": "2027-01-13",
+   "art": [
+    "S1_Ages2-3/p00",
+    "S1_Ages4-6/p00"
+   ],
+   "layout": "duo",
+   "headline": "Same story, two ages. Which one fits?",
+   "pin_title": "Jesus Welcomes the Children: which edition for which age?",
+   "caption": "Jesus Welcomes the Children comes in two editions.\n\nAges 2 to 3: one short line on a page, for small laps and short sitting.\nAges 4 to 6: a fuller retelling, with more of what Jesus said and questions to talk about.\n\nReading to both at once? Start with the shorter one, and let the older child tell you what's missing.\n\nBoth on Amazon. Check the age on the cover before you buy.",
+   "ai": true,
+   "tags": "#biblestoriesforkids #childrensbooks #christianbooks",
+   "x": "Jesus Welcomes the Children comes in two editions. Ages 2 to 3: one short line on a page. Ages 4 to 6: a fuller retelling, with questions to talk about. Both on Amazon.\n\nMade with AI tools, checked by our team."
+  },
+  {
+   "n": 6,
+   "date": "2027-01-15",
+   "art": [
+    "S2_I-Stay-Beside-You/p11"
+   ],
+   "layout": "page",
+   "headline": "Read it with the sounds.",
+   "pin_title": "Read-aloud tip for toddlers: do the sounds",
+   "caption": "Splash! Splash!\n\nA read-aloud tip for two-year-olds: stop just before the sound word and wait. The second time you read the book, they'll say it for you.\n\nWhich sound does your child always join in with?",
+   "ai": true,
+   "tags": "#readaloud #toddleractivities #picturebooks",
+   "x": "Splash! Splash! A read-aloud tip for two-year-olds: stop just before the sound word and wait. The second time you read the book, they'll say it for you.\n\nMade with AI tools, checked by our team."
+  },
+  {
+   "n": 7,
+   "date": "2027-01-18",
+   "art": [
+    "S2_I-Stay-Beside-You/p15"
+   ],
+   "layout": "page",
+   "headline": "How we make our books",
+   "pin_title": "How Acacia Lantern makes its picture books",
+   "caption": "You may wonder how our books are made, so here it is.\n\nWe use AI tools to create the words and the pictures. Our team then reads and checks each book. Bible stories are checked against the World English Bible, and the verses are named inside the book.\n\nWe say so in every book, too. Any questions? Ask us below.",
+   "ai": false,
+   "tags": "#childrensbooks #howitsmade #picturebooks",
+   "x": "How we make our books: we use AI tools to create the words and the pictures. Our team then reads and checks each book. Bible stories are checked against the World English Bible. We say so in every book, too."
+  },
+  {
+   "n": 8,
+   "date": "2027-01-20",
+   "art": [
+    "S2_I-Stay-Beside-You/p18"
+   ],
+   "layout": "page",
+   "headline": "One quiet page before sleep.",
+   "pin_title": "A gentle bedtime book for ages 2 to 3",
+   "caption": "The day grows quiet.\n\nFor tonight: one page, a low voice, and one thing you loved about today. The book ends with \"I love you. And God loves you too.\" You can borrow that line even without the book.\n\nI Stay Beside You, ages 2 to 3. On Amazon.",
+   "ai": true,
+   "tags": "#bedtimestories #toddlerbedtime #christianparenting",
+   "x": "The day grows quiet. For tonight: one page, a low voice, and one thing you loved about today.\n\nI Stay Beside You, ages 2 to 3. On Amazon.\n\nMade with AI tools, checked by our team."
+  },
+  {
+   "n": 9,
+   "date": "2027-01-22",
+   "art": [
+    "S1_Ages2-3/p20"
+   ],
+   "layout": "page",
+   "headline": "No words on this page. Let them tell it.",
+   "pin_title": "Why the wordless page matters when you read with a toddler",
+   "caption": "The last picture in our Bible story for ages 2 to 3 has no words at all.\n\nThat's the child's page. Point and ask: who can you see? What is Jesus doing? Then listen.\n\nJesus Welcomes the Children, ages 2 to 3. On Amazon.",
+   "ai": true,
+   "tags": "#biblestoriesforkids #readaloud #sundayschool",
+   "x": "The last picture in our Bible story for ages 2 to 3 has no words. That's the child's page. Point and ask: who can you see? What is Jesus doing? Then listen.\n\nJesus Welcomes the Children. On Amazon.\n\nMade with AI tools, checked by our team."
+  }
  ]
 }
