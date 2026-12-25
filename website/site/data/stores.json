@@ -1,0 +1,36 @@
+{
+  "_note": "Where each book can be bought (done by Claude acting as Chief IT Officer, 26 Dec 2026). A store shows on the live site only for editions that have its link in books.json. 'planned' stores also show in the preview, marked as planned. Sources: website/research/08-where-to-sell.md.",
+  "stores": {
+    "apple": {"name": "Apple Books", "host": "books.apple.com", "formats": ["ebook"], "planned": true, "note": "For iPhone, iPad and Mac."},
+    "selar": {"name": "Selar", "host": "selar.com", "formats": ["ebook"], "planned": true, "note": "Pay in Uganda shillings, by mobile money or card."},
+    "google": {"name": "Google Play Books", "host": "play.google.com", "formats": ["ebook"], "planned": false, "note": "For Android phones and tablets."},
+    "kobo": {"name": "Kobo", "host": "www.kobo.com", "formats": ["ebook"], "planned": false, "note": "For Kobo e-readers and the Kobo app."},
+    "lulu": {"name": "Lulu", "host": "www.lulu.com", "formats": ["paperback"], "planned": false, "note": "Printed and posted by Lulu."}
+  },
+  "_amazon_note": "KDP paperbacks sell on 14 Amazon stores (KDP help G201834280) and Kindle e-books on 13 (KDP help G200652410). Neither list includes Uganda or any other African country, so those buyers use Amazon.com. 'zones' are browser time zones used to guess the country; every other place falls back to Amazon.com.",
+  "amazon": [
+    {"code": "US", "country": "United States", "paperback": "www.amazon.com", "ebook": "www.amazon.com", "zones": []},
+    {"code": "GB", "country": "United Kingdom", "paperback": "www.amazon.co.uk", "ebook": "www.amazon.co.uk", "zones": ["Europe/London", "Europe/Belfast", "Europe/Jersey", "Europe/Guernsey", "Europe/Isle_of_Man"]},
+    {"code": "IE", "country": "Ireland", "paperback": "www.amazon.ie", "ebook": "www.amazon.co.uk", "zones": ["Europe/Dublin"]},
+    {"code": "CA", "country": "Canada", "paperback": "www.amazon.ca", "ebook": "www.amazon.ca", "zones": ["America/Toronto", "America/Vancouver", "America/Edmonton", "America/Winnipeg", "America/Halifax", "America/Regina", "America/St_Johns", "America/Montreal", "America/Moncton", "America/Whitehorse", "America/Yellowknife", "America/Iqaluit"]},
+    {"code": "AU", "country": "Australia", "paperback": "www.amazon.com.au", "ebook": "www.amazon.com.au", "zones": ["Australia/Sydney", "Australia/Melbourne", "Australia/Brisbane", "Australia/Perth", "Australia/Adelaide", "Australia/Hobart", "Australia/Darwin", "Australia/Canberra"]},
+    {"code": "NZ", "country": "New Zealand", "paperback": "www.amazon.com.au", "ebook": "www.amazon.com.au", "zones": ["Pacific/Auckland"]},
+    {"code": "DE", "country": "Germany", "paperback": "www.amazon.de", "ebook": "www.amazon.de", "zones": ["Europe/Berlin", "Europe/Busingen"]},
+    {"code": "AT", "country": "Austria", "paperback": "www.amazon.de", "ebook": "www.amazon.de", "zones": ["Europe/Vienna"]},
+    {"code": "CH", "country": "Switzerland", "paperback": "www.amazon.de", "ebook": "www.amazon.de", "zones": ["Europe/Zurich"]},
+    {"code": "FR", "country": "France", "paperback": "www.amazon.fr", "ebook": "www.amazon.fr", "zones": ["Europe/Paris"]},
+    {"code": "BE", "country": "Belgium", "paperback": "www.amazon.com.be", "ebook": "www.amazon.fr", "zones": ["Europe/Brussels"]},
+    {"code": "NL", "country": "Netherlands", "paperback": "www.amazon.nl", "ebook": "www.amazon.nl", "zones": ["Europe/Amsterdam"]},
+    {"code": "ES", "country": "Spain", "paperback": "www.amazon.es", "ebook": "www.amazon.es", "zones": ["Europe/Madrid", "Atlantic/Canary"]},
+    {"code": "IT", "country": "Italy", "paperback": "www.amazon.it", "ebook": "www.amazon.it", "zones": ["Europe/Rome"]},
+    {"code": "PL", "country": "Poland", "paperback": "www.amazon.pl", "ebook": "www.amazon.com", "zones": ["Europe/Warsaw"]},
+    {"code": "SE", "country": "Sweden", "paperback": "www.amazon.se", "ebook": "www.amazon.com", "zones": ["Europe/Stockholm"]},
+    {"code": "JP", "country": "Japan", "paperback": "www.amazon.co.jp", "ebook": "www.amazon.co.jp", "zones": ["Asia/Tokyo"]},
+    {"code": "IN", "country": "India", "paperback": "www.amazon.com", "ebook": "www.amazon.in", "zones": ["Asia/Kolkata", "Asia/Calcutta"], "no_local": true},
+    {"code": "BR", "country": "Brazil", "paperback": "www.amazon.com", "ebook": "www.amazon.com.br", "zones": ["America/Sao_Paulo"], "no_local": true},
+    {"code": "MX", "country": "Mexico", "paperback": "www.amazon.com", "ebook": "www.amazon.com.mx", "zones": ["America/Mexico_City"], "no_local": true},
+    {"code": "UG", "country": "Uganda", "paperback": "www.amazon.com", "ebook": "www.amazon.com", "zones": ["Africa/Kampala"], "no_local": true},
+    {"code": "KE", "country": "Kenya", "paperback": "www.amazon.com", "ebook": "www.amazon.com", "zones": ["Africa/Nairobi"], "no_local": true},
+    {"code": "ZZ", "country": "Another country", "paperback": "www.amazon.com", "ebook": "www.amazon.com", "zones": [], "no_local": true}
+  ]
+}

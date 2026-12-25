@@ -32,3 +32,10 @@ The preview on branch claude/bookshop-website meets our security rules. It is sa
 - E-book files can still be shared after purchase; the download limit slows this down but cannot stop it.
 - We depend on Payhip and Flutterwave for payments and buyer data. Flutterwave has had reported security incidents; we keep balances low and check payout details monthly.
 - Speed and header grades are measured locally; the real numbers come after launch.
+
+## Change check, 26 Dec 2026: "Where to buy" links (done by Claude acting as Chief Security Officer)
+
+- New: links to 17 Amazon sites and up to five other shops. The build accepts only https links on the host listed for that shop in site/data/stores.json, and Amazon codes of exactly 10 letters and numbers. Tested: a wrong host, a bad code and a KDP Select clash each stop the build.
+- The country is guessed from the browser's time zone on the buyer's device. Nothing is sent or stored; an unknown country in the page address is ignored.
+- Page scan re-run on the local preview: 21 pages, 0 findings. Security headers unchanged.
+- Verdict: fine for the preview. Launch condition 3 now also covers Amazon codes and other shop links: open each one before going live. Apple Books and Selar have not had a tool review; do one before any account is opened.

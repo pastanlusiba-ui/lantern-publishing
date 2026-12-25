@@ -11,6 +11,7 @@ The preview never links to a real checkout. Buy buttons go to /preview-checkout/
 """
 import html
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -19,6 +20,9 @@ ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 DIST = ROOT / "dist"
 DATA = json.loads((ROOT / "data" / "books.json").read_text(encoding="utf-8"))
+
+STORES = json.loads((ROOT / "data" / "stores.json").read_text(encoding="utf-8"))
+AMAZON = STORES["amazon"]
 
 LIVE = "--live" in sys.argv
 # --indexable: preview build without the noindex tag, for SEO testing only. Never deploy it.
@@ -36,7 +40,7 @@ CONTACT_EMAIL = ""
 SECURITY_EMAIL = ""
 TURNSTILE_SITE_KEY = ""  # public site key from Cloudflare Turnstile (not a secret); set at go-live
 # Buy links may only go to these checkout hosts (a wrong host would send buyers somewhere else).
-CHECKOUT_HOSTS = ("payhip.com", "www.amazon.com", "www.amazon.co.uk", "www.amazon.de", "www.amazon.fr")
+CHECKOUT_HOSTS = ("payhip.com",)  # our own checkout; other shops are allowlisted in data/stores.json
 # Indicative rates, exchange-rates.org 2026-12-16 05:15 UTC (D-017). The CFO sets final prices.
 UGX_PER_USD = 4329.26
 KES_PER_USD = 130.25
@@ -91,7 +95,7 @@ def formats(b):
 def price_from(b):
     prices = [ed["price_usd"] for ed in b["editions"] if ed.get("price_usd") is not None]
     if not prices:
-        return "Coming to this shop soon"
+        return "See the price at the store" if any(places(b, ed) for ed in b["editions"]) else "Coming to this shop soon"
     return money_usd(prices[0]) if len(set(prices)) == 1 else f"From {money_usd(min(prices))}"
 
 
@@ -116,17 +120,48 @@ def company_of(b):
     return COMPANIES[b["company"]]
 
 
-def buy_href(b, ed):
-    url = ed.get("checkout_url")
-    if url:
-        from urllib.parse import urlparse
-        u = urlparse(url)
-        if u.scheme != "https" or u.hostname not in CHECKOUT_HOSTS:
-            sys.exit(f"Build stopped: checkout link for {b['slug']} {ed['format']} is not on an approved checkout site.")
-        return url
-    if LIVE:
-        sys.exit(f"Live build stopped: no checkout link for {b['slug']} {ed['format']}.")
-    return f"/preview-checkout/?item={b['slug']}-{ed['format']}"
+def checked(url, hosts, what):
+    """Refuse any link that is not https on an approved site."""
+    from urllib.parse import urlparse
+    u = urlparse(url)
+    if u.scheme != "https" or u.hostname not in hosts:
+        sys.exit(f"Build stopped: the link for {what} is not on an approved site.")
+    return url
+
+
+def places(b, ed):
+    """Every place this edition can be bought: a list of (kind, link, name, note).
+
+    Live build: only places with a real link. Preview: also our checkout, Amazon and
+    the planned stores, all pointing at the test page.
+    """
+    what = f"{b['slug']} {ed['format']}"
+    test = f"/preview-checkout/?item={b['slug']}-{ed['format']}"
+    out = []
+    if ed.get("checkout_url"):
+        out.append(("own", checked(ed["checkout_url"], CHECKOUT_HOSTS, what), "", ""))
+    elif not LIVE and ed.get("sold_by") != "amazon" and ed.get("price_usd") is not None:
+        out.append(("own", test, "", ""))
+    aid = ed.get("amazon_id")
+    if aid:
+        if not re.fullmatch(r"[A-Z0-9]{10}", aid):
+            sys.exit(f"Build stopped: the Amazon code for {what} should be 10 letters and numbers.")
+        out.append(("amazon", f"https://www.amazon.com/dp/{aid}", "", ""))
+    elif not LIVE:
+        out.append(("amazon", test, "", ""))
+    for key, st in STORES["stores"].items():
+        if ed["format"] not in st["formats"]:
+            continue
+        url = ed.get("stores", {}).get(key)
+        if url:
+            out.append(("store", checked(url, (st["host"],), f"{what} at {st['name']}"), st["name"], st["note"]))
+        elif not LIVE and st["planned"]:
+            out.append(("store", test, st["name"], st["note"] + " (Planned: we have no account there yet.)"))
+    if ed.get("kdp_select") and any(ed.get("stores", {}).values()) or ed.get("kdp_select") and ed.get("checkout_url"):
+        sys.exit(f"Build stopped: {what} is in KDP Select, so it may only be sold on Amazon.")
+    if LIVE and ed.get("price_usd") is not None and not out:
+        sys.exit(f"Live build stopped: {what} has a price but nowhere to buy it.")
+    return out
 
 
 # ---------- page shell ----------
@@ -181,7 +216,7 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
 <footer class="site-foot"><div class="wrap cols">
 <div>
 <p><strong>Acacia Lantern Publishing</strong><br>Books for children from birth to fourteen. Contact: {contact_line()}</p>
-<p>Prices are charged in US dollars. Amounts in other currencies are a guide only.</p>
+<p>When you buy from us, you pay in US dollars. Amounts in other currencies are a guide only. Other shops set their own currency.</p>
 <p class="ai"><a href="/about/#how-we-make-books">How we make books</a>: {e(AI_LINE)}</p>
 </div>
 <div><p class="sc">Shop</p><ul>
@@ -192,6 +227,7 @@ def page(path, title, body, desc, og_image=None, extra_head="", jsonld=None):
 <li><a href="/bulk/">Schools, churches and bookshops</a></li>
 </ul></div>
 <div><p class="sc">Help</p><ul>
+<li><a href="/where-to-buy/">Where to buy</a></li>
 <li><a href="/delivery-returns/">Delivery and returns</a></li>
 <li><a href="/faq/">FAQs</a></li>
 <li><a href="/contact/">Contact</a></li>
@@ -221,6 +257,18 @@ def currency_switch():
             f'<select id="cur" name="cur">{opts}</select> <button class="btn quiet small" type="submit">Show</button></form>')
 
 
+def country_switch():
+    """Hidden without JavaScript: the Amazon links then go to Amazon.com, which works everywhere."""
+    opts = "".join(f'<option value="{c["code"]}">{e(c["country"])}</option>' for c in sorted(AMAZON[:-1], key=lambda c: c["country"]) + AMAZON[-1:])
+    data = {c["code"]: {"paperback": c["paperback"], "ebook": c["ebook"], "far": bool(c.get("no_local")), "zones": c["zones"]} for c in AMAZON}
+    return (f'<p class="cur" id="country-row" data-stores="{e(json.dumps(data))}" hidden><label for="country">Your country</label> '
+            f'<select id="country">{opts}</select></p>')
+
+
+def shop_label(host):
+    return host.replace("www.amazon", "Amazon")
+
+
 def draft_note():
     return ('<p class="note"><strong>Draft.</strong> This page is a draft and will be checked by a qualified '
             'person before the shop opens.</p>')
@@ -236,7 +284,7 @@ def contact_line():
 
 def shelf_item(group):
     b = group[0]
-    price = price_from(b) if on_sale(b) else "Coming to this shop soon"
+    price = price_from(b)
     return (f'<li><a href="/books/{b["slug"]}/">{cover_img(b, "(min-width:1000px) 220px, (min-width:760px) 30vw, 44vw")}'
             f'<span class="t">{e(b["title"])}</span>'
             f'<span class="m">{e(ages_text(group))}</span>'
@@ -313,21 +361,31 @@ def book_page(b):
     for ed in b["editions"]:
         about = about_map(ed)
         about_attr = f' data-about="{e(json.dumps(about))}"' if about else ""
-        if ed.get("price_usd") is None:
+        shops = places(b, ed)
+        if not shops:
             eds.append(f"""<div class="ed"><p class="fmt">{e(ed['label'])}</p>
-<p class="soon-note">Not on sale in this shop yet. We will add the price here when it is.</p></div>""")
+<p class="soon-note">Not on sale yet. We will add it here when it is.</p></div>""")
             continue
-        price = money_usd(ed["price_usd"])
-        if ed.get("sold_by") == "amazon":
-            btn = f'<a class="btn quiet" href="{buy_href(b, ed)}">Buy the paperback on Amazon</a>'
-            where = "Printed and delivered by Amazon."
-        else:
-            btn = f'<a class="btn" href="{buy_href(b, ed)}">Buy the {ed["label"].lower()}, {price}</a>'
-            where = "Download link by email after payment."
-        eds.append(f"""<div class="ed"><p class="fmt">{e(ed['label'])} <span class="price">{price}</span></p>
-<p class="about"{about_attr} hidden></p>
-{btn}
-<p class="det">{e(where)}</p></div>""")
+        price = money_usd(ed["price_usd"]) if ed.get("price_usd") is not None else ""
+        items = []
+        for i, (kind, link, name, shop_note) in enumerate(shops):
+            cls = "btn" if i == 0 else "btn quiet"
+            attr = ""
+            if kind == "own":
+                text, shop_note = f"Buy from us, {price}" if price else "Buy from us", "EPUB file. Download link by email after payment."
+            elif kind == "amazon":
+                attr = f' data-amazon="{ed["format"]}"'
+                text = ("Buy the paperback on " if ed["format"] == "paperback" else "Kindle e-book on ") + '<span class="shop">Amazon.com</span>'
+                shop_note = ("Printed and delivered by Amazon, at Amazon's price for your country." if ed["format"] == "paperback"
+                             else "For Kindle and the Kindle app.")
+            else:
+                text = f"{e(name)}"
+            items.append(f'<li><a class="{cls}" href="{e(link)}"{attr}>{text}</a><p class="det">{e(shop_note)}</p></li>')
+        far = ('<p class="det far" hidden>Amazon has no printed-book store for your country, so this goes to Amazon.com. '
+               'Amazon shows at checkout whether it delivers to you and what delivery costs.</p>' if ed["format"] == "paperback" else "")
+        eds.append(f"""<div class="ed"><p class="fmt">{e(ed['label'])}{f' <span class="price">{price}</span>' if price else ''}</p>
+<p class="about"{about_attr} data-sold="{e(ed.get('sold_by', ''))}" hidden></p>
+<ul class="shops">{''.join(items)}</ul>{far}</div>""")
     desc = "".join(f"<p>{e(p)}</p>" for p in b["description"])
     note = f'<p class="note">{e(b["title_note"])}</p>' if b.get("title_note") else ""
     sub = f'<p class="sub">{e(b["subtitle"])}</p>' if b.get("subtitle") else ""
@@ -345,7 +403,8 @@ def book_page(b):
 {sub}{note}
 <p class="facts"><strong>{e(b['age_label'])}</strong>, {b['pages']} pages, in {e(b['language'])}</p>
 {sib}
-{currency_switch() if on_sale(b) else ""}
+<h2 class="buy-head">Where to buy</h2>
+{country_switch() if any(k[0] == "amazon" for ed in b["editions"] for k in places(b, ed)) else ""}{currency_switch() if on_sale(b) else ""}
 <div class="buy">{''.join(eds)}</div>
 <h2>About this book</h2>
 {desc}
@@ -449,7 +508,9 @@ FAQ = [
     ("How do I pay?",
      "By card or mobile money. Payment happens on our checkout provider's secure page, so we never see your card or mobile money details. [Payment options to be confirmed when the checkout is set up.]"),
     ("Can I buy a paperback?",
-     "Paperbacks of Big Love, Little One are printed to order and sold through Amazon. In Uganda we plan to take orders for printed copies once a local print run is arranged."),
+     "Yes, through Amazon, which prints each copy to order and delivers it. The button on each book's page opens the Amazon store for your country. In Uganda we plan to take orders for printed copies once a local print run is arranged."),
+    ("Where else can I buy the e-books?",
+     "Each book's page lists every shop that sells it. The words and pictures are the same in all of them, so choose the one that suits your device and how you like to pay."),
     ("Are the books made with AI?", AI_LINE),
     ("Are these books for children to use the website?",
      "No. The shop is for parents, carers, teachers and churches. We do not create accounts for children or collect information about them."),
@@ -463,6 +524,30 @@ def faq():
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ if "[" not in a]}
     write("/faq/", page("/faq/", "Questions", body, "Answers about e-books, devices, paying, paperbacks and how our books are made.", jsonld=ld))
+
+
+def where_to_buy():
+    by_host = {}
+    for c in AMAZON:
+        if not c.get("no_local"):
+            by_host.setdefault(c["paperback"], []).append(c["country"])
+    rows = "".join(f"<tr><th>{e(', '.join(cs))}</th><td>{e(shop_label(h))}</td></tr>" for h, cs in by_host.items())
+    named = {k for b in BOOKS for ed in b["editions"] for _, _, k, _ in places(b, ed) if k}
+    others = "".join(f"<li><strong>{e(st['name'])}</strong>: {e(st['note'])}{'' if LIVE else ' (Planned: we have no account there yet.)'}</li>"
+                     for st in STORES["stores"].values() if st["name"] in named)
+    body = f"""<div class="wrap prose">
+<h1>Where to buy our books</h1>
+<p>Open a <a href="/shop/">book's page</a> to see every shop that sells it. Not every book is in every shop yet.</p>
+<h2>E-books</h2>
+<ul><li><strong>From us</strong>: an EPUB file, with a download link by email.</li>
+<li><strong>Amazon Kindle</strong>: for Kindle and the Kindle app.</li>{others}</ul>
+<h2>Paperbacks</h2>
+<p>Amazon prints and delivers our paperbacks. The button on each book's page opens the store for your country:</p>
+<table class="details">{rows}<tr><th>Everywhere else, including Uganda and Kenya</th><td>Amazon.com</td></tr></table>
+<p>If your country has no Amazon store, Amazon.com shows at checkout whether it delivers to you and what delivery costs. For a school, church or shop, <a href="/bulk/">ask us for a group price</a>.</p>
+</div>"""
+    write("/where-to-buy/", page("/where-to-buy/", "Where to buy our books", body,
+                                 "Every shop that sells Acacia Lantern e-books and paperbacks, and the Amazon store for each country."))
 
 
 def delivery_returns():
@@ -523,8 +608,8 @@ def cookies():
     body = f"""<div class="wrap prose">
 <h1>Cookies</h1>
 {draft_note()}
-<p>Our own pages set no cookies and use no tracking. If you choose a currency, your choice is kept in the page address, not in a cookie.</p>
-<p>When you press a Buy button, you move to our checkout provider's pages. Those pages may set their own cookies, which are needed to process your order and are described in that provider's cookie policy.</p>
+<p>Our own pages set no cookies and use no tracking. If you choose a currency or a country, your choice is kept in the page address, not in a cookie. To suggest the right Amazon store we look at the time zone your browser is set to. That happens on your own device and is not sent to us.</p>
+<p>When you press a Buy button, you move to our checkout provider's pages or to the shop you chose, such as Amazon. Those pages may set their own cookies, which are described in that company's own cookie policy.</p>
 </div>"""
     write("/cookies/", page("/cookies/", "Cookies", body, "Our pages set no cookies. Here is what happens at checkout."))
 
@@ -533,7 +618,7 @@ def terms():
     body = f"""<div class="wrap prose">
 <h1>Terms of sale</h1>
 {draft_note()}
-<p>These terms apply when you buy from this website. [Seller's registered name and address to be added.]</p>
+<p>These terms apply when you buy an e-book from us on this website. If you buy from Amazon or another shop, that shop's terms apply. [Seller's registered name and address to be added.]</p>
 <h2>Prices and payment</h2>
 <p>Prices are charged in US dollars and include any VAT our checkout provider must collect for your country. Amounts shown in other currencies are a guide only. Your bank or mobile money provider may charge for currency conversion.</p>
 <h2>E-books</h2>
@@ -569,14 +654,14 @@ def preview_checkout():
     if LIVE:
         return
     body = """<div class="wrap prose"><h1>This is where checkout will open</h1>
-<p>In the live shop, this button opens the checkout provider's secure payment page, where you pay by card or mobile money and get the download link by email.</p>
+<p>In the live shop, this button opens the shop named on it: our own secure payment page for "Buy from us", or the book's page at Amazon or another shop.</p>
 <p>Nothing has been charged and nothing has been sent. This is a preview.</p>
 <p><a href="/shop/">Back to the books</a></p></div>"""
     write("/preview-checkout/", page("/preview-checkout/", "Preview checkout", body, "Preview of where checkout opens."))
 
 
 def extras():
-    paths = ["/", "/shop/", "/bulk/", "/about/", "/faq/", "/delivery-returns/", "/contact/",
+    paths = ["/", "/shop/", "/bulk/", "/about/", "/faq/", "/where-to-buy/", "/delivery-returns/", "/contact/",
              "/privacy/", "/cookies/", "/terms/", "/coming-soon/"]
     paths += [f"/books/{b['slug']}/" for b in BOOKS] + [f"/companies/{k}/" for k in COMPANIES]
     sm = "".join(f"<url><loc>{BASE_URL}{p}</loc></url>" for p in paths)
@@ -597,7 +682,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(SRC / "assets", DIST / "assets")
-    home(); shop(); bulk(); about(); faq(); delivery_returns(); contact()
+    home(); shop(); bulk(); about(); faq(); where_to_buy(); delivery_returns(); contact()
     privacy(); cookies(); terms(); coming_soon(); not_found(); preview_checkout()
     for b in BOOKS:
         book_page(b)
