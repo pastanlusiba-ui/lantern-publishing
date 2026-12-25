@@ -23,3 +23,8 @@
 - Check what a hosting feature can bind before designing around it: Cloudflare Pages Functions cannot send email, so the form had to become a separate Worker.
 - Make the live build refuse to run while a launch value is missing (checkout links, emails, keys). It turns the go-live checklist into something the computer enforces.
 - Payhip has no test mode. Plan a 100% coupon test plus one small real payment that is refunded, and put its cost in the go-live list.
+
+## 2026-12-26 Bookshop website, "where to buy" (done by Claude acting as Chief IT Officer)
+- Worked: guessing the country from the browser's time zone needs no server, cookie or tracking, and the buyer can correct it.
+- Went wrong: one bad edit broke site.js and left the page usable but on default links. Run `node --check` on the script before the browser tests.
+- Next time: check a store's AI-content rule before its fees. It ruled out Draft2Digital and put Kobo in doubt faster than anything else.

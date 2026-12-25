@@ -131,6 +131,13 @@ p,ul,ol{margin:0 0 1em}
 .details th,.details td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--stroke);vertical-align:top}
 .details th{font-weight:700;width:11em}
 
+.buy-head{margin-top:1.2em}
+#country-row label{font-weight:700}
+.details+p{margin-top:1em}
+.shops{list-style:none;margin:0;padding:0}
+.shops li+li{margin-top:14px}
+.ed .far{margin-top:12px;max-width:32em}
+
 /* currency */
 .cur{font-size:.9375rem;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .cur select{min-width:0;min-height:44px;padding:6px 10px;font-size:1rem}

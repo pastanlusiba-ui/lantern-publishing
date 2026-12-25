@@ -35,7 +35,13 @@ Every step here is for Mr P, because each one opens an account, accepts terms, s
 5. Add one product per e-book: upload the EPUB from the title folder, the price from D-018 in US dollars, the description from the website, and set the download limit to 3.
 6. Paperbacks stay on Amazon at launch, so no Payhip paperback products yet.
 7. In KDP, make sure KDP Select is off for every e-book you add here (D-016).
-8. Copy each product's link and send them to me. I put them in website/site/data/books.json. The build refuses any link that is not on payhip.com or Amazon.
+8. Copy each product's link and send them to me. I put them in website/site/data/books.json. The build refuses any link that is not on payhip.com, Amazon or a shop listed in website/site/data/stores.json.
+
+## Step 3b. Links to Amazon and other shops (cost: free; added 26 Dec 2026)
+
+1. For each book, send me its Amazon address for the Kindle e-book and for the paperback. The 10-character code after /dp/ goes in amazon_id in website/site/data/books.json; the site builds each country's link from it.
+2. Open every book's button once with the country set to United States, United Kingdom and Germany, and check it lands on the right book.
+3. Apple Books or Selar, if you open them: send me each book's link there. A shop without a link does not appear on the live site.
 
 ## Step 4. Flutterwave (cost: free account; fee per payment)
 

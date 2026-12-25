@@ -71,12 +71,27 @@
           "price_usd": null,
           "price_gbp": null,
           "price_eur": null,
-          "checkout_url": ""
+          "checkout_url": "",
+          "amazon_id": "",
+          "stores": {}
+        },
+        {
+          "format": "paperback",
+          "label": "Paperback",
+          "detail": "8.5 x 8.5 in, premium colour. Printed on demand by Amazon",
+          "price_usd": null,
+          "price_gbp": null,
+          "price_eur": null,
+          "sold_by": "amazon",
+          "confirm": "Listed as Draft in KDP on 26 Dec 2026",
+          "amazon_id": "",
+          "stores": {}
         }
       ],
-      "status": "live_on_kdp",
+      "status": "draft",
       "sort": 3,
-      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team.",
+      "status_note": "Seen as Draft in KDP on 26 Dec 2026. Set status to live_on_kdp only after KDP shows Live."
     },
     {
       "slug": "jesus-welcomes-the-children-ages-4-6",
@@ -103,12 +118,27 @@
           "price_usd": null,
           "price_gbp": null,
           "price_eur": null,
-          "checkout_url": ""
+          "checkout_url": "",
+          "amazon_id": "",
+          "stores": {}
+        },
+        {
+          "format": "paperback",
+          "label": "Paperback",
+          "detail": "8.5 x 8.5 in, premium colour. Printed on demand by Amazon",
+          "price_usd": null,
+          "price_gbp": null,
+          "price_eur": null,
+          "sold_by": "amazon",
+          "confirm": "Listed as Draft in KDP on 26 Dec 2026",
+          "amazon_id": "",
+          "stores": {}
         }
       ],
-      "status": "live_on_kdp",
+      "status": "draft",
       "sort": 4,
-      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team.",
+      "status_note": "Seen as Draft in KDP on 26 Dec 2026. Set status to live_on_kdp only after KDP shows Live."
     },
     {
       "slug": "i-stay-beside-you",
@@ -135,13 +165,28 @@
           "price_usd": null,
           "price_gbp": null,
           "price_eur": null,
-          "checkout_url": ""
+          "checkout_url": "",
+          "amazon_id": "",
+          "stores": {}
+        },
+        {
+          "format": "paperback",
+          "label": "Paperback",
+          "detail": "8.5 x 8.5 in, premium colour. Printed on demand by Amazon",
+          "price_usd": null,
+          "price_gbp": null,
+          "price_eur": null,
+          "sold_by": "amazon",
+          "confirm": "Not confirmed on sale (26 Dec 2026)",
+          "amazon_id": "",
+          "stores": {}
         }
       ],
-      "status": "live_on_kdp",
+      "status": "unconfirmed",
       "sort": 5,
       "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team.",
-      "series_note": "Series name in the repo is \"B Loved Just Right\"; hidden until Faith confirms the public spelling."
+      "series_note": "Series name in the repo is \"B Loved Just Right\"; hidden until Faith confirms the public spelling.",
+      "status_note": "Not on the KDP Bookshelf seen on 26 Dec 2026; Mr P to say if it is in another Amazon account. Set live_on_kdp only when confirmed."
     },
     {
       "slug": "from-nazareth-to-the-manger-ages-2-3",
@@ -168,7 +213,9 @@
           "price_usd": 2.99,
           "price_gbp": 2.49,
           "price_eur": 2.99,
-          "checkout_url": ""
+          "checkout_url": "",
+          "amazon_id": "",
+          "stores": {}
         }
       ],
       "status": "draft",
@@ -200,7 +247,9 @@
           "price_usd": 2.99,
           "price_gbp": 2.49,
           "price_eur": 2.99,
-          "checkout_url": ""
+          "checkout_url": "",
+          "amazon_id": "",
+          "stores": {}
         }
       ],
       "status": "draft",
@@ -233,7 +282,9 @@
           "price_usd": 4.99,
           "price_gbp": 3.99,
           "price_eur": 4.99,
-          "checkout_url": ""
+          "checkout_url": "",
+          "amazon_id": "",
+          "stores": {}
         },
         {
           "format": "paperback",
@@ -242,8 +293,9 @@
           "price_usd": 10.99,
           "price_gbp": 8.99,
           "price_eur": 10.99,
-          "checkout_url": "",
-          "sold_by": "amazon"
+          "sold_by": "amazon",
+          "amazon_id": "",
+          "stores": {}
         }
       ],
       "status": "draft",
@@ -251,5 +303,7 @@
       "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
     }
   ],
-  "_note_how_made": "All six titles have AI-generated text and art (status.md, ai-log.md, kdp-metadata.md). Wording to be confirmed by the Communications & Brand Lead."
+  "_note_how_made": "All six titles have AI-generated text and art (status.md, ai-log.md, kdp-metadata.md). Wording to be confirmed by the Communications & Brand Lead.",
+  "_note_stores": "amazon_id is the 10-character code after /dp/ in the book's Amazon address; the site builds the right country's link from it. stores holds other shops' links, for example {\"apple\": \"https://books.apple.com/...\"}. If an e-book is ever in KDP Select set kdp_select true: the build then refuses every other e-book shop.",
+  "_note_status": "Amazon buttons need status live_on_kdp. Until then a book with no price shows 'Not on sale yet', and a priced one is marked as planned in the preview and has no Amazon button on the live site."
 }
