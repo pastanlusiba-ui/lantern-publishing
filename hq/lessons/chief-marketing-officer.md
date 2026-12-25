@@ -24,3 +24,8 @@
 - Worked: Renaming clashing titles before G0 avoids a later rebrand.
 - Returned / went wrong: 11 renamed titles still need a search, and Amazon checks are missing.
 - Next time: Re-search renamed titles in the same pass.
+
+## 2026-12-26 Group marketing plan v1 and review of nine company plans
+- Worked: checking all 472 entries together showed clashes no single company could see (shared Easter search, two wordless books, two gaming stories); each now names which book leads.
+- Returned / went wrong: fixed 59 fields in 51 title entries and small points in the plans: a rival brand used as a search phrase, 2027 Easter dates for books that can't be ready, claims of testing not yet done, and magic or Halloween themes promoted before Mr P has decided. Company Heads of Operations have not reviewed the plans.
+- Next time: put in the brief "no rival names in search phrases", "no season the book can't meet" and "mark values questions in the entry itself", and give Marketers the lead-book list from the title pipeline decisions first.

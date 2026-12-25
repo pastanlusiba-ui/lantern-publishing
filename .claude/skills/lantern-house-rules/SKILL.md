@@ -12,5 +12,6 @@ Read these files before you start, and follow them throughout:
 4. `hq/policies/child-safety.md`: the checks at G3 and G5.
 5. `hq/policies/brand.md`: the Acacia Lantern names, logo and name font.
 6. `hq/policies/security.md`: security rules for every agent.
+7. `hq/policies/christian-values.md`: the values every book in every company keeps, checked at G0, G3 and G5.
 
 Stop and hand the item to your Head of Operations, to raise with Mr P, whenever a task would publish, submit, email, post, spend, sign up or sign anything.
