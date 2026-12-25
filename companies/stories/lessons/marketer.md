@@ -9,3 +9,8 @@
 - Worked: Web-searching the top 10 found 24 clashes before anyone fell in love with a title.
 - Returned / went wrong: Amazon would not open in the browser, so no title has an Amazon check.
 - Next time: Have Mr P or a session with Amazon access check every Priority A title.
+
+## 2026-12-26 Marketing plans v1
+- Worked: writing the buyer's sentence first, then the message; a small script caught length, order and repeated lines across all 52 titles.
+- Returned / went wrong: not reviewed yet. My first messages added plot details the premise did not contain (a drummer, a wrong map), so I rewrote them. Two entries assumed a mailing list we don't have.
+- Next time: check every selling line against the premise before saving; check title and search phrases on Amazon, which is still not done; treat Halloween and magic titles as open questions for Mr P.

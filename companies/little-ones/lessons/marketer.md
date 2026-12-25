@@ -17,3 +17,8 @@
 - Worked: Web-searching the top 10 found 24 clashes before anyone fell in love with a title.
 - Returned / went wrong: Amazon would not open in the browser, so no title has an Amazon check.
 - Next time: Have Mr P or a session with Amazon access check every Priority A title.
+
+## 2026-12-26 Marketing plans v1
+- Worked: writing each title's problem as a sentence said at a real moment (bath, sink, shower on Saturday) kept 52 entries distinct; two UK surveys were opened for the problem facts.
+- Returned / went wrong: not reviewed yet. The older Valentine's post draft called a four-word refrain "three words". No source found for the two-language, two-home and noise-sensitive needs.
+- Next time: count and check every claim in post drafts; test paper-page wording on listings; find evidence for the C titles before writing their full plans.

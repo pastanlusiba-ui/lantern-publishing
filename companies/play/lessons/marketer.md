@@ -7,3 +7,8 @@
 - Worked: Web-searching the top 10 found 24 clashes before anyone fell in love with a title.
 - Returned / went wrong: Amazon would not open in the browser, so no title has an Amazon check.
 - Next time: Have Mr P or a session with Amazon access check every Priority A title.
+
+## 2026-12-26 Marketing plans v1
+- Worked: starting from one sentence a parent would say gave each of the 52 titles its own angle. Two primary sources (Pew, Ofcom) covered the screen-time problem, and the Ofcom page also showed most parents feel fine, which kept the tone kind.
+- Returned / went wrong: not reviewed yet. No Amazon check, no review quotes, and no search evidence for travel, drawing or bilingual books, so those entries rest on judgement.
+- Next time: check demand for travel and bilingual books before their G0; settle how the website supplies paperbacks before planning bundles; test whether sample pages bring requests.
