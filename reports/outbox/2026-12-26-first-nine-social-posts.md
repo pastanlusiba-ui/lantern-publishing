@@ -1,4 +1,4 @@
-status: APPROVED by Mr P, 2026-12-26 (the nine captions below); the short X versions are DRAFT – awaiting Mr P
+status: APPROVED by Mr P, 2026-12-26 (the nine captions below); short X versions APPROVED by Mr P, 2026-12-26
 recipient: public
 channel: social: Instagram, Facebook Page, Pinterest, TikTok, LinkedIn Page, X (accounts not created yet)
 purpose: first nine posts, introducing the group and the three live books
@@ -135,7 +135,7 @@ Words and pictures made with AI tools, then read and checked by our team.
 
 #biblestoriesforkids #readaloud #sundayschool
 
-# Short versions for X (DRAFT – awaiting Mr P)
+# Short versions for X (APPROVED by Mr P, 2026-12-26)
 
 1. Hello. We are Acacia Lantern Publishing, and we make children's books to read together. Our first three are gentle picture books for ages 2 to 6. Who do you read with?
 
