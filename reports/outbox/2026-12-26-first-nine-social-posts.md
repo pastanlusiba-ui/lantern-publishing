@@ -4,6 +4,7 @@ channel: social: Instagram, Facebook Page, Pinterest, TikTok, LinkedIn Page, X (
 purpose: first nine posts, introducing the group and the three live books
 prepared by: Claude session acting as Chief Marketing Officer / checked by: same session against voice-and-messaging.md; no separate reviewer
 sources and AI disclosure: approved book texts (books_final_texts.py); AI line on every book post
+HOLD: posts 1, 2, 3, 5, 8 and 9 (and their X versions) wait until the books they name are confirmed live; on 2026-12-26 KDP showed none live. Posts 4, 6 and 7 name no book and may go out.
 text:
 
 ## 1. 2027-01-04 19:00 Kampala: Hello from Acacia Lantern
