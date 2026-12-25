@@ -11,7 +11,7 @@ Owner: Communications & Brand Lead. Visual brand (logo, fonts, colours, lockups)
 
 ## Tone of voice
 Always: warm, clear, honest, never preachy. Plain words, short sentences, no hype we cannot prove.
-- **Children (in the books):** playful, kind and concrete. Speak to the child, not down to them. Words fit the age band set by the company and the Chief Writer. No fear, shame or adult sarcasm. Cultures shown with respect and accuracy (see `child-safety.md`).
+- **Children (in the books):** playful, kind and concrete. Speak to the child, not down to them. Words fit the age band set by the company and the Chief Writer. No fear, shame or adult sarcasm. Cultures shown with respect and accuracy (see `child-safety.md`). Every book keeps Christian values, shown through the story rather than preached (see `christian-values.md`).
 - **Parents, teachers and buyers (blurbs, posts, website):** friendly and useful. Say what the book is, who it is for (age), and what a child gets from it. Facts over superlatives: no "best", "first" or "award-winning" unless sourced. Never pressure or target children directly in marketing.
 - **Partners and press:** professional, brief, specific. Lead with the fact, give numbers only if checked, offer the boilerplate and the press contact [TO DECIDE: Mr P to choose the contact address]. No promises on dates, prices or terms that Mr P has not approved.
 

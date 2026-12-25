@@ -6,6 +6,7 @@ This repo runs Acacia Lantern Publishing's agent organization. Mr P is the CEO a
 - Read `hq/policies/house-rules.md` before starting work.
 - Work moves through the gates in `hq/policies/gates.md`. Use the `lantern-gate-submission` skill for every submission.
 - After every task, the agent that did it appends to its lessons log (`lantern-skill-builder` skill).
+- Keep Christian values in every book write-up, in all companies, not only Faith: `hq/policies/christian-values.md`.
 - Store work for a book under `companies/<slug>/titles/<title-slug>/`.
 
 ## Never, without Mr P's written approval in this session

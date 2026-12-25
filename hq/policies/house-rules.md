@@ -13,6 +13,7 @@
 11. **Global market.** Acacia Lantern publishes for readers worldwide. Choose topics, settings and characters that travel across markets.
 12. **Some African-centred books, not all.** Each company includes some African-centred and diverse titles in its list, alongside books for the wider global market. The Group Chief Subject Expert keeps the mix balanced across the portfolio.
 13. **Be honest in reports.** Say what failed, what was skipped, and what is a guess.
+14. **Christian values in every book.** Every write-up in every company keeps Christian values, not only Faith (Mr P, 26 Dec 2026). See `christian-values.md`.
 
 ## Reporting lines
 - Company agents: report to the company Head of Operations, who is accountable for all company work and approves everything before it goes to HQ. HQ chiefs set the standard for their discipline and give the HQ approval, but company agents never send work to HQ directly.
