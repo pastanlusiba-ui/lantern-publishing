@@ -138,17 +138,20 @@ def places(b, ed):
     what = f"{b['slug']} {ed['format']}"
     test = f"/preview-checkout/?item={b['slug']}-{ed['format']}"
     out = []
+    on_amazon = b["status"] == "live_on_kdp"
+    if not LIVE and not on_amazon and ed.get("price_usd") is None:
+        return out  # not published and no price yet: nothing to show, not even a test button
     if ed.get("checkout_url"):
         out.append(("own", checked(ed["checkout_url"], CHECKOUT_HOSTS, what), "", ""))
     elif not LIVE and ed.get("sold_by") != "amazon" and ed.get("price_usd") is not None:
         out.append(("own", test, "", ""))
     aid = ed.get("amazon_id")
-    if aid:
+    if aid and on_amazon:
         if not re.fullmatch(r"[A-Z0-9]{10}", aid):
             sys.exit(f"Build stopped: the Amazon code for {what} should be 10 letters and numbers.")
         out.append(("amazon", f"https://www.amazon.com/dp/{aid}", "", ""))
     elif not LIVE:
-        out.append(("amazon", test, "", ""))
+        out.append(("amazon", test, "", "" if on_amazon else " (Planned: this book is not on Amazon yet.)"))
     for key, st in STORES["stores"].items():
         if ed["format"] not in st["formats"]:
             continue
@@ -374,10 +377,11 @@ def book_page(b):
             if kind == "own":
                 text, shop_note = f"Buy from us, {price}" if price else "Buy from us", "EPUB file. Download link by email after payment."
             elif kind == "amazon":
+                planned = shop_note
                 attr = f' data-amazon="{ed["format"]}"'
                 text = ("Buy the paperback on " if ed["format"] == "paperback" else "Kindle e-book on ") + '<span class="shop">Amazon.com</span>'
                 shop_note = ("Printed and delivered by Amazon, at Amazon's price for your country." if ed["format"] == "paperback"
-                             else "For Kindle and the Kindle app.")
+                             else "For Kindle and the Kindle app.") + planned
             else:
                 text = f"{e(name)}"
             items.append(f'<li><a class="{cls}" href="{e(link)}"{attr}>{text}</a><p class="det">{e(shop_note)}</p></li>')

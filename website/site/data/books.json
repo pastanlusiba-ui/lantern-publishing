@@ -83,14 +83,15 @@
           "price_gbp": null,
           "price_eur": null,
           "sold_by": "amazon",
-          "confirm": "Mr P to confirm this paperback is live and send its Amazon link",
+          "confirm": "Listed as Draft in KDP on 26 Dec 2026",
           "amazon_id": "",
           "stores": {}
         }
       ],
-      "status": "live_on_kdp",
+      "status": "draft",
       "sort": 3,
-      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team.",
+      "status_note": "Seen as Draft in KDP on 26 Dec 2026. Set status to live_on_kdp only after KDP shows Live."
     },
     {
       "slug": "jesus-welcomes-the-children-ages-4-6",
@@ -129,14 +130,15 @@
           "price_gbp": null,
           "price_eur": null,
           "sold_by": "amazon",
-          "confirm": "Mr P to confirm this paperback is live and send its Amazon link",
+          "confirm": "Listed as Draft in KDP on 26 Dec 2026",
           "amazon_id": "",
           "stores": {}
         }
       ],
-      "status": "live_on_kdp",
+      "status": "draft",
       "sort": 4,
-      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team."
+      "how_made": "The words and pictures were created with AI tools, then read, checked and approved by our team.",
+      "status_note": "Seen as Draft in KDP on 26 Dec 2026. Set status to live_on_kdp only after KDP shows Live."
     },
     {
       "slug": "i-stay-beside-you",
@@ -301,5 +303,6 @@
     }
   ],
   "_note_how_made": "All six titles have AI-generated text and art (status.md, ai-log.md, kdp-metadata.md). Wording to be confirmed by the Communications & Brand Lead.",
-  "_note_stores": "amazon_id is the 10-character code after /dp/ in the book's Amazon address; the site builds the right country's link from it. stores holds other shops' links, for example {\"apple\": \"https://books.apple.com/...\"}. If an e-book is ever in KDP Select set kdp_select true: the build then refuses every other e-book shop."
+  "_note_stores": "amazon_id is the 10-character code after /dp/ in the book's Amazon address; the site builds the right country's link from it. stores holds other shops' links, for example {\"apple\": \"https://books.apple.com/...\"}. If an e-book is ever in KDP Select set kdp_select true: the build then refuses every other e-book shop.",
+  "_note_status": "Amazon buttons need status live_on_kdp. Until then a book with no price shows 'Not on sale yet', and a priced one is marked as planned in the preview and has no Amazon button on the live site."
 }
