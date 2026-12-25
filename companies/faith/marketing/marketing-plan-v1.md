@@ -30,7 +30,7 @@ Christian parents want to share their faith at home, but often feel they lack th
 Our weak point is plain. Christian publisher Crossway tells parents to look for human-made art ([guide](https://www.crossway.org/articles/a-parents-guide-to-christmas-books/), from our 13 Dec research). Our pilot books use AI for text and pictures. We say so openly.
 
 ## 5. Books that lead
-1. **The Birth of Jesus** (sold as *From Nazareth to the Manger*): the first book. All-year Bible story now, main season Advent 2027.
+1. **The Birth of Jesus** (sold as *From Nazareth to the Manger*): the first book. Launch now as an all-year Bible story, then advertise it again for Advent 2027.
 2. **Jesus Welcomes the Children:** already on sale. It gives us something to talk about today.
 3. **Five Loaves for the Hillside:** opens the door to Sunday schools.
 4. **The Day Grows Quiet:** starts the bedtime series, which can sell all year.
@@ -70,7 +70,7 @@ We have no past figures, so no targets yet.
 
 ## 10. What needs Mr P, and what we don't know
 **Needs Mr P**
-- Tell us whether *From Nazareth to the Manger* was published.
+- Press Publish on *From Nazareth to the Manger* once both editions are ready on KDP.
 - Make the website live, open social accounts, and approve any church letter.
 - Name a church reader who can check the Bible books.
 - Decide whether any human-made art is worth paying for.

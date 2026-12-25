@@ -2,7 +2,7 @@
 
 - Sold as **From Nazareth to the Manger**, in two e-book editions (ages 2-3 and 4-6). Series: Lantern Bible Stories. Imprint: Acacia Lantern Books.
 - lantern-faith-marketer, 26 Dec 2026. Draft only. Replaces the 13 Dec outline.
-- **We don't know if the e-book was published.** Our last record (15 Dec) shows ages 2-3 as a KDP draft and ages 4-6 not yet created. The plan set 20 Dec as the last date to publish; after that, Advent 2027.
+- **Launch now, advertise again in Advent 2027.** Mr P decided this on 26 Dec 2026. Neither e-book was published before Christmas. This replaces the old rule to wait for Advent 2027 if 20 Dec was missed.
 
 ## The problem
 "I want my children to hear the real Christmas story, but I am unsure which parts are in the Bible."
@@ -23,9 +23,9 @@ The ages 2-3 text is in `../kdp-metadata.md`. Never use the 13 Dec blurb: it men
 *The Christmas Story* (Pingry) and *God Gave Us Christmas* (Bergren) are established. Ours offers two age editions with the same pictures, plus a source page. We found no rival doing both, but we have not checked everything. Be ready for two objections: the pictures are AI-made, and the shepherds are missing. Say both plainly.
 
 ## Launch in three steps
-1. **Before.** Mr P confirms what is live. If nothing is, he chooses: publish now as an all-year Bible story, or wait for Advent. We check the seven keywords on Amazon.
+1. **Before, now.** Finish both e-book editions on KDP, and Mr P presses Publish. We check the seven keywords on Amazon.
 2. **Launch week.** Check both pages, prices and age labels. Social posts go out only if accounts are open and Mr P says yes.
-3. **First 90 days.** Offer it as a "beginning of Jesus' life" story. Collect questions and fix weak wording.
+3. **First 90 days.** Offer it as a "beginning of Jesus' life" story, not a late Christmas book. Collect questions and fix weak wording.
 
 **Advent 2027 push:** church sheet and gift copy ready by the end of September. Offers from October. Advent starts 28 November. The paperback joins only if the art reaches print quality.
 
@@ -48,8 +48,8 @@ Recommended e-book price: USD 2.99, GBP 2.49 or EUR 2.99 per edition, on KDP's 7
 Sales by edition, page visits, church sheet requests, honest reviews.
 
 ## Open items for Mr P
-1. Was either edition published?
-2. If not, publish now or wait for Advent 2027?
+1. Press Publish on both e-book editions once they are ready on KDP.
+2. Approve the launch-week posts, if the social accounts are open.
 3. The approved blurb doesn't mention AI. May we add a line on the website and Amazon page?
 4. Paperback art is about 143 ppi and needs 300. Fix it in 2027?
 5. A church reader to check the book independently.

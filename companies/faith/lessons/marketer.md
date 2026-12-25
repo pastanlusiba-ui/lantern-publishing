@@ -19,3 +19,8 @@
 - Worked: starting each of the 58 entries from a sentence a real buyer might say kept them different; a script checked count, order and lengths.
 - Returned / went wrong: not reviewed yet. KDP status of A06 is unknown, and most pipeline titles have only a one-line premise, so messages may need changing once manuscripts exist.
 - Next time: get publishing status before planning a launch; recheck each message against the final manuscript.
+
+## 2026-12-26 The Birth of Jesus: launch now
+- Worked: Mr P chose to publish now and advertise again in Advent 2027; plans, Sheet and Doc updated together.
+- Went wrong: we recommended a year of waiting for a book that can be read at any time.
+- Next time: offer "publish now, promote again in season" before suggesting a delay.

@@ -28,10 +28,10 @@ Every company keeps Christian values. Outside Faith, they show in how characters
 Where companies have similar books, one leads: Little Ones for a toddler's new sibling, Heart for bedtime worries and starting school, Comics for gaming stories, Picture Books for wordless books, and Faith for Christmas and Easter.
 
 ## 3. What we push in 2027
-- **January to March:** publish the books closest to ready, one at a time: Who Loves You, Little One?, Hippo, Our Solar System, The Big Lantern Activity Book and The Rooftop Detectives. For Easter (28 March), use the Faith books already on sale. New Easter books will probably wait for 2028.
+- **January to March:** launch The Birth of Jesus straight away as an all-year Bible story. Then publish the books closest to ready, one at a time: Who Loves You, Little One?, Hippo, Our Solar System, The Big Lantern Activity Book and The Rooftop Detectives. For Easter (28 March), use the Faith books already on sale. New Easter books will probably wait for 2028.
 - **April to June:** Kinyo, Worry Came Too and Tam, if finished. Father's Day, and the eclipse book if you approve it.
 - **July to September:** back to school: Tam, Worry Came Too, The Rooftop Detectives. Prepare Christmas listings and church letters by the end of September.
-- **October to December:** Christmas, our main season. The Birth of Jesus leads, with gift sets.
+- **October to December:** Christmas, our main season. The Birth of Jesus is advertised again for Advent and leads, with gift sets.
 
 ## 4. What we measure
 1. Copies sold, by book and by shop
@@ -46,7 +46,7 @@ We set targets after 90 days of real sales.
 2. **Is the eclipse book worth a rush?** The eclipse is on 2 August 2027. I recommend yes, if you decide in January and an expert checks the eye-safety advice. If it can't be on sale by the end of May, we drop it.
 3. **Do October books, magic, dragons and folk-tale spirits fit our values?** I recommend no Halloween selling. Keep one gentle autumn book, *The Pumpkin With No Scary Face*. Hold the weather-magic series until you have read a one-page outline.
 4. **How should the website sell paperbacks?** I recommend linking to Amazon at first, so we buy no stock.
-5. **Was The Birth of Jesus published before Christmas?** If not, I recommend holding its launch for Advent 2027.
+5. **The Birth of Jesus.** You decided on 26 December to publish now and advertise again in Advent 2027. You press Publish once both editions are ready on KDP.
 
 ## 6. What we don't know yet
 - How many people search for our phrases, and whether our titles clash on Amazon. Most have not been checked there.
